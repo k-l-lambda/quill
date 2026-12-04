@@ -54,3 +54,30 @@
   display: block;
   margin: 12px 0;
 }
+
+/* Home-page crystal ball (source/js/cover-webgpu.js).  The canvas is injected
+   only once WebGPU has actually produced a frame, so a browser without it keeps
+   the theme's static cover background instead of a black rectangle. */
+.cover-wrapper.has-webgpu .cover-bg {
+  display: none;
+}
+
+canvas.cover-webgpu {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  animation: cover-webgpu-in 700ms ease-out 60ms forwards;
+}
+
+@keyframes cover-webgpu-in {
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  canvas.cover-webgpu { animation: none; opacity: 1; }
+}

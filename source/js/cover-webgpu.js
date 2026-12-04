@@ -1,0 +1,911 @@
+// Crystal-ball hero for the home page.
+//
+// Everything the picture needs is computed analytically in one fragment pass;
+// see cover-webgpu.wgsl for the optical model.  This module owns the parts a
+// shader cannot do cheaply:
+//
+//   * the caustic profile.  The ball is rotationally symmetric about the sun
+//     axis, so the pattern it burns into the table depends on one number: the
+//     distance from where that axis crosses the table.  We trace the full pupil
+//     once on the CPU, with the same double refraction the shader uses, and
+//     deposit the rays into a radial histogram.  The result is a 1-D texture
+//     that already contains the dispersion, because every wavelength is traced
+//     with its own index of refraction.
+//   * the spectral-to-RGB matrix, so a flat spectrum round-trips to itself.
+//   * WebGPU plumbing, sizing, and the graceful fallback: if any of this fails
+//     the theme's static cover background simply stays visible.
+//
+// The module is deliberately conservative about running: it idles when the
+// cover scrolls out of view, when the tab is hidden, and when the user asks for
+// reduced motion.
+
+const CFG = {
+  radius: 1.0,
+  camY: 0.42,
+  camZ: 4.35,
+  fov: 0.82, // 2 * tan(fovY / 2); ndc.y spans +-0.5
+  sunDir: [-0.52, 0.38, -0.77],
+  dispersion: 2.0,
+  exposure: 1.0,
+  causticGain: 0.85,
+  bloom: 1.0,
+  flags: 63,
+  bloomThreshold: 1.1,
+  pixelBudget: 2.2e6,
+};
+
+const LAM_LO = 400;
+const LAM_HI = 700;
+const SPEC_N = 16;
+const CAUSTIC_SIZE = 1024;
+const CAUSTIC_RMAX = 4.5;
+
+// ---------------------------------------------------------------------------
+// colour
+// ---------------------------------------------------------------------------
+
+function lobe(x, mu, s1, s2) {
+  const s = x < mu ? s1 : s2;
+  const t = (x - mu) / s;
+  return Math.exp(-0.5 * t * t);
+}
+
+// Wyman, Sloan & Shirley (2013), multi-lobe fit of the CIE 1931 observer.
+function cieXYZ(l) {
+  return [
+    1.056 * lobe(l, 599.8, 37.9, 31.0) + 0.362 * lobe(l, 442.0, 16.0, 26.7) -
+      0.065 * lobe(l, 501.1, 20.4, 26.2),
+    0.821 * lobe(l, 568.8, 46.9, 40.5) + 0.286 * lobe(l, 530.9, 16.3, 31.1),
+    1.217 * lobe(l, 437.0, 11.8, 36.0) + 0.681 * lobe(l, 459.0, 26.0, 13.8),
+  ];
+}
+
+const XYZ_TO_SRGB = [
+  [3.2406, -1.5372, -0.4986],
+  [-0.9689, 1.8758, 0.0415],
+  [0.0557, -0.204, 1.057],
+];
+const D65 = [0.95047, 1.0, 1.08883];
+
+function wavelengths() {
+  const out = [];
+  for (let i = 0; i < SPEC_N; i++) out.push(LAM_LO + (LAM_HI - LAM_LO) * ((i + 0.5) / SPEC_N));
+  return out;
+}
+
+// Rows of the matrix that turns a sum of CMF-weighted radiances into linear
+// sRGB.  The per-axis scale folds in the D65 white point, so 16 samples of a
+// constant spectrum reconstruct to exactly that constant.
+function spectralMatrix(lams) {
+  const sum = [0, 0, 0];
+  for (const l of lams) {
+    const w = cieXYZ(l);
+    sum[0] += w[0];
+    sum[1] += w[1];
+    sum[2] += w[2];
+  }
+  const k = [D65[0] / sum[0], D65[1] / sum[1], D65[2] / sum[2]];
+  return XYZ_TO_SRGB.map((row) => [row[0] * k[0], row[1] * k[1], row[2] * k[2]]);
+}
+
+// ---------------------------------------------------------------------------
+// optics
+// ---------------------------------------------------------------------------
+
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const add = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+const mul = (a, s) => [a[0] * s, a[1] * s, a[2] * s];
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const cross = (a, b) => [
+  a[1] * b[2] - a[2] * b[1],
+  a[2] * b[0] - a[0] * b[2],
+  a[0] * b[1] - a[1] * b[0],
+];
+const norm = (a) => {
+  const l = Math.hypot(a[0], a[1], a[2]);
+  return [a[0] / l, a[1] / l, a[2] / l];
+};
+
+function refract(i, n, eta) {
+  const cosi = -dot(n, i);
+  const k = 1 - eta * eta * (1 - cosi * cosi);
+  if (k < 0) return null;
+  return norm(add(mul(i, eta), mul(n, eta * cosi - Math.sqrt(k))));
+}
+
+function reflect(i, n) {
+  return norm(sub(i, mul(n, 2 * dot(i, n))));
+}
+
+function hitSphere(ro, rd, r) {
+  const b = dot(ro, rd);
+  const c = dot(ro, ro) - r * r;
+  const h = b * b - c;
+  if (h < 0) return null;
+  const s = Math.sqrt(h);
+  return [-b - s, -b + s];
+}
+
+function iorOf(lam, scale) {
+  return 1.5 + scale * (4200 / (lam * lam) - 4200 / (550 * 550));
+}
+
+// Follow one parallel ray of sunlight from the pupil of the ball to the table.
+// Returns { r, trans } with r measured from where the sun axis crosses the
+// table, or null when the ray is absorbed by a grazing exit or hits the table
+// too far away to matter.
+function causticRay(h, lam, L, R, floorY, dispersion) {
+  const a = Math.abs(L[0]) < 0.9 ? [1, 0, 0] : [0, 1, 0];
+  const u = norm(cross(a, L));
+  const v = cross(L, u);
+
+  const ro = add(mul(L, -2 * R), mul(u, h));
+  const t = hitSphere(ro, L, R);
+  if (!t) return null;
+
+  const p1 = add(ro, mul(L, t[0]));
+  const n1 = norm(p1);
+  const n = iorOf(lam, dispersion);
+  let dir = refract(L, n1, 1 / n);
+  if (!dir) return null;
+
+  let pos = p1;
+  let trans = 1;
+  for (let bounce = 0; bounce < 4; bounce++) {
+    const t2 = hitSphere(add(pos, mul(dir, 1e-4)), dir, R);
+    if (!t2) return null;
+    const p2 = add(pos, mul(dir, t2[1]));
+    trans *= Math.exp(-0.035 * t2[1]);
+    const n2 = norm(p2);
+    const out = refract(dir, mul(n2, -1), n);
+    if (!out) {
+      dir = reflect(dir, n2);
+      pos = p2;
+      continue;
+    }
+    if (Math.abs(out[1]) < 1e-5) return null;
+    const s = (floorY - p2[1]) / out[1];
+    if (s < 0 || s > 80) return null;
+    const pf = add(p2, mul(out, s));
+    return { r: Math.hypot(pf[0], pf[2]), trans };
+  }
+  return null;
+}
+
+// Trace the whole pupil and fold the result into a radial profile.  Energy is
+// what the ray carries (proportional to its distance from the axis, since a
+// ring of radius h has area 2*pi*h*dh) divided by the ring area it lands on,
+// which is exactly where the concentration comes from.
+function buildCausticProfile({ sunDir, R, floorY, dispersion, lams, matrix }) {
+  const L = mul(norm(sunDir), -1);
+  const foot = mul(norm(sunDir), -R / norm(sunDir)[1]);
+
+  const xyzBins = new Float64Array(CAUSTIC_SIZE * 3).fill(0);
+  const dr = CAUSTIC_RMAX / CAUSTIC_SIZE;
+  const N = 24000;
+
+  for (const lam of lams) {
+    const w = cieXYZ(lam);
+    for (let i = 0; i < N; i++) {
+      const h = -R + (2 * R * (i + 0.5)) / N;
+      const res = causticRay(h, lam, L, R, floorY, dispersion);
+      if (!res) continue;
+      const bin = Math.floor((res.r / CAUSTIC_RMAX) * CAUSTIC_SIZE);
+      if (bin < 0 || bin >= CAUSTIC_SIZE) continue;
+      const e = Math.abs(h) * res.trans;
+      xyzBins[bin * 3] += e * w[0];
+      xyzBins[bin * 3 + 1] += e * w[1];
+      xyzBins[bin * 3 + 2] += e * w[2];
+    }
+  }
+
+  // XYZ -> irradiance per unit table area, then to linear sRGB.  Energy that
+  // lands in a ring of area 2*pi*r*dr is what makes a caustic a caustic.
+  const channels = [0, 1, 2].map((ch) => {
+    const out = new Float32Array(CAUSTIC_SIZE);
+    for (let b = 0; b < CAUSTIC_SIZE; b++) {
+      const r = Math.max((b + 0.5) * dr, dr * 0.5);
+      const area = 2 * Math.PI * r * dr;
+      const xyz = [xyzBins[b * 3] / area, xyzBins[b * 3 + 1] / area, xyzBins[b * 3 + 2] / area];
+      out[b] = matrix[ch][0] * xyz[0] + matrix[ch][1] * xyz[1] + matrix[ch][2] * xyz[2];
+    }
+    return out;
+  });
+
+  // A real sun is not a point and glass is never perfect: blur the profile so
+  // the ring reads as a caustic instead of a razor line.
+  const sigmaBins = (0.055 / dr) | 0;
+  const smoothed = channels.map((src) => gaussian1d(src, sigmaBins));
+
+  // Renormalise so the shader gets a 0..1 texture and a single gain.
+  let peak = 0;
+  for (let b = 0; b < CAUSTIC_SIZE; b++) {
+    for (let c = 0; c < 3; c++) peak = Math.max(peak, smoothed[c][b]);
+  }
+  const scale = peak > 0 ? 1 / peak : 1;
+
+  const data = new Float32Array(CAUSTIC_SIZE * 4);
+  for (let b = 0; b < CAUSTIC_SIZE; b++) {
+    data[b * 4 + 0] = Math.max(smoothed[0][b] * scale, 0);
+    data[b * 4 + 1] = Math.max(smoothed[1][b] * scale, 0);
+    data[b * 4 + 2] = Math.max(smoothed[2][b] * scale, 0);
+    data[b * 4 + 3] = 1;
+  }
+  return { data, foot, peak };
+}
+
+function gaussian1d(src, sigma) {
+  const n = src.length;
+  const out = new Float32Array(n);
+  const radius = Math.max(1, Math.ceil(sigma * 3));
+  const w = [];
+  let wsum = 0;
+  for (let i = -radius; i <= radius; i++) {
+    const v = Math.exp(-0.5 * (i / sigma) * (i / sigma));
+    w.push(v);
+    wsum += v;
+  }
+  for (let i = 0; i < n; i++) {
+    let acc = 0;
+    for (let j = -radius; j <= radius; j++) {
+      const k = Math.min(n - 1, Math.max(0, i + j));
+      acc += src[k] * w[j + radius];
+    }
+    out[i] = acc / wsum;
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+// renderer
+// ---------------------------------------------------------------------------
+
+const state = {
+  device: null,
+  context: null,
+  ready: false,
+  failed: false,
+  raf: 0,
+  visible: true,
+  theme: 0,
+  scale: 1,
+  width: 0,
+  height: 0,
+  tex: null,
+  bgs: null,
+  params: null,
+  camera: { yaw: 0, pitch: 0, targetYaw: 0, targetPitch: 0 },
+  lastAdjust: 0,
+  slowFrames: 0,
+  frameEma: 16,
+};
+
+let modulePromise = null;
+
+async function loadShader() {
+  if (!modulePromise) {
+    modulePromise = fetch(new URL('./cover-webgpu.wgsl', import.meta.url))
+      .then((r) => {
+        if (!r.ok) throw new Error(`shader fetch failed: ${r.status}`);
+        return r.text();
+      });
+  }
+  return modulePromise;
+}
+
+function themeValue() {
+  const attr = document.documentElement.getAttribute('color-scheme');
+  if (attr === 'dark') return 0;
+  if (attr === 'light') return 1;
+  const mq = window.matchMedia('(prefers-color-scheme: dark)');
+  return mq.matches ? 0 : 1;
+}
+
+function hdrTexture(device, w, h) {
+  return device.createTexture({
+    size: { width: Math.max(1, w), height: Math.max(1, h) },
+    format: 'rgba16float',
+    usage:
+      GPUTextureUsage.RENDER_ATTACHMENT |
+      GPUTextureUsage.TEXTURE_BINDING |
+      GPUTextureUsage.COPY_SRC,
+  });
+}
+
+function createRenderer(device, canvas, canvasFormat, code, lut) {
+  const module = device.createShaderModule({ code });
+  // WGSL mistakes are reported asynchronously and would otherwise just leave a
+  // black canvas, so surface them.
+  state.shaderErrors = [];
+  module.getCompilationInfo().then((info) => {
+    for (const m of info.messages) {
+      if (m.type !== 'info') state.shaderErrors.push(`${m.type} ${m.lineNum}:${m.linePos} ${m.message}`);
+    }
+    if (state.shaderErrors.length) console.error('[cover] WGSL:', state.shaderErrors.join('\n'));
+  });
+  const ctx = canvas.getContext('webgpu');
+  ctx.configure({ device, format: canvasFormat, alphaMode: 'opaque' });
+
+  const uniform = device.createBuffer({
+    size: 9 * 16,
+    usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
+  });
+  const uniformData = new Float32Array(9 * 4);
+
+  const lutTex = device.createTexture({
+    size: { width: CAUSTIC_SIZE, height: 1 },
+    format: 'rgba16float',
+    usage: GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST,
+  });
+  const lutSampler = device.createSampler({
+    magFilter: 'linear',
+    minFilter: 'linear',
+    addressModeU: 'clamp-to-edge',
+    addressModeV: 'clamp-to-edge',
+  });
+  const linearSampler = device.createSampler({ magFilter: 'linear', minFilter: 'linear' });
+
+  const scenePipeline = device.createRenderPipeline({
+    layout: 'auto',
+    vertex: { module, entryPoint: 'vs_dummy' },
+    fragment: { module, entryPoint: 'fs_scene', targets: [{ format: 'rgba16float' }] },
+    primitive: { topology: 'triangle-list' },
+  });
+
+  const downPipeline = device.createRenderPipeline({
+    layout: 'auto',
+    vertex: { module, entryPoint: 'vs_dummy' },
+    fragment: { module, entryPoint: 'fs_down', targets: [{ format: 'rgba16float' }] },
+    primitive: { topology: 'triangle-list' },
+  });
+
+  const blurPipeline = device.createRenderPipeline({
+    layout: 'auto',
+    vertex: { module, entryPoint: 'vs_dummy' },
+    fragment: { module, entryPoint: 'fs_blur', targets: [{ format: 'rgba16float' }] },
+    primitive: { topology: 'triangle-list' },
+  });
+
+  const compositePipeline = device.createRenderPipeline({
+    layout: 'auto',
+    vertex: { module, entryPoint: 'vs_dummy' },
+    fragment: { module, entryPoint: 'fs_composite', targets: [{ format: canvasFormat }] },
+    primitive: { topology: 'triangle-list' },
+  });
+
+  const sceneBgl = scenePipeline.getBindGroupLayout(0);
+  const downBgl = downPipeline.getBindGroupLayout(0);
+  const blurBgl = blurPipeline.getBindGroupLayout(0);
+  const compositeBgl = compositePipeline.getBindGroupLayout(0);
+
+  const passParams = [];
+  for (let i = 0; i < 6; i++) {
+    passParams.push({
+      buffer: device.createBuffer({
+        size: 16,
+        usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
+      }),
+    });
+  }
+
+  const view = {};
+  const lutView = lutTex.createView();
+
+  function allocate(width, height) {
+    const w = Math.max(1, Math.round(width));
+    const h = Math.max(1, Math.round(height));
+    if (w === state.width && h === state.height && state.tex) return;
+
+    for (const t of Object.values(view)) t?.destroy?.();
+    view.scene = hdrTexture(device, w, h);
+    const halfW = Math.max(1, w >> 1);
+    const halfH = Math.max(1, h >> 1);
+    const quarterW = Math.max(1, w >> 2);
+    const quarterH = Math.max(1, h >> 2);
+    view.b1a = hdrTexture(device, halfW, halfH);
+    view.b1b = hdrTexture(device, halfW, halfH);
+    view.b2a = hdrTexture(device, quarterW, quarterH);
+    view.b2b = hdrTexture(device, quarterW, quarterH);
+
+    state.width = w;
+    state.height = h;
+
+    const s1 = view.scene.createView();
+    const b1a = view.b1a.createView();
+    const b1b = view.b1b.createView();
+    const b2a = view.b2a.createView();
+    const b2b = view.b2b.createView();
+    view.s1 = s1;
+    view.b1aV = b1a;
+    view.b1bV = b1b;
+    view.b2aV = b2a;
+    view.b2bV = b2b;
+
+    state.bgs = {
+      scene: device.createBindGroup({
+        layout: sceneBgl,
+        entries: [
+          { binding: 0, resource: { buffer: uniform } },
+          { binding: 1, resource: lutView },
+          { binding: 2, resource: lutSampler },
+        ],
+      }),
+      down1: device.createBindGroup({
+        layout: downBgl,
+        entries: [
+          { binding: 3, resource: linearSampler },
+          { binding: 4, resource: s1 },
+          { binding: 5, resource: { buffer: passParams[0].buffer } },
+        ],
+      }),
+      blur1h: device.createBindGroup({
+        layout: blurBgl,
+        entries: [
+          { binding: 3, resource: linearSampler },
+          { binding: 4, resource: b1a },
+          { binding: 5, resource: { buffer: passParams[1].buffer } },
+        ],
+      }),
+      blur1v: device.createBindGroup({
+        layout: blurBgl,
+        entries: [
+          { binding: 3, resource: linearSampler },
+          { binding: 4, resource: b1b },
+          { binding: 5, resource: { buffer: passParams[2].buffer } },
+        ],
+      }),
+      down2: device.createBindGroup({
+        layout: downBgl,
+        entries: [
+          { binding: 3, resource: linearSampler },
+          { binding: 4, resource: b1a },
+          { binding: 5, resource: { buffer: passParams[3].buffer } },
+        ],
+      }),
+      blur2h: device.createBindGroup({
+        layout: blurBgl,
+        entries: [
+          { binding: 3, resource: linearSampler },
+          { binding: 4, resource: b2a },
+          { binding: 5, resource: { buffer: passParams[4].buffer } },
+        ],
+      }),
+      blur2v: device.createBindGroup({
+        layout: blurBgl,
+        entries: [
+          { binding: 3, resource: linearSampler },
+          { binding: 4, resource: b2b },
+          { binding: 5, resource: { buffer: passParams[5].buffer } },
+        ],
+      }),
+      composite: device.createBindGroup({
+        layout: compositeBgl,
+        entries: [
+          { binding: 0, resource: { buffer: uniform } },
+          { binding: 3, resource: linearSampler },
+          { binding: 4, resource: s1 },
+          { binding: 6, resource: b1a },
+          { binding: 7, resource: b2a },
+        ],
+      }),
+    };
+
+    // Bloom tap geometry.  Radii are in source texels.
+    device.queue.writeBuffer(passParams[0].buffer, 0, new Float32Array([CFG.bloomThreshold, 0, 0, 0]));
+    device.queue.writeBuffer(passParams[1].buffer, 0, new Float32Array([0, 0, 1.6, 0]));
+    device.queue.writeBuffer(passParams[2].buffer, 0, new Float32Array([0, 0, 0, 1.6]));
+    device.queue.writeBuffer(passParams[3].buffer, 0, new Float32Array([0, 0, 0, 0]));
+    device.queue.writeBuffer(passParams[4].buffer, 0, new Float32Array([0, 0, 1.8, 0]));
+    device.queue.writeBuffer(passParams[5].buffer, 0, new Float32Array([0, 0, 0, 1.8]));
+  }
+
+  function writeUniforms() {
+    const f = uniformData;
+    const cam = cameraPosition();
+    const sun = norm(CFG.sunDir);
+    f[0] = state.width;
+    f[1] = state.height;
+    f[2] = performance.now() * 0.001;
+    f[3] = state.theme;
+    f[4] = cam[0];
+    f[5] = cam[1];
+    f[6] = cam[2];
+    f[7] = CFG.fov;
+    f[8] = sun[0];
+    f[9] = sun[1];
+    f[10] = sun[2];
+    f[11] = CFG.exposure;
+    f[12] = CFG.bloom;
+    f[13] = CFG.causticGain;
+    f[14] = CFG.dispersion;
+    f[15] = CFG.radius;
+    f[16] = -CFG.radius;
+    f[17] = CAUSTIC_RMAX;
+    f[18] = 0.55;
+    f[19] = CFG.flags;
+    const foot = state.lut.foot;
+    f[20] = foot[0];
+    f[21] = foot[1];
+    f[22] = foot[2];
+    f[23] = 0;
+    const m = state.lut.matrix;
+    for (let r = 0; r < 3; r++) {
+      f[24 + r * 4] = m[r][0];
+      f[25 + r * 4] = m[r][1];
+      f[26 + r * 4] = m[r][2];
+      f[27 + r * 4] = 0;
+    }
+    device.queue.writeBuffer(uniform, 0, f);
+  }
+
+  // Orbit the fixed rest pose.  The ball stays at the origin, so the shader can
+  // rebuild the view basis from the eye position alone.
+  function cameraPosition() {
+    const { yaw, pitch } = state.camera;
+    let p = [0, CFG.camY, CFG.camZ];
+    const cy = Math.cos(yaw);
+    const sy = Math.sin(yaw);
+    p = [p[0] * cy + p[2] * sy, p[1], -p[0] * sy + p[2] * cy];
+    const cp = Math.cos(pitch);
+    const sp = Math.sin(pitch);
+    return [p[0], p[1] * cp - p[2] * sp, p[1] * sp + p[2] * cp];
+  }
+
+  function encode() {
+    const enc = device.createCommandEncoder();
+    const target = ctx.getCurrentTexture().createView();
+
+    let pass = enc.beginRenderPass({
+      colorAttachments: [
+        { view: view.s1, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } },
+      ],
+    });
+    pass.setPipeline(scenePipeline);
+    pass.setBindGroup(0, state.bgs.scene);
+    pass.draw(3);
+    pass.end();
+
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: view.b1aV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(downPipeline);
+    pass.setBindGroup(0, state.bgs.down1);
+    pass.draw(3);
+    pass.end();
+
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: view.b1bV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(blurPipeline);
+    pass.setBindGroup(0, state.bgs.blur1h);
+    pass.draw(3);
+    pass.end();
+
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: view.b1aV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(blurPipeline);
+    pass.setBindGroup(0, state.bgs.blur1v);
+    pass.draw(3);
+    pass.end();
+
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: view.b2aV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(downPipeline);
+    pass.setBindGroup(0, state.bgs.down2);
+    pass.draw(3);
+    pass.end();
+
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: view.b2bV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(blurPipeline);
+    pass.setBindGroup(0, state.bgs.blur2h);
+    pass.draw(3);
+    pass.end();
+
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: view.b2aV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(blurPipeline);
+    pass.setBindGroup(0, state.bgs.blur2v);
+    pass.draw(3);
+    pass.end();
+
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: target, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(compositePipeline);
+    pass.setBindGroup(0, state.bgs.composite);
+    pass.draw(3);
+    pass.end();
+
+    device.queue.submit([enc.finish()]);
+  }
+
+  function writeLut(profile) {
+    const half = new Uint16Array(CAUSTIC_SIZE * 4);
+    for (let i = 0; i < half.length; i++) half[i] = floatToHalf(profile.data[i]);
+    device.queue.writeTexture(
+      { texture: lutTex },
+      half,
+      { bytesPerRow: CAUSTIC_SIZE * 8, rowsPerImage: 1 },
+      { width: CAUSTIC_SIZE, height: 1 }
+    );
+    state.lut = { foot: profile.foot, matrix: state.lut.matrix };
+  }
+
+  return { allocate, encode, writeUniforms, writeLut };
+}
+
+// ---------------------------------------------------------------------------
+
+const f32Bits = new Float32Array(1);
+const u32Bits = new Uint32Array(f32Bits.buffer);
+// The caustic profile is normalised to 0..1, so a truncating conversion with
+// flush-to-zero on the low end and a clamp at the top is all we need.
+function floatToHalf(v) {
+  f32Bits[0] = v;
+  const b = u32Bits[0];
+  const sign = (b >>> 16) & 0x8000;
+  const exp = ((b >>> 23) & 0xff) - 112;
+  const mant = (b >>> 13) & 0x3ff;
+  if (exp <= 0) return sign;
+  if (exp >= 0x1f) return sign | 0x7bff;
+  return sign | (exp << 10) | mant;
+}
+
+export async function mount() {
+  if (state.failed || state.ready) return;
+  const cover = document.querySelector('.cover-wrapper');
+  if (!cover) return;
+
+  const canvas = document.createElement('canvas');
+  canvas.className = 'cover-webgpu';
+
+  try {
+    if (!navigator.gpu) throw new Error('WebGPU unavailable');
+    const adapter = await navigator.gpu.requestAdapter({ powerPreference: 'high-performance' });
+    if (!adapter) throw new Error('no adapter');
+    const device = await adapter.requestDevice();
+    state.device = device;
+    // A lost device would otherwise throw on the next submit; drop back to the
+    // static cover instead.
+    device.lost.then((info) => {
+      if (info.reason === 'destroyed') return;
+      state.failed = true;
+      unmount();
+      document.querySelector('canvas.cover-webgpu')?.remove();
+      document.querySelector('.cover-wrapper')?.classList.remove('has-webgpu');
+      console.info('[cover] WebGPU device lost:', info.message);
+    });
+
+    const [code] = await Promise.all([loadShader()]);
+
+    const sun = norm(CFG.sunDir);
+    const lams = wavelengths();
+    const matrix = spectralMatrix(lams);
+    const t0 = performance.now();
+    const prof = buildCausticProfile({
+      sunDir: sun,
+      R: CFG.radius,
+      floorY: -CFG.radius,
+      dispersion: CFG.dispersion,
+      lams,
+      matrix,
+    });
+    const t1 = performance.now();
+    console.info(`[cover] caustic profile built in ${(t1 - t0).toFixed(0)} ms`);
+
+    const format = navigator.gpu.getPreferredCanvasFormat();
+    const renderer = createRenderer(device, canvas, format, code, {
+      data: prof.data,
+      foot: prof.foot,
+      matrix,
+    });
+    state.lut = { foot: prof.foot, matrix };
+    state.renderer = renderer;
+    renderer.writeLut(prof);
+
+    cover.classList.add('has-webgpu');
+    cover.insertBefore(canvas, cover.firstChild);
+    state.context = renderer;
+    state.theme = themeValue();
+
+    sizeTo(cover, renderer, canvas);
+    state.ready = true;
+    start(renderer, canvas);
+
+    const observer = new ResizeObserver(() => sizeTo(cover, renderer, canvas));
+    observer.observe(cover);
+    state.observers = [observer];
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        state.visible = entries.some((e) => e.isIntersecting);
+      },
+      { threshold: 0 }
+    );
+    io.observe(cover);
+    state.observers.push(io);
+
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const onScheme = () => {
+      state.theme = themeValue();
+    };
+    mq.addEventListener?.('change', onScheme);
+    if (window.volantis?.dark?.push) window.volantis.dark.push(onScheme);
+
+    document.addEventListener('visibilitychange', onScheme);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) state.slowFrames = 0;
+    });
+
+    window.addEventListener('pointermove', onPointer, { passive: true });
+    window.addEventListener(
+      'deviceorientation',
+      (e) => {
+        if (e.gamma == null) return;
+        state.camera.targetYaw = Math.max(-1, Math.min(1, e.gamma / 45)) * 0.05;
+        state.camera.targetPitch = Math.max(-1, Math.min(1, ((e.beta ?? 0) - 45) / 45)) * 0.04;
+      },
+      { passive: true }
+    );
+  } catch (err) {
+    state.failed = true;
+    canvas.remove();
+    cover.classList.remove('has-webgpu');
+    console.info('[cover] WebGPU cover disabled:', err?.message || err);
+  }
+}
+
+let pointerSeen = false;
+function onPointer(e) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const nx = (e.clientX / window.innerWidth) * 2 - 1;
+  const ny = (e.clientY / window.innerHeight) * 2 - 1;
+  state.camera.targetYaw = nx * 0.055;
+  state.camera.targetPitch = -ny * 0.030;
+  pointerSeen = true;
+}
+
+function sizeTo(cover, renderer, canvas) {
+  const rect = cover.getBoundingClientRect();
+  const w = Math.max(1, Math.round(rect.width));
+  const h = Math.max(1, Math.round(rect.height));
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  let scale = dpr * state.scale;
+  const maxPixels = CFG.pixelBudget;
+  if (w * h * scale * scale > maxPixels) scale = Math.sqrt(maxPixels / (w * h));
+  scale = Math.max(scale, 0.5);
+
+  const bw = Math.max(1, Math.round(w * scale));
+  const bh = Math.max(1, Math.round(h * scale));
+  if (canvas.width !== bw || canvas.height !== bh) {
+    canvas.width = bw;
+    canvas.height = bh;
+    canvas.style.width = '100%';
+    canvas.style.height = '100%';
+  }
+  renderer.allocate(bw, bh);
+}
+
+function start(renderer, canvas) {
+  if (state.raf) return;
+  let last = performance.now();
+
+  const loop = (now) => {
+    state.raf = requestAnimationFrame(loop);
+    const dt = now - last;
+    last = now;
+    if (!state.visible || document.hidden) return;
+
+    // Idle drift plus damping toward the pointer target.
+    const c = state.camera;
+    const idle = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ? 0
+      : Math.sin(now * 0.00013) * 0.012;
+    c.yaw += (c.targetYaw + idle - c.yaw) * 0.045;
+    c.pitch += (c.targetPitch - c.pitch) * 0.045;
+
+    state.frameEma = state.frameEma * 0.92 + Math.min(dt, 100) * 0.08;
+    renderer.writeUniforms();
+    renderer.encode();
+
+    // Keep the picture smooth on weak GPUs by trading resolution, once.
+    if (now - state.lastAdjust > 1500 && state.frameEma > 30 && state.scale > 0.55) {
+      state.scale *= 0.8;
+      state.lastAdjust = now;
+      const cover = document.querySelector('.cover-wrapper');
+      if (cover) sizeTo(cover, renderer, canvas);
+    }
+  };
+  state.raf = requestAnimationFrame(loop);
+}
+
+function unmount() {
+  if (state.raf) cancelAnimationFrame(state.raf);
+  state.raf = 0;
+  for (const o of state.observers || []) o.disconnect();
+  state.observers = [];
+  state.ready = false;
+  state.context = null;
+}
+
+let booting = false;
+function boot() {
+  if (booting) return;
+  const cover = document.querySelector('.cover-wrapper');
+  if (!cover) return;
+  // Pjax swaps the cover node wholesale, so a surviving renderer may no longer
+  // own a canvas on the page.  Rebuild when that happens.
+  const attached = cover.querySelector('canvas.cover-webgpu');
+  if (attached && state.ready) return;
+  if (state.ready) unmount();
+  booting = true;
+  mount().finally(() => {
+    booting = false;
+  });
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', boot, { once: true });
+} else {
+  boot();
+}
+
+document.addEventListener('pjax:complete', boot);
+document.addEventListener('pjax:end', boot);
+
+window.__coverWebGPU = {
+  state,
+  setScale(k) {
+    state.scale = k;
+    state.lastAdjust = performance.now() + 1e9;
+    const cover = document.querySelector('.cover-wrapper');
+    if (cover && state.context) sizeTo(cover, state.context, document.querySelector('canvas.cover-webgpu'));
+  },
+  setTheme(v) {
+    state.theme = v;
+  },
+  setCaustic(v) {
+    CFG.causticGain = v;
+  },
+  setExposure(v) {
+    CFG.exposure = v;
+  },
+  setBloom(v) {
+    CFG.bloom = v;
+  },
+  setDispersion(v) {
+    CFG.dispersion = v;
+  },
+  setSun(x, y, z) {
+    CFG.sunDir = [x, y, z];
+    this.rebuildCaustic();
+  },
+  rebuildCaustic() {
+    const sun = norm(CFG.sunDir);
+    const lams = wavelengths();
+    const prof = buildCausticProfile({
+      sunDir: sun,
+      R: CFG.radius,
+      floorY: -CFG.radius,
+      dispersion: CFG.dispersion,
+      lams,
+      matrix: state.lut.matrix,
+    });
+    state.renderer.writeLut(prof);
+  },
+  setFlags(v) {
+    CFG.flags = v;
+  },
+  remount: () => {
+    unmount();
+    state.failed = false;
+    state.width = 0;
+    state.height = 0;
+    boot();
+  },
+};
