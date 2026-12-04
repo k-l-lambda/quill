@@ -35,10 +35,10 @@ Kac 的问题等价于：特征值序列 $\{\lambda_j\}$ 能否唯一确定区�
 不过在此之前，Weyl（1911 年）已经看出了**谱里确实藏着形状的一部分**：
 
 $$
-\lambda_j \sim \frac{4\pi j}{\mathrm{Area}(\Omega)},\qquad j\to\infty.
+N(\lambda) \sim \frac{\mathrm{Area}(\Omega)}{4\pi}\lambda,\qquad \lambda\to\infty,
 $$
 
-渐近密度 $\lim_{j\to\infty} j/\lambda_j$ 精确给出面积。再往下一项，给出边界周长。**谱能听出面积和周长，但听不出形状的细节。**
+其中 $N(\lambda) = \#\{j : \lambda_j \le \lambda\}$ 是特征值的计数函数。等价地，$\lambda_j \sim \frac{4\pi j}{\mathrm{Area}(\Omega)}$。这意味着 $\lim_{j\to\infty} j/\lambda_j = \mathrm{Area}(\Omega)/(4\pi)$，从中精确恢复面积（乘上 $4\pi$ 即得）。再往下一项给出边界周长。**谱能听出面积和周长，但听不出形状的细节。**
 
 ## 二、模曲面上的鼓
 
@@ -50,7 +50,7 @@ $$
 
 这是唯一与 $\mathrm{SL}_2(\mathbb{R})$ 对称群相容的二阶微分算子（差一个常数因子）。
 
-想找 $-\Delta_{\mathrm{hyp}} u = \lambda u$。写 $\lambda = s(1-s)$，$s = \tfrac12 + it$，$t \in \mathbb{R}$；"无害"的值是 $s = 1/2$（实部在正中），对应 $\lambda = 1/4 + t^{2} \ge 1/4$。
+想找 $-\Delta_{\mathrm{hyp}} u = \lambda u$。写 $\lambda = s(1-s)$，$s = \tfrac12 + it$。$\lambda \ge 1/4$ 时 $t$ 是实数；$\lambda < 1/4$ 时 $t$ 是纯虚数（记 $t = i\mu$，$\mu = \sqrt{1/4 - \lambda}$，第五节会用到这种情形）。"无害"的值是 $s = 1/2$（实部在正中），对应 $\lambda = 1/4 + t^{2} \ge 1/4$。
 
 ### 两类解
 
@@ -60,7 +60,7 @@ $$
 0 < \lambda_1 \le \lambda_2 \le \cdots,
 $$
 
-每个特征函数叫**马斯（Maass）形式**。它不是全纯函数，而是在双曲平面上光滑、满足换基条件 $u(\gamma z) = u(z)$ 的实函数（或复函数）。
+每个特征函数叫**马斯（Maass）形式**。它不是全纯函数，而是在双曲平面上光滑、满足自守条件 $u(\gamma z) = u(z)$ 的实函数（或复函数）。
 
 **情形二：Eisenstein 级数（连续谱）。** 这类解不在 $L^{2}$ 里——能量无限，像是从"无穷远射进来的平面波"。它们构成连续谱 $\lambda \ge 1/4$，参数化为 $E(z,s)$，$\mathrm{Re}(s) = 1/2$。
 
@@ -82,12 +82,12 @@ $$
 
 | 谱这边 | 几何那边 |
 |--------|----------|
-| 恒等元贡献：$\frac{\mathrm{Area}(X)}{4\pi}\int_{-\infty}^{\infty} h(t)t\tanh(\pi t)\,dt$ | 面积项（Weyl 律） |
-| 离散谱求和：$\sum_{j} h(t_j)$ | 双曲元求和：$\sum_{\text{闭测地线 }\gamma} \frac{\ell(\gamma)}{2\sinh(\ell(\gamma)/2)} \hat{h}(\ell(\gamma))$ |
-| 连续谱积分（含 $\log\zeta$ 项） | 椭圆元（锥点）贡献 |
+| 离散谱求和：$\sum_{j} h(t_j)$ | 恒等元（面积项，Weyl 律）：$\frac{\mathrm{Area}(X)}{4\pi}\int_{-\infty}^{\infty} h(t)t\tanh(\pi t)\,dt$ |
+| 连续谱积分（含 $\log\zeta$ 项） | 双曲元求和：$\sum_{\text{闭测地线 }\gamma} \frac{\ell(\gamma)}{2\sinh(\ell(\gamma)/2)} \hat{h}(\ell(\gamma))$ |
+| | 椭圆元（锥点）贡献 |
 | | 抛物元（尖点）贡献 |
 
-左边是你能"听到的声音"——谱。右边是曲面的几何：长度、锥角、尖点个数。
+左栏是你能"听到的声音"——谱。右栏是曲面的几何：恒等元给出面积（Weyl 律），双曲元给出闭测地线的长度，椭圆元给出锥角，抛物元给出尖点个数。
 
 这张账本有一个深刻的来历：它是 Selberg 把 Riemann 显式公式（连接 $\zeta$ 的零点和素数）推广到弯曲曲面的结果。**Riemann $\zeta$ 的显式公式，就是对平坦圆环（射影直线）的迹公式。**
 
@@ -103,7 +103,7 @@ $$
 
 从迹公式的面积项：
 $$
-\lambda_j \sim \frac{\mathrm{Area}(X)}{4\pi} j \quad (j\to\infty),
+N(\lambda) \sim \frac{\mathrm{Area}(X)}{4\pi}\lambda \quad (\lambda\to\infty),
 $$
 这就是双曲 Weyl 律，面积被听出来了。
 

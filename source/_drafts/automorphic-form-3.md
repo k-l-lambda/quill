@@ -232,7 +232,7 @@ Ramanujan 猜想的另一种读法：$\alpha_p = \beta_p + \bar\beta_p = 2\cos\t
 
 ## 这一篇欠了什么
 
-$|\alpha_p| \le 2$——Ramanujan 猜想——说的是**每个单独的 $a(p)$** 都不超过 $2\sqrt{p}^{(k-1)}$。但这只是点估计。要知道 $a(n)$ 整体的统计行为，还差一步：**Sato–Tate 分布**，它说 $\theta_p$ 的分布收敛到 $\frac{2}{\pi}\sin^2\theta\, d\theta$（不是均匀分布，是正弦测度），这在 2011 年被 Taylor 等人证明。
+$|\alpha_p| \le 2$——Ramanujan 猜想——说的是**每个单独的 $a(p)$** 都不超过 $2p^{(k-1)/2}$。但这只是点估计。要知道 $a(n)$ 整体的统计行为，还差一步：**Sato–Tate 分布**，它说 $\theta_p$ 的分布收敛到 $\frac{2}{\pi}\sin^2\theta\, d\theta$（不是均匀分布，是正弦测度），这在 2011 年被 Taylor 等人证明。
 
 更接近的悬念是第四篇要讲的：我们有了系数，有了 Euler 乘积，有了 $L$ 函数——那个 $L$ 函数有没有函数方程？它和 Riemann $\zeta$ 函数有多像？听一面鼓能听出鼓的形状吗？
 
