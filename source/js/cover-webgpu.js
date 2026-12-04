@@ -53,9 +53,6 @@ const CFG = {
   starWeight: 3.2,
   // Bright-pass threshold for the star: high, so only real highlights spike.
   starThreshold: 3.0,
-  // Weight of the gaussian bloom chain.  Zero while the star kernel is in use:
-  // the star replaces the kernel rather than sitting on top of it.
-  bloomGauss: 0.0,
   exposure: 0.86,
   causticGain: 0.78,
   bloom: 1.0,
@@ -664,7 +661,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     // The old spectral matrix rows are gone; these vec4s now carry scalars.
     f[24] = 0; f[25] = 0; f[26] = 0; f[27] = CFG.spectralEvenness;
     f[28] = 0; f[29] = 0; f[30] = 0; f[31] = CFG.tableRoughness;
-    f[32] = CFG.sunStrength; f[33] = CFG.bloomGauss; f[34] = 0; f[35] = 0;
+    f[32] = CFG.sunStrength; f[33] = 0; f[34] = 0; f[35] = 0;
     f[36] = elevationSlot(CFG.sunElev);
     f[37] = 1 / state.cmfSum[0];
     f[38] = 1 / state.cmfSum[1];
@@ -692,7 +689,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     pass.draw(3);
     pass.end();
 
-    if (CFG.bloomGauss > 0) {
     pass = enc.beginRenderPass({
       colorAttachments: [{ view: view.b1aV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
     });
@@ -740,7 +736,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     pass.setBindGroup(0, state.bgs.blur2v);
     pass.draw(3);
     pass.end();
-    }
 
     if (CFG.starWeight > 0) {
       pass = enc.beginRenderPass({
@@ -1084,12 +1079,6 @@ window.__coverWebGPU = {
   },
   setSunStrength(v) {
     CFG.sunStrength = v;
-    requestFrame();
-  },
-  setBloomGauss(v) {
-    CFG.bloomGauss = v;
-    const cover = document.querySelector('.cover-wrapper');
-    if (cover && state.renderer) sizeTo(cover, state.renderer, state.canvas);
     requestFrame();
   },
   setStar(v) {
