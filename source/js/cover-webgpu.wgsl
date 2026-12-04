@@ -322,15 +322,19 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
   let F = 0.11 + 0.89 * pow(1.0 - cosv, 4.0);
   let R = reflect(-V, N);
   col = col * (1.0 - F * 0.5) + proxyEnv(R) * F * mix(0.42, 0.22, t);
+  // Mirror image of the ball in the top.  Only one bounce is affordable here, so
+  // the reflected ball is approximated by its Fresnel rim over what it lets
+  // through -- enough to read as a ghost of the sphere rather than a smudge.
   if (allowBall && feat(32u)) {
     let th = sphereHit(P + N * 1e-3, R);
     if (th.x > 0.0) {
       let Pb = P + N * 1e-3 + R * th.x;
       let Nb = normalize(Pb);
       let Fb = fresnelDielectric(clamp(dot(Nb, -R), 0.0, 1.0), 1.0 / IOR_ND);
-      let rim = proxyEnv(reflect(R, Nb));
-      let body = proxyEnv(normalize(vec3f(0.0, 0.35, 0.0) - Pb));
-      col = mix(col, rim * Fb + body * (1.0 - Fb) * 0.55, F * 0.85);
+      let rimCol = proxyEnv(reflect(R, Nb));
+      let bodyCol = proxyEnv(normalize(vec3f(0.0, 0.55, 0.0) - Pb));
+      let ballCol = rimCol * Fb * 1.7 + bodyCol * (1.0 - Fb) * 0.40;
+      col = mix(col, ballCol, clamp(F * 2.4, 0.0, 0.5));
     }
   }
   return col;

@@ -22,7 +22,7 @@
 const CFG = {
   radius: 1.0,
   camY: 0.42,
-  camYMin: -0.35, // where the camera ends up once the page is scrolled
+  camYMin: -0.82, // just above the table top, at y = -1
   camZ: 4.95,
   fov: 0.82, // 2 * tan(fovY / 2); ndc.y spans +-0.5
   // Sun angles rather than a vector, because both the mouse and the caustic
@@ -39,7 +39,7 @@ const CFG = {
   sunTau: 0.20,
   elevSwing: 16,
   azimSwing: 26,
-  dispersion: 10.0,
+  dispersion: 6.0,
   exposure: 0.86,
   causticGain: 0.78,
   bloom: 1.0,
@@ -839,12 +839,16 @@ function onPointer(e) {
 
 // Scrolling lowers the eye towards the table while the aim stays on the sphere,
 // so the composition tilts from "looking at a ball" to "looking along the table".
+// The descent is mapped over the cover's own height, so it finishes exactly as
+// the artwork leaves the top of the viewport rather than running out of travel
+// early or arriving late.
 function onScroll() {
   if (!state.ready) {
     state.camYTarget = CFG.camY;
     return;
   }
-  const span = Math.max(1, window.innerHeight * 0.75);
+  const cover = document.querySelector('.cover-wrapper');
+  const span = Math.max(1, cover ? cover.offsetHeight * 0.85 : window.innerHeight);
   const t = Math.min(1, Math.max(0, window.scrollY / span));
   const e = t * t * (3 - 2 * t);
   state.camYTarget = CFG.camY + (CFG.camYMin - CFG.camY) * e;
@@ -886,8 +890,10 @@ function tick(now) {
   if (!state.ready || !state.visible || document.hidden) return;
 
   // Exponential damping expressed per second rather than per frame, so the
-  // glide feels the same at 60 Hz and at 144 Hz.
-  const dt = Math.min(now - state.lastTick, 100) / 1000;
+  // glide feels the same at 60 Hz and at 144 Hz.  The cap only guards against a
+  // huge step after the tab was hidden; clamping it too tightly (100 ms) makes
+  // the damping frame-rate dependent again on a slow GPU.
+  const dt = Math.min(now - state.lastTick, 250) / 1000;
   state.lastTick = now;
   const kc = 1 - Math.exp(-dt / CFG.camTau);
   const kl = 1 - Math.exp(-dt / CFG.sunTau);
