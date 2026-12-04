@@ -40,6 +40,16 @@ $$
 
 其中 $N(\lambda) = \#\{j : \lambda_j \le \lambda\}$ 是特征值的计数函数。等价地，$\lambda_j \sim \frac{4\pi j}{\mathrm{Area}(\Omega)}$。这意味着 $\lim_{j\to\infty} j/\lambda_j = \mathrm{Area}(\Omega)/(4\pi)$，从中精确恢复面积（乘上 $4\pi$ 即得）。再往下一项给出边界周长。**谱能听出面积和周长，但听不出形状的细节。**
 
+下面的交互图把这件事做出来了：一面平直圆鼓，它的频率不是随便取的——对半径 $1$ 的圆盘，特征值是 $\lambda_{m,n} = j_{m,n}^{2}$，也就是 $m$ 阶 Bessel 函数的第 $n$ 个零点的平方。每个零点都可以查表核对，所以这不只是"听起来像鼓"，每个音高都是精确的。
+
+<figure>
+	<span class="max800">
+		<iframe src="/klstudio/embed.html#/documents/drum-modes" width="960" height="640"></iframe>
+	</span>
+	<figcaption>平直圆鼓的十二个最低模态。点"敲一下"同时发声，点单个条形只发那一个音——注意频率之间不成整数倍，这不是一根弦的谐波列。画面显示当前模态的位移分布（蓝正橙负），黑色圆边是固定的鼓边。频率由 $\lambda_{m,n}=j_{m,n}^2$ 精确算出。</figcaption>
+</figure>
+
+
 ## 二、模曲面上的鼓
 
 把同一个问题搬到模曲面 $X = \mathrm{SL}_2(\mathbb{Z})\backslash\mathbb{H}$。这里的"拉普拉斯算子"要换成**双曲拉普拉斯算子**，配双曲度量 $ds = |dz|/y$：
