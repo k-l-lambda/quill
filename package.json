@@ -10,7 +10,8 @@
     "link-klstudio": "mkdir -p public && ln -sfn ../../klstudio/docs public/klstudio",
     "preserve": "npm run link-klstudio",
     "server": "hexo server",
-    "serve:draft": "npm run link-klstudio && hexo server --draft"
+    "serve:draft": "npm run link-klstudio && hexo server --draft",
+    "theme:install": "git clone --depth 1 --branch v6.8.3 https://github.com/volantis-x/hexo-theme-volantis.git themes/volantis"
   },
   "hexo": {
     "version": "8.1.2"
