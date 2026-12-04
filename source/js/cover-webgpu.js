@@ -709,7 +709,12 @@ export async function mount() {
     renderer.writeLut(prof);
 
     cover.classList.add('has-webgpu');
-    cover.insertBefore(canvas, cover.firstChild);
+    // Sit after .cover-bg but before .cover-body: DOM order then decides, and
+    // the canvas never needs a z-index that could escape the cover and paint
+    // over the article underneath it.
+    const body = cover.querySelector('.cover-body');
+    if (body) cover.insertBefore(canvas, body);
+    else cover.appendChild(canvas);
     state.context = renderer;
     state.theme = themeValue();
 

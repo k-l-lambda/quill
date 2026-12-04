@@ -329,7 +329,11 @@ fn traceWorld(P : vec3f, d : vec3f, allowBall : bool) -> vec3f {
       let Pf = P + d * t;
       let fl = floorShade(Pf, -d, allowBall);
       let fog = 1.0 - exp(-t * 0.085);
-      let hz = atmos(normalize(vec3f(d.x, 0.02, d.z)));
+      // The fog target must be the exact limit the sky reaches at the horizon.
+      // Biasing y even a little (0.02 rad) is enough for the direction-shaped
+      // terms -- the shafts and the sun halo -- to land on a different value,
+      // which shows up as a hard horizontal seam.
+      let hz = atmos(normalize(vec3f(d.x, 0.0, d.z)));
       col = mix(fl, hz, fog);
     }
   }

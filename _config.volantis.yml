@@ -18,6 +18,9 @@ plugins:
 cover:
   title: Quill
   subtitle: 'AI协助 知识反哺'
+  # Shown until the WebGPU canvas has painted its first frame, and permanently
+  # on browsers without WebGPU.  A flat stand-in beats the theme's photo.
+  background: /images/cover-placeholder.svg
 
 # giscus comments. Data lives in GitHub Discussions of this repo; the giscus
 # GitHub App must be installed on the repository for this to work.

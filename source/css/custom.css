@@ -57,9 +57,14 @@
 
 /* Home-page crystal ball (source/js/cover-webgpu.js).  The canvas is injected
    only once WebGPU has actually produced a frame, so a browser without it keeps
-   the theme's static cover background instead of a black rectangle. */
-.cover-wrapper.has-webgpu .cover-bg {
-  display: none;
+   the static cover background instead of a black rectangle.
+   The canvas sits above .cover-bg rather than hiding it: while the canvas fades
+   in from transparent, the vector placeholder underneath is what shows, and the
+   two cross-dissolve instead of flashing. */
+/* Scope the cover's stacking so nothing inside it can paint over the article
+   that follows (the wrapper overlaps it by 100px via margin-bottom: -100px). */
+.cover-wrapper {
+  isolation: isolate;
 }
 
 canvas.cover-webgpu {
@@ -80,4 +85,26 @@ canvas.cover-webgpu {
 
 @media (prefers-reduced-motion: reduce) {
   canvas.cover-webgpu { animation: none; opacity: 1; }
+}
+
+/* Volantis paints the cover text with var(--color-site-inner), which is #fff in
+   both modes because the cover was designed against a photograph.  Over the
+   light variant of the ball scene white is unreadable, so the foreground
+   follows the scheme instead.  The doubled class is deliberate: custom.css is
+   emitted before the theme's own stylesheet, so equal specificity would lose. */
+.cover-wrapper.cover-wrapper {
+  --cover-fg: #fff;
+  color: var(--cover-fg);
+}
+
+@media (prefers-color-scheme: light) {
+  .cover-wrapper.cover-wrapper { --cover-fg: #10161f; }
+}
+
+html[color-scheme="light"] .cover-wrapper.cover-wrapper { --cover-fg: #10161f; }
+html[color-scheme="dark"] .cover-wrapper.cover-wrapper { --cover-fg: #fff; }
+
+.cover-wrapper.cover-wrapper #scroll-down .scroll-down-effects {
+  color: var(--cover-fg);
+  text-shadow: none;
 }

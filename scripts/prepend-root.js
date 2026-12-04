@@ -13,7 +13,7 @@ hexo.extend.filter.register('after_render:html', function (html) {
 
   const prefix = root.replace(/\/+$/, '');
   const pattern = new RegExp(
-    `((?:src|href|data-srcset|srcset)=["'])/(${DIRS})/`,
+    `((?:src|href|data-bg|data-srcset|srcset)=["'])/(${DIRS})/`,
     'g'
   );
   return html.replace(pattern, (_match, attr, dir) => `${attr}${prefix}/${dir}/`);
