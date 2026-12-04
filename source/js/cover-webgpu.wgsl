@@ -30,7 +30,7 @@ struct Uniforms {
   foot  : vec4f,   // xyz where the sun axis pierces the table
   m0    : vec4f,   // w = spectral evenness; xyz unused, layout kept
   m1    : vec4f,   // w = table roughness (cone half-angle, radians); xyz unused
-  m2    : vec4f,   // x = sun strength; yzw unused
+  m2    : vec4f,   // x sun strength, y accumulation seed, z 1/sample count
   misc2 : vec4f,   // x caustic elevation slot, yzw 1/sum(CMF) per channel
 };
 
@@ -285,7 +285,7 @@ fn shadeBallMirror(ro : vec3f, rd : vec3f, tHit : f32, phase : u32, stride : u32
   let N = normalize(P);
   let cosi = clamp(dot(N, -rd), 0.0, 1.0);
   let F = fresnelDielectric(cosi, 1.0 / IOR_ND);
-  var col = proxyEnv(reflect(rd, N)) * F / f32(stride);
+  var col = proxyEnv(reflect(rd, N)) * F;
 
   var acc = vec3f(0.0);
   let eps = u.misc0.w * 1e-4;
@@ -320,7 +320,9 @@ fn shadeBallMirror(ro : vec3f, rd : vec3f, tHit : f32, phase : u32, stride : u32
     let trans = exp(-ABSORB * path);
     acc = acc + vec3f(w.x * rad.r, w.y * rad.g, w.z * rad.b) * trans;
   }
-  col += (1.0 - F) * acc * u.misc2.yzw;
+  // The spectrum here is one stratum, so scale it up: the frame stays an
+  // unbiased estimate of the full sum that the accumulation then averages.
+  col += (1.0 - F) * acc * u.misc2.yzw * f32(stride);
   return col;
 }
 
@@ -435,31 +437,28 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
         // code used, so the whole mirror image was shaded as if it were rim.
         // Rays that only graze the gloss fringe are pulled onto the sphere so
         // the fringe continues the limb's colour.
-        // Glossy interior: four rays across the reflection cone, each tracing
-        // a quarter of the wavelengths (stratum k takes i = k mod 4).  The
-        // strata sum to one full spectrum, so this costs the same as a single
-        // sharp ray but blurs the refracted image, the fringes and the
-        // focused sun by the cone, not just the outline.  A tap that falls off
-        // the limb is pulled back onto it so the edge keeps the limb's colour;
-        // the analytic `cover` above still shapes the outline itself.
-        var ballCol = vec3f(0.0);
-        let spread = rough * 0.75;
-        for (var k : u32 = 0u; k < 4u; k = k + 1u) {
-          let a = (f32(k) + 0.5) * 1.5707963;
-          let off = (ta * cos(a) + tb * sin(a)) * spread;
-          var rdir = normalize(R + off);
-          var th = sphereHit(ro, rdir).x;
-          if (th <= 0.0) {
-            let near = ro + rdir * max(dot(-ro, rdir), 0.0);
-            let aim = normalize(near + vec3f(0.0, 1e-5, 0.0)) * rad * 0.999;
-            rdir = normalize(aim - ro);
-            th = sphereHit(ro, rdir).x;
-          }
-          if (th > 0.0) {
-            ballCol = ballCol + shadeBallMirror(ro, rdir, th, k, 4u);
-          }
+        // Glossy interior: one ray, jittered across the cone.  Four fixed taps
+        // leave visible directional structure; a stochastic tap converged by
+        // the accumulation buffer has none.  A tap that falls off the limb is
+        // pulled back onto it so the edge keeps the limb's colour; the analytic
+        // `cover` above still shapes the outline itself.
+        let j1 = hash21(P.xz * 91.7 + vec2f(u.m2.y * 1.37, u.m2.y * 2.71));
+        let j2 = hash21(P.xz * 57.3 + vec2f(u.m2.y * 3.11, 19.7));
+        let ang = j1 * 6.2831853;
+        let rr2 = sqrt(j2) * rough * 0.75;
+        let off = (ta * cos(ang) + tb * sin(ang)) * rr2;
+        var rdir = normalize(R + off);
+        var th = sphereHit(ro, rdir).x;
+        if (th <= 0.0) {
+          let near = ro + rdir * max(dot(-ro, rdir), 0.0);
+          let aim = normalize(near + vec3f(0.0, 1e-5, 0.0)) * rad * 0.999;
+          rdir = normalize(aim - ro);
+          th = sphereHit(ro, rdir).x;
         }
-        refl = mix(refl, ballCol, cover);
+        if (th > 0.0) {
+          let ballCol = shadeBallMirror(ro, rdir, th, u32(u.m2.y) % 4u, 4u);
+          refl = mix(refl, ballCol, cover);
+        }
       }
     }
   }
@@ -626,7 +625,7 @@ fn fs_down(@builtin(position) frag : vec4f) -> @location(0) vec4f {
       s = s + textureSampleLevel(srcTex, bloomSmp, p, 0.0).rgb;
     }
   }
-  s = s * 0.25;
+  s = s * 0.25 * bloomParams.y;   // undo the accumulation sum before thresholding
   let knee = bloomParams.x;
   let lum = max(s.r, max(s.g, s.b));
   let w = clamp((lum - knee) / max(knee, 1e-3), 0.0, 1.0);
@@ -659,7 +658,8 @@ fn aces(x : vec3f) -> vec3f {
 @fragment
 fn fs_composite(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   let uv = frag.xy / u.res.xy;
-  var col = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb;
+  // srcTex is the accumulation sum, not an average.
+  var col = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb * u.m2.z;
   let bw = u.misc0.x;
   col = col + textureSampleLevel(bloomTex1, bloomSmp, uv, 0.0).rgb * (0.85 * bw);
   col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.70 * bw);

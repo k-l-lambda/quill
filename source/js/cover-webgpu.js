@@ -51,6 +51,8 @@ const CFG = {
   bloom: 1.0,
   flags: 63,
   bloomThreshold: 1.1,
+  // Samples to accumulate before the picture is considered converged.
+  accMax: 24,
   pixelBudget: 2.2e6,
 };
 
@@ -359,6 +361,7 @@ const state = {
   tex: null,
   bgs: null,
   params: null,
+  accN: 0,
   camY: 0.42,
   camYTarget: 0.42,
   lastTick: 0,
@@ -435,7 +438,20 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
   const scenePipeline = device.createRenderPipeline({
     layout: 'auto',
     vertex: { module, entryPoint: 'vs_dummy' },
-    fragment: { module, entryPoint: 'fs_scene', targets: [{ format: 'rgba16float' }] },
+    fragment: {
+      module,
+      entryPoint: 'fs_scene',
+      // The scene target accumulates: every frame adds one jittered sample and
+      // the composite divides by the count.  That is what turns a single
+      // stochastic reflection tap into a converged one.
+      targets: [{
+        format: 'rgba16float',
+        blend: {
+          color: { srcFactor: 'one', dstFactor: 'one', operation: 'add' },
+          alpha: { srcFactor: 'one', dstFactor: 'one', operation: 'add' },
+        },
+      }],
+    },
     primitive: { topology: 'triangle-list' },
   });
 
@@ -581,7 +597,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     device.queue.writeBuffer(passParams[0].buffer, 0, new Float32Array([CFG.bloomThreshold, 0, 0, 0]));
     device.queue.writeBuffer(passParams[1].buffer, 0, new Float32Array([0, 0, 1.6, 0]));
     device.queue.writeBuffer(passParams[2].buffer, 0, new Float32Array([0, 0, 0, 1.6]));
-    device.queue.writeBuffer(passParams[3].buffer, 0, new Float32Array([0, 0, 0, 0]));
+    device.queue.writeBuffer(passParams[3].buffer, 0, new Float32Array([0, 1, 0, 0]));
     device.queue.writeBuffer(passParams[4].buffer, 0, new Float32Array([0, 0, 1.8, 0]));
     device.queue.writeBuffer(passParams[5].buffer, 0, new Float32Array([0, 0, 0, 1.8]));
   }
@@ -618,7 +634,14 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     // The old spectral matrix rows are gone; these vec4s now carry scalars.
     f[24] = 0; f[25] = 0; f[26] = 0; f[27] = CFG.spectralEvenness;
     f[28] = 0; f[29] = 0; f[30] = 0; f[31] = CFG.tableRoughness;
-    f[32] = CFG.sunStrength; f[33] = 0; f[34] = 0; f[35] = 0;
+    const n = state.accN + 1;
+    f[32] = CFG.sunStrength;
+    f[33] = state.accN;        // seed: a different jitter every sample
+    f[34] = 1 / n;             // the scene target holds a sum, not an average
+    f[35] = 0;
+    device.queue.writeBuffer(
+      passParams[0].buffer, 0, new Float32Array([CFG.bloomThreshold, 1 / n, 0, 0])
+    );
     f[36] = elevationSlot(CFG.sunElev);
     f[37] = 1 / state.cmfSum[0];
     f[38] = 1 / state.cmfSum[1];
@@ -638,7 +661,12 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
 
     let pass = enc.beginRenderPass({
       colorAttachments: [
-        { view: view.s1, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } },
+        {
+          view: view.s1,
+          loadOp: state.accN === 0 ? 'clear' : 'load',
+          storeOp: 'store',
+          clearValue: { r: 0, g: 0, b: 0, a: 0 },
+        },
       ],
     });
     pass.setPipeline(scenePipeline);
@@ -807,7 +835,7 @@ export async function mount() {
     const io = new IntersectionObserver(
       (entries) => {
         state.visible = entries.some((e) => e.isIntersecting);
-        if (state.visible) requestFrame();
+        if (state.visible) invalidate();
       },
       { threshold: 0 }
     );
@@ -817,7 +845,7 @@ export async function mount() {
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
     const onScheme = () => {
       state.theme = themeValue();
-      requestFrame();
+      invalidate();
     };
     mq.addEventListener?.('change', onScheme);
     if (window.volantis?.dark?.push) window.volantis.dark.push(onScheme);
@@ -848,7 +876,7 @@ function onPointer(e) {
     ELEV_HI - 4,
     Math.max(ELEV_LO + 4, CFG.sunElev0 - ny * CFG.elevSwing)
   );
-  requestFrame();
+  invalidate();
 }
 
 // Scrolling lowers the eye towards the table while the aim stays on the sphere,
@@ -866,7 +894,7 @@ function onScroll() {
   const t = Math.min(1, Math.max(0, window.scrollY / span));
   const e = t * t * (3 - 2 * t);
   state.camYTarget = CFG.camY + (CFG.camYMin - CFG.camY) * e;
-  requestFrame();
+  invalidate();
 }
 
 function sizeTo(cover, renderer, canvas) {
@@ -888,12 +916,18 @@ function sizeTo(cover, renderer, canvas) {
     canvas.style.height = '100%';
   }
   renderer.allocate(bw, bh);
-  requestFrame();
+  invalidate();
 }
 
 // Rendering is lazy: a frame is drawn only when something actually moved, and
 // the loop stops once the camera settles.  A cover repainting at 60 Hz forever
 // is a battery tax for no visible gain.
+// Anything that changes the picture has to throw the accumulated samples away.
+function invalidate() {
+  state.accN = 0;
+  requestFrame();
+}
+
 function requestFrame() {
   if (!state.ready || !state.visible || document.hidden || state.raf) return;
   state.raf = requestAnimationFrame(tick);
@@ -934,7 +968,13 @@ function tick(now) {
     if (cover) sizeTo(cover, state.renderer, state.canvas);
   }
 
-  if (moving) state.raf = requestAnimationFrame(tick);
+  state.accN += 1;
+  if (moving) {
+    state.accN = 0;                       // converging a moving camera is pointless
+    state.raf = requestAnimationFrame(tick);
+  } else if (state.accN < CFG.accMax) {
+    state.raf = requestAnimationFrame(tick);
+  }
 }
 
 function start(renderer, canvas) {
@@ -987,48 +1027,48 @@ window.__coverWebGPU = {
     state.lastAdjust = performance.now() + 1e9;
     const cover = document.querySelector('.cover-wrapper');
     if (cover && state.context) sizeTo(cover, state.context, document.querySelector('canvas.cover-webgpu'));
-    requestFrame();
+    invalidate();
   },
   setTheme(v) {
     state.theme = v;
-    requestFrame();
+    invalidate();
   },
   setCaustic(v) {
     CFG.causticGain = v;
-    requestFrame();
+    invalidate();
   },
   setExposure(v) {
     CFG.exposure = v;
   },
   setBloom(v) {
     CFG.bloom = v;
-    requestFrame();
+    invalidate();
   },
   setDispersion(v) {
     CFG.dispersion = v;
-    requestFrame();
+    invalidate();
   },
   setEvenness(v) {
     CFG.spectralEvenness = v;
-    requestFrame();
+    invalidate();
   },
   setRoughness(v) {
     CFG.tableRoughness = v;
-    requestFrame();
+    invalidate();
   },
   setSunStrength(v) {
     CFG.sunStrength = v;
-    requestFrame();
+    invalidate();
   },
   // Set instantly, for scripted checks; real input goes through the targets.
   setSun(elev, azim) {
     CFG.sunElev = CFG.sunElevTarget = elev;
     CFG.sunAzim = CFG.sunAzimTarget = azim;
-    requestFrame();
+    invalidate();
   },
   setFlags(v) {
     CFG.flags = v;
-    requestFrame();
+    invalidate();
   },
   remount: () => {
     unmount();
