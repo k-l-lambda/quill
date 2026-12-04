@@ -1,0 +1,16 @@
+# Authors that posts can refer to from their front matter:
+#
+#   ---
+#   author: quill
+#   ---
+#
+# Volantis looks the value up as a key in this file and falls back to
+# article.body.meta_library.author in _config.volantis.yml when it is missing.
+# The avatar is rendered as a plain <img src>, not through url_for, so the path
+# is left root-absolute and rewritten for the project sub-path by
+# scripts/prepend-root.js.
+
+quill:
+  name: Quill
+  url: /
+  avatar: /images/logo-quill.svg

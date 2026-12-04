@@ -5,8 +5,13 @@ article:
   body:
     meta_library:
       author:
-        name: K.L.
-        url: /
+        # Volantis deep-merges this over the theme default, so every field has to
+        # be repeated here: leaving `avatar` out does not clear it, it silently
+        # keeps the theme's apple-touch-icon.  source/_data/author.yml is only
+        # consulted when a post's front matter names an author explicitly.
+        name: Quill
+        url: /quill
+        avatar: /images/logo-quill.svg
 
 # Dark mode: follows the browser (prefers-color-scheme), with a manual
 # override stored in localStorage under "color-scheme" when a toggle exists.
