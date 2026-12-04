@@ -28,10 +28,10 @@ struct Uniforms {
   misc0 : vec4f,   // x bloom, y caustic gain, z dispersion, w ball radius
   misc1 : vec4f,   // x table top y, y caustic profile radius, z shadow softness
   foot  : vec4f,   // xyz where the sun axis pierces the table
-  m0    : vec4f,   // spectral XYZ -> linear sRGB, row 0
+  m0    : vec4f,   // unused: kept so the buffer layout stays put
   m1    : vec4f,
   m2    : vec4f,
-  misc2 : vec4f,   // x caustic elevation slot, yzw unused
+  misc2 : vec4f,   // x caustic elevation slot, yzw 1/sum(CMF) per channel
 };
 
 @group(0) @binding(0) var<uniform> u : Uniforms;
@@ -372,8 +372,13 @@ fn shadeBall(ro : vec3f, rd : vec3f, tHit : f32) -> vec3f {
   // glass sphere against a bright backdrop.
   var col = traceWorld(P + N * 1e-3, reflect(rd, N), false) * F;
 
-  // Transmission, one wavelength at a time.
-  var xyz = vec3f(0.0);
+  // Transmission, one wavelength at a time.  The environment is an RGB colour,
+  // not a measured spectrum, so each sample is weighted by its own channel's
+  // colour-matching function and normalised per channel.  Pushing RGB through
+  // XYZ->sRGB afterwards would mix the channels through that matrix's
+  // off-diagonal terms and warm every highlight; this keeps a uniform field
+  // exactly itself.
+  var acc = vec3f(0.0);
   let eps = u.misc0.w * 1e-4;
   for (var i : u32 = 0u; i < SPEC_N; i = i + 1u) {
     let lam = mix(LAM_LO, LAM_HI, (f32(i) + 0.5) / f32(SPEC_N));
@@ -412,10 +417,10 @@ fn shadeBall(ro : vec3f, rd : vec3f, tHit : f32) -> vec3f {
     if (!escaped) { continue; }
 
     let trans = exp(-ABSORB * path);
-    xyz = xyz + w * rad * trans;
+    acc = acc + vec3f(w.x * rad.r, w.y * rad.g, w.z * rad.b) * trans;
   }
 
-  col += (1.0 - F) * spectralToRGB(xyz);
+  col += (1.0 - F) * acc * u.misc2.yzw;
   return col;
 }
 

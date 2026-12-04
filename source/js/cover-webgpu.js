@@ -112,6 +112,19 @@ function wavelengths() {
 // Rows of the matrix that turns a sum of CMF-weighted radiances into linear
 // sRGB.  The per-axis scale folds in the D65 white point, so 16 samples of a
 // constant spectrum reconstruct to exactly that constant.
+// Per-channel sum of the colour matching functions, used to normalise the
+// shader's spectral accumulation so a flat field round-trips exactly.
+function cmfSums(lams) {
+  const sum = [0, 0, 0];
+  for (const l of lams) {
+    const w = cieXYZ(l);
+    sum[0] += w[0];
+    sum[1] += w[1];
+    sum[2] += w[2];
+  }
+  return sum;
+}
+
 function spectralMatrix(lams) {
   const sum = [0, 0, 0];
   for (const l of lams) {
@@ -594,9 +607,9 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
       f[27 + r * 4] = 0;
     }
     f[36] = elevationSlot(CFG.sunElev);
-    f[37] = 0;
-    f[38] = 0;
-    f[39] = 0;
+    f[37] = 1 / state.cmfSum[0];
+    f[38] = 1 / state.cmfSum[1];
+    f[39] = 1 / state.cmfSum[2];
     device.queue.writeBuffer(uniform, 0, f);
   }
 
@@ -752,6 +765,7 @@ export async function mount() {
     const format = navigator.gpu.getPreferredCanvasFormat();
     const renderer = createRenderer(device, canvas, format, code, { matrix });
     state.lut = { matrix };
+    state.cmfSum = cmfSums(lams);
     state.renderer = renderer;
     renderer.writeField(field);
 
