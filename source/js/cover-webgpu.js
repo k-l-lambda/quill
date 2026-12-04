@@ -40,6 +40,9 @@ const CFG = {
   elevSwing: 16,
   azimSwing: 26,
   dispersion: 6.0,
+  // 0 = Cauchy (blue spreads 2.33x more than red), 1 = even per nm.  Even is
+  // what makes red read as a colour instead of a sliver.
+  spectralEvenness: 1.0,
   exposure: 0.86,
   causticGain: 0.78,
   bloom: 1.0,
@@ -114,13 +117,16 @@ function wavelengths() {
 // constant spectrum reconstruct to exactly that constant.
 // Per-channel sum of the colour matching functions, used to normalise the
 // shader's spectral accumulation so a flat field round-trips exactly.
+// Must match CMF_SHARP in the shader.
+const CMF_SHARP = 2.2;
+
 function cmfSums(lams) {
   const sum = [0, 0, 0];
   for (const l of lams) {
     const w = cieXYZ(l);
-    sum[0] += w[0];
-    sum[1] += w[1];
-    sum[2] += w[2];
+    sum[0] += Math.pow(Math.max(w[0], 0), CMF_SHARP);
+    sum[1] += Math.pow(Math.max(w[1], 0), CMF_SHARP);
+    sum[2] += Math.pow(Math.max(w[2], 0), CMF_SHARP);
   }
   return sum;
 }
@@ -175,15 +181,21 @@ function hitSphere(ro, rd, r) {
   return [-b - s, -b + s];
 }
 
-function iorOf(lam, scale) {
-  return 1.5 + scale * (4200 / (lam * lam) - 4200 / (550 * 550));
+// Must stay identical to iorOf() in the shader, or the caustic's colours drift
+// away from the ball's.
+const IOR_REF = 0.012373; // Cauchy deviation at 400 nm
+function iorOf(lam, scale, evenness) {
+  const x = (lam - 550) / 150;
+  const cauchy = (4200 / (lam * lam) - 4200 / (550 * 550)) / IOR_REF;
+  const shape = cauchy * (1 - evenness) + -x * evenness;
+  return 1.5 + scale * IOR_REF * shape;
 }
 
 // Follow one parallel ray of sunlight from the pupil of the ball to the table.
 // Returns { r, trans } with r measured from where the sun axis crosses the
 // table, or null when the ray is absorbed by a grazing exit or hits the table
 // too far away to matter.
-function causticRay(h, lam, L, R, floorY, dispersion) {
+function causticRay(h, lam, L, R, floorY, dispersion, evenness) {
   const a = Math.abs(L[0]) < 0.9 ? [1, 0, 0] : [0, 1, 0];
   const u = norm(cross(a, L));
   const v = cross(L, u);
@@ -194,7 +206,7 @@ function causticRay(h, lam, L, R, floorY, dispersion) {
 
   const p1 = add(ro, mul(L, t[0]));
   const n1 = norm(p1);
-  const n = iorOf(lam, dispersion);
+  const n = iorOf(lam, dispersion, evenness);
   let dir = refract(L, n1, 1 / n);
   if (!dir) return null;
 
@@ -225,7 +237,7 @@ function causticRay(h, lam, L, R, floorY, dispersion) {
 // what the ray carries (proportional to its distance from the axis, since a
 // ring of radius h has area 2*pi*h*dh) divided by the ring area it lands on,
 // which is exactly where the concentration comes from.
-function buildCausticProfile({ sunDir, R, floorY, dispersion, lams, matrix }) {
+function buildCausticProfile({ sunDir, R, floorY, dispersion, evenness, lams, matrix }) {
   const L = mul(norm(sunDir), -1);
   const foot = mul(norm(sunDir), -R / norm(sunDir)[1]);
 
@@ -237,7 +249,7 @@ function buildCausticProfile({ sunDir, R, floorY, dispersion, lams, matrix }) {
     const w = cieXYZ(lam);
     for (let i = 0; i < N; i++) {
       const h = -R + (2 * R * (i + 0.5)) / N;
-      const res = causticRay(h, lam, L, R, floorY, dispersion);
+      const res = causticRay(h, lam, L, R, floorY, dispersion, evenness);
       if (!res) continue;
       const bin = Math.floor((res.r / CAUSTIC_RMAX) * CAUSTIC_SIZE);
       if (bin < 0 || bin >= CAUSTIC_SIZE) continue;
@@ -285,7 +297,7 @@ function buildCausticProfile({ sunDir, R, floorY, dispersion, lams, matrix }) {
 
 // One profile per elevation slot.  Rows are normalised independently so every
 // sun height actually shows a caustic; the single gain then scales them all.
-function buildCausticField({ R, floorY, dispersion, lams, matrix }) {
+function buildCausticField({ R, floorY, dispersion, evenness, lams, matrix }) {
   const rowLen = CAUSTIC_SIZE * 4;
   const data = new Float32Array(rowLen * ELEV_ROWS);
   for (let row = 0; row < ELEV_ROWS; row++) {
@@ -295,6 +307,7 @@ function buildCausticField({ R, floorY, dispersion, lams, matrix }) {
       R,
       floorY,
       dispersion,
+      evenness,
       lams,
       matrix,
     });
@@ -604,7 +617,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
       f[24 + r * 4] = m[r][0];
       f[25 + r * 4] = m[r][1];
       f[26 + r * 4] = m[r][2];
-      f[27 + r * 4] = 0;
+      f[27 + r * 4] = r === 0 ? CFG.spectralEvenness : 0;
     }
     f[36] = elevationSlot(CFG.sunElev);
     f[37] = 1 / state.cmfSum[0];
@@ -757,6 +770,7 @@ export async function mount() {
       R: CFG.radius,
       floorY: -CFG.radius,
       dispersion: CFG.dispersion,
+      evenness: CFG.spectralEvenness,
       lams,
       matrix,
     });
@@ -992,6 +1006,11 @@ window.__coverWebGPU = {
   },
   setDispersion(v) {
     CFG.dispersion = v;
+    requestFrame();
+  },
+  setEvenness(v) {
+    CFG.spectralEvenness = v;
+    requestFrame();
   },
   // Set instantly, for scripted checks; real input goes through the targets.
   setSun(elev, azim) {

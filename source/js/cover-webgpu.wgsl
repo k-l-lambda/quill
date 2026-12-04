@@ -28,7 +28,7 @@ struct Uniforms {
   misc0 : vec4f,   // x bloom, y caustic gain, z dispersion, w ball radius
   misc1 : vec4f,   // x table top y, y caustic profile radius, z shadow softness
   foot  : vec4f,   // xyz where the sun axis pierces the table
-  m0    : vec4f,   // unused: kept so the buffer layout stays put
+  m0    : vec4f,   // w = spectral evenness; xyz unused, layout kept
   m1    : vec4f,
   m2    : vec4f,
   misc2 : vec4f,   // x caustic elevation slot, yzw 1/sum(CMF) per channel
@@ -103,11 +103,22 @@ fn sphereHit(ro : vec3f, rd : vec3f) -> vec3f {
   return vec3f(-b - s, -b + s, h);
 }
 
-// Cauchy dispersion, pinned to IOR_ND at 550 nm so the scale factor only widens
-// or narrows the spread without shifting the mean colour.
+// Dispersion, pinned to IOR_ND at 550 nm so the scale only widens or narrows the
+// spread without shifting the mean colour.
+//
+// Real glass follows Cauchy, where the blue end deviates 2.33x further than the
+// red end across 400-700 nm.  That is correct, and it is also why a physically
+// exact sphere shows a red fringe about a third the width of its violet one --
+// red reads as absent.  u.m0.w blends towards an even spread per nanometre,
+// which is the familiar rainbow: the same angular budget for every hue.
+// 0 is physically exact, 1 is evenly spread.
+const IOR_REF : f32 = 0.012373;   // Cauchy deviation at 400 nm, for normalising
+
 fn iorOf(lam : f32) -> f32 {
-  let d = IOR_B / (lam * lam) - IOR_B / (550.0 * 550.0);
-  return IOR_ND + u.misc0.z * d;
+  let x = (lam - 550.0) / 150.0;                       // -1 at 400, +1 at 700
+  let cauchy = (IOR_B / (lam * lam) - IOR_B / (550.0 * 550.0)) / IOR_REF;
+  let shape = mix(cauchy, -x, clamp(u.m0.w, 0.0, 1.0));
+  return IOR_ND + u.misc0.z * IOR_REF * shape;
 }
 
 // Feature switches (uniform so one build can be bisected from the page).
@@ -141,6 +152,14 @@ fn lobe(x : f32, mu : f32, s1 : f32, s2 : f32) -> f32 {
   let t = (x - mu) / s;
   return exp(-0.5 * t * t);
 }
+
+// Weight sharpening.  The CIE match functions overlap heavily -- x-bar carries a
+// second lobe at 442 nm worth 0.36 of its main one -- so a narrow spectral band
+// still excites all three channels and the dispersion reads as a wash.  Raising
+// the match functions to a power narrows each channel's response and is what
+// turns the same physics into a visible saturated spectrum.  Must match
+// CMF_SHARP in cover-webgpu.js, which builds the normalising sums.
+const CMF_SHARP : f32 = 2.2;
 
 // Wyman/Sloan multi-lobe fit of the CIE 1931 colour matching functions.
 fn cieXYZ(lam : f32) -> vec3f {
@@ -387,7 +406,7 @@ fn shadeBall(ro : vec3f, rd : vec3f, tHit : f32) -> vec3f {
   for (var i : u32 = 0u; i < SPEC_N; i = i + 1u) {
     let lam = mix(LAM_LO, LAM_HI, (f32(i) + 0.5) / f32(SPEC_N));
     let n = iorOf(lam);
-    let w = cieXYZ(lam);
+    let w = pow(max(cieXYZ(lam), vec3f(0.0)), vec3f(CMF_SHARP));
 
     let enter = refractDir(rd, N, 1.0 / n);
     if (enter.w < 0.5) { continue; }

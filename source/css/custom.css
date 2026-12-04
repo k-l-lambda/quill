@@ -198,35 +198,26 @@ canvas.cover-webgpu,
     #000 0%, #000 74%, rgba(0, 0, 0, 0.55) 90%, transparent 100%);
 }
 
-/* Frosted cards.  Volantis already blurs the backdrop; the 0.9-alpha card
-   colour is what makes the blur invisible, so the fill is what changes here.
-   The doubled class beats the theme's own rule without !important. */
-.cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
-.cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
+/* Frosted cards.  Volantis already puts `backdrop-filter: blur(20px)` on the
+   article cards and the sidebar widgets; what makes the blur invisible is the
+   fill, which is 0.9 alpha.  color-mix keeps the theme's own colour for the
+   active scheme and only lowers the alpha, so there is no second palette to
+   keep in step and the manual dark-mode toggle works too.
+   The earlier attempt chained these through `.cover-wrapper ~ #l_main`, but the
+   cover sits inside `#l_cover` and `#l_main` is a sibling of *that* -- the
+   selector never matched and the cards stayed opaque. */
+#l_main .post.white-box,
+#l_main .md.white-box,
 #l_side .widget.widget,
-#l_main .widget.widget {
-  background-color: rgba(26, 28, 33, 0.52);
+#l_main .widget.widget,
+#l_side .md.white-box {
+  background-color: color-mix(in srgb, var(--color-card, rgba(38, 38, 38, 0.9)) 60%, transparent) !important;
 }
 
-@media (prefers-color-scheme: light) {
-  .cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
-  .cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
-  #l_side .widget.widget,
-  #l_main .widget.widget {
-    background-color: rgba(255, 255, 255, 0.62);
-  }
-}
-
-html[color-scheme='light'] .cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
-html[color-scheme='light'] .cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
-html[color-scheme='light'] #l_side .widget.widget,
-html[color-scheme='light'] #l_main .widget.widget {
-  background-color: rgba(255, 255, 255, 0.62);
-}
-
-html[color-scheme='dark'] .cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
-html[color-scheme='dark'] .cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
-html[color-scheme='dark'] #l_side .widget.widget,
-html[color-scheme='dark'] #l_main .widget.widget {
-  background-color: rgba(26, 28, 33, 0.52);
+/* The nav bar floats over the cover too, so it gets the same treatment. */
+#l_header .nav-main,
+#l_header #wrapper .nav-main {
+  background-color: color-mix(in srgb, var(--color-card, rgba(38, 38, 38, 0.9)) 55%, transparent) !important;
+  backdrop-filter: saturate(160%) blur(18px);
+  -webkit-backdrop-filter: saturate(160%) blur(18px);
 }
