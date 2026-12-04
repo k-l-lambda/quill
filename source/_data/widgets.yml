@@ -1,0 +1,16 @@
+# Sidebar widget overrides, deep-merged over themes/volantis/_data/widgets.yml.
+# The avatar links home; the GitHub entry points at this project.
+blogger:
+  avatar: /images/logo-quill.svg
+  url: /
+  social:
+    - icon: fa-solid fa-rss
+      url: /atom.xml
+    - icon: fab fa-github
+      url: https://github.com/k-l-lambda
+    - icon: fa-solid fa-headphones-alt
+      url: /
+# The theme ships a dead /blog/tags/ link here.
+tagcloud:
+  header:
+    url: /tags/

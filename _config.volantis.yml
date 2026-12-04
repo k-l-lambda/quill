@@ -32,3 +32,8 @@ comments:
     reactions-enabled: "1"
     emit-metadata: "0"
     lang: "zh-CN"
+
+# Navbar logo: the tile version of the favicon mark.
+navbar:
+  logo:
+    img: /images/logo-quill.svg

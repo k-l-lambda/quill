@@ -8,3 +8,6 @@ public/
 _multiconfig.yml
 # Volantis is cloned by CI and by `npm run theme:install` (pinned tag)
 themes/volantis/
+
+*.local.*
+*.local
