@@ -46,13 +46,6 @@ const CFG = {
   // Table gloss: half-angle of the reflected cone, radians.  0 is a mirror.
   tableRoughness: 0.05,
   sunStrength: 2.0,
-  // Diffraction star: spike length in half-res texels, its rotation so the
-  // spokes are not axis-aligned, and the strength added on top of the bloom.
-  starLength: 70,
-  starAngle: 0.18,
-  starWeight: 3.2,
-  // Bright-pass threshold for the star: high, so only real highlights spike.
-  starThreshold: 3.0,
   exposure: 0.86,
   causticGain: 0.78,
   bloom: 1.0,
@@ -467,21 +460,13 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     primitive: { topology: 'triangle-list' },
   });
 
-  const starPipeline = device.createRenderPipeline({
-    layout: 'auto',
-    vertex: { module, entryPoint: 'vs_dummy' },
-    fragment: { module, entryPoint: 'fs_star', targets: [{ format: 'rgba16float' }] },
-    primitive: { topology: 'triangle-list' },
-  });
-
   const sceneBgl = scenePipeline.getBindGroupLayout(0);
   const downBgl = downPipeline.getBindGroupLayout(0);
   const blurBgl = blurPipeline.getBindGroupLayout(0);
   const compositeBgl = compositePipeline.getBindGroupLayout(0);
-  const starBgl = starPipeline.getBindGroupLayout(0);
 
   const passParams = [];
-  for (let i = 0; i < 8; i++) {
+  for (let i = 0; i < 6; i++) {
     passParams.push({
       buffer: device.createBuffer({
         size: 16,
@@ -508,8 +493,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     view.b1b = hdrTexture(device, halfW, halfH);
     view.b2a = hdrTexture(device, quarterW, quarterH);
     view.b2b = hdrTexture(device, quarterW, quarterH);
-    view.star = hdrTexture(device, quarterW, quarterH);
-    view.sharp = hdrTexture(device, halfW, halfH);
 
     state.width = w;
     state.height = h;
@@ -519,15 +502,11 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     const b1b = view.b1b.createView();
     const b2a = view.b2a.createView();
     const b2b = view.b2b.createView();
-    const starV = view.star.createView();
-    const sharpV = view.sharp.createView();
     view.s1 = s1;
     view.b1aV = b1a;
     view.b1bV = b1b;
     view.b2aV = b2a;
     view.b2bV = b2b;
-    view.starV = starV;
-    view.sharpV = sharpV;
 
     state.bgs = {
       scene: device.createBindGroup({
@@ -586,22 +565,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
           { binding: 5, resource: { buffer: passParams[5].buffer } },
         ],
       }),
-      sharp: device.createBindGroup({
-        layout: downBgl,
-        entries: [
-          { binding: 3, resource: linearSampler },
-          { binding: 4, resource: s1 },
-          { binding: 5, resource: { buffer: passParams[7].buffer } },
-        ],
-      }),
-      star: device.createBindGroup({
-        layout: starBgl,
-        entries: [
-          { binding: 3, resource: linearSampler },
-          { binding: 4, resource: sharpV },
-          { binding: 9, resource: { buffer: passParams[6].buffer } },
-        ],
-      }),
       composite: device.createBindGroup({
         layout: compositeBgl,
         entries: [
@@ -610,7 +573,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
           { binding: 4, resource: s1 },
           { binding: 6, resource: b1a },
           { binding: 7, resource: b2a },
-          { binding: 8, resource: starV },
         ],
       }),
     };
@@ -622,11 +584,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     device.queue.writeBuffer(passParams[3].buffer, 0, new Float32Array([0, 0, 0, 0]));
     device.queue.writeBuffer(passParams[4].buffer, 0, new Float32Array([0, 0, 1.8, 0]));
     device.queue.writeBuffer(passParams[5].buffer, 0, new Float32Array([0, 0, 0, 1.8]));
-    device.queue.writeBuffer(
-      passParams[6].buffer, 0,
-      new Float32Array([CFG.starLength, CFG.starAngle, CFG.starWeight, 0.5])
-    );
-    device.queue.writeBuffer(passParams[7].buffer, 0, new Float32Array([CFG.starThreshold, 0, 0, 0]));
   }
 
   function writeUniforms() {
@@ -736,24 +693,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     pass.setBindGroup(0, state.bgs.blur2v);
     pass.draw(3);
     pass.end();
-
-    if (CFG.starWeight > 0) {
-      pass = enc.beginRenderPass({
-        colorAttachments: [{ view: view.sharpV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
-      });
-      pass.setPipeline(downPipeline);
-      pass.setBindGroup(0, state.bgs.sharp);
-      pass.draw(3);
-      pass.end();
-
-      pass = enc.beginRenderPass({
-        colorAttachments: [{ view: view.starV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
-      });
-      pass.setPipeline(starPipeline);
-      pass.setBindGroup(0, state.bgs.star);
-      pass.draw(3);
-      pass.end();
-    }
 
     pass = enc.beginRenderPass({
       colorAttachments: [{ view: target, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
@@ -1079,12 +1018,6 @@ window.__coverWebGPU = {
   },
   setSunStrength(v) {
     CFG.sunStrength = v;
-    requestFrame();
-  },
-  setStar(v) {
-    CFG.starWeight = v;
-    const cover = document.querySelector('.cover-wrapper');
-    if (cover && state.renderer) sizeTo(cover, state.renderer, state.canvas);
     requestFrame();
   },
   // Set instantly, for scripted checks; real input goes through the targets.
