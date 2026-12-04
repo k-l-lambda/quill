@@ -45,6 +45,7 @@ const CFG = {
   spectralEvenness: 1.0,
   // Table gloss: half-angle of the reflected cone, radians.  0 is a mirror.
   tableRoughness: 0.05,
+  sunStrength: 2.0,
   exposure: 0.86,
   causticGain: 0.78,
   bloom: 1.0,
@@ -614,13 +615,10 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     f[21] = foot[1];
     f[22] = foot[2];
     f[23] = 0;
-    const m = state.lut.matrix;
-    for (let r = 0; r < 3; r++) {
-      f[24 + r * 4] = m[r][0];
-      f[25 + r * 4] = m[r][1];
-      f[26 + r * 4] = m[r][2];
-      f[27 + r * 4] = r === 0 ? CFG.spectralEvenness : r === 1 ? CFG.tableRoughness : 0;
-    }
+    // The old spectral matrix rows are gone; these vec4s now carry scalars.
+    f[24] = 0; f[25] = 0; f[26] = 0; f[27] = CFG.spectralEvenness;
+    f[28] = 0; f[29] = 0; f[30] = 0; f[31] = CFG.tableRoughness;
+    f[32] = CFG.sunStrength; f[33] = 0; f[34] = 0; f[35] = 0;
     f[36] = elevationSlot(CFG.sunElev);
     f[37] = 1 / state.cmfSum[0];
     f[38] = 1 / state.cmfSum[1];
@@ -1016,6 +1014,10 @@ window.__coverWebGPU = {
   },
   setRoughness(v) {
     CFG.tableRoughness = v;
+    requestFrame();
+  },
+  setSunStrength(v) {
+    CFG.sunStrength = v;
     requestFrame();
   },
   // Set instantly, for scripted checks; real input goes through the targets.

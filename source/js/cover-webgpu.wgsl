@@ -30,7 +30,7 @@ struct Uniforms {
   foot  : vec4f,   // xyz where the sun axis pierces the table
   m0    : vec4f,   // w = spectral evenness; xyz unused, layout kept
   m1    : vec4f,   // w = table roughness (cone half-angle, radians); xyz unused
-  m2    : vec4f,
+  m2    : vec4f,   // x = sun strength; yzw unused
   misc2 : vec4f,   // x caustic elevation slot, yzw 1/sum(CMF) per channel
 };
 
@@ -50,7 +50,7 @@ const LAM_HI  : f32 = 700.0;
 const IOR_ND  : f32 = 1.5;      // index of refraction at the sodium line
 const IOR_B   : f32 = 4200.0;   // Cauchy coefficient, nm^2
 const ABSORB  : f32 = 0.022;    // bulk extinction inside the glass
-const SUN_E   : f32 = 1.0;
+// Sun strength is a uniform (m2.x) so it can be dialled without a rebuild.
 
 // --------------------------------------------------------------------------
 // small utilities
@@ -248,7 +248,7 @@ fn atmos(d : vec3f) -> vec3f {
     let halo = 14.0 * pow(cd, 2200.0)
              +  2.6 * pow(cd, 260.0)
              +  0.28 * pow(cd, 26.0);
-    col += vec3f(1.0, 0.925, 0.815) * (disc * 620.0 + halo) * SUN_E;
+    col += vec3f(1.0, 0.925, 0.815) * (disc * 620.0 + halo) * u.m2.x;
   }
   if feat(1u) { col += beams(d); }
   return col;
@@ -346,7 +346,7 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
 
   let albedo = mix(vec3f(0.0380, 0.0400, 0.0480), vec3f(0.3000, 0.3050, 0.3250), t);
   let ndl = max(dot(N, L), 0.0);
-  var col = albedo * (SUN_E * ndl * shadow + mix(0.010, 0.320, t));
+  var col = albedo * (u.m2.x * ndl * shadow + mix(0.010, 0.320, t));
 
   // Caustic: the radial profile built by the CPU from the same refraction model,
   // on the row matching the sun's current elevation.  A pixel covers
@@ -373,7 +373,7 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
   col = col * ao;
 
   let cfall = 1.0 - smoothstep(u.misc1.y * 0.55, u.misc1.y * 1.05, r);
-  if feat(8u) { col += cau * u.misc0.y * SUN_E * cfall; }
+  if feat(8u) { col += cau * u.misc0.y * u.m2.x * cfall; }
 
   // Glossy table: a tight sun glint plus a broad sheen, stretched across the
   // floor along the light direction the way a real polished top behaves.
@@ -381,7 +381,7 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
   let nh = clamp(dot(N, H), 0.0, 1.0);
   let stretch = 0.55 + 0.45 * abs(dot(normalize(V.xz + vec2f(1e-5, 1e-5)), sunH2()));
   if feat(16u) {
-    col += vec3f(1.0, 0.95, 0.88) * SUN_E * shadow
+    col += vec3f(1.0, 0.95, 0.88) * u.m2.x * shadow
          * (pow(nh, 2600.0) * 26.0 + pow(nh, 120.0) * 0.10 * stretch);
   }
 
