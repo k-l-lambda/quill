@@ -37,3 +37,7 @@ comments:
 navbar:
   logo:
     img: /images/logo-quill.svg
+
+# Footer text. The theme ships a 2017 placeholder.
+site_footer:
+  copyright: '[Copyright © since 2026](/)'
