@@ -13,6 +13,32 @@ article:
         url: /quill
         avatar: /images/logo-quill.svg
 
+      # Share targets under each post, matching the set klblog (Yilia) offers:
+      # twitter, douban, facebook, weixin, weibo, qq.  Volantis only builds an
+      # href for qq / qzone / weibo / telegram, and `qrcode` renders the WeChat
+      # QR on hover (needs hexo-helper-qrcode); the rest are wired up by
+      # scripts/share-links.js.  Every entry needs an `img` — the template
+      # skips entries that have only an icon.
+      share:
+        - id: x
+          name: X
+          img: https://cdn.jsdelivr.net/npm/simple-icons@13/icons/x.svg
+        - id: douban
+          name: 豆瓣
+          img: https://cdn.jsdelivr.net/npm/simple-icons@13/icons/douban.svg
+        - id: facebook
+          name: Facebook
+          img: https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/logo/128/facebook.png
+        - id: qrcode
+          name: 微信
+          img: https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/logo/128/wechat.png
+        - id: weibo
+          name: 微博
+          img: https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/logo/128/weibo.png
+        - id: qq
+          name: QQ
+          img: https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/logo/128/qq.png
+
 # Dark mode: follows the browser (prefers-color-scheme), with a manual
 # override stored in localStorage under "color-scheme" when a toggle exists.
 plugins:

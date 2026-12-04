@@ -221,3 +221,12 @@ canvas.cover-webgpu,
   backdrop-filter: saturate(160%) blur(18px);
   -webkit-backdrop-filter: saturate(160%) blur(18px);
 }
+
+/* The Douban and X marks are black glyphs on transparent; flip them on dark,
+   where the other share icons are white-on-brand. */
+html[color-scheme='dark'] .share-body img[src*='douban'],
+html[color-scheme='dark'] .share-body img[data-srcset*='douban'],
+html[color-scheme='dark'] .share-body img[src$='/x.svg'],
+html[color-scheme='dark'] .share-body img[data-srcset$='/x.svg'] {
+  filter: invert(1);
+}
