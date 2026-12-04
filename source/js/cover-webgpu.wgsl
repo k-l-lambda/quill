@@ -42,6 +42,8 @@ struct Uniforms {
 @group(0) @binding(5) var<uniform> bloomParams : vec4f;
 @group(0) @binding(6) var bloomTex1 : texture_2d<f32>;
 @group(0) @binding(7) var bloomTex2 : texture_2d<f32>;
+@group(0) @binding(8) var starTex : texture_2d<f32>;
+@group(0) @binding(9) var<uniform> starParams : vec4f;
 
 const PI      : f32 = 3.141592653589793;
 const SPEC_N  : u32 = 16u;
@@ -651,6 +653,39 @@ fn fs_blur(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   return vec4f(s, 1.0);
 }
 
+// Diffraction star.  Each pixel gathers along a few axes through itself, so a
+// bright source spreads into a spike in every direction it is seen from and the
+// result is a star centred on that source.  Sampling the bright pass rather
+// than the scene keeps the spikes confined to highlights.
+@fragment
+fn fs_star(@builtin(position) frag : vec4f) -> @location(0) vec4f {
+  let dim = vec2f(textureDimensions(srcTex));
+  // Output is a further halving of the input, so the destination grid is the
+  // source grid scaled by starParams.w.
+  let dst = dim * starParams.w;
+  let uv = frag.xy / dst;
+
+  let axes = 2u;      // two axes through the pixel give a four-spoke star
+  // The step count has to keep the samples closer together than a texel of the
+  // source, otherwise the spike comes out beaded instead of continuous.
+  let steps = 70u;
+  let rot = starParams.y;
+  var acc = vec3f(0.0);
+
+  for (var a : u32 = 0u; a < axes; a = a + 1u) {
+    let ang = (f32(a) / f32(axes)) * 3.14159265 + rot;
+    let dv = vec2f(cos(ang), sin(ang));
+    for (var i : u32 = 1u; i <= steps; i = i + 1u) {
+      let t = f32(i) / f32(steps);
+      let w = (1.0 - t) * (1.0 - t);          // the spike fades along its length
+      let o = dv * (t * starParams.x) / dim;
+      acc = acc + textureSampleLevel(srcTex, bloomSmp, uv + o, 0.0).rgb * w;
+      acc = acc + textureSampleLevel(srcTex, bloomSmp, uv - o, 0.0).rgb * w;
+    }
+  }
+  return vec4f(acc * (starParams.z / (f32(axes) * f32(steps))), 1.0);
+}
+
 fn aces(x : vec3f) -> vec3f {
   let a = 2.51; let b = 0.03; let c = 2.43; let d = 0.59; let e = 0.14;
   return clamp((x * (a * x + b)) / (x * (c * x + d) + e), vec3f(0.0), vec3f(1.0));
@@ -661,8 +696,9 @@ fn fs_composite(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   let uv = frag.xy / u.res.xy;
   var col = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb;
   let bw = u.misc0.x;
-  col = col + textureSampleLevel(bloomTex1, bloomSmp, uv, 0.0).rgb * (0.85 * bw);
-  col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.70 * bw);
+  col = col + textureSampleLevel(bloomTex1, bloomSmp, uv, 0.0).rgb * (0.45 * bw);
+  col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.30 * bw);
+  col = col + textureSampleLevel(starTex, bloomSmp, uv, 0.0).rgb * bw;
 
   col = aces(col * u.sun.w);
   let luma = dot(col, vec3f(0.2126, 0.7152, 0.0722));
