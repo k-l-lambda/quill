@@ -970,8 +970,17 @@ function tick(now) {
   state.camY += dCam * kc;
   CFG.sunElev += dElev * kl;
   CFG.sunAzim += dAzim * kl;
-  const moving =
-    Math.abs(dCam) > 1e-4 || Math.abs(dElev) > 1e-3 || Math.abs(dAzim) > 1e-3;
+  // How fast the view is still changing, 0 at rest and 1 while it is moving
+  // appreciably.  A hard threshold kept the blend pinned at alphaMotion for the
+  // whole exponential tail of the damping, which is exactly when the remaining
+  // noise is most visible; blending the weight by speed lets the picture commit
+  // as the view slows instead of waiting for the tail to cross a constant.
+  const speed = Math.min(1, Math.max(
+    Math.abs(dCam) / 0.02,
+    Math.abs(dElev) / 0.25,
+    Math.abs(dAzim) / 0.25
+  ));
+  const moving = speed > 1e-3;
 
   state.frameEma = state.frameEma * 0.9 + Math.min(now - state.lastTick, 100) * 0.1;
 
@@ -989,12 +998,9 @@ function tick(now) {
   // The history is never thrown away: while the view moves it blends at a fixed
   // rate, which leaves a short trail, and once it settles it converges in the
   // usual way.  Denoising therefore never switches off.
-  if (moving) {
-    state.alpha = CFG.alphaMotion;
-  } else {
-    state.alpha = 1 / (state.accN + 1);
-    state.accN += 1;
-  }
+  const converged = 1 / (state.accN + 1);
+  state.alpha = converged + (CFG.alphaMotion - converged) * speed;
+  state.accN += 1;
   if (moving || state.accN < CFG.accMax) state.raf = requestAnimationFrame(tick);
 }
 
