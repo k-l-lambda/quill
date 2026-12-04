@@ -12,6 +12,19 @@ module.exports = function katexPlugin(md) {
       strict: false,        // allow CJK inside \text{...}
       throwOnError: false,  // render the TeX source in red instead of failing the build
       trust: false,
+      output: 'html',       // only HTML, no MathML (avoids triple text in TOC extraction)
     },
   });
+
+  // Override inline math template: remove <eq> wrapper to prevent TOC text duplication
+  // (DomUtils.textContent recursively extracts text from all nested spans in KaTeX output;
+  // the <eq> wrapper causes this extraction to run multiple times)
+  const mathInlineRule = md.renderer.rules.math_inline;
+  if (mathInlineRule) {
+    md.renderer.rules.math_inline = (tokens, idx) => {
+      const rendered = mathInlineRule(tokens, idx);
+      // Strip <eq>...</eq> wrapper: texmath emits '<eq>$1</eq>' where $1 is KaTeX HTML
+      return rendered.replace(/^<eq>(.*)<\/eq>$/, '$1');
+    };
+  }
 };

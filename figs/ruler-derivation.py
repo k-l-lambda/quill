@@ -58,8 +58,8 @@ ax.text(z.real * 0.54 + 0.03, z.imag * 0.54 - 0.02, r'$z$', fontsize=12,
 ax.annotate('', xy=(sz.real, sz.imag), xytext=(0, 0),
             arrowprops=dict(arrowstyle='-|>', color=ORANGE, lw=1.5,
                             shrinkA=0, shrinkB=0, mutation_scale=11))
-ax.text(sz.real * 0.40 - 0.03, sz.imag * 0.40, r'$S(z)$', fontsize=12,
-        color=ORANGE, ha='right', va='center')
+ax.text(-0.10, 0.30, r'$S(z)$', fontsize=12,
+        color=ORANGE, ha='left', va='center')
 
 # ── 高度与 λ ─────────────────────────────────────────────────────────
 ax.plot([z.real, z.real], [0, z.imag], color=BLUE, lw=3.0,
@@ -73,9 +73,9 @@ ax.text(z.real + 0.06, z.imag * 0.64, r'$\lambda=1/y=%.2f$' % lam,
 ax.plot([sz.real, sz.real], [0, sz.imag], color=ORANGE, lw=3.0,
         solid_capstyle='butt', zorder=2, alpha=0.40)
 ax.plot([sz.real], [sz.imag], 'o', color=ORANGE, ms=5.5, zorder=6)
-ax.text(sz.real - 0.06, sz.imag * 0.80, r"$y'=%.2f$" % y2, fontsize=9.5,
+ax.text(sz.real - 0.26, sz.imag * 0.86, r"$y'=%.2f$" % y2, fontsize=9.5,
         color=ORANGE, ha='right', va='center')
-ax.text(sz.real - 0.06, sz.imag * 0.64,
+ax.text(sz.real - 0.26, sz.imag * 0.68,
         r"$\lambda'=1/y'=%.2f$" % lam2, fontsize=8.5, color=ORANGE,
         ha='right', va='center', alpha=0.9)
 
@@ -119,8 +119,8 @@ def ruler(xc, unit, yy, color):
     for k in (-1, 0, 1):
         xx = xc + k * unit
         ax.plot([xx, xx], [yy - 0.06, yy + 0.06], color=color, lw=1.6, zorder=4)
-    ax.text(xc, yy - 0.10, '一格 = 1 单位（纸上 %.2f）' % unit, fontsize=8,
-            color=color, ha='center', va='top', fontproperties=FP)
+    ax.text(xc, yy - 0.10, '一格 = 1 单位 = 纸上 1/λ = %.2f' % unit,
+            fontsize=8, color=color, ha='center', va='top', fontproperties=FP)
 
 ruler(z.real, y, -0.30, BLUE)
 ruler(sz.real, y2, -0.62, ORANGE)
