@@ -1,10 +1,12 @@
 ---
 title: 可视化自守形式 · 之一
-subtitle: 为什么是双曲平面
 tags:
   - math
   - automorphic_forms
+subtitle: 为什么是双曲平面
+date: 2026-12-04 15:53:54
 ---
+
 
 笔者一直觉得，"商空间"是数学里最容易糊弄过去的一步。
 
