@@ -42,6 +42,7 @@ struct Uniforms {
 @group(0) @binding(5) var<uniform> bloomParams : vec4f;
 @group(0) @binding(6) var bloomTex1 : texture_2d<f32>;
 @group(0) @binding(7) var bloomTex2 : texture_2d<f32>;
+@group(0) @binding(8) var histTex : texture_2d<f32>;
 
 const PI      : f32 = 3.141592653589793;
 const SPEC_N  : u32 = 16u;
@@ -620,6 +621,18 @@ fn fs_scene(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   return vec4f(col, 1.0);
 }
 
+// Temporal resolve: exponential average of this frame over the previous one.
+// A summed buffer with a reset cannot express a bounded history, and a bounded
+// history is what keeps the picture denoised while it is moving -- the cost is a
+// short trail, which is accepted here.
+@fragment
+fn fs_resolve(@builtin(position) frag : vec4f) -> @location(0) vec4f {
+  let uv = frag.xy / u.res.xy;
+  let cur = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb;
+  let prev = textureSampleLevel(histTex, bloomSmp, uv, 0.0).rgb;
+  return vec4f(mix(prev, cur, clamp(u.m2.z, 0.0, 1.0)), 1.0);
+}
+
 // 4x4 box downsample with a soft-knee threshold, used to seed the bloom chain.
 @fragment
 fn fs_down(@builtin(position) frag : vec4f) -> @location(0) vec4f {
@@ -632,7 +645,7 @@ fn fs_down(@builtin(position) frag : vec4f) -> @location(0) vec4f {
       s = s + textureSampleLevel(srcTex, bloomSmp, p, 0.0).rgb;
     }
   }
-  s = s * 0.25 * bloomParams.y;   // undo the accumulation sum before thresholding
+  s = s * 0.25;
   let knee = bloomParams.x;
   let lum = max(s.r, max(s.g, s.b));
   let w = clamp((lum - knee) / max(knee, 1e-3), 0.0, 1.0);
@@ -665,8 +678,7 @@ fn aces(x : vec3f) -> vec3f {
 @fragment
 fn fs_composite(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   let uv = frag.xy / u.res.xy;
-  // srcTex is the accumulation sum, not an average.
-  var col = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb * u.m2.z;
+  var col = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb;
   let bw = u.misc0.x;
   col = col + textureSampleLevel(bloomTex1, bloomSmp, uv, 0.0).rgb * (0.85 * bw);
   col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.70 * bw);

@@ -53,6 +53,9 @@ const CFG = {
   bloomThreshold: 1.1,
   // Samples to accumulate before the picture is considered converged.
   accMax: 24,
+  // Temporal blend once the picture is moving: the trail is accepted so the
+  // jittered reflection stays denoised at all times.
+  alphaMotion: 0.22,
   pixelBudget: 2.2e6,
 };
 
@@ -362,6 +365,7 @@ const state = {
   bgs: null,
   params: null,
   accN: 0,
+  alpha: 1,
   camY: 0.42,
   camYTarget: 0.42,
   lastTick: 0,
@@ -438,20 +442,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
   const scenePipeline = device.createRenderPipeline({
     layout: 'auto',
     vertex: { module, entryPoint: 'vs_dummy' },
-    fragment: {
-      module,
-      entryPoint: 'fs_scene',
-      // The scene target accumulates: every frame adds one jittered sample and
-      // the composite divides by the count.  That is what turns a single
-      // stochastic reflection tap into a converged one.
-      targets: [{
-        format: 'rgba16float',
-        blend: {
-          color: { srcFactor: 'one', dstFactor: 'one', operation: 'add' },
-          alpha: { srcFactor: 'one', dstFactor: 'one', operation: 'add' },
-        },
-      }],
-    },
+    fragment: { module, entryPoint: 'fs_scene', targets: [{ format: 'rgba16float' }] },
     primitive: { topology: 'triangle-list' },
   });
 
@@ -476,10 +467,18 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     primitive: { topology: 'triangle-list' },
   });
 
+  const resolvePipeline = device.createRenderPipeline({
+    layout: 'auto',
+    vertex: { module, entryPoint: 'vs_dummy' },
+    fragment: { module, entryPoint: 'fs_resolve', targets: [{ format: 'rgba16float' }] },
+    primitive: { topology: 'triangle-list' },
+  });
+
   const sceneBgl = scenePipeline.getBindGroupLayout(0);
   const downBgl = downPipeline.getBindGroupLayout(0);
   const blurBgl = blurPipeline.getBindGroupLayout(0);
   const compositeBgl = compositePipeline.getBindGroupLayout(0);
+  const resolveBgl = resolvePipeline.getBindGroupLayout(0);
 
   const passParams = [];
   for (let i = 0; i < 6; i++) {
@@ -509,6 +508,8 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     view.b1b = hdrTexture(device, halfW, halfH);
     view.b2a = hdrTexture(device, quarterW, quarterH);
     view.b2b = hdrTexture(device, quarterW, quarterH);
+    view.histA = hdrTexture(device, w, h);
+    view.histB = hdrTexture(device, w, h);
 
     state.width = w;
     state.height = h;
@@ -518,11 +519,17 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     const b1b = view.b1b.createView();
     const b2a = view.b2a.createView();
     const b2b = view.b2b.createView();
+    const histA = view.histA.createView();
+    const histB = view.histB.createView();
     view.s1 = s1;
     view.b1aV = b1a;
     view.b1bV = b1b;
     view.b2aV = b2a;
     view.b2bV = b2b;
+    view.histA = histA;
+    view.histB = histB;
+    state.histCurV = histA;
+    state.histPrevV = histB;
 
     state.bgs = {
       scene: device.createBindGroup({
@@ -531,14 +538,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
           { binding: 0, resource: { buffer: uniform } },
           { binding: 1, resource: lutView },
           { binding: 2, resource: lutSampler },
-        ],
-      }),
-      down1: device.createBindGroup({
-        layout: downBgl,
-        entries: [
-          { binding: 3, resource: linearSampler },
-          { binding: 4, resource: s1 },
-          { binding: 5, resource: { buffer: passParams[0].buffer } },
         ],
       }),
       blur1h: device.createBindGroup({
@@ -579,16 +578,6 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
           { binding: 3, resource: linearSampler },
           { binding: 4, resource: b2b },
           { binding: 5, resource: { buffer: passParams[5].buffer } },
-        ],
-      }),
-      composite: device.createBindGroup({
-        layout: compositeBgl,
-        entries: [
-          { binding: 0, resource: { buffer: uniform } },
-          { binding: 3, resource: linearSampler },
-          { binding: 4, resource: s1 },
-          { binding: 6, resource: b1a },
-          { binding: 7, resource: b2a },
         ],
       }),
     };
@@ -634,14 +623,10 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     // The old spectral matrix rows are gone; these vec4s now carry scalars.
     f[24] = 0; f[25] = 0; f[26] = 0; f[27] = CFG.spectralEvenness;
     f[28] = 0; f[29] = 0; f[30] = 0; f[31] = CFG.tableRoughness;
-    const n = state.accN + 1;
     f[32] = CFG.sunStrength;
     f[33] = state.accN;        // seed: a different jitter every sample
-    f[34] = 1 / n;             // the scene target holds a sum, not an average
+    f[34] = state.alpha;       // temporal blend applied by fs_resolve
     f[35] = 0;
-    device.queue.writeBuffer(
-      passParams[0].buffer, 0, new Float32Array([CFG.bloomThreshold, 1 / n, 0, 0])
-    );
     f[36] = elevationSlot(CFG.sunElev);
     f[37] = 1 / state.cmfSum[0];
     f[38] = 1 / state.cmfSum[1];
@@ -661,12 +646,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
 
     let pass = enc.beginRenderPass({
       colorAttachments: [
-        {
-          view: view.s1,
-          loadOp: state.accN === 0 ? 'clear' : 'load',
-          storeOp: 'store',
-          clearValue: { r: 0, g: 0, b: 0, a: 0 },
-        },
+        { view: view.s1, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } },
       ],
     });
     pass.setPipeline(scenePipeline);
@@ -674,11 +654,38 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     pass.draw(3);
     pass.end();
 
+    // Exponential average of this frame over the previous one.  The two history
+    // textures swap roles every frame, so the passes below are bound to `cur`.
+    const cur = state.histCurV;
+    const prev = state.histPrevV;
+    pass = enc.beginRenderPass({
+      colorAttachments: [{ view: cur, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
+    });
+    pass.setPipeline(resolvePipeline);
+    pass.setBindGroup(0, device.createBindGroup({
+      layout: resolveBgl,
+      entries: [
+        { binding: 0, resource: { buffer: uniform } },
+        { binding: 3, resource: linearSampler },
+        { binding: 4, resource: view.s1 },
+        { binding: 8, resource: prev },
+      ],
+    }));
+    pass.draw(3);
+    pass.end();
+
     pass = enc.beginRenderPass({
       colorAttachments: [{ view: view.b1aV, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
     });
     pass.setPipeline(downPipeline);
-    pass.setBindGroup(0, state.bgs.down1);
+    pass.setBindGroup(0, device.createBindGroup({
+      layout: downBgl,
+      entries: [
+        { binding: 3, resource: linearSampler },
+        { binding: 4, resource: cur },
+        { binding: 5, resource: { buffer: passParams[0].buffer } },
+      ],
+    }));
     pass.draw(3);
     pass.end();
 
@@ -726,10 +733,21 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
       colorAttachments: [{ view: target, loadOp: 'clear', storeOp: 'store', clearValue: { r: 0, g: 0, b: 0, a: 1 } }],
     });
     pass.setPipeline(compositePipeline);
-    pass.setBindGroup(0, state.bgs.composite);
+    pass.setBindGroup(0, device.createBindGroup({
+      layout: compositeBgl,
+      entries: [
+        { binding: 0, resource: { buffer: uniform } },
+        { binding: 3, resource: linearSampler },
+        { binding: 4, resource: cur },
+        { binding: 6, resource: view.b1aV },
+        { binding: 7, resource: view.b2aV },
+      ],
+    }));
     pass.draw(3);
     pass.end();
 
+    state.histCurV = prev;
+    state.histPrevV = cur;
     device.queue.submit([enc.finish()]);
   }
 
@@ -968,13 +986,16 @@ function tick(now) {
     if (cover) sizeTo(cover, state.renderer, state.canvas);
   }
 
-  state.accN += 1;
+  // The history is never thrown away: while the view moves it blends at a fixed
+  // rate, which leaves a short trail, and once it settles it converges in the
+  // usual way.  Denoising therefore never switches off.
   if (moving) {
-    state.accN = 0;                       // converging a moving camera is pointless
-    state.raf = requestAnimationFrame(tick);
-  } else if (state.accN < CFG.accMax) {
-    state.raf = requestAnimationFrame(tick);
+    state.alpha = CFG.alphaMotion;
+  } else {
+    state.alpha = 1 / (state.accN + 1);
+    state.accN += 1;
   }
+  if (moving || state.accN < CFG.accMax) state.raf = requestAnimationFrame(tick);
 }
 
 function start(renderer, canvas) {
