@@ -1,0 +1,9 @@
+# Site-local overrides for the Volantis theme.
+# Hexo deep-merges this file over themes/volantis/_config.yml, so the theme
+# checkout can stay pristine and be updated with `git -C themes/volantis pull`.
+article:
+  body:
+    meta_library:
+      author:
+        name: K.L.
+        url: /

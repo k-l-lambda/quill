@@ -1,0 +1,36 @@
+/* Site-level additions on top of Volantis. */
+
+/* Long display formulas: scroll instead of overflowing the card. */
+.md .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.2em 0;
+}
+
+/* <figure> blocks carried over from the klblog drafts. */
+.md figure {
+  margin: 1.5em 0;
+  text-align: center;
+}
+
+.md figure .max800 {
+  display: block;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.md figure iframe {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  margin: 0 auto;
+  border: 0;
+}
+
+.md figure figcaption {
+  margin-top: 0.6em;
+  font-size: 0.875em;
+  opacity: 0.75;
+}
