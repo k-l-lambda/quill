@@ -341,13 +341,15 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
   let F = 0.11 + 0.89 * pow(1.0 - cosv, 4.0);
   let R = reflect(-V, N);
   col = col * (1.0 - F * 0.5) + proxyEnv(R) * F * mix(0.42, 0.22, t);
-  // Mirror image of the ball in the top.  Only one bounce is affordable here, so
-  // the reflected ball is approximated by its Fresnel rim over what it lets
-  // through -- enough to read as a ghost of the sphere rather than a smudge.
+  // Mirror image of the ball in the top.  The reflected ray does meet the real
+  // sphere -- from the table it climbs back towards the ball -- so this is a
+  // straight one-bounce test.  It was contributing nothing because `allowBall`
+  // arrives as false for camera rays, which is what fs_scene used to pass.
   if (allowBall && feat(32u)) {
-    let th = sphereHit(P + N * 1e-3, R);
+    let ro = P + N * 1e-3;
+    let th = sphereHit(ro, R);
     if (th.x > 0.0) {
-      let Pb = P + N * 1e-3 + R * th.x;
+      let Pb = ro + R * th.x;
       let Nb = normalize(Pb);
       let Fb = fresnelDielectric(clamp(dot(Nb, -R), 0.0, 1.0), 1.0 / IOR_ND);
       let rimCol = proxyEnv(reflect(R, Nb));
@@ -496,10 +498,10 @@ fn fs_scene(@builtin(position) frag : vec4f) -> @location(0) vec4f {
     let widen = 2.0 * (u.misc0.w * 1.05) * pixAng * t;
     let cover = smoothstep(0.0, max(widen, 1e-6), hit.z);
     if (cover < 0.999) {
-        col = mix(traceWorld(ro, rd, false), col, cover);
+        col = mix(traceWorld(ro, rd, true), col, cover);
     }
   } else {
-    col = traceWorld(ro, rd, false);
+    col = traceWorld(ro, rd, true);
   }
   return vec4f(col, 1.0);
 }
