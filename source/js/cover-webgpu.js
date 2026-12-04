@@ -22,12 +22,26 @@
 const CFG = {
   radius: 1.0,
   camY: 0.42,
-  camZ: 4.35,
+  camYMin: -0.35, // where the camera ends up once the page is scrolled
+  camZ: 4.95,
   fov: 0.82, // 2 * tan(fovY / 2); ndc.y spans +-0.5
-  sunDir: [-0.52, 0.38, -0.77],
-  dispersion: 2.0,
-  exposure: 1.0,
-  causticGain: 0.85,
+  // Sun angles rather than a vector, because both the mouse and the caustic
+  // table are parameterised by them.  Elevation matters optically: the paraxial
+  // focus of a sphere sits 1.5 R along the light axis, so a low sun focuses
+  // well above the table and the beam arrives already diverging.
+  sunElev: 47,
+  sunAzim: -34,
+  sunElev0: 47,
+  sunAzim0: -34,
+  // Time constants, in seconds.  The light is the slower of the two: it should
+  // feel like it is being pushed around, not switched.
+  camTau: 0.12,
+  sunTau: 0.20,
+  elevSwing: 16,
+  azimSwing: 26,
+  dispersion: 10.0,
+  exposure: 0.86,
+  causticGain: 0.78,
   bloom: 1.0,
   flags: 63,
   bloomThreshold: 1.1,
@@ -39,6 +53,28 @@ const LAM_HI = 700;
 const SPEC_N = 16;
 const CAUSTIC_SIZE = 1024;
 const CAUSTIC_RMAX = 4.5;
+// The ball is rotationally symmetric about the sun axis, so the caustic profile
+// depends only on the sun's elevation -- never its azimuth.  Baking a row per
+// elevation turns "the sun moves" into a texture lookup instead of a rebuild.
+const ELEV_LO = 12;
+const ELEV_HI = 78;
+const ELEV_ROWS = 16;
+
+function sunVector(elevDeg, azimDeg) {
+  const e = (elevDeg * Math.PI) / 180;
+  const a = (azimDeg * Math.PI) / 180;
+  return [Math.cos(e) * Math.sin(a), Math.sin(e), -Math.cos(e) * Math.cos(a)];
+}
+
+// Where the light axis through the sphere centre crosses the table.
+function footPoint(sun, radius) {
+  const t = radius / sun[1];
+  return [-sun[0] * t, -sun[1] * t, -sun[2] * t];
+}
+
+function elevationSlot(elevDeg) {
+  return Math.min(1, Math.max(0, (elevDeg - ELEV_LO) / (ELEV_HI - ELEV_LO)));
+}
 
 // ---------------------------------------------------------------------------
 // colour
@@ -182,7 +218,7 @@ function buildCausticProfile({ sunDir, R, floorY, dispersion, lams, matrix }) {
 
   const xyzBins = new Float64Array(CAUSTIC_SIZE * 3).fill(0);
   const dr = CAUSTIC_RMAX / CAUSTIC_SIZE;
-  const N = 24000;
+  const N = 6000;
 
   for (const lam of lams) {
     const w = cieXYZ(lam);
@@ -234,6 +270,26 @@ function buildCausticProfile({ sunDir, R, floorY, dispersion, lams, matrix }) {
   return { data, foot, peak };
 }
 
+// One profile per elevation slot.  Rows are normalised independently so every
+// sun height actually shows a caustic; the single gain then scales them all.
+function buildCausticField({ R, floorY, dispersion, lams, matrix }) {
+  const rowLen = CAUSTIC_SIZE * 4;
+  const data = new Float32Array(rowLen * ELEV_ROWS);
+  for (let row = 0; row < ELEV_ROWS; row++) {
+    const elev = ELEV_LO + ((ELEV_HI - ELEV_LO) * row) / (ELEV_ROWS - 1);
+    const prof = buildCausticProfile({
+      sunDir: sunVector(elev, 0),
+      R,
+      floorY,
+      dispersion,
+      lams,
+      matrix,
+    });
+    data.set(prof.data, row * rowLen);
+  }
+  return data;
+}
+
 function gaussian1d(src, sigma) {
   const n = src.length;
   const out = new Float32Array(n);
@@ -274,7 +330,9 @@ const state = {
   tex: null,
   bgs: null,
   params: null,
-  camera: { yaw: 0, pitch: 0, targetYaw: 0, targetPitch: 0 },
+  camY: 0.42,
+  camYTarget: 0.42,
+  lastTick: 0,
   lastAdjust: 0,
   slowFrames: 0,
   frameEma: 16,
@@ -327,13 +385,13 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
   ctx.configure({ device, format: canvasFormat, alphaMode: 'opaque' });
 
   const uniform = device.createBuffer({
-    size: 9 * 16,
+    size: 10 * 16,
     usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
   });
-  const uniformData = new Float32Array(9 * 4);
+  const uniformData = new Float32Array(10 * 4);
 
   const lutTex = device.createTexture({
-    size: { width: CAUSTIC_SIZE, height: 1 },
+    size: { width: CAUSTIC_SIZE, height: ELEV_ROWS },
     format: 'rgba16float',
     usage: GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST,
   });
@@ -502,7 +560,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
   function writeUniforms() {
     const f = uniformData;
     const cam = cameraPosition();
-    const sun = norm(CFG.sunDir);
+    const sun = sunVector(CFG.sunElev, CFG.sunAzim);
     f[0] = state.width;
     f[1] = state.height;
     f[2] = performance.now() * 0.001;
@@ -523,7 +581,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     f[17] = CAUSTIC_RMAX;
     f[18] = 0.55;
     f[19] = CFG.flags;
-    const foot = state.lut.foot;
+    const foot = footPoint(sun, CFG.radius);
     f[20] = foot[0];
     f[21] = foot[1];
     f[22] = foot[2];
@@ -535,20 +593,17 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
       f[26 + r * 4] = m[r][2];
       f[27 + r * 4] = 0;
     }
+    f[36] = elevationSlot(CFG.sunElev);
+    f[37] = 0;
+    f[38] = 0;
+    f[39] = 0;
     device.queue.writeBuffer(uniform, 0, f);
   }
 
-  // Orbit the fixed rest pose.  The ball stays at the origin, so the shader can
-  // rebuild the view basis from the eye position alone.
+  // The eye only ever moves down; the aim point stays at the sphere centre, so
+  // the shader can rebuild the whole view basis from the eye position.
   function cameraPosition() {
-    const { yaw, pitch } = state.camera;
-    let p = [0, CFG.camY, CFG.camZ];
-    const cy = Math.cos(yaw);
-    const sy = Math.sin(yaw);
-    p = [p[0] * cy + p[2] * sy, p[1], -p[0] * sy + p[2] * cy];
-    const cp = Math.cos(pitch);
-    const sp = Math.sin(pitch);
-    return [p[0], p[1] * cp - p[2] * sp, p[1] * sp + p[2] * cp];
+    return [0, state.camY, CFG.camZ];
   }
 
   function encode() {
@@ -624,19 +679,18 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     device.queue.submit([enc.finish()]);
   }
 
-  function writeLut(profile) {
-    const half = new Uint16Array(CAUSTIC_SIZE * 4);
-    for (let i = 0; i < half.length; i++) half[i] = floatToHalf(profile.data[i]);
+  function writeField(field) {
+    const half = new Uint16Array(field.length);
+    for (let i = 0; i < field.length; i++) half[i] = floatToHalf(field[i]);
     device.queue.writeTexture(
       { texture: lutTex },
       half,
-      { bytesPerRow: CAUSTIC_SIZE * 8, rowsPerImage: 1 },
-      { width: CAUSTIC_SIZE, height: 1 }
+      { bytesPerRow: CAUSTIC_SIZE * 8, rowsPerImage: ELEV_ROWS },
+      { width: CAUSTIC_SIZE, height: ELEV_ROWS }
     );
-    state.lut = { foot: profile.foot, matrix: state.lut.matrix };
   }
 
-  return { allocate, encode, writeUniforms, writeLut };
+  return { allocate, encode, writeUniforms, writeField };
 }
 
 // ---------------------------------------------------------------------------
@@ -683,30 +737,23 @@ export async function mount() {
 
     const [code] = await Promise.all([loadShader()]);
 
-    const sun = norm(CFG.sunDir);
     const lams = wavelengths();
     const matrix = spectralMatrix(lams);
     const t0 = performance.now();
-    const prof = buildCausticProfile({
-      sunDir: sun,
+    const field = buildCausticField({
       R: CFG.radius,
       floorY: -CFG.radius,
       dispersion: CFG.dispersion,
       lams,
       matrix,
     });
-    const t1 = performance.now();
-    console.info(`[cover] caustic profile built in ${(t1 - t0).toFixed(0)} ms`);
+    console.info(`[cover] caustic field built in ${(performance.now() - t0).toFixed(0)} ms`);
 
     const format = navigator.gpu.getPreferredCanvasFormat();
-    const renderer = createRenderer(device, canvas, format, code, {
-      data: prof.data,
-      foot: prof.foot,
-      matrix,
-    });
-    state.lut = { foot: prof.foot, matrix };
+    const renderer = createRenderer(device, canvas, format, code, { matrix });
+    state.lut = { matrix };
     state.renderer = renderer;
-    renderer.writeLut(prof);
+    renderer.writeField(field);
 
     cover.classList.add('has-webgpu');
     // Sit after .cover-bg but before .cover-body: DOM order then decides, and
@@ -718,6 +765,9 @@ export async function mount() {
     state.context = renderer;
     state.theme = themeValue();
 
+    state.camY = CFG.camY;
+    state.camYTarget = CFG.camY;
+    onScroll();
     sizeTo(cover, renderer, canvas);
     state.ready = true;
     start(renderer, canvas);
@@ -729,6 +779,7 @@ export async function mount() {
     const io = new IntersectionObserver(
       (entries) => {
         state.visible = entries.some((e) => e.isIntersecting);
+        if (state.visible) requestFrame();
       },
       { threshold: 0 }
     );
@@ -738,6 +789,7 @@ export async function mount() {
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
     const onScheme = () => {
       state.theme = themeValue();
+      requestFrame();
     };
     mq.addEventListener?.('change', onScheme);
     if (window.volantis?.dark?.push) window.volantis.dark.push(onScheme);
@@ -748,15 +800,7 @@ export async function mount() {
     });
 
     window.addEventListener('pointermove', onPointer, { passive: true });
-    window.addEventListener(
-      'deviceorientation',
-      (e) => {
-        if (e.gamma == null) return;
-        state.camera.targetYaw = Math.max(-1, Math.min(1, e.gamma / 45)) * 0.05;
-        state.camera.targetPitch = Math.max(-1, Math.min(1, ((e.beta ?? 0) - 45) / 45)) * 0.04;
-      },
-      { passive: true }
-    );
+    window.addEventListener('scroll', onScroll, { passive: true });
   } catch (err) {
     state.failed = true;
     canvas.remove();
@@ -765,14 +809,32 @@ export async function mount() {
   }
 }
 
-let pointerSeen = false;
+// The pointer steers the sun, not the camera: horizontal moves swing its
+// azimuth, vertical moves raise and lower it.  Elevation stays inside the baked
+// rows so the caustic table is never sampled off its end.
 function onPointer(e) {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const nx = (e.clientX / window.innerWidth) * 2 - 1;
   const ny = (e.clientY / window.innerHeight) * 2 - 1;
-  state.camera.targetYaw = nx * 0.055;
-  state.camera.targetPitch = -ny * 0.030;
-  pointerSeen = true;
+  CFG.sunAzimTarget = CFG.sunAzim0 + nx * CFG.azimSwing;
+  CFG.sunElevTarget = Math.min(
+    ELEV_HI - 4,
+    Math.max(ELEV_LO + 4, CFG.sunElev0 - ny * CFG.elevSwing)
+  );
+  requestFrame();
+}
+
+// Scrolling lowers the eye towards the table while the aim stays on the sphere,
+// so the composition tilts from "looking at a ball" to "looking along the table".
+function onScroll() {
+  if (!state.ready) {
+    state.camYTarget = CFG.camY;
+    return;
+  }
+  const span = Math.max(1, window.innerHeight * 0.75);
+  const t = Math.min(1, Math.max(0, window.scrollY / span));
+  const e = t * t * (3 - 2 * t);
+  state.camYTarget = CFG.camY + (CFG.camYMin - CFG.camY) * e;
+  requestFrame();
 }
 
 function sizeTo(cover, renderer, canvas) {
@@ -794,39 +856,60 @@ function sizeTo(cover, renderer, canvas) {
     canvas.style.height = '100%';
   }
   renderer.allocate(bw, bh);
+  requestFrame();
+}
+
+// Rendering is lazy: a frame is drawn only when something actually moved, and
+// the loop stops once the camera settles.  A cover repainting at 60 Hz forever
+// is a battery tax for no visible gain.
+function requestFrame() {
+  if (!state.ready || !state.visible || document.hidden || state.raf) return;
+  state.raf = requestAnimationFrame(tick);
+}
+
+function tick(now) {
+  state.raf = 0;
+  if (!state.ready || !state.visible || document.hidden) return;
+
+  // Exponential damping expressed per second rather than per frame, so the
+  // glide feels the same at 60 Hz and at 144 Hz.
+  const dt = Math.min(now - state.lastTick, 100) / 1000;
+  state.lastTick = now;
+  const kc = 1 - Math.exp(-dt / CFG.camTau);
+  const kl = 1 - Math.exp(-dt / CFG.sunTau);
+
+  const dCam = state.camYTarget - state.camY;
+  const dElev = CFG.sunElevTarget - CFG.sunElev;
+  const dAzim = CFG.sunAzimTarget - CFG.sunAzim;
+  state.camY += dCam * kc;
+  CFG.sunElev += dElev * kl;
+  CFG.sunAzim += dAzim * kl;
+  const moving =
+    Math.abs(dCam) > 1e-4 || Math.abs(dElev) > 1e-3 || Math.abs(dAzim) > 1e-3;
+
+  state.frameEma = state.frameEma * 0.9 + Math.min(now - state.lastTick, 100) * 0.1;
+
+  state.renderer.writeUniforms();
+  state.renderer.encode();
+
+  // Trade resolution for smoothness on weak GPUs, once.
+  if (now - state.lastAdjust > 1500 && state.frameEma > 30 && state.scale > 0.55) {
+    state.scale *= 0.8;
+    state.lastAdjust = now;
+    const cover = document.querySelector('.cover-wrapper');
+    if (cover) sizeTo(cover, state.renderer, state.canvas);
+  }
+
+  if (moving) state.raf = requestAnimationFrame(tick);
 }
 
 function start(renderer, canvas) {
-  if (state.raf) return;
-  let last = performance.now();
-
-  const loop = (now) => {
-    state.raf = requestAnimationFrame(loop);
-    const dt = now - last;
-    last = now;
-    if (!state.visible || document.hidden) return;
-
-    // Idle drift plus damping toward the pointer target.
-    const c = state.camera;
-    const idle = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      ? 0
-      : Math.sin(now * 0.00013) * 0.012;
-    c.yaw += (c.targetYaw + idle - c.yaw) * 0.045;
-    c.pitch += (c.targetPitch - c.pitch) * 0.045;
-
-    state.frameEma = state.frameEma * 0.92 + Math.min(dt, 100) * 0.08;
-    renderer.writeUniforms();
-    renderer.encode();
-
-    // Keep the picture smooth on weak GPUs by trading resolution, once.
-    if (now - state.lastAdjust > 1500 && state.frameEma > 30 && state.scale > 0.55) {
-      state.scale *= 0.8;
-      state.lastAdjust = now;
-      const cover = document.querySelector('.cover-wrapper');
-      if (cover) sizeTo(cover, renderer, canvas);
-    }
-  };
-  state.raf = requestAnimationFrame(loop);
+  state.renderer = renderer;
+  state.canvas = canvas;
+  CFG.sunElevTarget = CFG.sunElev;
+  CFG.sunAzimTarget = CFG.sunAzim;
+  state.lastTick = performance.now();
+  requestFrame();
 }
 
 function unmount() {
@@ -870,41 +953,35 @@ window.__coverWebGPU = {
     state.lastAdjust = performance.now() + 1e9;
     const cover = document.querySelector('.cover-wrapper');
     if (cover && state.context) sizeTo(cover, state.context, document.querySelector('canvas.cover-webgpu'));
+    requestFrame();
   },
   setTheme(v) {
     state.theme = v;
+    requestFrame();
   },
   setCaustic(v) {
     CFG.causticGain = v;
+    requestFrame();
   },
   setExposure(v) {
     CFG.exposure = v;
   },
   setBloom(v) {
     CFG.bloom = v;
+    requestFrame();
   },
   setDispersion(v) {
     CFG.dispersion = v;
   },
-  setSun(x, y, z) {
-    CFG.sunDir = [x, y, z];
-    this.rebuildCaustic();
-  },
-  rebuildCaustic() {
-    const sun = norm(CFG.sunDir);
-    const lams = wavelengths();
-    const prof = buildCausticProfile({
-      sunDir: sun,
-      R: CFG.radius,
-      floorY: -CFG.radius,
-      dispersion: CFG.dispersion,
-      lams,
-      matrix: state.lut.matrix,
-    });
-    state.renderer.writeLut(prof);
+  // Set instantly, for scripted checks; real input goes through the targets.
+  setSun(elev, azim) {
+    CFG.sunElev = CFG.sunElevTarget = elev;
+    CFG.sunAzim = CFG.sunAzimTarget = azim;
+    requestFrame();
   },
   setFlags(v) {
     CFG.flags = v;
+    requestFrame();
   },
   remount: () => {
     unmount();

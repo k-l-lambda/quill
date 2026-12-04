@@ -108,3 +108,125 @@ html[color-scheme="dark"] .cover-wrapper.cover-wrapper { --cover-fg: #fff; }
   color: var(--cover-fg);
   text-shadow: none;
 }
+
+/* The placeholder sphere has to land exactly where the WebGPU sphere will, so
+   that the cross-fade does not show one ball sliding into another.  The canvas
+   projects the sphere at 0.2506 x (canvas height) about the canvas centre; an
+   SVG loaded as a background image is scaled by max(W/1600, H/1000) and drifts
+   away from that on any viewport wider than 16:10.  So the sphere is drawn
+   here, in viewport units, and the SVG is only the backdrop.
+   Keep 0.5012 in step with CFG.camZ / CFG.fov in source/js/cover-webgpu.js:
+   the cover box is calc(100vh + 100px) tall, hence 50.12vh + 50.12px. */
+.cover-wrapper .cover-bg::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(50.12vh + 50px);
+  height: calc(50.12vh + 50px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 23% 21%, rgba(255, 246, 230, 0.50) 0%, rgba(255, 246, 230, 0) 26%),
+    radial-gradient(circle at 36% 30%,
+      rgba(226, 238, 255, 0.26) 0%,
+      rgba(150, 180, 220, 0.10) 38%,
+      rgba(255, 255, 255, 0.02) 58%,
+      rgba(190, 214, 245, 0.12) 82%,
+      rgba(230, 242, 255, 0.34) 96%,
+      rgba(240, 248, 255, 0.52) 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(215, 232, 255, 0.42),
+    inset 0 0 60px rgba(255, 255, 255, 0.08);
+}
+
+@media (prefers-color-scheme: light) {
+  .cover-wrapper .cover-bg::after {
+    background:
+      radial-gradient(circle at 23% 21%, rgba(255, 252, 244, 0.95) 0%, rgba(255, 252, 244, 0) 30%),
+      radial-gradient(circle at 36% 30%,
+        rgba(255, 255, 255, 0.85) 0%,
+        rgba(226, 234, 245, 0.40) 40%,
+        rgba(255, 255, 255, 0.10) 62%,
+        rgba(206, 219, 236, 0.34) 88%,
+        rgba(150, 172, 200, 0.30) 100%);
+    box-shadow:
+      inset 0 0 0 1px rgba(120, 142, 172, 0.34),
+      inset 0 0 50px rgba(255, 255, 255, 0.35);
+  }
+}
+
+html[color-scheme='light'] .cover-wrapper .cover-bg::after {
+  background:
+    radial-gradient(circle at 23% 21%, rgba(255, 252, 244, 0.95) 0%, rgba(255, 252, 244, 0) 30%),
+    radial-gradient(circle at 36% 30%,
+      rgba(255, 255, 255, 0.85) 0%,
+      rgba(226, 234, 245, 0.40) 40%,
+      rgba(255, 255, 255, 0.10) 62%,
+      rgba(206, 219, 236, 0.34) 88%,
+      rgba(150, 172, 200, 0.30) 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(120, 142, 172, 0.34),
+    inset 0 0 50px rgba(255, 255, 255, 0.35);
+}
+
+html[color-scheme='dark'] .cover-wrapper .cover-bg::after {
+  background:
+    radial-gradient(circle at 23% 21%, rgba(255, 246, 230, 0.50) 0%, rgba(255, 246, 230, 0) 26%),
+    radial-gradient(circle at 36% 30%,
+      rgba(226, 238, 255, 0.26) 0%,
+      rgba(150, 180, 220, 0.10) 38%,
+      rgba(255, 255, 255, 0.02) 58%,
+      rgba(190, 214, 245, 0.12) 82%,
+      rgba(230, 242, 255, 0.34) 96%,
+      rgba(240, 248, 255, 0.52) 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(215, 232, 255, 0.42),
+    inset 0 0 60px rgba(255, 255, 255, 0.08);
+}
+
+/* The artwork fades into the page background at its bottom edge instead of
+   stopping on a hard line.  A mask on the artwork itself rather than an overlay
+   on top: an overlay strong enough to be invisible would also wash out the dock
+   menu and the scroll hint that live down there. */
+canvas.cover-webgpu,
+.cover-wrapper .cover-bg {
+  -webkit-mask-image: linear-gradient(to bottom,
+    #000 0%, #000 74%, rgba(0, 0, 0, 0.55) 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom,
+    #000 0%, #000 74%, rgba(0, 0, 0, 0.55) 90%, transparent 100%);
+}
+
+/* Frosted cards.  Volantis already blurs the backdrop; the 0.9-alpha card
+   colour is what makes the blur invisible, so the fill is what changes here.
+   The doubled class beats the theme's own rule without !important. */
+.cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
+.cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
+#l_side .widget.widget,
+#l_main .widget.widget {
+  background-color: rgba(26, 28, 33, 0.52);
+}
+
+@media (prefers-color-scheme: light) {
+  .cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
+  .cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
+  #l_side .widget.widget,
+  #l_main .widget.widget {
+    background-color: rgba(255, 255, 255, 0.62);
+  }
+}
+
+html[color-scheme='light'] .cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
+html[color-scheme='light'] .cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
+html[color-scheme='light'] #l_side .widget.widget,
+html[color-scheme='light'] #l_main .widget.widget {
+  background-color: rgba(255, 255, 255, 0.62);
+}
+
+html[color-scheme='dark'] .cover-wrapper.cover-wrapper ~ #l_main .post.white-box,
+html[color-scheme='dark'] .cover-wrapper.cover-wrapper ~ #l_main .md.white-box,
+html[color-scheme='dark'] #l_side .widget.widget,
+html[color-scheme='dark'] #l_main .widget.widget {
+  background-color: rgba(26, 28, 33, 0.52);
+}

@@ -31,6 +31,7 @@ struct Uniforms {
   m0    : vec4f,   // spectral XYZ -> linear sRGB, row 0
   m1    : vec4f,
   m2    : vec4f,
+  misc2 : vec4f,   // x caustic elevation slot, yzw unused
 };
 
 @group(0) @binding(0) var<uniform> u : Uniforms;
@@ -48,7 +49,7 @@ const LAM_LO  : f32 = 400.0;
 const LAM_HI  : f32 = 700.0;
 const IOR_ND  : f32 = 1.5;      // index of refraction at the sodium line
 const IOR_B   : f32 = 4200.0;   // Cauchy coefficient, nm^2
-const ABSORB  : f32 = 0.035;    // bulk extinction inside the glass
+const ABSORB  : f32 = 0.022;    // bulk extinction inside the glass
 const SUN_E   : f32 = 1.0;
 
 // --------------------------------------------------------------------------
@@ -129,10 +130,10 @@ fn beams(d : vec3f) -> vec3f {
   let b2 = 0.5 + 0.5 * sin(phi * 9.0 + 4.3);
   let b3 = 0.5 + 0.5 * sin(phi * 17.0 + 2.7);
   let b4 = 0.5 + 0.5 * sin(phi * 29.0 + 0.9);
-  let beam = pow(b1, 6.0) * (0.55 + 0.45 * pow(b2, 2.0))
-           + 0.45 * pow(b3, 8.0) * (0.5 + 0.5 * pow(b4, 2.0));
+  let beam = pow(b1, 14.0) * (0.55 + 0.45 * pow(b2, 3.0))
+           + 0.45 * pow(b3, 20.0) * (0.5 + 0.5 * pow(b4, 3.0));
   let fall = exp(-theta * 2.1) * smoothstep(0.015, 0.20, theta);
-  return vec3f(1.0, 0.83, 0.64) * beam * fall * 0.95;
+  return vec3f(1.0, 0.83, 0.64) * beam * fall * 1.15;
 }
 
 fn lobe(x : f32, mu : f32, s1 : f32, s2 : f32) -> f32 {
@@ -194,7 +195,7 @@ fn atmos(d : vec3f) -> vec3f {
 
   // Backdrop: a quiet vertical gradient.  The dark version stays almost black
   // so the ball does the talking; the light version is an overcast studio.
-  let skyDark  = mix(vec3f(0.0090, 0.0110, 0.0165), vec3f(0.0420, 0.0470, 0.0660),
+  let skyDark  = mix(vec3f(0.0110, 0.0135, 0.0200), vec3f(0.0500, 0.0560, 0.0780),
                      smoothstep(-0.25, 0.95, up));
   let skyLight = mix(vec3f(0.5200, 0.5450, 0.5900), vec3f(0.8400, 0.8550, 0.8800),
                      smoothstep(-0.25, 0.90, up));
@@ -253,7 +254,7 @@ fn sunH2() -> vec2f {
   return normalize(u.sun.xz + vec2f(1e-5, 1e-5));
 }
 
-fn floorShade(P : vec3f, V : vec3f, allowBall : bool) -> vec3f {
+fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f {
   let N = vec3f(0.0, 1.0, 0.0);
   let L = u.sun.xyz;
   let t = clamp(u.res.w, 0.0, 1.0);
@@ -273,17 +274,26 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool) -> vec3f {
   let ndl = max(dot(N, L), 0.0);
   var col = albedo * (SUN_E * ndl * shadow + mix(0.010, 0.320, t));
 
-  // Caustic: the radial profile built by the CPU from the same refraction
-  // model.  A little noise on the radius breaks the perfect rotational
-  // symmetry a mathematically clean sphere would otherwise show.
+  // Caustic: the radial profile built by the CPU from the same refraction model,
+  // on the row matching the sun's current elevation.  A pixel covers
+  // `footprint` units of table here; using that as the blur radius is what stops
+  // the profile from aliasing into horizontal bands where the table is seen
+  // edge-on, and it doubles as a stand-in for the sun's angular size and for a
+  // surface that is not perfectly smooth.  (An explicit noise warp used to do
+  // this job and was itself the banding.)
   let rel = P - u.foot.xyz;
-  var r = length(rel.xz);
-  let wob = valueNoise(P.xz * 1.35)
-          + 0.5 * valueNoise(P.xz * 3.10 + 7.0)
-          + 0.25 * valueNoise(P.xz * 6.70 + 19.0);
-  r = max(r + (wob / 1.75 - 0.5) * u.misc0.w * 0.16, 0.0);
-  let cau = textureSampleLevel(lutTex, lutSmp,
-                               vec2f(r / u.misc1.y, 0.5), 0.0).rgb;
+  let r = length(rel.xz);
+  let blur = clamp(max(footprint, u.misc0.w * 0.14), 0.0, u.misc1.y * 0.26);
+  var cau = vec3f(0.0);
+  var wsum = 0.0;
+  for (var i : i32 = -2; i <= 2; i = i + 1) {
+    let w = 3.0 - abs(f32(i));
+    let rr = max(r + f32(i) * 0.5 * blur, 0.0);
+    cau = cau + textureSampleLevel(lutTex, lutSmp,
+              vec2f(rr / u.misc1.y, u.misc2.x), 0.0).rgb * w;
+    wsum = wsum + w;
+  }
+  cau = cau / wsum;
   let dp = length(P.xz);
   let ao = mix(0.35, 1.0, smoothstep(u.misc0.w * 0.75, u.misc0.w * 2.6, dp));
   col = col * ao;
@@ -303,10 +313,16 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool) -> vec3f {
 
   // Mirror image of the ball.  Fresnel-weighted so it only shows up at
   // grazing angles, as a real polished surface does.
+  // Semi-metallic top.  A dielectric would sit at F0 = 0.04; this carries a
+  // real 0.16 base reflectance and a metal's grazing response, so the table
+  // mirrors the shafts and the sun the way a polished stone block does.
+  // proxyEnv rather than traceWorld: the latter would make the call graph
+  // recursive, which WGSL forbids.
   let cosv = clamp(dot(N, V), 0.0, 1.0);
-  let F = 0.035 + 0.965 * pow(1.0 - cosv, 5.0);
+  let F = 0.11 + 0.89 * pow(1.0 - cosv, 4.0);
+  let R = reflect(-V, N);
+  col = col * (1.0 - F * 0.5) + proxyEnv(R) * F * mix(0.42, 0.22, t);
   if (allowBall && feat(32u)) {
-    let R = reflect(-V, N);
     let th = sphereHit(P + N * 1e-3, R);
     if (th.x > 0.0) {
       let Pb = P + N * 1e-3 + R * th.x;
@@ -327,7 +343,9 @@ fn traceWorld(P : vec3f, d : vec3f, allowBall : bool) -> vec3f {
     let t = (u.misc1.x - P.y) / d.y;
     if (t > 0.0) {
       let Pf = P + d * t;
-      let fl = floorShade(Pf, -d, allowBall);
+      let pixAng = 2.0 * u.cam.w / u.res.y;
+      let footprint = t * pixAng / max(abs(d.y), 0.02);
+      let fl = floorShade(Pf, -d, allowBall, footprint);
       let fog = 1.0 - exp(-t * 0.085);
       // The fog target must be the exact limit the sky reaches at the horizon.
       // Biasing y even a little (0.02 rad) is enough for the direction-shaped
@@ -509,6 +527,8 @@ fn fs_composite(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.70 * bw);
 
   col = aces(col * u.sun.w);
+  let luma = dot(col, vec3f(0.2126, 0.7152, 0.0722));
+  col = clamp(mix(vec3f(luma), col, 1.45), vec3f(0.0), vec3f(1.0));
 
   // Gentle vignette; keeps the eye on the ball without a visible frame.
   let q = (uv - 0.5) * vec2f(1.0, 1.15);

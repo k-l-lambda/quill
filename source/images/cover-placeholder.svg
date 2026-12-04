@@ -1,190 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Crystal ball">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cover backdrop">
   <!--
-    Stand-in for the WebGPU cover: the same composition reduced to flat shapes,
-    so the first paint is already a crystal ball rather than a photograph.  The
-    palette follows the OS preference through the media query below; a renderer
-    that ignores it gets the light variant, which is the safer default.
+    Backdrop for the WebGPU cover, shown until the canvas paints its first frame
+    and permanently on browsers without WebGPU.
 
-    Note that gradient stops must be coloured with stop-color, not fill.
+    This file deliberately contains NO sphere.  The sphere is drawn in CSS, sized
+    off the cover height, because it has to line up with the canvas that fades in
+    over it, and an SVG loaded with background-size: cover scales by
+    max(W/1600, H/1000) instead.  The two drift apart on any viewport wider than
+    16:10, so a ball baked in here could never match.  Nothing in this file may
+    assume where the sphere sits.
+
+    The backdrop's bottom stop is the page background itself (Volantis takes it
+    from color_scheme.*.site_bg), so the cover melts into the article that
+    overlaps its last 100px instead of seaming against it.
+
+    Gradient stops take stop-color, never fill.
   -->
   <defs>
     <style>
       svg {
-        --bg-top: #eef1f5;
-        --bg-bottom: #fcfdfe;
-        --glow: #fff6e6;
-        --glow-op: 0.85;
-        --shaft: #ffffff;
-        --shaft-op: 0.5;
-        --ground: #e4e8ee;
-        --ground-op: 0.6;
-        --line: #c7cfdb;
-        --line-op: 0.55;
-        --ball-in: #ffffff;
-        --ball-out: #c3d0e0;
-        --ball-edge: #8fa2ba;
-        --ball-edge-op: 0.45;
-        --ball-a-op: 0.22;
-        --ball-b-op: 0.42;
-        --rim: #ffffff;
-        --rim-op: 0.95;
-        --caustic: #fff3dc;
-        --caustic-op: 0.9;
-        --shadow: #9aa7b8;
-        --shadow-op: 0.35;
+        --bg-top: #0c0f14;
+        --bg-bottom: #1f1f1f;
+        --glow: #f4dcb2;
+        --glow-op: 0.16;
+        --shaft: #f2e2c6;
+        --shaft-op: 0.12;
       }
-      @media (prefers-color-scheme: dark) {
+      @media (prefers-color-scheme: light) {
         svg {
-          --bg-top: #090b10;
-          --bg-bottom: #161a23;
-          --glow: #f4dcb2;
-          --glow-op: 0.18;
-          --shaft: #f2e2c6;
-          --shaft-op: 0.11;
-          --ground: #1b202a;
-          --ground-op: 0.75;
-          --line: #2b323e;
-          --line-op: 0.9;
-          --ball-in: #cfdcee;
-          --ball-out: #0b1017;
-          --ball-edge: #a8bdd8;
-          --ball-edge-op: 0.4;
-          --ball-a-op: 0.10;
-          --ball-b-op: 0.38;
-          --rim: #eaf2ff;
-          --rim-op: 0.7;
-          --caustic: #ffe0b0;
-          --caustic-op: 0.45;
-          --shadow: #000000;
-          --shadow-op: 0.55;
+          --bg-top: #fdfdff;
+          --bg-bottom: #f4f4f4;
+          --glow: #ffffff;
+          --glow-op: 0.95;
+          --shaft: #ffffff;
+          --shaft-op: 0.5;
         }
       }
-      .bg { fill: var(--bg-top); }
-      .ground { fill: var(--ground); opacity: var(--ground-op); }
-      .ball-ring { fill: none; stroke: var(--ball-edge); stroke-opacity: var(--ball-edge-op); stroke-width: 2; }
-      .rim { fill: none; stroke: var(--rim); stroke-opacity: var(--rim-op); stroke-linecap: round; }
-      .spec { fill: var(--rim); opacity: var(--rim-op); }
-      .stop-bg-a { stop-color: var(--bg-top); }
-      .stop-bg-b { stop-color: var(--bg-bottom); }
-      .stop-glow-a { stop-color: var(--glow); stop-opacity: var(--glow-op); }
-      .stop-glow-b { stop-color: var(--glow); stop-opacity: 0; }
-      .stop-shaft-a { stop-color: var(--shaft); stop-opacity: var(--shaft-op); }
-      .stop-shaft-b { stop-color: var(--shaft); stop-opacity: 0; }
-      .stop-ball-a { stop-color: var(--ball-in); stop-opacity: var(--ball-a-op); }
-      .stop-ball-b { stop-color: var(--ball-out); stop-opacity: var(--ball-b-op); }
-      .stop-line-a { stop-color: var(--line); stop-opacity: 0; }
-      .stop-line-b { stop-color: var(--line); stop-opacity: var(--line-op); }
-      .stop-caustic-a { stop-color: var(--caustic); stop-opacity: var(--caustic-op); }
-      .stop-caustic-b { stop-color: var(--caustic); stop-opacity: 0; }
-      .stop-shadow-a { stop-color: var(--shadow); stop-opacity: var(--shadow-op); }
-      .stop-shadow-b { stop-color: var(--shadow); stop-opacity: 0; }
+      .backdrop { fill: var(--bg-top); }
+      .s-bg-a { stop-color: var(--bg-top); }
+      .s-bg-b { stop-color: var(--bg-bottom); }
+      .s-glow-a { stop-color: var(--glow); stop-opacity: var(--glow-op); }
+      .s-glow-b { stop-color: var(--glow); stop-opacity: 0; }
+      .s-shaft-a { stop-color: var(--shaft); stop-opacity: var(--shaft-op); }
+      .s-shaft-b { stop-color: var(--shaft); stop-opacity: 0; }
     </style>
 
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop class="stop-bg-a" offset="0"/>
-      <stop class="stop-bg-b" offset="1"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop class="s-bg-a" offset="0"/>
+      <stop class="s-bg-b" offset="1"/>
     </linearGradient>
 
-    <radialGradient id="glowGrad" cx="0.5" cy="0.5" r="0.5">
-      <stop class="stop-glow-a" offset="0"/>
-      <stop class="stop-glow-a" offset="0.4" stop-opacity="0.3"/>
-      <stop class="stop-glow-b" offset="1"/>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop class="s-glow-a" offset="0"/>
+      <stop class="s-glow-b" offset="1"/>
     </radialGradient>
 
-    <linearGradient id="shaftGrad" x1="0" y1="0" x2="1" y2="0.35">
-      <stop class="stop-shaft-a" offset="0"/>
-      <stop class="stop-shaft-b" offset="1"/>
-    </linearGradient>
-
-    <radialGradient id="ballFill" cx="0.34" cy="0.26" r="0.9">
-      <stop class="stop-ball-a" offset="0"/>
-      <stop class="stop-ball-b" offset="1"/>
-    </radialGradient>
-
-    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop class="stop-line-a" offset="0"/>
-      <stop class="stop-line-b" offset="0.5"/>
-      <stop class="stop-line-a" offset="1"/>
-    </linearGradient>
-
-    <radialGradient id="causticGrad" cx="0.5" cy="0.5" r="0.5">
-      <stop class="stop-caustic-a" offset="0"/>
-      <stop class="stop-caustic-b" offset="1"/>
-    </radialGradient>
-
-    <radialGradient id="shadowGrad" cx="0.5" cy="0.5" r="0.5">
-      <stop class="stop-shadow-a" offset="0"/>
-      <stop class="stop-shadow-b" offset="1"/>
-    </radialGradient>
-
-    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff5a5a"/>
-      <stop offset="0.18" stop-color="#ffa24a"/>
-      <stop offset="0.36" stop-color="#ffe15a"/>
-      <stop offset="0.54" stop-color="#6fe08a"/>
-      <stop offset="0.72" stop-color="#5ec8ff"/>
-      <stop offset="0.88" stop-color="#7a8bff"/>
-      <stop offset="1" stop-color="#c07bff"/>
+    <linearGradient id="shaft" x1="0" y1="0" x2="1" y2="0.4">
+      <stop class="s-shaft-a" offset="0"/>
+      <stop class="s-shaft-b" offset="1"/>
     </linearGradient>
 
     <filter id="soft" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="26"/>
+      <feGaussianBlur stdDeviation="58"/>
     </filter>
-    <filter id="softer" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="54"/>
-    </filter>
-    <clipPath id="ballClip">
-      <circle cx="800" cy="468" r="250"/>
-    </clipPath>
-    <mask id="noBall">
-      <rect width="1600" height="1000" fill="#fff"/>
-      <circle cx="800" cy="468" r="256" fill="#000"/>
-    </mask>
   </defs>
 
-  <!-- backdrop -->
-  <rect class="bg" width="1600" height="1000" fill="url(#bgGrad)"/>
-  <ellipse cx="190" cy="20" rx="900" ry="640" fill="url(#glowGrad)"/>
+  <rect class="backdrop" width="1600" height="1000" fill="url(#bg)"/>
 
-  <!-- light falling in from the upper left -->
-  <g filter="url(#softer)" mask="url(#noBall)">
-    <polygon points="0,0 330,0 720,1000 130,1000" fill="url(#shaftGrad)"/>
-    <polygon points="120,0 200,0 500,1000 370,1000" fill="url(#shaftGrad)" opacity="0.75"/>
+  <!-- window light from the upper left, roughly where the canvas puts its sun -->
+  <ellipse cx="250" cy="40" rx="820" ry="600" fill="url(#glow)"/>
+
+  <!-- shafts stop short of the bottom edge so the page-colour band stays clean -->
+  <g filter="url(#soft)">
+    <polygon points="0,0 300,0 545,790 110,790" fill="url(#shaft)"/>
+    <polygon points="330,0 392,0 600,700 505,700" fill="url(#shaft)" opacity="0.7"/>
   </g>
-
-  <!-- table top -->
-  <rect class="ground" y="618" width="1600" height="382"/>
-  <rect y="614" width="1600" height="4" fill="url(#lineGrad)"/>
-
-  <!-- contact shadow, and the light the ball focuses onto the table -->
-  <ellipse cx="800" cy="724" rx="330" ry="58" fill="url(#shadowGrad)" filter="url(#soft)"/>
-  <ellipse cx="944" cy="720" rx="250" ry="44" fill="url(#causticGrad)" filter="url(#soft)"/>
-
-  <g opacity="0.45" filter="url(#soft)">
-    <path d="M 1010 694 Q 1124 706 1256 752" fill="none" stroke="url(#rainbow)" stroke-width="14" stroke-linecap="round"/>
-    <path d="M 700 730 Q 622 748 548 788" fill="none" stroke="url(#rainbow)" stroke-width="10" stroke-linecap="round"/>
-  </g>
-
-  <!-- the ball -->
-  <circle cx="800" cy="468" r="250" fill="url(#ballFill)"/>
-  <circle class="ball-ring" cx="800" cy="468" r="250"/>
-
-  <!-- dispersion gathered along the right limb, and faintly on the left -->
-  <g clip-path="url(#ballClip)">
-    <path d="M 986 296 A 246 246 0 0 1 986 640" fill="none" stroke="url(#rainbow)"
-          stroke-width="7" stroke-linecap="round" opacity="0.55"/>
-    <path d="M 614 300 A 246 246 0 0 0 614 636" fill="none" stroke="url(#rainbow)"
-          stroke-width="4" stroke-linecap="round" opacity="0.22"/>
-  </g>
-
-  <!-- the sun's reflection on the upper-left limb, and the bright rim opposite it -->
-  <g filter="url(#soft)" opacity="0.55">
-    <path class="rim" d="M 626 312 A 250 250 0 0 1 712 236" stroke-width="9"/>
-  </g>
-  <path class="rim" d="M 626 312 A 250 250 0 0 1 712 236" stroke-width="3" opacity="0.8"/>
-  <g filter="url(#soft)" opacity="0.3">
-    <path class="rim" d="M 836 221 A 250 250 0 0 1 958 318" stroke-width="8"/>
-  </g>
-  <ellipse class="spec" cx="660" cy="316" rx="11" ry="18" transform="rotate(-34 660 316)"/>
-  <ellipse class="spec" cx="660" cy="316" rx="46" ry="62" transform="rotate(-34 660 316)" opacity="0.12" filter="url(#soft)"/>
 </svg>
