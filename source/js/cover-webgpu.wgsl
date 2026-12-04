@@ -411,13 +411,16 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
 
   let ta = normalize(cross(R, vec3f(0.0, 0.0, 1.0)) + vec3f(1e-4, 0.0, 0.0));
   let tb = cross(R, ta);
-  let k = rough * 0.75;
-  var env = proxyEnv(R) * 2.0;
-  env = env + proxyEnv(normalize(R + ta * k));
-  env = env + proxyEnv(normalize(R - ta * k));
-  env = env + proxyEnv(normalize(R + tb * k));
-  env = env + proxyEnv(normalize(R - tb * k));
-  env = env / 6.0;
+
+  // The room is jittered the same way the ball is: one tap per sample, a
+  // different point of the cone every frame, converged by the accumulation
+  // buffer.  Five fixed directions left the same four-way structure here that
+  // they left in the sphere, for five times the cost.
+  let e1 = hash21(P.xz * 43.1 + vec2f(u.m2.y * 5.13, 7.7));
+  let e2 = hash21(P.xz * 77.9 + vec2f(31.3, u.m2.y * 2.29));
+  let eang = e1 * 6.2831853;
+  let erad = sqrt(e2) * rough * 0.75;
+  let env = proxyEnv(normalize(R + (ta * cos(eang) + tb * sin(eang)) * erad));
 
   var refl = env * mix(1.0, 0.62, t);
 
@@ -456,7 +459,11 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
           th = sphereHit(ro, rdir).x;
         }
         if (th > 0.0) {
-          let ballCol = shadeBallMirror(ro, rdir, th, u32(u.m2.y) % 4u, 4u);
+          // Full spectrum every frame.  Stratifying wavelengths across frames
+          // makes each sample a different hue, and the noise that survives
+          // the average is chromatic -- it reads as a colour cast in dim areas
+          // rather than as grain, which is much worse than the 4x cost saved.
+          let ballCol = shadeBallMirror(ro, rdir, th, 0u, 1u);
           refl = mix(refl, ballCol, cover);
         }
       }
