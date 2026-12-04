@@ -43,6 +43,8 @@ const CFG = {
   // 0 = Cauchy (blue spreads 2.33x more than red), 1 = even per nm.  Even is
   // what makes red read as a colour instead of a sliver.
   spectralEvenness: 1.0,
+  // Table gloss: half-angle of the reflected cone, radians.  0 is a mirror.
+  tableRoughness: 0.05,
   exposure: 0.86,
   causticGain: 0.78,
   bloom: 1.0,
@@ -617,7 +619,7 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
       f[24 + r * 4] = m[r][0];
       f[25 + r * 4] = m[r][1];
       f[26 + r * 4] = m[r][2];
-      f[27 + r * 4] = r === 0 ? CFG.spectralEvenness : 0;
+      f[27 + r * 4] = r === 0 ? CFG.spectralEvenness : r === 1 ? CFG.tableRoughness : 0;
     }
     f[36] = elevationSlot(CFG.sunElev);
     f[37] = 1 / state.cmfSum[0];
@@ -1010,6 +1012,10 @@ window.__coverWebGPU = {
   },
   setEvenness(v) {
     CFG.spectralEvenness = v;
+    requestFrame();
+  },
+  setRoughness(v) {
+    CFG.tableRoughness = v;
     requestFrame();
   },
   // Set instantly, for scripted checks; real input goes through the targets.

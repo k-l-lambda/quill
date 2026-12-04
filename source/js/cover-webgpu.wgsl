@@ -29,7 +29,7 @@ struct Uniforms {
   misc1 : vec4f,   // x table top y, y caustic profile radius, z shadow softness
   foot  : vec4f,   // xyz where the sun axis pierces the table
   m0    : vec4f,   // w = spectral evenness; xyz unused, layout kept
-  m1    : vec4f,
+  m1    : vec4f,   // w = table roughness (cone half-angle, radians); xyz unused
   m2    : vec4f,
   misc2 : vec4f,   // x caustic elevation slot, yzw 1/sum(CMF) per channel
 };
@@ -330,34 +330,64 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
          * (pow(nh, 2600.0) * 26.0 + pow(nh, 120.0) * 0.10 * stretch);
   }
 
-  // Mirror image of the ball.  Fresnel-weighted so it only shows up at
-  // grazing angles, as a real polished surface does.
-  // Semi-metallic top.  A dielectric would sit at F0 = 0.04; this carries a
-  // real 0.16 base reflectance and a metal's grazing response, so the table
-  // mirrors the shafts and the sun the way a polished stone block does.
-  // proxyEnv rather than traceWorld: the latter would make the call graph
-  // recursive, which WGSL forbids.
+  // Semi-metallic top, glossy rather than mirror-flat.
+  //
+  // Fresnel: Schlick with a roughness-aware grazing limit (Lagarde), so the
+  // reflection is weak looking down at the table near the camera and climbs
+  // towards the horizon, and climbs again as scrolling lowers the eye.  F0 is
+  // a slightly warm metal tint, not the 0.04 of a dielectric.  Nothing clamps
+  // the weight any more: the old clamp(F * 2.4, 0, 0.5) saturated for almost
+  // every table pixel, which is why the strength never varied.
+  //
+  // Gloss: a rough metal reflects a cone of directions, not a ray.  Instead of
+  // sampling it, the cone is intersected analytically -- the ball's coverage is
+  // a smoothstep on the ray's miss distance whose width grows with the distance
+  // travelled, so the reflection is crisp where the ball touches the table and
+  // softens as it recedes, which is how a real glossy surface behaves.  The
+  // environment gets five taps across the same cone.
+  let rough = max(u.m1.w, 0.0);
   let cosv = clamp(dot(N, V), 0.0, 1.0);
-  let F = 0.11 + 0.89 * pow(1.0 - cosv, 4.0);
+  let F0 = vec3f(0.20, 0.19, 0.175);
+  let Fmax = max(vec3f(1.0 - rough * 2.2), F0);
+  let F = F0 + (Fmax - F0) * pow(1.0 - cosv, 5.0);
   let R = reflect(-V, N);
-  col = col * (1.0 - F * 0.5) + proxyEnv(R) * F * mix(0.42, 0.22, t);
-  // Mirror image of the ball in the top.  The reflected ray does meet the real
-  // sphere -- from the table it climbs back towards the ball -- so this is a
-  // straight one-bounce test.  It was contributing nothing because `allowBall`
-  // arrives as false for camera rays, which is what fs_scene used to pass.
+
+  let ta = normalize(cross(R, vec3f(0.0, 0.0, 1.0)) + vec3f(1e-4, 0.0, 0.0));
+  let tb = cross(R, ta);
+  let k = rough * 0.75;
+  var env = proxyEnv(R) * 2.0;
+  env = env + proxyEnv(normalize(R + ta * k));
+  env = env + proxyEnv(normalize(R - ta * k));
+  env = env + proxyEnv(normalize(R + tb * k));
+  env = env + proxyEnv(normalize(R - tb * k));
+  env = env / 6.0;
+
+  var refl = env * mix(1.0, 0.62, t);
+
   if (allowBall && feat(32u)) {
     let ro = P + N * 1e-3;
-    let th = sphereHit(ro, R);
-    if (th.x > 0.0) {
-      let Pb = ro + R * th.x;
-      let Nb = normalize(Pb);
-      let Fb = fresnelDielectric(clamp(dot(Nb, -R), 0.0, 1.0), 1.0 / IOR_ND);
-      let rimCol = proxyEnv(reflect(R, Nb));
-      let bodyCol = proxyEnv(normalize(vec3f(0.0, 0.55, 0.0) - Pb));
-      let ballCol = rimCol * Fb * 1.7 + bodyCol * (1.0 - Fb) * 0.40;
-      col = mix(col, ballCol, clamp(F * 2.4, 0.0, 0.5));
+    let rad = u.misc0.w;
+    let tc = dot(-ro, R);                       // distance to closest approach
+    if (tc > 0.0) {
+      let closest = ro + R * tc;
+      let miss = length(closest);               // ray's distance from the centre
+      let w = max(rough * tc, 0.004);           // cone radius at that distance
+      let cover = 1.0 - smoothstep(rad - w, rad + w, miss);
+      if (cover > 0.0) {
+        // Shade at the point of the sphere nearest the cone axis.
+        let Nb = normalize(closest + vec3f(0.0, 1e-5, 0.0));
+        let Pb = Nb * rad;
+        let Fb = fresnelDielectric(clamp(dot(Nb, -R), 0.0, 1.0), 1.0 / IOR_ND);
+        let rimCol = proxyEnv(reflect(R, Nb));
+        let bodyCol = proxyEnv(normalize(vec3f(0.0, 0.55, 0.0) - Pb));
+        let ballCol = rimCol * Fb * 1.7 + bodyCol * (1.0 - Fb) * 0.45;
+        refl = mix(refl, ballCol, cover);
+      }
     }
   }
+
+  // Energy split: what the surface reflects it does not also scatter.
+  col = col * (vec3f(1.0) - F) + refl * F;
   return col;
 }
 
