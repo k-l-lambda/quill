@@ -269,6 +269,56 @@ fn proxyEnv(d : vec3f) -> vec3f {
 // table top
 // --------------------------------------------------------------------------
 
+// The ball as seen in the table.  Same optics as shadeBall -- Fresnel surface
+// reflection, sixteen wavelengths, two refractions and the internal bounces --
+// so the mirror image carries the refracted scene, the spectral fringes and the
+// focused sun.  The only difference is where escaping rays look: shadeBall asks
+// traceWorld, which reaches floorShade, which calls this; WGSL forbids that
+// cycle, so here the exits read proxyEnv (sky, sun, shafts, a flat table).
+fn shadeBallMirror(ro : vec3f, rd : vec3f, tHit : f32) -> vec3f {
+  let P = ro + rd * tHit;
+  let N = normalize(P);
+  let cosi = clamp(dot(N, -rd), 0.0, 1.0);
+  let F = fresnelDielectric(cosi, 1.0 / IOR_ND);
+  var col = proxyEnv(reflect(rd, N)) * F;
+
+  var acc = vec3f(0.0);
+  let eps = u.misc0.w * 1e-4;
+  for (var i : u32 = 0u; i < SPEC_N; i = i + 1u) {
+    let lam = mix(LAM_LO, LAM_HI, (f32(i) + 0.5) / f32(SPEC_N));
+    let n = iorOf(lam);
+    let w = pow(max(cieXYZ(lam), vec3f(0.0)), vec3f(CMF_SHARP));
+    let enter = refractDir(rd, N, 1.0 / n);
+    if (enter.w < 0.5) { continue; }
+    var pos = P;
+    var dir = enter.xyz;
+    var path = 0.0;
+    var rad = vec3f(0.0);
+    var escaped = false;
+    for (var bounce : u32 = 0u; bounce < 3u; bounce = bounce + 1u) {
+      let h = sphereHit(pos + dir * eps, dir);
+      if (h.y <= 0.0) { break; }
+      let exitP = pos + dir * h.y;
+      let exitN = normalize(exitP);
+      path = path + h.y;
+      let out = refractDir(dir, -exitN, n);
+      if (out.w < 0.5) {
+        dir = reflect(dir, exitN);
+        pos = exitP;
+        continue;
+      }
+      rad = proxyEnv(out.xyz);
+      escaped = true;
+      break;
+    }
+    if (!escaped) { continue; }
+    let trans = exp(-ABSORB * path);
+    acc = acc + vec3f(w.x * rad.r, w.y * rad.g, w.z * rad.b) * trans;
+  }
+  col += (1.0 - F) * acc * u.misc2.yzw;
+  return col;
+}
+
 fn sunH2() -> vec2f {
   return normalize(u.sun.xz + vec2f(1e-5, 1e-5));
 }
@@ -374,14 +424,24 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
       let w = max(rough * tc, 0.004);           // cone radius at that distance
       let cover = 1.0 - smoothstep(rad - w, rad + w, miss);
       if (cover > 0.0) {
-        // Shade at the point of the sphere nearest the cone axis.
-        let Nb = normalize(closest + vec3f(0.0, 1e-5, 0.0));
-        let Pb = Nb * rad;
-        let Fb = fresnelDielectric(clamp(dot(Nb, -R), 0.0, 1.0), 1.0 / IOR_ND);
-        let rimCol = proxyEnv(reflect(R, Nb));
-        let bodyCol = proxyEnv(normalize(vec3f(0.0, 0.55, 0.0) - Pb));
-        let ballCol = rimCol * Fb * 1.7 + bodyCol * (1.0 - Fb) * 0.45;
-        refl = mix(refl, ballCol, cover);
+        // Shade where the reflected ray really meets the sphere.  The closest-
+        // approach point lies *inside* the ball for every ray that hits it, and
+        // normalising it gives the silhouette normal -- which is what the old
+        // code used, so the whole mirror image was shaded as if it were rim.
+        // Rays that only graze the gloss fringe are pulled onto the sphere so
+        // the fringe continues the limb's colour.
+        let hit = sphereHit(ro, R);
+        var tb = hit.x;
+        var rdir = R;
+        if (tb <= 0.0) {
+          let aim = normalize(closest + vec3f(0.0, 1e-5, 0.0)) * rad * 0.999;
+          rdir = normalize(aim - ro);
+          tb = sphereHit(ro, rdir).x;
+        }
+        if (tb > 0.0) {
+          let ballCol = shadeBallMirror(ro, rdir, tb);
+          refl = mix(refl, ballCol, cover);
+        }
       }
     }
   }
