@@ -7,3 +7,28 @@ article:
       author:
         name: K.L.
         url: /
+
+# Dark mode: follows the browser (prefers-color-scheme), with a manual
+# override stored in localStorage under "color-scheme" when a toggle exists.
+plugins:
+  darkmode:
+    enable: true
+
+# Home cover (hero) text. Volantis renders theme.cover.* there, not config.subtitle.
+cover:
+  title: Quill
+  subtitle: 'AI协助 知识反哺'
+
+# giscus comments. Data lives in GitHub Discussions of this repo; the giscus
+# GitHub App must be installed on the repository for this to work.
+comments:
+  service: giscus
+  giscus:
+    repo: k-l-lambda/quill
+    repo-id: R_kgDOWGP6_w
+    category: Announcements
+    category-id: DIC_kwDOWGP6_84DMnzz
+    mapping: "pathname"
+    reactions-enabled: "1"
+    emit-metadata: "0"
+    lang: "zh-CN"

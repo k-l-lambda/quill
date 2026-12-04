@@ -13,7 +13,7 @@ hexo.extend.filter.register('after_render:html', function (html) {
 
   const prefix = root.replace(/\/+$/, '');
   return html.replace(
-    /((?:src|href|data-srcset|srcset)=")\/(images|katex|css|klstudio)\//g,
+    /((?:src|href|data-srcset|srcset)=["'])\/(images|katex|css|klstudio)\//g,
     (_match, attr, dir) => `${attr}${prefix}/${dir}/`
   );
 });
