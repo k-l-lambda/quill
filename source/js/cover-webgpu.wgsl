@@ -275,16 +275,21 @@ fn proxyEnv(d : vec3f) -> vec3f {
 // focused sun.  The only difference is where escaping rays look: shadeBall asks
 // traceWorld, which reaches floorShade, which calls this; WGSL forbids that
 // cycle, so here the exits read proxyEnv (sky, sun, shafts, a flat table).
-fn shadeBallMirror(ro : vec3f, rd : vec3f, tHit : f32) -> vec3f {
+//
+// `phase` / `stride` select every stride-th wavelength starting at phase, and
+// the surface term is scaled by 1/stride.  Calling it once per stratum over a
+// set of directions therefore sums to exactly one full-spectrum shade, so the
+// per-channel normalisation in u.misc2 still holds.
+fn shadeBallMirror(ro : vec3f, rd : vec3f, tHit : f32, phase : u32, stride : u32) -> vec3f {
   let P = ro + rd * tHit;
   let N = normalize(P);
   let cosi = clamp(dot(N, -rd), 0.0, 1.0);
   let F = fresnelDielectric(cosi, 1.0 / IOR_ND);
-  var col = proxyEnv(reflect(rd, N)) * F;
+  var col = proxyEnv(reflect(rd, N)) * F / f32(stride);
 
   var acc = vec3f(0.0);
   let eps = u.misc0.w * 1e-4;
-  for (var i : u32 = 0u; i < SPEC_N; i = i + 1u) {
+  for (var i : u32 = phase; i < SPEC_N; i = i + stride) {
     let lam = mix(LAM_LO, LAM_HI, (f32(i) + 0.5) / f32(SPEC_N));
     let n = iorOf(lam);
     let w = pow(max(cieXYZ(lam), vec3f(0.0)), vec3f(CMF_SHARP));
@@ -430,18 +435,31 @@ fn floorShade(P : vec3f, V : vec3f, allowBall : bool, footprint : f32) -> vec3f 
         // code used, so the whole mirror image was shaded as if it were rim.
         // Rays that only graze the gloss fringe are pulled onto the sphere so
         // the fringe continues the limb's colour.
-        let hit = sphereHit(ro, R);
-        var tb = hit.x;
-        var rdir = R;
-        if (tb <= 0.0) {
-          let aim = normalize(closest + vec3f(0.0, 1e-5, 0.0)) * rad * 0.999;
-          rdir = normalize(aim - ro);
-          tb = sphereHit(ro, rdir).x;
+        // Glossy interior: four rays across the reflection cone, each tracing
+        // a quarter of the wavelengths (stratum k takes i = k mod 4).  The
+        // strata sum to one full spectrum, so this costs the same as a single
+        // sharp ray but blurs the refracted image, the fringes and the
+        // focused sun by the cone, not just the outline.  A tap that falls off
+        // the limb is pulled back onto it so the edge keeps the limb's colour;
+        // the analytic `cover` above still shapes the outline itself.
+        var ballCol = vec3f(0.0);
+        let spread = rough * 0.75;
+        for (var k : u32 = 0u; k < 4u; k = k + 1u) {
+          let a = (f32(k) + 0.5) * 1.5707963;
+          let off = (ta * cos(a) + tb * sin(a)) * spread;
+          var rdir = normalize(R + off);
+          var th = sphereHit(ro, rdir).x;
+          if (th <= 0.0) {
+            let near = ro + rdir * max(dot(-ro, rdir), 0.0);
+            let aim = normalize(near + vec3f(0.0, 1e-5, 0.0)) * rad * 0.999;
+            rdir = normalize(aim - ro);
+            th = sphereHit(ro, rdir).x;
+          }
+          if (th > 0.0) {
+            ballCol = ballCol + shadeBallMirror(ro, rdir, th, k, 4u);
+          }
         }
-        if (tb > 0.0) {
-          let ballCol = shadeBallMirror(ro, rdir, tb);
-          refl = mix(refl, ballCol, cover);
-        }
+        refl = mix(refl, ballCol, cover);
       }
     }
   }
