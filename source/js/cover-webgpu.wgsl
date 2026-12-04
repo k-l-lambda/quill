@@ -30,7 +30,7 @@ struct Uniforms {
   foot  : vec4f,   // xyz where the sun axis pierces the table
   m0    : vec4f,   // w = spectral evenness; xyz unused, layout kept
   m1    : vec4f,   // w = table roughness (cone half-angle, radians); xyz unused
-  m2    : vec4f,   // x = sun strength; yzw unused
+  m2    : vec4f,   // x sun strength, y gaussian bloom weight, zw unused
   misc2 : vec4f,   // x caustic elevation slot, yzw 1/sum(CMF) per channel
 };
 
@@ -695,9 +695,13 @@ fn aces(x : vec3f) -> vec3f {
 fn fs_composite(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   let uv = frag.xy / u.res.xy;
   var col = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb;
+  // The highlight is spread by a star kernel, not a gaussian: the gaussian
+  // chain is still built but contributes only through u.m2.y, which is zero
+  // while the star is in use.  Turning both on gives a soft halo with spikes
+  // on top, which is a different look, so the weight is kept separate.
   let bw = u.misc0.x;
-  col = col + textureSampleLevel(bloomTex1, bloomSmp, uv, 0.0).rgb * (0.45 * bw);
-  col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.30 * bw);
+  col = col + textureSampleLevel(bloomTex1, bloomSmp, uv, 0.0).rgb * (0.85 * bw * u.m2.y);
+  col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.70 * bw * u.m2.y);
   col = col + textureSampleLevel(starTex, bloomSmp, uv, 0.0).rgb * bw;
 
   col = aces(col * u.sun.w);
