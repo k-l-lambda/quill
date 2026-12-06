@@ -231,12 +231,35 @@ html[color-scheme='dark'] .share-body img[data-srcset$='/x.svg'] {
   filter: invert(1);
 }
 
-/* Post subtitle, spliced in after the <h1> by scripts/post-subtitle.js. */
+/* Post subtitle, spliced in after the <h1> by scripts/post-subtitle.js.
+   Geomentry follows klblog (Yilia): a smaller grey line under the title,
+   prefixed with an em dash, clearly separated from it. */
 .article-meta .post-subtitle {
-  margin: -0.6rem 0 1.1rem;
-  font-size: 1.02rem;
+  margin: 0.45rem 0 1.15rem;
+  font-size: 1rem;
   font-weight: 400;
   line-height: 1.5;
-  color: var(--color-text-secondary, rgba(127, 127, 127, 0.95));
+  color: var(--color-text-secondary, #696969);
   letter-spacing: 0.02em;
+}
+
+.article-meta .post-subtitle::before {
+  content: '\2014';
+  margin-right: 0.4em;
+  opacity: 0.75;
+}
+
+/* Same treatment on the list previews, one step down. */
+.post .article-title + .post-subtitle-card {
+  margin: -0.35rem 0 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-text-secondary, #696969);
+}
+
+.post .article-title + .post-subtitle-card::before {
+  content: '\2014';
+  margin-right: 0.4em;
+  opacity: 0.75;
 }
