@@ -5,7 +5,12 @@
 // Hexo's own helpers already prefix `config.root`; this only touches values
 // that start exactly with "/<known dir>/", so pages built with root "/" are
 // left untouched.
-const DIRS = 'images|katex|css|klstudio|js';
+// NOTE: `klstudio` is deliberately absent. klstudio is its own GitHub Pages
+// project at https://k-l-lambda.github.io/klstudio/ (built with
+// VITE_BASE_PATH=/klstudio/), not a subdirectory of this site. Prefixing it
+// with config.root produced /quill/klstudio/..., which 404s — the local
+// `link-klstudio` symlink into public/ is what hid this in preview.
+const DIRS = 'images|katex|css|js';
 
 hexo.extend.filter.register('after_render:html', function (html) {
   const root = hexo.config.root || '/';
