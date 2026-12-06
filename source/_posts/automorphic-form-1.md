@@ -3,6 +3,9 @@ title: 可视化自守形式 · 之一
 tags:
   - math
   - automorphic_forms
+categories:
+  - 数学
+  - 自守形式
 subtitle: 为什么是双曲平面
 date: 2026-12-04 15:53:54
 ---

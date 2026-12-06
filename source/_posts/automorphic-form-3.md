@@ -3,6 +3,9 @@ title: 可视化自守形式 · 之三
 tags:
   - math
   - automorphic_forms
+categories:
+  - 数学
+  - 自守形式
 subtitle: 系数能有多大
 date: 2026-12-06 10:05:19
 ---

@@ -3,6 +3,9 @@ title: 可视化自守形式 · 之二
 tags:
   - math
   - automorphic_forms
+categories:
+  - 数学
+  - 自守形式
 subtitle: 扭转一点：权重从哪来
 date: 2026-12-05 12:26:51
 ---

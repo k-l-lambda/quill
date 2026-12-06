@@ -3,6 +3,9 @@ title: 可视化自守形式 · 之四
 tags:
   - math
   - automorphic_forms
+categories:
+  - 数学
+  - 自守形式
 subtitle: 听出鼓的形状
 date: 2026-12-06 10:05:19
 ---
