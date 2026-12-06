@@ -1,10 +1,12 @@
 ---
 title: 可视化自守形式 · 之四
-subtitle: 听出鼓的形状
 tags:
   - math
   - automorphic_forms
+subtitle: 听出鼓的形状
+date: 2026-12-06 10:05:19
 ---
+
 
 1966 年，Marc Kac 问了一个问题：**能否只听鼓声，就判断出鼓的形状？**
 

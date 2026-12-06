@@ -1,10 +1,12 @@
 ---
 title: 可视化自守形式 · 之三
-subtitle: 系数能有多大
 tags:
   - math
   - automorphic_forms
+subtitle: 系数能有多大
+date: 2026-12-06 10:05:19
 ---
+
 
 上一篇结尾留了一个问题：$\Delta$ 的系数
 
