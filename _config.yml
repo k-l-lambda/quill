@@ -104,6 +104,8 @@ markdown:
   plugins:
     - markdown-it-footnote
     - name: ./markdown/katex.cjs
+    # Lilylet fences (```lyl / ```lilylet, add .play for a playable score).
+    - name: ./markdown/lilylet.cjs
   anchors:
     level: 2
     collisionSuffix: ''
@@ -127,6 +129,11 @@ import:
     - '<link rel="stylesheet" href="/css/custom.css">'
     - '<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">'
     - '<script type="module" src="/js/cover-webgpu.js"></script>'
+    # Lilylet / MIDI player runtime. These paths are deliberately NOT under
+    # this site's root: they are published by the main site (klblog, served at
+    # the domain root) and shared by both sites. See scripts/lilylet.js.
+    - '<link rel="stylesheet" href="/lilylet.css">'
+    - '<script defer src="/midi-player/lilylet.js"></script>'
 
 # Feed
 feed:
