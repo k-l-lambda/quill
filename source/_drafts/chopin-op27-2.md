@@ -12,7 +12,7 @@ date: 2026-12-06 16:20:00
 ---
 
 ```lyl
-\staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4=75 s2. \\
+\staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 s2. \\
 \staff "1" \clef "treble" s2. \\
 \staff "2" \clef "bass" \stemDown df,,16\sustainOn[ f''(-1-3 af, f'-1 df)-2-4 f,(-5] df[ f' af, f' df f,)] | 
 ```
@@ -26,14 +26,14 @@ date: 2026-12-06 16:20:00
 全曲谱面如下（点击 ▶ 可直接试听；记谱由 OMR 标注结果人工校订，共 77 小节）：
 
 ```lyl.play
-\staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4=75 s2. \\
+\staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 s2. \\
 \staff "1" \clef "treble" s2. \\
 \staff "2" \clef "bass" \stemDown df,,16\sustainOn[ f''(-1-3 af, f'-1 df)-2-4 f,(-5] df[ f' af, f' df f,)] | %1
 
-\staff "1" \key df \major \time 6/8 \stemDown f'4.( ef8[ df8. f,16-1] \\
+\staff "1" \key df \major \time 6/8 \stemDown f'4.( ef8[ df8. f,16-1]) \\
 \staff "2" \stemDown df,16([ f' af, f' df f,)] df(\mp[ f' af, f' df f,)] | %2
 
-\staff "1" \key df \major \time 6/8 \stemUp af'4.-1-2~ \stemDown af8((\<[ df f\!] \\
+\staff "1" \key df \major \time 6/8 \stemUp af'4.-1-2~ \stemDown af8((\<[ df) f\!)] \\
 \staff "2" \stemDown df,16([ f' af, f' df f,()] df[ f' af, f' df f,)] | %3
 
 \staff "1" \key df \major \time 6/8 \stemDown bf''4.~-5 bf16-4([ af e-2 f-1-3 c df)] \\
@@ -48,13 +48,13 @@ date: 2026-12-06 16:20:00
 \staff "1" \key df \major \time 6/8 \stemDown f'4-1 ef8\<-3~ ef-2([ f gf)\!-4] \\
 \staff "2" \stemDown c,16\sustainOn[ gf'' a, gf' ef gf,\sustainOff] bf,\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] | %7
 
-\staff "1" \key df \major \time 6/8 \stemUp \grace { gf''8(\trill\trill\f } \stemDown gf'4.)-5 \stemUp \grace { ef8[ df bff gf ef-3] } \stemDown c16\<-2-.[ df(-3-. d-1-. ef-. f\!-. gf-4-.] \\
+\staff "1" \key df \major \time 6/8 \stemUp \grace { gf''8(\trill\trill\f } \stemDown gf'4.)-5 \stemUp \grace { ef8[ df bff gf ef-3] } \stemDown c16\<-2-.[ df(-3-. d-1-. ef-. f\!-. gf-4-.]) \\
 \staff "2" \stemDown bff,16\sustainOn[ gf'' bff, gf' df ef,\sustainOff] af,\sustainOn[ gf'' af, gf' c, ef,\sustainOff] | %8
 
 \staff "1" \key df \major \time 6/8 \stemDown g''4(-1~ g32[ af bf) af-1] f4.~ \\
 \staff "2" \stemDown df,,16\sustainOn[ e'' g, e' bf df,\sustainOff] df,\sustainOn[ f'' af, f' df f,\sustainOff] | %9
 
-\staff "1" \key df \major \time 6/8 \stemDown <df' f>8((\<[ <ef gf>8.-3\p <bf df>16\>\!-1-2] <c ef>8-1-4[ <df f>-3-5 <a c>\!-1-2] \\
+\staff "1" \key df \major \time 6/8 \stemDown <df' f>8(\<[ <ef gf>8.-3\p <bf df>16\>\!-1-2] <c ef>8-1-4[ <df f>-3-5 <a c>\!-1-2]) \\
 \staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[ f'' a, f' ef f,\sustainOff] | %10
 
 \staff "1" \key df \major \time 6/8 s4. \stemDown bf'8\< \tuplet 3/2 { a16(-1[ bf-2 b)-2] } s8 \\
@@ -66,7 +66,7 @@ date: 2026-12-06 16:20:00
 
 \staff "1" \key df \major \time 6/8 s2 s8. s32 \stemDown af''] \\
 \staff "1" s4 \stemDown df'8[ d16 af'] \tuplet 3/2 { d,16[ a' d,\!] } af'16 s \\
-\staff "1" \stemDown <c' ef>8-2-4->[ <bf df>16)] bf\rest \stemUp bf'8(-3->~[ bf16 cf-2-4] \tuplet 3/2 { bf16(-1-3[ af-2-4 bf)-1-3] } f'16-2-5 af,32\rest bf \\
+\staff "1" \stemDown <c' ef>8-2-4->[ <bf df>16] bf\rest \stemUp bf'8(-3->~[ bf16 cf-2-4] \tuplet 3/2 { bf16(-1-3[ af-2-4 bf)-1-3] } f'16-2-5 af,32\rest bf \\
 \staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[ af'' bf, af' d, f,\sustainOff] | %13
 
 \staff "1" \key df \major \time 6/8 \stemDown <gf'' bf>8(-2-4[ <af cf>-3-5 <ef gf>)-1-2] \tuplet 3/2 { <gf bf>16-3-5[ <f af> <gf bf> <f af>-1-3 <ef gf> <f af>)] } <gf bf>16-.[ df32\rest <d f>(-1-3] \\
@@ -157,19 +157,19 @@ date: 2026-12-06 16:20:00
 \staff "1" \stemUp gs''4( fs8) bf,\rest \stemDown <c ef gf>\<-.[ <cf ef gf>] \\
 \staff "2" \stemDown a,16->\sustainOn[ ds' fs, ds' bs\sustainOff ds,] a,->\sustainOn[ ef''' gf, ef' cf\sustainOff ef,] | %41
 
-\staff "1" \key df \major \time 6/8 \stemDown <bf' ef gf>8-. \stemUp \grace { gf'(\f } \stemDown gf'4(-> gf16()[ d-3] \tuplet 3/2 { ef16-4[ a,-1 bf-2] f-1[ gf-4 d)-2] } \\
+\staff "1" \key df \major \time 6/8 \stemDown <bf' ef gf>8-. \stemUp \grace { gf'\f } \stemDown gf'4(-> gf16()[ d-3] \tuplet 3/2 { ef16-4[ a,-1 bf-2] f-1[ gf-4 d)-2] } \\
 \staff "2" \stemDown bf,16->\sustainOn[ ef' gf, ef' bf gf] bf,,[ ef'' gf, ef' bf ef,\sustainOff] | %42
 
-\staff "1" \key df \major \time 6/8 \stemDown <bff' ef gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4(-5 gf16()[ d-3] \tuplet 3/2 { ef16-4[ af,-1 bff\!-2] f-1[ gf-4 d)-2] } \\
+\staff "1" \key df \major \time 6/8 \stemDown <bff' ef gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4)(-5 gf16()[ d-3] \tuplet 3/2 { ef16-4[ af,-1 bff\!-2] f-1[ gf-4 d)-2] } \\
 \staff "2" \stemDown cf,16->\sustainOn[ ef' gf, ef' bff ef,] cf,[ ef'' gf, ef' bff ef,\sustainOff] | %43
 
-\staff "2" \key df \major \time 6/8 \stemUp c,4.->\sustainOn cs4(->\sustainOn d8(->\sustainOn \\
+\staff "2" \key df \major \time 6/8 \stemUp c,4.->\sustainOn cs4->\sustainOn d8->\sustainOn \\
 \staff "1" \stemDown <a' ef' gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4 <a,, cs fs>8 <fs' fs'> <a, c fs> \\
 \staff "2" \stemDown c,16[ ef' gf, ef' a, ef\sustainOff] cs[ cs' fs,\sustainOff a)] d,[ c'\< | %44
 
 \staff "2" s8 \stemUp ef,4\sustainOn s4. \\
 \staff "1" \grace fs'8\sustainOff \stemDown fs'8()-5[ \tuplet 3/2 { gf16() f-5 e-1-4] } \tuplet 3/2 {gf,[ ef'-3 d-5] } \tuplet 3/2 { df-4[ ef, c'(-4-5] } \tuplet 3/2 { bf[ a)-1-4 c,] } \tuplet 3/2 { af'-3[ g\!-4 gf)-3] } \\
-\staff "2" \stemDown f,16 a] ef16[ c' gf af)] \stemDown af,16[ gf'' af, gf' c, ef,\!\sustainOff] | %45
+\staff "2" \stemDown f,16 a] ef16[ c' gf af] \stemDown af,16[ gf'' af, gf' c, ef,\!\sustainOff] | %45
 
 \staff "1" \key df \major \time 6/8 \stemDown f'4.(-5 ef8[ df8. f,16)] \\
 \staff "2" \stemDown df,,16\sustainOn[ f'' af, f' df f,] df[ f' af, f' df f,] | %46
@@ -201,40 +201,40 @@ date: 2026-12-06 16:20:00
 \staff "1" \key df \major \time 6/8 \stemDown <f' af>8(-2-4[ <ef gf>16)-1-3] bf32\rest <gf' ef'>-1-5 \tuplet 3/2 { <gf ef'>16(-2-4-5[ <f df'>-1 <ef cf'>)-2-5] <d bf'>\<-1-4-.-.[ <gf, bf'> <g gf'>-. <a bf'>-. <as bf'>-.-. <bf bf'> <c bf'>-.] <e bf'>\!-.-.[ <f bf>] } \\
 \staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bf,\sustainOn[ af'' bf, af' d,\sustainOff f,] | %55
 
-\staff "1" \key df \major \time 6/8 \stemDown <gf'' bf>8([ <af cf>8.-> <ef gf>16()] \stemUp \grace { gf8 } \stemDown <gf bf>16([ f32\rest <f af>\prall] \tuplet 3/2 { <f af>16[ <ef gf>-> <f af>] <f af>[ <gf bf>)-. <d f>(] } \\
+\staff "1" \key df \major \time 6/8 \stemDown <gf'' bf>8([ <af cf>8.-> <ef gf>16()] \stemUp \grace { gf8 } \stemDown <gf bf>16([ f32\rest <f af>\prall] \tuplet 3/2 { <f af>16[ <ef gf>-> <f af>] <f af>[ <gf bf>)-. <d f>(]) } \\
 \staff "2" \stemDown ef,,16\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] ef\sustainOn[ af' bf, af' d,\sustainOff f,] | %56
 
 \staff "1" \key df \major \time 6/8 \stemDown <f' af>8[ <ef gf>)] <bf' gf'>-2-5~~ <bf gf'>16[ <af f'>-1-4-.] \tuplet 3/2 { <gf ef'>16-2-5-.[ <f df'>-1-4-. <ef c'>-3-5-.] <df bf'>-1-4-.[ <c af'>-1-3 <bf gf'>-2-5-.] } \\
 \staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] gf,\sustainOn[ ef'' gf, ef' bf ef,\sustainOff] | %57
 
-\staff "1" \key df \major \time 6/8 \stemDown <af' f'>8\<-1-4\p[ <bf gf'>-2-5 <af f'>\!-1-4] <gf ef'>[ <f df'> <df f>)] \\
-\staff "2" \stemDown af,16(\sustainOn[ df' f, df' f, af,)-5\sustainOff] bf(-4-4\sustainOn[ df'-1-4 f,-2-5 df'-2 bf-1 bf,-3-5\sustainOff] | %58
+\staff "1" \key df \major \time 6/8 \stemDown <af' f'>8\<-1-4\p[ <bf gf'>-2-5 <af f'>\!-1-4] <gf ef'>[ <f df'> <df f>] \\
+\staff "2" \stemDown af,16(\sustainOn[ df' f, df' f, af,)-5\sustainOff] bf-4-4\sustainOn[ df'-1-4 f,-2-5 df'-2 bf-1 bf,-3-5\sustainOff]) | %58
 
 \staff "1" \key df \major \time 6/8 \stemUp <df af'>4. <df ef bf'>-> \\
 \staff "2" \stemDown f,,16(-5\sustainOn[ af' df, af' df, f,)\sustainOff] gf(\sustainOn[ bf' df, bf' ef, gf,)\sustainOff] | %59
 
-\staff "1" \key df \major \time 6/8 \stemUp <af df ef>4.((-3 \grace { ef'8(\<[ af))-! df ef af } \ottava #1 \grace { df[ ef af)\! df] } \stemDown ef4(-5-> \stemUp \grace { df8(\>[ af ef] \ottava #0 df[ af ef df af\!] } \\
-\staff "2" \stemDown af,,16(\sustainOn[ df'' ef, df' af ef] af,([ df' ef, df' af ef)\sustainOff] | %60
+\staff "1" \key df \major \time 6/8 \stemUp <af df ef>4.((-3 \grace { ef'8(\<[ af))-! df ef af } \ottava #1 \grace { df[ ef af)\! df] } \stemDown ef4(-5-> \stemUp \grace { df8\>[ af ef] \ottava #0 df[ af ef df af\!] } \\
+\staff "2" \stemDown af,,16(\sustainOn[ df'' ef, df' af ef] af,([ df' ef, df' af ef)\sustainOff]) | %60
 
-\staff "1" \key df \major \time 6/8 \stemUp ef4.-> <af, af'>(-1-4-5 \\
-\staff "1" s4. \stemDown f8.[ ef16] \tuplet 3/2 { f16[ ef df)] } \\
+\staff "1" \key df \major \time 6/8 \stemUp ef4.-> <af, af'>-1-4-5 \\
+\staff "1" s4. \stemDown f8.([ ef16] \tuplet 3/2 { f16[ ef df)] } \\
 \staff "2" \stemDown af,,16->\sustainOn[ df'' ef, df' gf, ef\sustainOff] af,(\sustainOn[ c' ef, c' gf af,)\sustainOff] | %61
 
 \staff "1" \key df \major \time 6/8 \stemUp df4 bf''8\rest \stemDown df(-4-> g,4) \\
 \staff "2" \stemDown df,,16(\sustainOn[ f''\p af, f' df\sustainOff f,)] df(\sustainOn[ ff' bf, ff' df g,)-4] | %62
 
-\staff "2" \key df \major \time 6/8 \ottava #0 \stemDown df,16(-5\sustainOn[ ef' a, ef' c gf-4\sustainOff)] \stemUp df4.(-5\sustainOn \\
+\staff "2" \key df \major \time 6/8 \ottava #0 \stemDown df,16(-5\sustainOn[ ef' a, ef' c gf-4\sustainOff)] \stemUp df4.-5\sustainOn \\
 \staff "1" \stemDown c''8(-> gf4) cf8(-> f,4) \\
-\staff "2" s4. \stemDown df,16[ d' af d cf f,)-4\sustainOff] | %63
+\staff "2" s4. \stemDown df,16([ d' af d cf f,)-4\sustainOff] | %63
 
-\staff "2" \key df \major \time 6/8 \stemUp df,4.(-5\sustainOn df(\sustainOn \\
+\staff "2" \key df \major \time 6/8 \stemUp df,4.-5\sustainOn df\sustainOn \\
 \staff "1" \stemDown bf''8(-> e,4)-! bff'8(-> ef,4)-2 \\
-\staff "2" \stemDown df,16[ df' g, ef' bf e,\sustainOff] df[ df' gf, df' bff ef,)\sustainOff] | %64
+\staff "2" \stemDown df,16[ df' g, ef' bf e,\sustainOff] df([ df' gf, df' bff ef,)\sustainOff] | %64
 
 \staff "1" \key df \major \time 6/8 \stemUp af''2.~ \\
-\staff "2" \stemUp df,4.(\sustainOn df( \\
-\staff "1" bf'4\rest \stemDown af16(\<-1[ bf-.] c-1-.[ df d-1-.-. ef-. f)\! gf)-4] \\
-\staff "2" \stemDown df,16[ c' gf c af ef)] df[ c' gf c af ef)\sustainOff] | %65
+\staff "2" \stemUp df,4.\sustainOn df \\
+\staff "1" bf'4\rest \stemDown af16(\<-1[ bf-.] c-1-.[ df d-1-.-. ef-. f)\! gf-4] \\
+\staff "2" \stemDown df,16([ c' gf c af ef)] df([ c' gf c af ef)\sustainOff] | %65
 
 \staff "1" \key df \major \time 6/8 \stemUp af''4 bf,8\rest bf\rest \ottava #1 \stemDown df'[ \stemUp \grace { bf'( } \stemDown g,)] \\
 \staff "1" \stemDown f'4  s2 \\
@@ -248,7 +248,7 @@ date: 2026-12-06 16:20:00
 \staff "2" \stemUp df,4.\sustainOn df\sustainOn \\
 \staff "2" \stemDown df,16[ df' g, df' bf e,\sustainOff] df[ df' gf, df' bff ef,\sustainOff] | %68
 
-\staff "1" \key df \major \time 6/8 \ottava #0 \stemDown af''4.~ af16(-.[ g-3-. gf-1-2-. f-. ef-2-.-. f-3] \\
+\staff "1" \key df \major \time 6/8 \ottava #0 \stemDown af''4.~ af16(-.[ g-3-. gf-1-2-. f-. ef-2-.-. f-3]) \\
 \staff "1" \stemUp af''2.-4->\sustainOn~ \\
 \staff "2" \stemUp df,4.\sustainOn df \\
 \staff "2" \stemDown df,16[ c' gf c af ef] df[ c' gf c af ef\sustainOff] | %69
@@ -330,7 +330,7 @@ Hood 另有一套分段：以主题回归为准，划成 1–25、26–45、46�
 
 第 8 小节是这条线索的一个小型总结。低音出现 **B♭♭**，向下解决到 A♭，再落到 D♭，完成 B♭♭–A♭–D♭ 这个动作——第一首夜曲里最重要的半音邻音关系，在这里被压缩成三拍。同一时刻右手向上跳一个八度，奏出高音的 **G♭** 并标 *sforzando*。G♭ 是 F 的上方半音邻音，但 Hood 指出：在这一阶段它只在低八度上得到解决，因为那个高八度随即被放弃了。到这里，短短八个小节里已经出现过：六度的旋律轮廓、半音邻音、A♮ 被改写成 B♭♭ 的等音关系、旋律音变成低音。第一首夜曲里布下的几条线索，在这里被压缩成了一个缩影。
 
-再往后是 B 段（18–25）。这一段在整个曲子里只出现一次，事件密度也最高：八度构成的强奏宣告、随即转成弱奏的"恳求"、再强、再弱。第 24 小节的和声开始真正转向——左手的分解音型变成了 **a–c♯–e**，一个货真价实的 A 大三和弦。A♮ 这个从第 5 小节起就一直在制造麻烦的音，此刻被扶正成了临时主音。它持续不了多久，第 26 小节主题就回来了，但这次接触已经预告了后面的第 34–38 小节。
+再往后是 B 段（18–25）。这一段在整个曲子里只出现一次，事件密度也最高：八度构成的强奏宣告、随即转成弱奏的"恳求"、再强、再弱。第 24 小节的和声开始真正转向——左手的分解音型变成了 **a–c♯–e**，一个货真价实的 A 大三和弦。A♮ 这个从第 5 小节起就一直在制造麻烦的音，此刻成了 ♭VI 的根音（也就是临时主音化的落点）。它持续不了多久，第 26 小节主题就回来了，但这次接触已经预告了后面的第 34–38 小节。
 
 ## 五、三次回归，三种装饰
 
@@ -354,9 +354,9 @@ Hood 另有一套分段：以主题回归为准，划成 1–25、26–45、46�
 
 第 41–45 小节是这首曲子的顶点，而它的写法相当克制：没有换拍，没有换速度，调号也没变。所有能量都来自同一件东西的密度上升——装饰音、内声部、和弦厚度、音区跨度。
 
-顶点本身可以数出来。G♭ 在高音区一共响了五次：第 42 小节一次，第 43 小节一次，第 44 小节两次，第 45 小节最后一次，然后散成三连音，回到主题。
+顶点本身可以数出来。第 42、43、44 小节的第二拍上各有一个重音的高音 **G♭**：装饰音先探一下，长音砸下来（四分音符，占掉小节中间两拍），紧接着又用十六分音符把同一个音重复一次。第 45 小节那一次写成 **F♯**，随即改写成 G♭，再落到 F♮——同一个键在四拍里被念了两遍名字，然后收回成 F。所以更准确的说法是：G♭ 在高音区砸了三次，第四次以 F♯ 的面目出现、又被改回来。
 
-低音在这五小节里走一条完整的半音上行：从 A 起步，逐格爬到 C♯，再折回属音 A♭。**顶点的力度来自低音的位移，不是来自旋律的加花。** 旋律在高处反复敲同一个 G♭，而地面在它下面一格一格往上顶——这才是那五下 G♭ 为什么一下比一下重。
+低音在这五小节里走一条半音上行：**A**（第 41 小节）—**B♭**—**C♭**—**C♯**（第 44 小节还有 C 与 D）—最后折回属音 **A♭**。C♭ 与 C♯ 是同一个键的两种写法：顶点内部就发生了等音改写，调号里的降号正是在这里被升号顶掉、又被顶回来。**顶点的力度来自低音的位移，不是来自旋律的加花。**
 
 ## 七、尾声：把话说完，然后让它散掉
 
@@ -383,30 +383,121 @@ Hood 把尾声读成"两次尝试"。第一次要落下层的 d♭₂，却没�
 
 Hood 还提了一个对演奏者有用的点：Op.27 两首连奏时，第二首的结尾会让第一首听起来更完整。这不是要求必须连着弹——很多伟大的钢琴家都是分开弹的——但知道这层关系之后，第二首尾声的分量会不一样。
 
+## 九、逐段细读：半音邻音怎样组织全曲
+
+这一节不再逐小节复述音高。复述音高只能证明我读过谱，说不清音乐在做什么；换成功能和声的语言之后，同样的谱面事实才显出模式来。术语依 Open Music Theory（下称 OMT）：主功能 T、下属功能 S、属功能 D；延长、换位延长（change-of-figure prolongation）、各类终止（半终止 HC、完满正格终止 PAC、不完满正格终止 IAC、属上的四—三悬挂即 simple cadence）、调式交替（mixture）、副属和弦（applied chord，如 V7/vi）、临时主音化（tonicization）与转调的界线、停在属上（standing on the dominant）、半音模进、共同音减七和弦（CT°⁷）。凡 Hood 或波兰音乐学报已有的判断，标（Hood）、（PMJ）；其余是我按谱面读出来的。
+
+先固定两个音。按 OMT 的唱名，降 D 大调里 do = D♭、re = E♭、mi = F、fa = G♭、sol = A♭、la = B♭、ti = C；降六级写作 le（= B♭♭，谱面上通常写成 A♮），降七级写作 te（= C♭）。OMT 把 ti 与 le 列为最突出的两个倾向音：ti 必须向上到 do，le 通常向下到 sol。这首曲子的全部张力可以归结成一个问题——le 往哪边走：向上到 la，音乐就滑向 vi 与 ♭VI；向下到 sol，音乐就回到属。
+
+**开篇（1–8）：一次主功能延长，一次半终止**
+
+第 1–4 小节是标准的 T———。左手一直是 D♭ 上的分解三和弦，右手在其上换位（F–E♭–D♭–F、A♭、B♭、C）。低音不动、上方声部改换，OMT 称这种写法为换位延长——四个小节其实只是一个和弦。旋律从 mi（F）进入而不是 do，Hood 指出这是两首夜曲共同的起法（Hood）；从功能上说，它让主和弦一出现就带着"尚未落到根上"的引力。
+
+第 4 小节末两组半音邻音并置：me（E♮）→mi（F）与 ti（C）→do（D♭）。前者是从小调借来的三音，调式交替最轻的一种；后者是必须解决的导音。两个倾向音在同一拍里并排出现，把升、降两个方向的拉力同时摆出。
+
+第 5–8 小节整体转入下属：第 5–6 小节是 ii4/2，第 7 小节的 vii°7 只是经过，把 ii4/2 送到 ii6；第 8 小节前半在 B♭♭ 低音上仍是 ii 的形态（五音被换成 le），后半落到 A♭7。第 8 小节停在根音位置的属七上，按 OMT 的终止分类，这就是半终止（HC）：乐句以 V 收尾，不解决。
+
+这一段真正的和声事件是 le。第 5 小节右手的 A♮ 占满整小节，它不是装饰音——ii 的五音 B♭ 被压低半音换成了它。第 6 小节 le 上行到 la（A♮→B♭），旋律落定，左手同一位置随之改音；第 7 小节它在内声再答一次。到第 8 小节，低音写成 B♭♭（即 le），向下解决到 A♭（sol）。同一个音，在上方声部向上走，在低音向下走——两条出路在这里第一次同时出现，整首曲子就在这两条路之间来回。
+
+**B 段（17–25）：le 从邻音升格为和弦根音**
+
+第 17 小节后半低音又落回 B♭♭，右手在弱拍给出带重音的 E♭–G♭；Hood 说一个切分的 G♭ 重新挑起了 B♭♭–A♭ 的问题（Hood）。换成功能语言，就是下属区收束时 le 又被推回低音，而属（A♭）迟迟不来。第 18 小节前半出现 A♭7，后半低音第三次写成 B♭♭，和弦是 A–E♭–G♭——A°7 缺了三音 C 的残形。
+
+第 22 小节前半是 A°7 的完整形式（C–E♭–G♭–A♮，以 C 为低音）；后半低音落到 C♭（te），♭VII 的位置上，A♮ 以共同音留在和弦里没有散去。第 23 小节把低音 C♭ 改写成 B，后半的 E7（E–G♯–B–D，低音 B 的六五位置）是 V6/5/♭VI，直接推向下一小节；第 24 小节落到 a–c♯–e（低音 A），旋律里 C♯ 与 D♭ 并置，后半低音又改回 B♭♭，第 25 小节接 A♭ 属持续。
+
+这个 A 大三和弦就是 ♭VI。按 OMT 的写法 ♭VI = le–do–me，在降 D 大调里应拼作 B♭♭–D♭–F♭。Hood 说 A♮ 被改写为 B♭♭、C♮ 被改写为 D♭（Hood），说的正是这件事：第 5 小节那个"错音"，在这里成了 ♭VI 的根音。所以第 24 小节不宜只读成"临时拿 A 当主音"——它是 le 第一次从邻音升格为和弦根。它只维持到第 26 小节主题回来，但已经把第 34 小节之后的路标立好了。按 OMT 的判据，这还不能算转调：转调必须在新调上出现终止，这里没有；它只是一次临时主音化。
+
+**副句（9–17）：模进与两个副属和弦**
+
+第 9 小节的和弦是 D♭–E–G–B♭，等音即 D♭°7，与随后的主和弦共根，是 OMT 所说的共同音减七和弦（CT°⁷）：根音不变，只给主功能加一层摩擦。它是全曲反复出现的减七音响之一，根音在 do 上；后面第 22、41 小节的减七和弦，根音则都在 le 上。
+
+第 10–13 小节延长 vi：右手成片的三度、六度双音，第 11 小节后半左手给出 F7（低音 F），即 V7/vi——副属和弦，功能仍记在降 D 大调里。第 13 小节后半到第 15 小节换成 V7/ii（B♭7）与 ii（E♭m）交替，把下属短暂地临时主音化；第 16 小节落回 ii。第 15–16 小节上方固定在一个 B♭ 上，下方声部半音级爬升（B–C–C♯–D–E♭–E–F）；第 41–45 小节的顶点会用同一个手法，只是规模大得多。第 17 小节 ii 之后低音又落到 le，副句就在这个未决的音上结束。
+
+**升号区（33–40）：一次没有完成的转调**
+
+第 33 小节还是主和弦；第 34 小节低音原地写成 C♯，和弦是 A–C♯–E，即 ♭VI 的第一转位。Hood 把这一步读作等音改写：D♭ 变成 C♯，降号侧暂时让位给升号侧（Hood）。第 35–36 小节低音走到 G♯ 与 A，第 37 小节出现 D♯ø7（D♯–F♯–A–C♯），正是升 c 小调的 ii°7；第 38 小节是 G♯7，升 c 小调的 V7。耳朵到这里期待的是升 c 小调——也就是第一首夜曲的调（Hood）。
+
+但升 c 小调始终没有真正到来：第 39–40 小节是整小节的 G♯ 持续，属被延长成 OMT 所说的"停在属上"，而不是解决。按 OMT 的判据，没有新调上的终止就不是转调；这一段因此只能算一次以 ♭VI 为临时主音的扩展，而它最终停在属上，把问题原样递给了顶点。Hood 另有定位：这一整段是第 24–26 小节那个"主题前置段"的放大（Hood）。这与上面的读法吻合——第 24 小节只是把 le 扶成根，第 34 小节则把同一个 ♭VI 铺成了一个调性区域。
+
+**顶点（41–45）：一个减七和弦的连续换名**
+
+第 41 小节是全曲等音关系的枢轴。前半低音 A，和弦写作 A–B♯–D♯–F♯，即升 c 小调的 vii°7；后半还是低音 A，和弦改写成 A–C♭–E♭–G♭，即建立在 le 上的减七和弦。四个音一个没变，名字全换了——这是 Hood 例 5 之前的那一步（Hood）。
+
+从这里开始的低音是一条半音上行：A（41）—B♭（42）—C♭（43）—C/C♯/D（44）—F→A♭（45）。Hood 认为顶点张力的主要来源就是这条位移（Hood）。比"张力"更具体的是，它经过的和弦大多还是那同一个减七：第 43 小节的 C♭–E♭–G♭–A 与第 44 小节前半的 A–C–E♭–G♭ 是同一组音，只是换了一个根音来拼。减七和弦对称，所以可以随着低音一小节一小节地挪，而和弦性质不变——这正是 OMT 所说的半音模进得以成立的条件。中间只有第 42 小节的 E♭m/B♭（ii6）不是减七，它是这句怪东西里唯一的稳定点。
+
+所以我读作：顶点不是新材料，而是把降号侧那组"借用和弦"用最强力度重说了一遍，只不过借用的核心变成了 le 上的减七。PMJ 从另一个角度给出旁证：高音 G♭ 是整首曲子的顶点音，第 42–45 与 57 小节是它最响的落点（PMJ）；G♭ 恰好是这个减七的七音。
+
+第 45 小节是收口：低音从 F 走到 A♭，和声从 F7（V7/vi）落到 A♭7（V7）；高音先写 F♯、随即改写成 G♭、再落到 F♮（Hood 例 5）。属回来了，le 退场。
+
+**终止（60–62）：属上的四—三悬挂与完满终止**
+
+第 58–59 小节是顶点之后的退潮：I6–vi–I6–ii6/5，功能从主滑到下属，力度与音区一起收。第 60–61 小节把属铺满：低音 A♭，上面叠着 D♭（四音）与 E♭（五音），第 61 小节再加入 G♭ 与 C，成为 A♭7。四音 D♭ 一直悬在属上，OMT 把"属上的四—三悬挂"称作 simple cadence，正是这里发生的事。
+
+第 62 小节落到 D♭，高音是 do，属在前、主在后且都在根音位置——按 OMT 的分类这是完满正格终止（PAC）。Hood 强调第二首比第一首结实（Hood），在功能上就是这一点：第一首的收尾没有根音位置的属支撑，这里有一个完整的 V7–I。
+
+**尾声（62–77）：半音模进与两次落点**
+
+第 62 小节后半开始，右手连续给出四对三全音：C–G♭、C♭–F、B♭–E、B♭♭–E♭，两个声部各自半音下行（C–C♭–B♭–B♭♭ 与 G♭–F–E–E♭）。OMT 把保持音程大小与性质、整体移位的手法叫半音模进；这里移位的单位正是半音，而音程始终是三全音。
+
+这组模进说了两遍：第 62–64 小节一遍，第 66–68 小节又原样一遍（第 65 小节是两次之间的属和弦）。我按谱面读出的这一点与 Hood 的"两次尝试"可以对上：第一次尝试要落下的 d♭₂ 没有落成，第 69 小节的 A♭ 被给了整整一小节的分量（Hood）；第二次尝试在第 70 小节成功，强拍上 D♭ 在 A♭ 之下到达（Hood）。这个收束里裹着 B♭♭–A♭–D♭，正是第 8 小节做过的动作。
+
+第 71–77 小节是最后的主功能延长：低声部在第 72 小节再提醒一次 B♭–A♭（Hood 把这句比作第一首夜曲第 22、89 小节的动机），第 74 小节左手独自把分解走完，第 75 小节把音区推到全曲最高，第 77 小节落在 D♭ 大三和弦上，高音是 do。开头那个"从三音进入、迟迟不落到根上"的悬念，最后用主和弦加一个明确的 do 收住。
+
+| 小节 | 功能 | 主要事件 |
+|---|---|---|
+| 1–4 | T——— | 换位延长；mi 起句；me→mi 与 ti→do |
+| 5–8 | S → D，HC | le 进入并两次解决（→la、→sol）；停在根音位置 V7 |
+| 9–17 | T 延长 + 副属 | CT°⁷；vi 被 V7/vi 临时主音化；ii 被 V7/ii 临时主音化 |
+| 18–25 | ♭VII → ♭VI | le 再次占低音；V6/5/♭VI；♭VI 到达 |
+| 26–33 | T | 主题原样回归 |
+| 34–40 | ♭VI → V/♯c | 等音改写；ii°7 与 V7 指向升 c；停在属上 |
+| 41–45 | 模进 → D | 减七的连续换名；ii6 作稳定点；V7/vi → V7 |
+| 46–53 | T → 华彩 | 主题第三次回归；te（C♭）在 49–53 小节停留、移向 B♭ |
+| 54–61 | S/D 扩张 → V | 副句扩张；G♭ 再现；属上的四—三悬挂 |
+| 62–77 | T（含扩展） | 半音模进两遍；两次落点；主功能收束 |
+
+## 十、这些材料各自交代了什么
+
+写这一节的目的不是凑参考书目，而是把"哪些结论有文献支撑、哪些是我读谱得出的"分开。按覆盖范围排：
+
+| 来源 | 提供的小节级细节 | 没覆盖到的 |
+|---|---|---|
+| Hood 2010 | 全文最细：第 5–8 小节邻音的迁移、第 17 小节 G♭ 的再挑起、第 23–24 小节的等音改写、第 32 小节高音 G♭ 的双层解决、第 34–46 小节的升号区与例 5 的声部进行、第 45–46 小节的版本分歧、第 49–53 小节 C♭ 的处理、尾声的两次尝试与第 70–72 小节的收束 | 第 9–16、18–22、26–31、54–61 小节几乎不涉及；不给和声的逐音分析 |
+| Polish Music Journal（音轴技法） | 第 4 小节 B♭/C 的力度与括号处理；例 2 标出第 10、14、18 小节的旋律节点；高音 G♭ 在第 42–45、57 小节的顶点角色 | 只谈"音轴"，不谈节奏、织体、力度细节；第 2 小节以后的大段不涉及 |
+| MusiLLection 2026 | 曲式定位（自由分节/轮转）、77 小节的规模、结尾"向琴键顶端退去"的听感、第二首有誊清稿作雕版底本 | **对第二首没有小节级分析**（文中提到的第 29、84 小节属第一首） |
+| Mesi Rendon 2025 | 第 32 小节附近的练习经验（右手四连音组）、整体聆听导向的描述 | 无小节编号，属演奏笔记 |
+| NIFC 条目 | 体裁定位的一句话 | 无分析 |
+| 本文的逐段分析 | 全部 77 小节的和声骨架、功能划分与力度记号，均在标注谱上逐一核对 | 第 52 小节华彩的拼法、第 60 小节装饰音链的细节受 OMR 限制，只取可确认的部分 |
+
+由此得到的判断是：**Hood 是唯一提供成体系小节级论证的来源，但她有意省略了 A 段内部的大量重复**（第 26–31 小节在她笔下只是"和前面一样"），而重复处的细微差别恰恰是这首夜曲最需要听的地方。第 9–16、18–22、54–61 这几段，本文的逐段分析没有文献可依，属于读谱所得，凡有疑处已在正文中标明（如第 53 小节的低音）。
+
 ## 附：本文引用的小节和谱面依据
 
 本文的小节号对应 Rubinstein 录音的 OMR 标注谱（77 小节，6/8，降 D 大调；我们手头有两个 Rubinstein 视频，交叉校对过）。这份谱是机器识别的结果，个别小节仍有误读——其中第 39 小节附近的连音堆叠、以及第 50–53 小节的装饰性片段在谱面上是碎裂的。下面列的引用只包括我在谱面上能逐音核对的音高与和声骨架，凡有疑处均已回避。
 
 | 小节 | 谱面上的事实 | 对应文中的说法 |
 |---|---|---|
-| 1 | 左手 d♭ 起，右手第三拍进入 | 与 No.1 平行的开场；地基的建立 |
+| 1 | 左手 d♭ 起，右手整小节休止 | 与 No.1 平行的开场；地基先于主题 |
 | 2 | 旋律从 f 开始（三音） | 主题不从主音起，留下解决引力 |
 | 4 | 出现 E♮→F、C→D♭ | 半音邻音并置 |
 | 5 | 右手 A♮ 占满整小节 | 用"错音"制造悬念 |
 | 6 | A♮ 上行到 B♭ | 悬念的第一次回答 |
 | 8 | 低音 B♭♭→A♭，右手下行装饰花音 | 等音关系与旋律沉入低音 |
 | 10–13 | 平行三度/六度的和弦织体 | 第二声部进入，"独白"变"对话" |
-| 17–21 | 强奏八度宣告与弱奏段落交替 | B 段只在全曲出现一次 |
-| 24 | 左手分解为 a–c♯–e | A 大三和弦，临时拿 A♮ 当主音 |
+| 17 | 低音落回 B♭♭，右手弱拍 E♭–G♭ 双音带重音 | B♭♭–A♭ 的问题被 G♭ 重新挑起 |
+| 18–21 | 整小节 B♭♭ 八度（*sf*）与弱奏段落交替；19 起出现 F♭、C♭ | B 段只在全曲出现一次 |
+| 23 | 低音 C♭→B，后半为 E–G♯–B–D | 全曲第一个升号 G♯；等音改写 |
+| 24 | 左手分解为 a–c♯–e；旋律内 C♯ 与 D♭ 先后出现 | A 大三和弦即 ♭VI（B♭♭–D♭–F♭）的等音写法；le 由邻音变成和弦根音 |
 | 26 | 主题原样回归 | 第一次回归 |
 | 32 | 极高音区的 *leggissimo* 连音组 | 第一次脱离中音区 |
 | 33→34 | 低音 D♭ 改写为 C♯ | 等音改读，进入升号记法与 A 大调 |
 | 36–38 | 低音 A→D♯→G♯ | A 大调走向升 G 属和声 |
-| 41–43 | 低音 A→B♭→C♭ | 顶点的半音上行 |
-| 42–45 | 高音 G♭ 出现五次 | 顶点被数出来 |
+| 41–45 | 低音 A→B♭→C♭→C♯（44 还有 C、D）→A♭ | 顶点的半音上行；C♭/C♯ 在顶点内部换名 |
+| 42–44 | 每小节第二拍一个重音高音 G♭，装饰音领入 | 顶点被数出来 |
+| 45 | 高音 F♯→G♭→F♮，随后散成三连音 | 等音改写与收回（Hood 例 5） |
 | 49 | 右手 C♭ 占满整小节，*forte* | 第三个半音邻音，姿态而非威胁 |
 | 51 | 装饰音写成的华彩，从 C♭ 移向 B♭ | 邻音动机的密集重复 |
-| 53 | 低八度 B♭ 解决，低音 D♭ | 第 54 小节的先行进入 |
+| 53 | B♭ 落定，低音 D♭（谱面此处 OMR 漏降号） | 第 54 小节的先行进入；D♭→E♭ |
 | 54–61 | 副句扩展，装饰更细 | 第三次回归 |
 | 55 | 向上的六度跳进 | 主题手势重现，*appassionato* 的引子 |
 | 57 | 低音 G♭，*con forza* | 曾制造麻烦的邻音降级为装饰 |
@@ -415,7 +506,7 @@ Hood 还提了一个对演奏者有用的点：Op.27 两首连奏时，第二首
 | 69 | 上行线条的高点 A♭，持续一整小节 | 第一次尝试未落到 d♭₂，A♭ 被加权 |
 | 70 | 强拍上降 D 在 A♭ 之下到达 | 第二次尝试成功 |
 | 72 | 低声部再现 B♭–A♭ | 核心邻音的最后一次提醒 |
-| 74 | F–D♭ 总结后左手单独响 | 与第一首夜曲相同的收法 |
+| 74 | 右手留 F–D♭ 全音符，左手独自走完分解 | 与第一首夜曲相同的收法 |
 | 77 | F–D♭ 加延长记号 | 用开头的两个音作答 |
 
 ## 参考资料
@@ -424,6 +515,7 @@ Hood 还提了一个对演奏者有用的点：Op.27 两首连奏时，第二首
 - Mesi Rendon, "F. Chopin's Nocturne Opus 27 No. 2 in D♭ Major: an Analysis", 2025. <https://mesirendon.com/articles/chopin-nocturne-op-27-no-2-in-db-major/>
 - MusiLLection, "Frédéric Chopin — Nocturnes, Op. 27 (Analysis)", 2026. <https://www.musillection.com/2026/04/frederic-chopin-nocturnes-op-27-analysis.html>
 - Polish Music Journal, "Chopin's Integrative Technique and its Repercussions for 20th-Century Music", vol. 2. <https://polishmusic.usc.edu/research/publications/polish-music-journal/vol2/chopin-integrative-technique/>
+- Open Music Theory (2nd ed.), 尤其 "Harmonic Functions", "Cadence Types", "Modal Mixture", "Harmonic Syntax: Prolongation", "Applied Chords", "Chromatic Sequences" 诸章. <https://viva.pressbooks.pub/openmusictheory/> 本文第九节的功能标记、终止分类与"le/ti 倾向音"的说法均依此书。
 - Fryderyk Chopin Institute (NIFC), "Nocturne in D flat major, Op. 27 No. 2". <https://chopin.nifc.pl/en/chopin/kompozycja/271>
 - Greg Niemczuk 的讲座分析（被 Mesi Rendon 引用，涉及尾声"恋人分离—重逢"的解读）：<https://www.youtube.com/watch?v=BY7iNXKR2GI>
 - Tonebase 的逐小节课程大纲：<https://www.tonebase.co/tracks/piano-chopin-nocturne-d-flat-op-27-no-2>
