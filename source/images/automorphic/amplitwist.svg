@@ -31,7 +31,7 @@ z
    <g id="line2d_1">
     <path d="M 10.8 208.511719 
 L 259.2 208.511719 
-" clip-path="url(#p9880d06d51)" style="fill: none; stroke-dasharray: 3.5,3.5; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-opacity: 0.7; stroke-width: 0.7"/>
+" clip-path="url(#pd3b3004f73)" style="fill: none; stroke-dasharray: 3.5,3.5; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-opacity: 0.7; stroke-width: 0.7"/>
    </g>
    <g id="text_1">
     <!-- z = 0.50 + 0.90i -->
@@ -561,7 +561,7 @@ z
    </g>
    <g id="line2d_2">
     <defs>
-     <path id="m3ce1d7d4d9" d="M 0 2.25 
+     <path id="m5d786ebb06" d="M 0 2.25 
 C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
 C 2.012926 1.169055 2.25 0.596707 2.25 0 
 C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
@@ -573,8 +573,8 @@ C -1.169055 2.012926 -0.596707 2.25 0 2.25
 z
 " style="stroke: #33363b"/>
     </defs>
-    <g clip-path="url(#p9880d06d51)">
-     <use xlink:href="#m3ce1d7d4d9" x="135" y="208.511719" style="fill: #33363b; stroke: #33363b"/>
+    <g clip-path="url(#pd3b3004f73)">
+     <use xlink:href="#m5d786ebb06" x="135" y="208.511719" style="fill: #33363b; stroke: #33363b"/>
     </g>
    </g>
    <g id="text_4">
@@ -750,7 +750,7 @@ z
    <g id="line2d_3">
     <path d="M 283.203692 208.511719 
 L 531.603692 208.511719 
-" clip-path="url(#p12c538295f)" style="fill: none; stroke-dasharray: 3.5,3.5; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-opacity: 0.7; stroke-width: 0.7"/>
+" clip-path="url(#pd762e3eaaf)" style="fill: none; stroke-dasharray: 3.5,3.5; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-opacity: 0.7; stroke-width: 0.7"/>
    </g>
    <g id="text_6">
     <!-- z = 1.20 + 1.60i -->
@@ -858,8 +858,8 @@ z
 " style="fill: #e08a1e; stroke: #e08a1e; stroke-width: 2.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_4">
-    <g clip-path="url(#p12c538295f)">
-     <use xlink:href="#m3ce1d7d4d9" x="407.403692" y="208.511719" style="fill: #33363b; stroke: #33363b"/>
+    <g clip-path="url(#pd762e3eaaf)">
+     <use xlink:href="#m5d786ebb06" x="407.403692" y="208.511719" style="fill: #33363b; stroke: #33363b"/>
     </g>
    </g>
    <g id="text_9">
@@ -910,7 +910,7 @@ z
    <g id="line2d_5">
     <path d="M 555.607385 208.511719 
 L 804.007385 208.511719 
-" clip-path="url(#p9a34fb5d3d)" style="fill: none; stroke-dasharray: 3.5,3.5; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-opacity: 0.7; stroke-width: 0.7"/>
+" clip-path="url(#p87d05a1ced)" style="fill: none; stroke-dasharray: 3.5,3.5; stroke-dashoffset: 0; stroke: #9aa0a6; stroke-opacity: 0.7; stroke-width: 0.7"/>
    </g>
    <g id="text_11">
     <!-- z = 0.35 + 2.20i -->
@@ -997,8 +997,8 @@ z
 " style="fill: #e08a1e; stroke: #e08a1e; stroke-width: 2.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_6">
-    <g clip-path="url(#p9a34fb5d3d)">
-     <use xlink:href="#m3ce1d7d4d9" x="679.807385" y="208.511719" style="fill: #33363b; stroke: #33363b"/>
+    <g clip-path="url(#p87d05a1ced)">
+     <use xlink:href="#m5d786ebb06" x="679.807385" y="208.511719" style="fill: #33363b; stroke: #33363b"/>
     </g>
    </g>
    <g id="text_14">
@@ -3775,13 +3775,13 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p9880d06d51">
+  <clipPath id="pd3b3004f73">
    <rect x="10.8" y="84.311719" width="248.4" height="248.4"/>
   </clipPath>
-  <clipPath id="p12c538295f">
+  <clipPath id="pd762e3eaaf">
    <rect x="283.203692" y="84.311719" width="248.4" height="248.4"/>
   </clipPath>
-  <clipPath id="p9a34fb5d3d">
+  <clipPath id="p87d05a1ced">
    <rect x="555.607385" y="84.311719" width="248.4" height="248.4"/>
   </clipPath>
  </defs>
