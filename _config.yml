@@ -89,6 +89,29 @@ ignore:
 # Extensions
 theme: volantis
 
+# The theme (cloned by CI, not tracked here) ships a CSP whose script-src lacks
+# WebAssembly permission, which aborts the score player's wasm instantiation.
+# Override the directive here rather than editing the theme.
+theme_config:
+  csp:
+    enable: true
+    content: "
+      default-src 'self' https:;
+      block-all-mixed-content;
+      base-uri 'self' https:;
+      form-action 'self' https:;
+      worker-src 'self' https:;
+      connect-src 'self' https: *;
+      img-src 'self' data: https: *;
+      media-src 'self' https: *;
+      font-src 'self' data: https: *;
+      frame-src 'self' https://giscus.app https://*.bilibili.com https://*.youtube.com https://*.163.com;
+      manifest-src 'self' https: *;
+      child-src https:;
+      script-src 'self' https: 'unsafe-inline' 'wasm-unsafe-eval' *;
+      style-src 'self' https: 'unsafe-inline' *;
+    "
+
 # Markdown renderer (hexo-renderer-markdown-it)
 ## KaTeX runs at build time: $...$ inline, $$...$$ display.
 ## markdown/katex.cjs wraps markdown-it-texmath with the KaTeX engine.
