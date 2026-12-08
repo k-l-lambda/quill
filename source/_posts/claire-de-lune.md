@@ -369,7 +369,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \clef "treble" \key df \major \time 9/8 \time 9/8 \tempo "Andante très expressif" r8\pp \staff "2" <f af>(_\markup "T" \staff "1" <f' af>~ <f af>4. <df f>)~ \chords "D♭" \\
+\staff "1" \clef "treble" \key df \major \time 9/8 \time 9/8 \tempo "Andante très expressif" 4=92 r8\pp \staff "2" <f af>(_\markup "T" \staff "1" <f' af>~ <f af>4. <df f>)~ \chords "D♭" \\
 \staff "1" \stemDown s2. s4. \\
 \staff "2" \clef "treble" \key df \major \stemUp r8 <f af>4~ <f af>2. \\
 \staff "2" \stemDown s2. s4. | %1
@@ -379,7 +379,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major <df' f>8[( <c ef> <df f>] <c ef>2.)~ \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 <df' f>8[( <c ef> <df f>] <c ef>2.)~ \\
 \staff "2" <gf' bff>2.~_\markup "vii°7/vi" \chords "A°7" <gf bff>4. | %2
 
 \staff "1" \time 9/8 <c' ef>8( <bf df>_\markup "vi7" \chords "B♭m7" <c ef> \stemUp \times 3/2 { df8[ f~] } \times 3/2 { f8[ df~] } \\
@@ -397,7 +397,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major c'8[( bf c] bf[ ef bf] af[ bf af~] \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 c'8[( bf c] bf[ ef bf] af[ bf af~] \\
 \staff "1" gf'2. gf4. \\
 \staff "2" ef2. ef4. \\
 \staff "2" df2. c4. | %5
@@ -424,7 +424,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major r8 <f, af>4 \stemNeutral <f'' af>4. <df f>)~ \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 r8 <f, af>4 \stemNeutral <f'' af>4. <df f>)~ \\
 \staff "2" \stemNeutral <df, af'>8_\markup "I" \chords "D♭" \staff "1" <f' af> \staff "2" \clef "treble" <f' af>~ <f af>2. | %9
 ```
 
@@ -432,7 +432,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major \stemUp <df' f>8[( ef f] ef2.)~ \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 \stemUp <df' f>8[( ef f] ef2.)~ \\
 \staff "1" r8 <gf' bf>4~ <gf bf>2. \\
 \staff "2" \clef "bass" r8 <df, gf bf df>4~_\markup "IVmaj7" \chords "G♭maj7" <df gf bf df>2. \\
 \staff "2" \stemDown <gf, df'>2. s4. | %10
@@ -463,7 +463,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major \tempo "Tempo rubato" \stemNeutral \times 3/2 { r8 <f' bf f'>-_(~ } <f bf f'>8[ <ef bf' ef>-_ <ef bf' ef>-_] <ef bf' ef>-_[ <df bf' df>-_ <df bf' df>-_] \\
+\staff "1" \time 9/8 \key df \major \tempo "Tempo rubato" 4=92 \stemNeutral \times 3/2 { r8 <f' bf f'>-_(~ } <f bf f'>8[ <ef bf' ef>-_ <ef bf' ef>-_] <ef bf' ef>-_[ <df bf' df>-_ <df bf' df>-_] \\
 \staff "2" \clef "bass" \times 3/2 { r8\pp <f gf bf>-_~ } <f gf bf>[_\markup "parallel" <ef gf bf>-_ <ef gf bf>-_] <ef gf bf>-_[ <df gf bf>-_ <df gf bf>-_] \\
 \staff "2" <ef,, ef,>2._\markup "E♭ pedal" s4. | %15
 
@@ -483,7 +483,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major \times 3/2 { <bf' gf' bf>8[( <gf gf'> <af ef' af> <c c'> <bf gf' bf> <gf gf'>]) } \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 \times 3/2 { <bf' gf' bf>8[( <gf gf'> <af ef' af> <c c'> <bf gf' bf> <gf gf'>]) } \\
 \staff "2" \clef "bass" r8. \stemDown \times 3/2 { gf8[ af c bf gf] } \\
 \staff "2" <af, af,>2._\markup "V7" \chords "A♭7" s4. \\
 \staff "2" s4. \stemUp <c ef>4. <ef gf>4. | %19
@@ -517,7 +517,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major \stemNeutral \ottava #1 <af'' df af'>2.-_\arpeggio <af df af'>4.-_\arpeggio \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 \stemNeutral \ottava #1 <af'' df af'>2.-_\arpeggio <af df af'>4.-_\arpeggio \\
 \staff "2" <f af df f>2.-_\arpeggio_\markup "I6" \chords "D♭/F" <ff af bf df ff>4.-_\arpeggio_\markup "i" \chords "D♭m6" | %25
 
 \staff "1" \time 9/8 <af'' df af'>2.-_\arpeggio \ottava #0 <af, ef' af>4.-_\arpeggio \\
@@ -528,7 +528,7 @@ date: 2026-12-08 18:40:13
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major <af'' df af'>2.-_\arpeggio \ottava #0 <af, ef' af>4.-_\arpeggio \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 <af'' df af'>2.-_\arpeggio \ottava #0 <af, ef' af>4.-_\arpeggio \\
 \staff "2" <ef gf af df ef>2.-_\arpeggio_\markup "ii" \chords "E♭m7" <af, ef' gf c>4.-_\arpeggio_\markup "V7" \chords "A♭7" | %26
 
 \staff "1" \time 9/8 \tempo "Un poco mosso" \stemUp \pp <f af>2.(_\markup "I (IAC)" \chords "D♭" <af cf>4_\markup "I7" \chords "D♭7" df8) \\
@@ -544,7 +544,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major \tempo "Un poco mosso" \stemUp \pp <f af>2.(_\markup "I (IAC)" \chords "D♭" <af cf>4_\markup "I7" \chords "D♭7" df8) \\
+\staff "1" \time 9/8 \key df \major \tempo "Un poco mosso" 4=92 \stemUp \pp <f af>2.(_\markup "I (IAC)" \chords "D♭" <af cf>4_\markup "I7" \chords "D♭7" df8) \\
 \staff "2" \clef "bass" \stemNeutral df,,16[( af' df f \staff "1" af df] \staff "2" f,,16[( c' f \staff "1" af c f] \staff "2" af,,16[( ff' af \staff "1" cf ff af] \staff "2" \\
 \staff "2" df,,4. f af | %27
 
@@ -557,7 +557,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major <f df'>4(\<_\markup "I" \chords "D♭" <af ef'>8 <df f>4. <f, df'>4 <df' f>8) \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 <f df'>4(\<_\markup "I" \chords "D♭" <af ef'>8 <df f>4. <f, df'>4 <df' f>8) \\
 \staff "2" \clef "bass" df,,16[( af' df f af df] f[ af f df af f] af[ f df af df af]) | %29
 
 \staff "1" \time 9/8 <ef' g>8\!(_\markup "V/V" \chords "E♭" <df f> <bf df> <bf df>4.) r \\
@@ -569,7 +569,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major bf'2.(\p c4 f8) \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 bf'2.(\p c4 f8) \\
 \staff "1" \stemDown s2. s4 af'16 f \\
 \staff "2" \clef "bass" \stemNeutral af,16[(_\markup "V9" \chords "A♭9" ef' gf bf \staff "1" c gf'] \staff "2" gf,,16[( df' gf bf \staff "1" df gf] \staff "2" f,,16[(\< c' f af\! c8] \\
 \staff "2" af,4. gf f | %31
@@ -584,7 +584,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major gf''4.(~ gf8.[ f8. d8. ef8.] \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 gf''4.(~ gf8.[ f8. d8. ef8.] \\
 \staff "1" s4. gf''16[ gf, bf f' gf, bf] d[ gf, bf ef gf, bf] \\
 \staff "2" \clef "bass" ef,,16[( bf' ef gf bf ef]_\markup "E♭ pedal" \chords "E♭m" s2. \\
 \staff "2" ef,,4. gf''8.[ f8. d8. ef8.] | %33
@@ -598,7 +598,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \time 9/8 \key df \major <f' af>2.( <af cf>4_\markup "I7" \chords "D♭7" df8) \\
+\staff "1" \time 9/8 \key df \major \tempo 4=92 <f' af>2.( <af cf>4_\markup "I7" \chords "D♭7" df8) \\
 \staff "1" s2. s4. \\
 \staff "2" \clef "bass" df,16[( af' df f \staff "1" af df] \staff "2" af,16[( c f \staff "1" af c f] \staff "2" cf,16[( ff af_\markup "♭III6" \chords "E/G♯" \staff "1" cf ff af] \staff "2" \\
 \staff "2" df,4. f af | %35
@@ -614,7 +614,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key cs \minor \time 9/8 \ottava #1 \tempo "En animant" \key cs \minor cs''4(_\markup "i7" \chords "C♯m7" gs8) e'4( cs8) gs'4( e8) \\
+\staff "1" \key cs \minor \time 9/8 \ottava #1 \tempo "En animant" 4=92 \key cs \minor cs''4(_\markup "i7" \chords "C♯m7" gs8) e'4( cs8) gs'4( e8) \\
 \staff "1" cs''8.[ cs,16 gs' e] e'8.[ e,16 cs' gs] gs'8.[ gs,16 e' b] \\
 \staff "2" \clef "treble" \key cs \minor \stemUp cs16[ e gs b8.] e,16[ gs b cs8.] gs16[ b cs e8.] \\
 \staff "2" \clef "bass" b4. cs e | %37
@@ -650,7 +650,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key df \major \time 9/8 \tempo "Calmato" \key df \major <df ef>2.( <ef gf>4 <ef gf bf>8) \\
+\staff "1" \key df \major \time 9/8 \tempo "Calmato" 4=92 \key df \major <df ef>2.( <ef gf>4 <ef gf bf>8) \\
 \staff "1" gf4(\pp af8 bf4 df8 c4.) \\
 \staff "2" \clef "bass" \key df \major af,16[( ef' af,_\markup "V pedal" \chords "A♭" ef' af, ef'] af,[ ef' af, ef' af, ef'] af,[ ef' af, ef' af, ef'] | %43
 
@@ -671,7 +671,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key df \major \time 9/8 ef'2.( gf4 bf8)_\markup "ii6" \chords "E♭m" \\
+\staff "1" \key df \major \tempo 4=92 \time 9/8 ef'2.( gf4 bf8)_\markup "ii6" \chords "E♭m" \\
 \staff "1" \stemDown ef'16[ ef,( gf bf gf ef)] r ef[( gf bf gf ef)] s4. \\
 \staff "2" \clef "treble" \stemUp df2. \stemNeutral c16[( ef gf bf \staff "1" c ef] \staff "2" \\
 \staff "2" \clef "bass" gf4( af8 bf4 df8 c4.) | %47
@@ -698,7 +698,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key df \major \time 9/8 \tempo "a Tempo 1º" \stemNeutral r4.\ppp \ottava #1 <f'' af>( f~ \\
+\staff "1" \key df \major \time 9/8 \tempo "a Tempo 1º" 4=92 \stemNeutral r4.\ppp \ottava #1 <f'' af>( f~ \\
 \staff "2" \stemUp f16[( af c f af c]_\markup "I6" \chords "D♭/F" \staff "1" af'4. \staff "2" r \\
 \staff "2" f2.__ f4.__ | %51
 
@@ -721,7 +721,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \ottava #0 \key df \major \time 9/8 r8 <gf'' bf>[( <af c> bf] ef[ bf af] bf[ af~ \\
+\staff "1" \ottava #0 \key df \major \tempo 4=92 \time 9/8 r8 <gf'' bf>[( <af c> bf] ef[ bf af] bf[ af~ \\
 \staff "1" s4. gf'' f~ \\
 \staff "2" df16[( ef gf bf df ef]_\markup "I" \chords "D♭ omit3" r4. <c, ef f af c>\arpeggio \\
 \staff "2" df2.( c4.) | %55
@@ -745,7 +745,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key df \major \time 9/8 r8 <f, af>4 \stemNeutral <f'' af>4. <df f>)~ \\
+\staff "1" \key df \major \tempo 4=92 \time 9/8 r8 <f, af>4 \stemNeutral <f'' af>4. <df f>)~ \\
 \staff "2" \stemNeutral <df, af'>8[_\markup "I" \chords "D♭" \staff "1" <f' af> \staff "2" \clef "treble" <f' af>]~ <f af>2. \\
 \staff "2" \clef "bass" s4. cf'2._> | %59
 
@@ -771,7 +771,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key df \major \time 9/8 r8 df( ef <f bf>4. <f df af>) \\
+\staff "1" \key df \major \tempo 4=92 \time 9/8 r8 df( ef <f bf>4. <f df af>) \\
 \staff "1" s8 af4( df4.) s \\
 \staff "2" \clef "bass" f,,2.~_\markup "I6" \chords "D♭/F" f4. | %63
 
@@ -795,7 +795,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key df \major \time 9/8 r4\ppp s8 r4 s8 r4 s8 \\
+\staff "1" \key df \major \tempo 4=92 \time 9/8 r4\ppp s8 r4 s8 r4 s8 \\
 \staff "2" \clef "bass" \stemNeutral df,,16[( af' df f_\markup "I" \chords "D♭" \staff "1" af df] \staff "2" f,,16[( c' f \staff "1" af c f] \staff "2" df,,16[( af' df f \staff "1" af df] \staff "2" \\
 \staff "2" df,,4. f df | %66
 ```
@@ -804,7 +804,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 
 ```lyl.play
 
-\staff "1" \key df \major \time 9/8 r4 s8 cf'4.( df) \\
+\staff "1" \key df \major \tempo 4=92 \time 9/8 r4 s8 cf'4.( df) \\
 \staff "1" s4 s8 af'4. ff \\
 \staff "2" \clef "bass" f,,16[( c' f_\markup "i6" \chords "D♭m/F" \staff "1" af c f] \staff "2" \stemUp af,,16[( ff' af cf ff gf af4.] \\
 \staff "2" f,,4. af2. | %67
