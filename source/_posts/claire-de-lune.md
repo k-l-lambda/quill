@@ -12,6 +12,16 @@ date: 2026-12-08 18:40:13
 ---
 
 
+```lyl
+\staff "1" \clef "treble" \key df \major \time 9/8 \time 9/8 \tempo "Andante très expressif" r8\pp \staff "2" <f af>( \staff "1" <f' af>~ <f af>4. <df f>)~ \\
+\staff "1" \stemDown s2. s4. \\
+\staff "2" \clef "treble" \key df \major \stemUp r8 <f af>4~ <f af>2. \\
+\staff "2" \stemDown s2. s4. | %1
+
+\staff "1" \time 9/8 <df' f>8[( <c ef> <df f>] <c ef>2.)~ \\
+\staff "2" <gf' bff>2.~ <gf bff>4. | %2
+```
+
 《月光》大概是钢琴文献里最不需要介绍的一首。它被改编、被引用、被放进电影和广告，久到人们不再把它当作一首需要听的曲子。可只要把谱子摊开，第一小节就提出一个问题：这里没有主音。
 
 右手是 F 与 A♭ 两个音，左手在更低的八度重复同一对音。降 D 大调的根音 D♭ 要等到第三拍才第一次出现，而且是在内声，不在低音。此后七十个小节，主和弦以根音位置完整出现的次数屈指可数；它最常出现的样子，是缺少 D♭ 的 F–A♭，或者被 iii 替换掉的假主音。
@@ -23,6 +33,8 @@ date: 2026-12-08 18:40:13
 谱面如下（共 72 小节，9/8）：
 
 ```lyl.play
+[title "Suite Bergamasque – Clair de Lune"]
+[composer "Claude Debussy"]
 
 \staff "1" \clef "treble" \key df \major \time 9/8 \time 9/8 \tempo "Andante très expressif" r8\pp \staff "2" <f af>( \staff "1" <f' af>~ <f af>4. <df f>)~ \\
 \staff "1" \stemDown s2. s4. \\
