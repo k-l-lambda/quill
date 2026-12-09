@@ -1,0 +1,257 @@
+[title "Nocturne in D♭ major, Op. 27 No. 2"]
+[composer "Frédéric Chopin"]
+
+\staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 s2. \\
+\staff "1" \clef "treble" s2. \\
+\staff "2" \clef "bass" \stemDown df,,16\sustainOn[ f''(-1-3 af, f'-1 df)-2-4 f,(-5] df[ f' af, f' df f,)] | %1
+
+\staff "1" \key df \major \time 6/8 \stemDown f'4.( ef8[ df8. f,16-1]) \\
+\staff "2" \stemDown df,16([ f' af, f' df f,)] df(\mp[ f' af, f' df f,)] | %2
+
+\staff "1" \key df \major \time 6/8 \stemUp af'4.-1-2~ \stemDown af8((\<[ df) f\!)] \\
+\staff "2" \stemDown df,16([ f' af, f' df f,()] df[ f' af, f' df f,)] | %3
+
+\staff "1" \key df \major \time 6/8 \stemDown bf''4.~-5 bf16-4([ af e-2 f-1-3 c df)] \\
+\staff "2" \stemDown df,16([ f' af, f' df f,)] df([ f' af, f' df f,\sustainOff)] | %4
+
+\staff "1" \key df \major \time 6/8 \stemUp a'2.(-> \\
+\staff "2" \stemDown df,,16\sustainOn[ gf'' a, gf' ef gf,-5] df-5[ gf' a, gf' ef gf,\sustainOff] | %5
+
+\staff "1" \key df \major \time 6/8 \stemDown bf'4.) bf16\rest c'(-5[ bf-4 f-1 af-3 gf)\!-2] \\
+\staff "2" \stemDown df,16\sustainOn[ gf' bf, gf' ef gf,] df[ gf' bf, gf' ef gf,\sustainOff] | %6
+
+\staff "1" \key df \major \time 6/8 \stemDown f'4-1 ef8\<-3~ ef-2([ f gf)\!-4] \\
+\staff "2" \stemDown c,16\sustainOn[ gf'' a, gf' ef gf,\sustainOff] bf,\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] | %7
+
+\staff "1" \key df \major \time 6/8 \stemUp \grace { gf''8(\trill\trill\f } \stemDown gf'4.)-5 \stemUp \grace { ef8[ df bff gf ef-3] } \stemDown c16\<-2-.[ df(-3-. d-1-. ef-. f\!-. gf-4-.]) \\
+\staff "2" \stemDown bff,16\sustainOn[ gf'' bff, gf' df ef,\sustainOff] af,\sustainOn[ gf'' af, gf' c, ef,\sustainOff] | %8
+
+\staff "1" \key df \major \time 6/8 \stemDown g''4(-1~ g32[ af bf) af-1] f4.~ \\
+\staff "2" \stemDown df,,16\sustainOn[ e'' g, e' bf df,\sustainOff] df,\sustainOn[ f'' af, f' df f,\sustainOff] | %9
+
+\staff "1" \key df \major \time 6/8 \stemDown <df' f>8(\<[ <ef gf>8.-3\p <bf df>16\>\!-1-2] <c ef>8-1-4[ <df f>-3-5 <a c>\!-1-2]) \\
+\staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[ f'' a, f' ef f,\sustainOff] | %10
+
+\staff "1" \key df \major \time 6/8 s4. \stemDown bf'8\< \tuplet 3/2 { a16(-1[ bf-2 b)-2] } s8 \\
+\staff "1" \stemDown <c' ef>8-1->[ <bf df>16-2-3] bf32\rest <df bf'> \tuplet 3/2 { <df bf'>16([ <c af'> <bf gf'>)\!] } \stemUp f'4-> \tuplet 3/2 { <c f>16-1-.[ <df f>-2-. <ef f>\!-3-.] } \\
+\staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] f,\sustainOn[ f'' c f ef a,\sustainOff] | %11
+
+\staff "1" \key df \major \time 6/8 \stemDown <df' f>8(-2-4[ <ef gf>8.-3-5 <bf df>16(-1-2] \stemUp \grace <bf df>8 \stemDown <df f>16.-2-5[ <c ef>32-1-4] \stemUp \grace f8 \stemDown \tuplet 3/2 { <c ef>16(-2-4[ <bf df> <c ef>)] } <df f>16-.[ bf32\rest <a c>(-1-3] \\
+\staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[ f'' a, f' ef f,\sustainOff] | %12
+
+\staff "1" \key df \major \time 6/8 s2 s8. s32 \stemDown af''] \\
+\staff "1" s4 \stemDown df'8[ d16 af'] \tuplet 3/2 { d,16[ a' d,\!] } af'16 s \\
+\staff "1" \stemDown <c' ef>8-2-4->[ <bf df>16] bf\rest \stemUp bf'8(-3->~[ bf16 cf-2-4] \tuplet 3/2 { bf16(-1-3[ af-2-4 bf)-1-3] } f'16-2-5 af,32\rest bf \\
+\staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[ af'' bf, af' d, f,\sustainOff] | %13
+
+\staff "1" \key df \major \time 6/8 \stemDown <gf'' bf>8(-2-4[ <af cf>-3-5 <ef gf>)-1-2] \tuplet 3/2 { <gf bf>16-3-5[ <f af> <gf bf> <f af>-1-3 <ef gf> <f af>)] } <gf bf>16-.[ df32\rest <d f>(-1-3] \\
+\staff "2" \stemDown ef,,16\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] ef\sustainOn[ af' bf, af' d, f,\sustainOff] | %14
+
+\staff "1" \key df \major \time 6/8 \stemDown <f' af>8-2-4[ <ef gf>16)] bf32\rest <gf' ef'>[ \tuplet 3/2 { <gf ef'>16(\>-2-5 <f df'>-1-4 <ef cf'>)\!-2-5] <d bf'>\<-.[ <bf bf'>-. <b bf'>-.] <c bf'>-.[ <cs bf'>-. <d bf'>-.] <ef bf'>-.[ <e bf'>-. <f bf>)\!-.] } \\
+\staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bf,\sustainOn[ af'' bf, af' d, f,\sustainOff] | %15
+
+\staff "1" \key df \major \time 6/8 \tuplet 5/4 { <gf'' bf>16[ <af cf>16 <gf bf>16 <f af>16 <gf bf>16] } <af cf>16[ r32 <ef gf>32]( \grace <ef gf>8( <gf bf>16[)) r32 <f af>32] \tuplet 3/2 { <f af>16[ <ef gf>16 r32 <f af>32] } \tuplet 3/2 { <f af>16[ <gf bf>16 r32 <d f>32] } \\
+\staff "2" \stemDown ef,,16\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] ef\sustainOn[ af' bf, af' d, f,\sustainOff] | %16
+
+\staff "1" \key df \major \time 6/8 \stemUp \grace { f'32 } \stemDown <f af>8)-. bf,\rest <ef gf>\<->~~ <ef gf>([ <d gf> <df gf>\!] \\
+\staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bff,\sustainOn[ df' ef, df' gf, ef\sustainOff] | %17
+
+\staff "1" \key df \major \time 6/8 \stemDown <c' gf'>8.\f[ <bff bff'>16 <af af'>8(~] <af af'>([ <gf gf'> <df df'>] \\
+\staff "2" \stemDown af,16\sustainOn[ c' ef, c' gf ef\sustainOff] \stemUp bff4.->\sustainOn \\
+\staff "2" s4. \stemDown bff,16[ bff' ef, bff' gf ef\sustainOff] | %18
+
+\staff "1" \key df \major \time 6/8 \stemUp <c c'>4 af'8(\p \tuplet 3/2 { bff16[ cf-2 bff] } \stemDown af16[ bff-1 ff'16.-4 ef32)-3] \\
+\staff "2" \stemDown af,16\sustainOn[ af'-1 ef-3 af gf af,\sustainOff] df-4\sustainOn[ ff' gf, ff' bff, df,(-4\sustainOff] | %19
+
+\staff "1" \key df \major \time 6/8 \stemDown ef'8-2 bf16\rest <bff bff'>\f[ <af af'>8]~ <af af'>\>[~ <af af'>32(-4-5 <gf gf'> <af af'> <gf gf'>-4] <ff ff'>-4-5[ <ef ef'> <ff ff'>) <ef ef'>] \\
+\staff "2" \stemDown c,16)-5\sustainOn[ ef' gf, ef' af, gf\sustainOff] \stemUp bff,4.->\sustainOn \\
+\staff "2" s4. \stemDown bff,16[ df' ef, df' gf, ef\sustainOff] | %20
+
+\staff "1" \key df \major \time 6/8 \stemUp <c c'>8-. bf'\rest bf16\rest af-2\pp \tuplet 3/2 { bff16(\<-3[ cf bff] } \stemDown af16-2[ bff-3] \stemUp \grace { bff4( } \stemDown ff'16)-5[ df32\rest ef-4~] \\
+\staff "2" \stemDown af,16\sustainOn[ af' ef af gf af,(\sustainOff] df)\sustainOn[ ff' gf, ff' bff, df,\sustainOff] | %21
+
+\staff "1" \key df \major \time 6/8 \stemDown ef'4-3 bf8\rest ef4.(-4-> \\
+\staff "2" \stemDown c,16(\sustainOn[ ef' gf, ef' bff\sustainOff gf)] cf,(\sustainOn[ ef' gf, ef' bff gf)\sustainOff] | %22
+
+\staff "1" \key df \major \time 6/8 \stemDown ef'4.( d-4) \\
+\staff "2" \stemDown cf,16\sustainOn[ ef' f, ef' af, f-3] b,\sustainOn[ e'\sustainOff e,-4\sustainOn d'-1 gs,-2 e\sustainOff] | %23
+
+\staff "1" \key df \major \time 6/8 \stemDown cs'4)-3 bf8\rest df4.->~ \\
+\staff "2" \stemDown a,16\sustainOn[ cs' e, cs' a e\sustainOff] bff\sustainOn[ df' ef, df' gf, ef\sustainOff] | %24
+
+\staff "1" \key df \major \time 6/8 \stemDown df'8(-4[ c)-4 bf-3->~] bf16(\<[ af-2 bf c-1 df\! ef)] \\
+\staff "2" \stemDown af,16\sustainOn[ c' ef, c' gf df\sustainOff] af\sustainOn[ af' c, af' gf af,\sustainOff] | %25
+
+\staff "1" \key df \major \time 6/8 \stemDown f'4. ef8[ df8. f,16)] \\
+\staff "2" \stemDown df,,16\sustainOn[ f'' af, f' df f,] df[ f' af, f' df f,] | %26
+
+\staff "1" \key df \major \time 6/8 \stemUp af'4.\<-2~ \stemDown af8-1[ df f(] \\
+\staff "2" \stemDown df,16[ f' af, f' df f,] df[ f' af, f' df f,] | %27
+
+\staff "1" \key df \major \time 6/8 \stemDown bf''4.)-5~ bf16([ af e) f( c) df(] \\
+\staff "2" \stemDown df,16->[ f' af, f' df f,] df[ f' af, f' df f,\sustainOff] | %28
+
+\staff "1" \key df \major \time 6/8 \stemUp a'2.(-> \\
+\staff "2" \stemDown df,,16\sustainOn[ gf'' a, gf' df gf,] df[ gf' a, gf' d gf,\sustainOff] | %29
+
+\staff "1" \key df \major \time 6/8 \stemDown bf'4) bf8\rest bf16\rest c'([ bf f af gf)\!] \\
+\staff "2" \stemDown df,16\sustainOn[ gf' bf, gf' ef gf,] df[ gf' bf, gf' ef gf,\sustainOff] | %30
+
+\staff "1" \key df \major \time 6/8 \stemDown f'4\> ef8(\! ef16\<[ d ef e f16. gf32)\!] \\
+\staff "2" \stemDown c,16\sustainOn[ gf'' a, gf' ef gf,\sustainOff] bf,\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] | %31
+
+\staff "1" \key df \major \time 6/8 \stemUp \grace gf''8 \stemDown gf'8[~ \tuplet 3/2 { gf16 ef16 df16 bff16 gf16 ef16] } c16 bff32\rest af32 ef'32[ c'32 a,32] e'32[ df'32 bf,32] f'32[ d'32 b,32] gf'32[ ef'32 c,32] \\
+\staff "2" \stemDown bff,16->\sustainOn[ gf'' bff, gf' df ef,\sustainOff] af,\sustainOn[ gf'' af, gf' c, ef,\sustainOff] | %32
+
+\staff "1" \key df \major \time 6/8 <g'' e'>8.[ <af f'>16] \tuplet 3/2 { <af f'>16[ <bf gf'>16 r32 <af f'>32] } \grace <af f'>8( <f, df'>4.) \\
+\staff "2" \stemDown df,,16\sustainOn[ f'' af, f' df f,] df[ f' af, f' df af\sustainOff] | %33
+
+\staff "1" \key df \major \time 6/8 \stemDown <e' cs'>8))[ <fs d'>)-2-5 <cs a'>(-1-4] <e cs'>16\<-2-5[ <d b'>-4\prall <cs as'>\!-3 <d b'>-4 <e cs'>)-5 bf32\rest <b gs'>(-1-4] \\
+\staff "2" \stemDown cs,16\sustainOn[ e' e,-4 e' a, e\sustainOff] d\sustainOn[ e' e,-4 e' gs, e\sustainOff] | %34
+
+\staff "1" \key df \major \time 6/8 \stemDown <d' b'>8)-2-5-.[ f16\rest <cs a'>(\!-1-4] \tuplet 3/2 { <cs a'>16-1-5[ <cs gs'> <cs fs>)-.] } <d e>8.[ <as e'>16\<-2-5-. <b e>-2-5-. <bs e>\!-1-4] \\
+\staff "2" \stemDown cs,16\sustainOn[ e' e, e' a, e\sustainOff] gs,\sustainOn[ e'' e, e' d e,\sustainOff] | %35
+
+\staff "1" \key df \major \time 6/8 \stemDown <cs' e>4(-2-4 <d fs>16)[ <a cs>] \stemUp \grace { <gs cs> } \stemDown <cs e>16.-3-5[ <b d>32-2-4] \tuplet 3/2 { <b d>16\<-1-4\prall[ <as cs>-2-3 <b d>-1-4] } <b d>32-2-4[ <cs e>)-3-5 b\rest <gs b>(\!-1-2] \\
+\staff "2" \stemDown a,16\sustainOn[ e'' e, e' cs e,\sustainOff] e,\sustainOn[ e'' gs, e' d e,\sustainOff] | %36
+
+\staff "1" \key df \major \time 6/8 \stemDown <b' d>8\>-2-4([ <a cs>\!-1-3)] <cs a'>\<-2-5->~ <cs a'>[ <cs a'> <cs a'>)] \\
+\staff "2" \stemDown a,16\sustainOn[ e'' a, e' cs e,\sustainOff] ds,\sustainOn[ fs'' a, fs' cs ds,\sustainOff] | %37
+
+\staff "1" \key df \major \time 6/8 \stemDown cs'4.~ \tuplet 3/2 { cs16[ ds-2 cs-1 } bs8] \stemUp gs'16-4-. bs,32\rest \stemDown <bs ds>(-1-3 \\
+\staff "1" \stemUp gs''8[ a s16 gs] fs8~[ \tuplet 3/2 { fs16( e-2 fs-3] } s8 \\
+\staff "2" \stemDown gs,16\sustainOn[ fs'' gs, fs' cs ds,\sustainOff] gs,\sustainOn[ fs'' gs, fs' bs,\sustainOff ds,] | %38
+
+\staff "1" \key df \major \time 6/8 \stemDown <ds' fs>8)\>-2-4~[ \tuplet 3/2 { <ds fs>16(\! <cs e>) } cs32\rest <e cs'>(] \tuplet 3/2 { <e cs'>16[ <gs b>)-2 <fs a>32(-3] <e gs>16)\<-2[ <gs, gs'>(-. <a gs'>-.] <as gs'>-.[ <b gs'>-. <bs gs'>-.] <cs gs'>32-.[ <css gs'>-. <ds gs>-. <e gs>-. <es gs>16)\!-.] } \\
+\staff "2" \stemDown gs,16\sustainOn[ e'' gs, e' cs e,] gs,,[ e''' gs, e' cs e,\sustainOff] | %39
+
+\staff "1" \key df \major \time 6/8 \stemDown <fs' gs>8[ \stemUp \grace { b } \stemDown <fs a>( <fs gs>] <fs ds'>16)-. bf,\rest <e gs>8-.~[ <ds gs>-.] \\
+\staff "2" \stemDown gs,16\sustainOn[ ds'' fs, ds' bs ds,] gs,,-> ds'''[ fs, ds' bs ds,\sustainOff] | %40
+
+\staff "1" \key df \major \time 6/8 \stemDown ds'4. s \\
+\staff "1" \stemUp gs''4( fs8) bf,\rest \stemDown <c ef gf>\<-.[ <cf ef gf>] \\
+\staff "2" \stemDown a,16->\sustainOn[ ds' fs, ds' bs\sustainOff ds,] a,->\sustainOn[ ef''' gf, ef' cf\sustainOff ef,] | %41
+
+\staff "1" \key df \major \time 6/8 \stemDown <bf' ef gf>8-. \stemUp \grace { gf'\f } \stemDown gf'4(-> gf16()[ d-3] \tuplet 3/2 { ef16-4[ a,-1 bf-2] f-1[ gf-4 d)-2] } \\
+\staff "2" \stemDown bf,16->\sustainOn[ ef' gf, ef' bf gf] bf,,[ ef'' gf, ef' bf ef,\sustainOff] | %42
+
+\staff "1" \key df \major \time 6/8 \stemDown <bff' ef gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4)(-5 gf16()[ d-3] \tuplet 3/2 { ef16-4[ af,-1 bff\!-2] f-1[ gf-4 d)-2] } \\
+\staff "2" \stemDown cf,16->\sustainOn[ ef' gf, ef' bff ef,] cf,[ ef'' gf, ef' bff ef,\sustainOff] | %43
+
+\staff "2" \key df \major \time 6/8 \stemUp c,4.->\sustainOn cs4->\sustainOn d8->\sustainOn \\
+\staff "1" \stemDown <a' ef' gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4 <a,, cs fs>8 <fs' fs'> <a, c fs> \\
+\staff "2" \stemDown c,16[ ef' gf, ef' a, ef\sustainOff] cs[ cs' fs,\sustainOff a)] d,[ c'\< | %44
+
+\staff "2" s8 \stemUp ef,4\sustainOn s4. \\
+\staff "1" \grace fs'8\sustainOff \stemDown fs'8()-5[ \tuplet 3/2 { gf16() f-5 e-1-4] } \tuplet 3/2 {gf,[ ef'-3 d-5] } \tuplet 3/2 { df-4[ ef, c'(-4-5] } \tuplet 3/2 { bf[ a)-1-4 c,] } \tuplet 3/2 { af'-3[ g\!-4 gf)-3] } \\
+\staff "2" \stemDown f,16 a] ef16[ c' gf af] \stemDown af,16[ gf'' af, gf' c, ef,\!\sustainOff] | %45
+
+\staff "1" \key df \major \time 6/8 \stemDown f'4.(-5 ef8[ df8. f,16)] \\
+\staff "2" \stemDown df,,16\sustainOn[ f'' af, f' df f,] df[ f' af, f' df f,] | %46
+
+\staff "1" \key df \major \time 6/8 \stemUp af'4.~ \stemDown af8\<[ df f] \\
+\staff "2" \stemDown df,16[ f' af, f' df f,] df[ f' af, f' df f,] | %47
+
+\staff "1" \key df \major \time 6/8 \stemDown bf''4.~ bf16([ af e f c-1 df-2] \\
+\staff "2" \stemDown df,16[ f' af, f' df f,] df[ f' af, f' df f,\sustainOff] | %48
+
+\staff "1" \key df \major \time 6/8 \stemDown cf'2.)-1->\f \\
+\staff "2" \stemDown df,,16\sustainOn\f[ f'' af, f' df f,] df[ f' af, f' df f,\sustainOff] | %49
+
+\staff "1" \key df \major \time 6/8 \stemDown cf''4.~ \tuplet 3/2 { cf16([ g-2 af g fs-1 g bf-4 af f)-1] } \\
+\staff "2" \stemDown df,16\sustainOn[ f' af, f' df f,] df[ f' af, f' df f,\sustainOff] | %50
+
+\staff "1" \key df \major \time 6/8 \stemDown ef'4.(-3-> df4\trill) \grace { ef8([ df c df ef f gf-1 af bf c df ef f gf)-1] } \\
+\staff "2" \stemDown df,,16\sustainOn[ f'' af, f' cf f,] df[ f' af, f' cf f,] | %51
+
+\staff "1" \key df \major \time 6/8 bf''16[ af32 cf32 gf32 af32 gf32 css32 gf32 aff32 gf32 css32 f,32 gf32 f32 <aff css>32 e32 f32 e32 css'32 ef,32 ff32 ef32 css'32 ef,32 df32 eff32 df32 c32 df32 eff32 f32 gf32 f32 gf32 af32 bf32 dss32 css32 bf32 af32 af32 f32 df32 cf32 af'32 f32 df32 cf32] \\
+\staff "2" \stemDown df,16[ f' af, f' cf f,] df[ f' af, f' cf f,\sustainOff] | %52
+
+\staff "1" \key df \major \time 6/8 bf'16[ a32 bf32] cf32[ \tuplet 3/2 { bf16 df16 cf16 bf16] } bf16 bf'16 \\
+\staff "2" \stemDown d,16\sustainOn[ f' af, f' bf, f] d[ f' af, f' bf, f\sustainOff] | %53
+
+\staff "1" \key df \major \time 6/8 \ottava #0 \stemDown <gf'' bf>8(\>-2-4[ <af cf>-3-5 <ef gf>)\!-1-3] <gf bf>16\<[ f32\rest <f af>-1-3-4\prall] \tuplet 3/2 { <f af>16(-2[ <ef gf> <f af>] } <gf bf>16)-.[ df32\rest <d f>\!-1-3] \\
+\staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] ef\sustainOn[ af' bf, af' d,\sustainOff f,] | %54
+
+\staff "1" \key df \major \time 6/8 \stemDown <f' af>8(-2-4[ <ef gf>16)-1-3] bf32\rest <gf' ef'>-1-5 \tuplet 3/2 { <gf ef'>16(-2-4-5[ <f df'>-1 <ef cf'>)-2-5] <d bf'>\<-1-4-.-.[ <gf, bf'> <g gf'>-. <a bf'>-. <as bf'>-.-. <bf bf'> <c bf'>-.] <e bf'>\!-.-.[ <f bf>] } \\
+\staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bf,\sustainOn[ af'' bf, af' d,\sustainOff f,] | %55
+
+\staff "1" \key df \major \time 6/8 \stemDown <gf'' bf>8([ <af cf>8.-> <ef gf>16()] \stemUp \grace { gf8 } \stemDown <gf bf>16([ f32\rest <f af>\prall] \tuplet 3/2 { <f af>16[ <ef gf>-> <f af>] <f af>[ <gf bf>)-. <d f>(]) } \\
+\staff "2" \stemDown ef,,16\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] ef\sustainOn[ af' bf, af' d,\sustainOff f,] | %56
+
+\staff "1" \key df \major \time 6/8 \stemDown <f' af>8[ <ef gf>)] <bf' gf'>-2-5~~ <bf gf'>16[ <af f'>-1-4-.] \tuplet 3/2 { <gf ef'>16-2-5-.[ <f df'>-1-4-. <ef c'>-3-5-.] <df bf'>-1-4-.[ <c af'>-1-3 <bf gf'>-2-5-.] } \\
+\staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] gf,\sustainOn[ ef'' gf, ef' bf ef,\sustainOff] | %57
+
+\staff "1" \key df \major \time 6/8 \stemDown <af' f'>8\<-1-4\p[ <bf gf'>-2-5 <af f'>\!-1-4] <gf ef'>[ <f df'> <df f>] \\
+\staff "2" \stemDown af,16(\sustainOn[ df' f, df' f, af,)-5\sustainOff] bf-4-4\sustainOn[ df'-1-4 f,-2-5 df'-2 bf-1 bf,-3-5\sustainOff]) | %58
+
+\staff "1" \key df \major \time 6/8 \stemUp <df af'>4. <df ef bf'>-> \\
+\staff "2" \stemDown f,,16(-5\sustainOn[ af' df, af' df, f,)\sustainOff] gf(\sustainOn[ bf' df, bf' ef, gf,)\sustainOff] | %59
+
+\staff "1" \key df \major \time 6/8 \stemUp <af df ef>4.((-3 \grace { ef'8(\<[ af))-! df ef af } \ottava #1 \grace { df[ ef af)\! df] } \stemDown ef4(-5-> \stemUp \grace { df8\>[ af ef] \ottava #0 df[ af ef df af\!] } \\
+\staff "2" \stemDown af,,16(\sustainOn[ df'' ef, df' af ef] af,([ df' ef, df' af ef)\sustainOff]) | %60
+
+\staff "1" \key df \major \time 6/8 \stemUp ef4.-> <af, af'>-1-4-5 \\
+\staff "1" s4. \stemDown f8.([ ef16] \tuplet 3/2 { f16[ ef df)] } \\
+\staff "2" \stemDown af,,16->\sustainOn[ df'' ef, df' gf, ef\sustainOff] af,(\sustainOn[ c' ef, c' gf af,)\sustainOff] | %61
+
+\staff "1" \key df \major \time 6/8 \stemUp df4 bf''8\rest \stemDown df(-4-> g,4) \\
+\staff "2" \stemDown df,,16(\sustainOn[ f''\p af, f' df\sustainOff f,)] df(\sustainOn[ ff' bf, ff' df g,)-4] | %62
+
+\staff "2" \key df \major \time 6/8 \ottava #0 \stemDown df,16(-5\sustainOn[ ef' a, ef' c gf-4\sustainOff)] \stemUp df4.-5\sustainOn \\
+\staff "1" \stemDown c''8(-> gf4) cf8(-> f,4) \\
+\staff "2" s4. \stemDown df,16([ d' af d cf f,)-4\sustainOff] | %63
+
+\staff "2" \key df \major \time 6/8 \stemUp df,4.-5\sustainOn df\sustainOn \\
+\staff "1" \stemDown bf''8(-> e,4)-! bff'8(-> ef,4)-2 \\
+\staff "2" \stemDown df,16[ df' g, ef' bf e,\sustainOff] df([ df' gf, df' bff ef,)\sustainOff] | %64
+
+\staff "1" \key df \major \time 6/8 \stemUp af''2.~ \\
+\staff "2" \stemUp df,4.\sustainOn df \\
+\staff "1" bf'4\rest \stemDown af16(\<-1[ bf-.] c-1-.[ df d-1-.-. ef-. f)\! gf-4] \\
+\staff "2" \stemDown df,16([ c' gf c af ef)] df([ c' gf c af ef)\sustainOff] | %65
+
+\staff "1" \key df \major \time 6/8 \stemUp af''4 bf,8\rest bf\rest \ottava #1 \stemDown df'[ \stemUp \grace { bf'( } \stemDown g,)] \\
+\staff "1" \stemDown f'4  s2 \\
+\staff "2" \stemDown df,,16\sustainOn[ f'' af, f' df f,\sustainOff] df\sustainOn[ ff' bf, ff' df g,\sustainOff] | %66
+
+\staff "1" \key df \major \time 6/8 bf''8\rest \stemDown c[ \stemUp \grace { a'( } \stemDown gf,]) c\rest cf->[ \stemUp \grace { af'( } \stemDown f,]) \\
+\staff "2" \stemUp df,4.\sustainOn df4\sustainOn s8 \\
+\staff "2" \stemDown df,16[ ef' a, ef' c gf\sustainOff] df[ d' af d cf f,-.\sustainOff] | %67
+
+\staff "1" \key df \major \time 6/8 bf''8\rest \stemDown bf->[ \stemUp \grace { g'( } \stemDown e,]) bf'\rest bff->[ \stemUp \grace { gf'( } \stemDown ef,)] \ottava #0 \\
+\staff "2" \stemUp df,4.\sustainOn df\sustainOn \\
+\staff "2" \stemDown df,16[ df' g, df' bf e,\sustainOff] df[ df' gf, df' bff ef,\sustainOff] | %68
+
+\staff "1" \key df \major \time 6/8 \ottava #0 \stemDown af''4.~ af16(-.[ g-3-. gf-1-2-. f-. ef-2-.-. f-3]) \\
+\staff "1" \stemUp af''2.-4->\sustainOn~ \\
+\staff "2" \stemUp df,4.\sustainOn df \\
+\staff "2" \stemDown df,16[ c' gf c af ef] df[ c' gf c af ef\sustainOff] | %69
+
+\staff "1" \key df \major \time 6/8 \stemDown df'2.-1 \\
+\staff "1" \stemUp af''4.( f16(\<[ gf-2-3 g-4 af c-3-5 bf)] \\
+\staff "2" \stemDown df,,16\sustainOn[ df'' df, df' f, af,] df,[ df'' df, df' f, af,\sustainOff] | %70
+
+\staff "1" \key df \major \time 6/8 \stemDown c'16(-2[ df( d-1-2 ef gf f)-3] ef4 af,8-. \\
+\staff "1" \stemUp af''4.-1-3-5~ af16-2-5[ g-4 gf-3 f-5 ef f] \\
+\staff "2" \stemDown df,,16\sustainOn[ c'' ef, c' gf af,\sustainOff] df,\sustainOn[ c'' ef, c' gf af,\sustainOff] | %71
+
+\staff "1" \key df \major \time 6/8 \stemDown bf'16[ af g-1 af( \stemUp \grace { c8-2 } \stemDown bf16)-2 af] af4. \\
+\staff "1" \stemUp df'4.()-1-4 f16[ gf-3-5 g af-4 c-3 bf] \\
+\staff "2" \stemDown df,,16\sustainOn[ df'' df, df' f, af,] df,[ df'' df, df' f, af,\sustainOff] | %72
+
+\staff "1" \key df \major \time 6/8 \stemDown c'16-2[ df d-1-2 ef gf-4 f] ef4 af,8 \\
+\staff "1" \stemUp af''4.-1-3-5~ af16[ g-4 gf-3 f-5 ef f] \\
+\staff "2" \stemDown df,,16\sustainOn[ c'' ef, c' gf af,\sustainOff] df,\sustainOn[ c'' ef, c' gf af,\sustainOff] | %73
+
+\staff "1" \key df \major \time 6/8 \stemUp <f df'>2.) \\
+\staff "2" \stemDown df,,16\sustainOn[ df'' df, df' f, af,] df,[ df'' df, df' f, af,] | %74
+
+\staff "1" \key df \major \time 6/8 \tuplet 7/6 { <af' f'>16-1-3([ <bf gf'>-1-4 <c af'>-2-5 <df bf'>-1-4 <ef c'>-2-5 <f df'>-1-4 <gf ef'>-2-5)] } \ottava #1 \tuplet 7/6 { <af f'>16[ <bf gf'> <c af'> <df bf'> <ef c'> <f df'> <gf ef'>] } \\
+\staff "2" \stemDown df,,16[ df'' df, df' f, af,] df,[ df'' df, df' f, af,] | %75
+
+\staff "1" \key df \major \time 6/8 \stemDown <bf''' f'>4-2-5 \ottava #0 bf,,8\rest <af f'>4.(( \\
+\staff "2" \stemUp df,,4 df'8\rest \stemDown <af af'>4.~ | %76
+
+\staff "1" \key df \major \time 6/8 \stemUp <f df'>2.))\fermata \bar "|." \\
+\staff "2" \stemDown <df, af'>2.)\fermata \bar "|." | %77
