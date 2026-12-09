@@ -61,25 +61,25 @@ date: 2026-12-09 19:10:38
 | 段落 | 小节 | 材料 |
 |---|---|---|
 | 主歌 | 1–18 | 主题两次：1–11；12–18（第二次结尾在第 18 小节出现变奏） |
-| 副歌 | 19–33 | 高音区；19–20 进入，25–28 到高点，29–33 收束 |
+| 副歌 | 19–34 | 高音区；19–20 进入，25–28 到高点，29–33 收束，34 与过门重叠 |
 | 过门 | 34–37 | 四小节，37 小节只剩五个音 |
 | 主歌再现 | 38–56 | 38–52 与 2–16 逐音相同；53–56 回到第 17 小节的尾句材料，54–56 有变化 |
-| 过门二 | 57–71 | 新过渡，66–67 到全曲最高音 |
-| 副歌再现 | 72–87 | 与 20–33 基本一致（74–85 与 20–31 逐音相同，86–87 为变化收尾） |
-| 桥段 | 88–103 | D 大调；89–96 是新的第三主题，97–103 转向 |
-| 尾段：中段主题再现 | 104–112 | 89–96 的主题移回 A 小调（106–108 与 92–94 逐音对位），109–111 到 ff |
-| 尾声 | 113–116 | p，末和弦加七、九、十一音 |
+| 过门二 | 57–73 | 新过渡，66–67 到全曲最高音，73 与副歌再现重叠 |
+| 副歌再现 | 73–87 | 与 20–33 基本一致（74–85 与 20–31 逐音相同，86–87 为变化收尾） |
+| 桥段 | 88–103 | D 大调；88 是入口，89–96 是新的第三主题，97–103 转向 |
+| 尾段：中段主题再现 | 104–114 | 89–96 的主题移回 A 小调（106–108 与 92–94 逐音对位），109 到 ff，113 回到 p |
+| 尾声 | 115–116 | 低音 A 持续，末和弦加七、九、十一音 |
 
 从调性上看，全曲是一条“A 小调—D 大调—A 小调”的弧线。主歌与副歌都在 A 小调里（调号写作 C 大调），靠 G 与 G♯ 的交替区分自然小调与和声小调；桥段（88–103）转入 D 大调，是唯一的调性离开；尾段回到 A 小调。下面的分析用功能和声的术语：主功能 T、属功能 D、下属功能 S；正格终止（PAC/IAC）、半终止（HC）；调式交替（mixture）；副属和弦与临时主音化（tonicization）；下行五度模进与半音模进。所用框架依 Open Music Theory 第二版（下称 OMT）[^omt]。
 
-主歌是整个结构的核心，它分两次陈述。第一次是第 1–11 小节：第 1 小节只有第四拍的一个 E，第 2–8 小节是主题本体，第 9–11 小节是主歌内部的抬升。第二次是第 12–18 小节：第 12 小节重述主题的开头，第 17 小节回到第 7 小节的主题尾句，第 18 小节用一个半减七色彩的新和弦收尾——这就是第二次陈述结尾的变奏。副歌从第 19 小节开始，标志是音区突然抬高；第 34–37 小节才是过门。把这三段的界线认清，后面的重复与再现才有意义。桥段（88–103）里还有第三个主题（89–96），它既不属于主歌，也不属于副歌；尾段（104–112）会把它移回 A 小调再现。
+主歌是整个结构的核心，它分两次陈述。第一次是第 1–11 小节：第 1 小节只有第四拍的一个 E，第 2–8 小节是主题本体，第 9–11 小节是主歌内部的抬升。第二次是第 12–18 小节：第 12 小节重述主题的开头，第 17 小节回到第 7 小节的主题尾句，第 18 小节用一个半减七色彩的新和弦收尾——这就是第二次陈述结尾的变奏。副歌从第 19 小节开始，标志是音区突然抬高；第 34–37 小节才是过门。把这三段的界线认清，后面的重复与再现才有意义。桥段（88–103）里还有第三个主题（89–96），它既不属于主歌，也不属于副歌；尾段（104–114）会把它移回 A 小调再现。
 
 ### 反复出现的动机
 
 1. **下行六音** C–B–A–G–F–E：第 2–7 小节，38–43 小节原样重复；第 17、53 小节只回来后半句。
 2. **抬升属链** B 大三 → E 大三 → A 小调：第 9–11 小节，45–47 小节原样重复。
 3. **副歌高音区琶音**：第 19–20、25–28 小节，74–75、80–83 小节变化重复。
-4. **中段主题**：第 89–96 小节（D 大调），第 104–112 小节移回 A 小调再现（106–108 与 92–94 逐音对位）。
+4. **中段主题**：第 89–96 小节（D 大调），第 104–114 小节移回 A 小调再现（106–108 与 92–94 逐音对位）。
 5. **G♯ 减七与 2/4 拍**：第 97 小节（F–G♯–B–D 的四次重复）与第 99 小节（全曲唯一的 2/4），是 D 大调段转向 A 小调的铰链。
 6. **收尾琶音**：第 116 小节，把 A 小调和弦从 E 向上铺开，最后落在 B。
 
@@ -124,8 +124,8 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 9-11"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <fs ds'>4_\markup "V/V" <ds' c'> <e b'> <fs a> \\
-\staff "2" \stemDown b,8([ fs' a ds] fs a4.) | %9
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 <fs ds'>4_\markup "V/V" <ds' c'> <e b'> <fs a> \\
+\staff "2" \clef "bass" \stemDown b,8([ fs' a ds] fs a4.) | %9
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 c2\rest \stemDown e8[ a b d] \\
 \staff "2" \stemDown e,8([ a b d)] d,2\rest \\
@@ -140,8 +140,8 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 12-18"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown c''2~ c8[ e, a c] \\
-\staff "2" \stemDown a,8([ e' b' c] <e a>2)_\markup "i" | %12
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 c''2~ c8[ e, a c] \\
+\staff "2" \clef "bass" \stemDown a,8([ e' b' c] <e a>2)_\markup "i" | %12
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown b''2 e,4 f8[ g] \\
 \staff "2" \stemDown g,8([ b' e g] b2) | %13
@@ -167,12 +167,12 @@ date: 2026-12-09 19:10:38
 
 第 12 小节开始主歌的第二次陈述，和声与第一次基本相同（i–v6–VI–III–iv–V7），但第 18 小节换成一个半减七和弦（G–B♭–D♭–F）。按功能读，它是 F 大调上的 iiø7，即 iiø7/VI：主歌在最后一小节临时主音化 VI（F），但没有解决到 F，而是直接被副歌的 A7（V7/iv）接走。两个段落在这里重叠（phrase overlap）：主歌的终止没有落地，副歌的属七已经响起。演奏上，这一段的低音级进要连，和弦转换不要另加重音；第 8 小节的终止前留一次呼吸，踏板在每次换和弦时抬起（第 3、4 小节的 v6 与 VI7 各换一次）。第 9–11 小节的 B 大三只是把灯调亮，力度要留给后面的副歌。
 
-## 三、副歌（m. 19–33）
+## 三、副歌（m. 19–34）
 
 ```lyl.play
 [title "m. 19-24"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <g'' a e'>2~_\markup "V7/iv" <g a e'>8[ e'( f g)] \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 <g'' a e'>2~_\markup "V7/iv" <g a e'>8[ e'( f g)] \\
 \staff "2" \clef "treble" \stemDown <a a'>8[ b' cs e] a2 | %19
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown g'''4 f~ f8[ e d c] \\
@@ -194,9 +194,9 @@ date: 2026-12-09 19:10:38
 副歌的和声核心是一条下行五度的模进（descending-fifths sequence）：A7–Dm7–G–C–F（第 19–23 小节），根音 A–D–G–C–F 每小节下行一个五度。A7 是 V7/iv，把 D 小调临时主音化；Dm7 是 iv7；G 是 VII；C 是 III；F 是 VI。除 A7 的 C♯（副属导音）与 G 的 F♯（多利亚六度）外，整条模进都在 A 小调/C 大调的自然音阶内。低音下行、旋律上行（E6–F6–G6），两条线反向拉开，这是副歌“抬升”的来源。
 
 ```lyl.play
-[title "m. 25-33"]
+[title "m. 25-34"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown gs''4 <gs f'>_\markup "V7♭9" <a e'> <b d> \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 gs''4 <gs f'>_\markup "V7♭9" <a e'> <b d> \\
 \staff "2" \clef "bass" \stemDown e,8[ b'] d e4 e,8 \stemUp e,4 | %25
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 <a'' e'>1_\markup "i" \\
@@ -225,17 +225,20 @@ date: 2026-12-09 19:10:38
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \tempo 4=107 \stemDown b'8[\p c cs d] ds e4 d8 \\
 \staff "1" \stemUp gs''2 s4 c8[ b] \\
 \staff "2" \stemDown <e, d'>2_\markup "V7" \stemUp e, | %33
+
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <c' a'>2_\markup "i" s2 \\
+\staff "2" \stemDown a,8[ e' b' c] s2 | %34
 ```
 
-第 25–28 小节是模进的继续与变体：第 25 小节的 E7♭9（E–G♯–B–D–F）把属功能加重；第 26 小节回到 i；第 27 小节是一段音阶跑动（A–B–C♯–D–E–F–G–A）；第 28 小节的 Gm/D 是 ♭VII 的借用（调式交替）。第 29–33 小节是副歌的终止区：F–G–C（VI–VII–III）、F–C–Am–E（VI–III–i–V）、Em–Dm–C–G/B–Am（v–iv–III–V6–i），最后停在第 33 小节的 E7 上。副歌以半终止（HC）收尾，属功能不解决，直接进入过门。副歌不必加快，靠音区与音色把音乐抬起来；左手五度模进每换一个和弦换一次踏板，句尾（第 23、28 小节）留呼吸。
+第 25–28 小节是模进的继续与变体：第 25 小节的 E7♭9（E–G♯–B–D–F）把属功能加重；第 26 小节回到 i；第 27 小节是一段音阶跑动（A–B–C♯–D–E–F–G–A）；第 28 小节的 Gm/D 是 ♭VII 的借用（调式交替）。第 29–33 小节是副歌的终止区：F–G–C（VI–VII–III）、F–C–Am–E（VI–III–i–V）、Em–Dm–C–G/B–Am（v–iv–III–V6–i），最后停在第 33 小节的 E7 上。副歌以半终止（HC）收尾，属功能不解决，直接进入过门；第 34 小节前半的 i 仍是副歌的落点，后半才换过门的音型，所以副歌与过门在第 34 小节重叠，分解曲谱里副歌只给出这一小节的前半。副歌不必加快，靠音区与音色把音乐抬起来；左手五度模进每换一个和弦换一次踏板，句尾（第 23、28 小节）留呼吸。
 
 ## 四、过门（m. 34–37）
 
 ```lyl.play
 [title "m. 34-37"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <c' a'>2~_\markup "i" \stemUp <c a'>8[ c, c g'] \\
-\staff "2" \stemDown a,8[ e' b' c~] c2 | %34
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=107 <c' a'>2~_\markup "i" \stemUp <c a'>8[ c, c g'] \\
+\staff "2" \clef "bass" \stemDown a,8[ e' b' c~] c2 | %34
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp fs4 d'8[ fs,] e2 \\
 \staff "2" \stemDown <d, c'>2 <c g'> \\
@@ -255,8 +258,8 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 38-52"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 c''1 \\
-\staff "2" \stemDown a,8([ e' b' c] <e a>2) | %38
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \tempo 4=107 c''1 \\
+\staff "2" \clef "bass" \stemDown a,8([ e' b' c] <e a>2) | %38
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown b''2. e,4 \\
 \staff "2" \stemDown g8([ b e <g b>~] <g b>2) | %39
@@ -313,8 +316,8 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 53-56"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown d'8[ c b a] gs[ b d f] \\
-\staff "2" \stemDown <e, d'>2 \stemUp e, \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 d'8[ c b a] gs[ b d f] \\
+\staff "2" \clef "bass" \stemDown <e, d'>2 \stemUp e, \\
 \staff "1" \stemUp e'2 e8[ gs b d] | %53
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <f' d'>4 <e c'>2 <b e>4 \\
@@ -330,13 +333,13 @@ date: 2026-12-09 19:10:38
 
 第 53–56 小节回到第 17 小节的主题尾句，第 54–56 小节有变化；主歌再现因此比第一次长，结尾也不再是第 18 小节那个半减七，而是直接进入过门二。
 
-## 六、过门二（m. 57–71）
+## 六、过门二（m. 57–73）
 
 ```lyl.play
 [title "m. 57-60"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \tempo 4=106 \stemUp <fs b>4\mp( a8[ b] <d, e>4) b'\rest \\
-\staff "2" \stemDown <d, c'>2 <c g'>4 d\rest | %57
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \tempo 4=106 \stemUp <fs b>4\mp( a8[ b] <d, e>4) b'\rest \\
+\staff "2" \clef "bass" \stemDown <d, c'>2 <c g'>4 d\rest | %57
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' e'>4( d8[ g] <b, e>4) b\rest \\
 \staff "2" \stemDown <f, c'>2 <g d'>4 d\rest | %58
@@ -351,10 +354,10 @@ date: 2026-12-09 19:10:38
 第 57–60 小节是新的过渡：右手是几个短小的和弦音型，左手停在低音，力度降到 mp；这一段没有旋律，只有和声在换色——B 小调与 D 大调的色彩交替出现。
 
 ```lyl.play
-[title "m. 61-71"]
+[title "m. 61-73"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <c' d a'>4. <a c>8~ <a c>4 e'8[ g] \\
-\staff "2" \stemDown bf,8([ f' d' f~] f2) | %61
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=106 <c' d a'>4. <a c>8~ <a c>4 e'8[ g] \\
+\staff "2" \clef "bass" \stemDown bf,8([ f' d' f~] f2) | %61
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <cs' ds a'>4. \stemUp <fs, a cs>8~ <fs a cs>2 \\
 \staff "2" \stemDown b,8([ fs' cs' ds~] ds2) | %62
@@ -390,20 +393,22 @@ date: 2026-12-09 19:10:38
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <cs fs a>2 b'4\rest \stemDown a'8([ b)] \\
 \staff "2" \stemDown <a, g'>2 d\rest | %71
-```
-
-第 61–71 小节是第二次推进：音区一路往上，第 66–67 小节到全曲最高音，然后落回。和声上它停在属功能上（standing on the dominant），把属功能拉长，为副歌再现的 A7 做准备。它是全曲最长的一次过门，也是唯一一次“越走越高”的过渡；紧接着的副歌再现（72–87）就是从这条高音线上下来的。推进时不要赶，第 66–67 小节到最高音后放松；踏板跟着和声换，别让高音区的和弦糊在一起。
-
-## 七、副歌再现（m. 72–87）
-
-```lyl.play
-[title "m. 72-87"]
 
 \staff "2" \key c \major \numericTimeSignature \time 4/4 \clef "bass" s1 \\
 \stemUp <f' c'>8[ d' e c] <g d'>4 g \\
 \stemDown <d a'>2 <e b'> | %72
 
-\staff "2" \key c \major \numericTimeSignature \time 4/4 <a e'>1 \\
+\staff "2" \key c \major \numericTimeSignature \time 4/4 \clef "bass" <a e'>1 | %73
+```
+
+第 61–73 小节是第二次推进：音区一路往上，第 66–67 小节到全曲最高音，然后落回。第 72 小节只剩左手的琶音织体，第 73 小节停在 A–E 的持续和弦上，右手的副歌主题随即进入——这一小节既是过门二的终点，也是副歌再现的起点。它是全曲最长的一次过门，也是唯一一次“越走越高”的过渡；紧接着的副歌再现（73–87）就是从这条高音线上下来的。分解曲谱在过门二末尾只给出第 73 小节的持续和弦，右手的主题留给下一段，以显示两段的重叠。推进时不要赶，第 66–67 小节到最高音后放松；踏板跟着和声换，别让高音区的和弦糊在一起。
+
+## 七、副歌再现（m. 73–87）
+
+```lyl.play
+[title "m. 73-87"]
+
+\staff "2" \clef "bass" \key c \major \numericTimeSignature \time 4/4 \tempo 4=114 <a e'>1 \\
 \staff "1" \clef "treble" \stemUp <d' a'>2\< a'8\rest e' f[ g] \\
 \staff "1" \stemDown e'2 cs | %73
 
@@ -451,19 +456,25 @@ date: 2026-12-09 19:10:38
 \staff "2" \stemUp ef,,8([ bf' gf' bf] \stemDown gf' bf4.) \bar "||" | %87
 ```
 
-第 72–87 小节是副歌的再现：第 74–85 与第 20–31 小节逐音相同，第 86–87 小节是变化收尾；第 72–73 小节是新的两小节引子。和声也回到那条下行五度的模进（A7–Dm7–G–C–F），副歌第二次出现没有加花，也没有换配器；它只是把同一段高音区琶音原样搬回来，到第 87 小节停在 D 大调的门槛上。
+第 73–87 小节是副歌的再现：第 73 小节右手进入副歌主题，左手停在 A–E 的持续和弦上；第 74–85 与第 20–31 小节逐音相同，第 86–87 小节是变化收尾。和声也回到那条下行五度的模进（A7–Dm7–G–C–F），副歌第二次出现没有加花，也没有换配器；它只是把同一段高音区琶音原样搬回来，到第 87 小节停在 D 大调的门槛上。
 
 ## 八、桥段：D 大调（m. 88–103）
 
 ```lyl.play
-[title "m. 88-92"]
+[title "m. 88"]
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <fs' g b d fs>4_\markup "ii9" <e g b e> <e g b d> <b d e g b> \\
-\staff "2" \stemUp e,,8([ b' g' b] \stemDown d e4.) | %88
+\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=114 <fs' g b d fs>4_\markup "ii9" <e g b e> <e g b d> <b d e g b> \\
+\staff "2" \clef "bass" \stemUp e,,8([ b' g' b] \stemDown d e4.) | %88
+```
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemUp <fs g b d fs>4_\markup "IV7" b8[ d] fs[ as cs e] \\
+第 88 小节是桥段的入口：调号换成 D 大调，织体突然变密——一小节二十四个音，右手是连续的三和弦与七和弦，左手是八分音符的琶音。这是全曲唯一一次真正的离开。第 88 小节本身是 E 小调的 Em9（D 大调的 ii9），低音 E 持续，旋律在 F♯5–G5–B5–D6 之间来回，音区比主题高出一个八度。它不承担主题，只负责把门推开：和声、音区、织体同时换了一间屋子。
+
+```lyl.play
+[title "m. 89-96"]
+
+\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <fs g b d fs>4_\markup "IV7" b8[ d] fs[ as cs e] \\
 \staff "1" g2\rest \stemDown <fs' as cs> \\
-\staff "2" \stemDown <a, g'>2 <as fs' as> | %89
+\staff "2" \clef "bass" \stemDown <a, g'>2 <as fs' as> | %89
 
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown d''2~ d8[ fs, b d] \\
 \staff "2" \stemDown b,8([ fs' cs' d] <fs b>2)_\markup "vi" | %90
@@ -474,12 +485,6 @@ date: 2026-12-09 19:10:38
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown d'8[ cs d e] d[ b' a g] \\
 \staff "1" \stemUp b''2~ b8[ d cs b] \\
 \staff "2" \stemDown g,8([ d' b' d] <g b>2) | %92
-```
-
-第 88 小节起，调号换成 D 大调，织体突然变密：一小节二十四个音，右手是连续的三和弦与七和弦，左手是八分音符的琶音。这是全曲唯一一次真正的离开。第 88–92 小节的和声在 E 小调、G 大调、B 小调之间移动：E 小调是 D 大调的 ii（第 88 小节的 Em9），G 是 IV（第 89 小节的 Gmaj7），B 小调是 vi（第 90 小节）。旋律在 F♯5–G5–B5–D6 之间来回，音区比主题高出一个八度。
-
-```lyl.play
-[title "m. 93-100"]
 
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' a>8[_\markup "IV" fs fs e] \stemUp d4 e8[ fs] \\
 \staff "1" \stemUp a''4 s2. \\
@@ -494,9 +499,15 @@ date: 2026-12-09 19:10:38
 
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' e'>4_\markup "vi" <fs d'>2 <cs fs>4 \\
 \staff "2" \stemDown b,8([ fs' cs' d] fs a4.) | %96
+```
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemUp <f gs b f'>4_\markup "vii°7" \stemDown <d' f gs d'> <cs f gs cs> \stemUp <f, gs b f'> \\
-\staff "2" \stemDown cs,8[ gs' b cs] e[ b gs cs,] | %97
+第 89–96 小节是第三主题的完整陈述。前一句（89–92）从 G 大调（IV，第 89 小节的 Gmaj7）走到 B 小调（vi，第 90–92 小节）；后一句（93–96）把同一材料接下去：第 93 小节回到 G（IV），第 94 小节是 E 小调（ii），第 95 小节的 F♯7（F♯–A♯–C♯–E）是 V7/vi，第 96 小节解决到 B 小调（vi）。和声始终在 D 大调的内部循环：IV–vi–IV–ii–V7/vi–vi，没有离开调性。这个主题既不属于主歌，也不属于副歌，它是全曲的第三主题；尾段（104–114）会把它移回 A 小调。
+
+```lyl.play
+[title "m. 97-103"]
+
+\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <f gs b f'>4_\markup "vii°7" \stemDown <d' f gs d'> <cs f gs cs> \stemUp <f, gs b f'> \\
+\staff "2" \clef "bass" \stemDown cs,8[ gs' b cs] e[ b gs cs,] | %97
 
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <fs a c fs>4_\markup "V7" <e' fs a c e> <d fs a d> <fs, a c fs> \\
 \staff "2" \stemDown d,8[ a' e' fs] cs'[ e, a, d,] | %98
@@ -506,16 +517,6 @@ date: 2026-12-09 19:10:38
 
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <fs' g b d fs>4_\markup "ii9" <d fs g b d> <b d fs b> <b d g> \\
 \staff "2" \stemUp e,,8([ b' g' b] \stemDown d[ e] g4) | %100
-```
-
-第 93–96 小节把这个主题继续下去：第 93 小节回到 G（IV），第 94 小节是 E 小调（ii），第 95 小节的 F♯7（F♯–A♯–C♯–E）是 V7/vi，第 96 小节解决到 B 小调（vi）。到这里为止，和声仍是 D 大调的内部循环。
-
-从第 97 小节开始，音乐进入全曲最密集、也最不稳定的一段。它的骨架是一条半音上行的低音：C♯–D–E♭–E–F（第 97–101 小节），每一小节换一个和弦、换一种调性颜色。第 97 小节是 G♯ 减七（F–G♯–B–D）在 C♯ 低音上——它是 A 小调的导七和弦（vii°7），在 D 大调的中段里第一次明确地回头指向主调。第 98 小节是 D7/D9（D–F♯–A–C，九音 E），在 D 持续低音上，七音在 C 与 C♯ 之间摆动（D7 与 Dmaj7 的调式交替）。第 99 小节突然缩成 2/4 拍（全曲唯一一次变拍），低音到 E♭，和弦是 E♭–G–B–D♭ 的增六/那不勒斯色彩；这一小节的压缩让模进的步伐突然加快。第 100 小节回到 E 小调的 Em9（E–G–B–D–F♯），也就是第 88 小节的主题材料；第 101 小节低音到 F，和声转入 C 小调（Cm–A♭–Cm–A♭），是 A 小调与 D 小调之间的一个半音中音（chromatic mediant）。
-
-按 OMT 的说法，这是一条半音模进（chromatic sequence）：一个短小的和声模型在连续半音的级进上重复，每一站用副属和弦或减七和弦临时主音化一个新的和弦。它的密度（每小节 24–26 个音）、低音的半音级进、以及第 99 小节的 2/4 压缩，共同把桥段推到最高点。
-
-```lyl.play
-[title "m. 101-103"]
 
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' c ef g>4_\markup "iv6/4" <ef g c ef> <c ef g c> <af c ef af> \\
 \staff "2" \stemDown f,,8[ c' af' c] ef[ g] d,4\rest | %101
@@ -528,15 +529,17 @@ date: 2026-12-09 19:10:38
 \staff "1" \stemUp <fs' b>4 <d gs> e8[ e] fs16[ gs a b] \bar "||" | %103
 ```
 
-第 101–103 小节是这条模进的收尾。第 101 小节在 F 低音上落成 C 小调（Cm–A♭），第 102 小节转到 B 低音上的 G♯ 小调与 B 大三（vi–I），第 103 小节回到 E：Bm/E–G♯dim–E7，最后停在 E7（A 小调的 V7）上。低音的半音上行到这里结束，和声从“连续转调”收束回主调的属功能；第 104 小节回到 A 小调，是这条长链的解决。这一段最需要呼吸：半音上行的低音要听得清，每换一个和弦换一次踏板；第 99 小节的 2/4 是收缩，不是赶；第 103 小节的 E7 放宽，踏板在进入第 104 小节前抬起。
+从第 97 小节开始，音乐进入全曲最密集、也最不稳定的一段。它的骨架是一条半音上行的低音：C♯–D–E♭–E–F（97–101），每一小节换一个和弦、换一种调性颜色。第 97 小节是 G♯ 减七（F–G♯–B–D）在 C♯ 低音上——它是 A 小调的导七和弦（vii°7），在 D 大调的中段里第一次明确地回头指向主调。第 98 小节是 D7/D9（D–F♯–A–C，九音 E），在 D 持续低音上，七音在 C 与 C♯ 之间摆动（D7 与 Dmaj7 的调式交替）。第 99 小节突然缩成 2/4 拍（全曲唯一一次变拍），低音到 E♭，和弦是 E♭–G–B–D♭ 的增六/那不勒斯色彩；这一小节的压缩让模进的步伐突然加快。第 100 小节回到 E 小调的 Em9（E–G–B–D–F♯），也就是第 88 小节的主题材料；第 101 小节低音到 F，和声转入 C 小调（Cm–A♭–Cm–A♭），是 A 小调与 D 小调之间的一个半音中音（chromatic mediant）。第 102 小节转到 B 低音上的 G♯ 小调与 B 大三（vi–I），第 103 小节回到 E：Bm/E–G♯dim–E7，最后停在 E7（A 小调的 V7）上。低音的半音上行到这里结束，和声从“连续转调”收束回主调的属功能；第 104 小节回到 A 小调，是这条长链的解决。
 
-## 九、尾段：中段主题的再现（m. 104–112）
+按 OMT 的说法，这是一条半音模进（chromatic sequence）：一个短小的和声模型在连续半音的级进上重复，每一站用副属和弦或减七和弦临时主音化一个新的和弦。它的密度（每小节 24–26 个音）、低音的半音级进、以及第 99 小节的 2/4 压缩，共同把桥段推到最高点。这一段最需要呼吸：半音上行的低音要听得清，每换一个和弦换一次踏板；第 99 小节的 2/4 是收缩，不是赶；第 103 小节的 E7 放宽，踏板在进入第 104 小节前抬起。
+
+## 九、尾段：中段主题的再现（m. 104–114）
 
 ```lyl.play
-[title "m. 104-112"]
+[title "m. 104-108"]
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown e'8[ b c d] c,\rest d' c[ e] \\
-\staff "2" \stemDown a,8([ e' b' c] <e a>2)_\markup "i" \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=114 e'8[ b c d] c,\rest d' c[ e] \\
+\staff "2" \clef "bass" \stemDown a,8([ e' b' c] <e a>2)_\markup "i" \\
 \staff "1" \stemUp c''2-> e,4 a8->[ c->] | %104
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown e'8[ b c d] g,2\rest \\
@@ -553,9 +556,13 @@ date: 2026-12-09 19:10:38
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' f'>2~_\markup "iv" <a f'>8[ <a f'> <b g'> <a f'>] \\
 \staff "2" \stemUp d,,16[ a' d e] \stemDown f[ a d e] f8[ d, a d,] | %108
+```
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <e gs e'>2_\markup "V"\ff\accent \stemDown <e' gs e'>8([ <gs b gs'> <b d b'> <d f d'>)] \\
-\staff "2" \stemUp e,,8([ b' gs' b] \stemDown e4) <e,, e'> | %109
+```lyl.play
+[title "m. 109-114"]
+
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <e gs e'>2_\markup "V"\ff\accent \stemDown <e' gs e'>8([ <gs b gs'> <b d b'> <d f d'>)] \\
+\staff "2" \clef "bass" \stemUp e,,8([ b' gs' b] \stemDown e4) <e,, e'> | %109
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <d'' f d'>4_\markup "iv7"\accent <c e c'>2 <e, g e'>4 \\
 \staff "2" \stemDown <a,, a'>8([ e'' b' c] e[ g] b4) | %110
@@ -566,33 +573,35 @@ date: 2026-12-09 19:10:38
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown d'8[ c c b] c4 <c, e>_\markup "i" \\
 \staff "2" \stemDown <a e'>2 d,4\rest <a g'> \\
 \staff "1" \stemUp <a'' c a'>2. a4\rest | %112
-```
-
-第 104 小节回到 A 小调，接回的是第 89–96 小节那个中段主题。第 106–108 小节与第 92–94 小节逐音对位，整体低一个大二度：第 92 小节的 D–C♯–D–E / D–B–A–G 到第 106 小节变成 C–B–C–D / C–A–G–F，第 93 小节到第 107 小节、第 94 小节到第 108 小节的右手同样如此。第 104–105 小节是变体的引子。和声上，尾段回到主歌的功能循环（i–v–VI–III–iv），但第 109 小节起换成属功能：E 大三（V）在强拍上出现，右手从 E5 一路爬到 D7，力度到 ff；第 110 小节是 D 小七（iv7），第 111 小节是 B 大三（V/V）与 D 自然音并置。三小节的低音 E–D–B 一路下行，高音却一路向上，两个方向拉开，这是全曲张力最大的地方。第 112 小节收在 i 上，但旋律停在和弦的九音、十一音上，终止被柔化。这个主题既不属于主歌，也不属于副歌，它是全曲的第三主题。第 109 小节的 ff 是全曲唯一一次，和弦要饱满但不要砸；第 112 小节立刻收回，像呼吸断了一下。
-
-## 十、尾声（m. 113–116）
-
-```lyl.play
-[title "m. 113-116"]
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp ds4\p \stemDown c' \stemUp <d, b'>_\markup "i" e \\
 \staff "2" \stemDown <b, fs' a>2 <e gs> | %113
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 <b c a'>1_\markup "i" \\
 \staff "2" <a, e'>1 | %114
+```
 
-\staff "2" \key c \major \numericTimeSignature \time 4/4 a,,1~ \\
-\staff "1" R1 | %115
+第 104 小节回到 A 小调，接回的是第 89–96 小节那个中段主题。第 106–108 小节与第 92–94 小节逐音对位，整体低一个大二度：第 92 小节的 D–C♯–D–E / D–B–A–G 到第 106 小节变成 C–B–C–D / C–A–G–F，第 93 小节到第 107 小节、第 94 小节到第 108 小节的右手同样如此。第 104–105 小节是变体的引子，和声回到主歌的功能循环（i–v–VI–III–iv），第 109 小节起才转入属功能。这个主题既不属于主歌，也不属于副歌，它是全曲的第三主题。
+
+第 109–114 小节是全曲的高潮与收束，要连成一个整体来听。第 109 小节的 E 大三（V）在强拍上出现，右手从 E5 一路爬到 D7，力度到 ff；第 110 小节是 D 小七（iv7），第 111 小节是 B 大三（V/V）与 D 自然音并置。三小节的低音 E–D–B 一路下行，高音却一路向上，两个方向拉开，这是全曲张力最大的地方。第 112 小节收在 i 上，但旋律停在和弦的九音、十一音上，终止被柔化；第 113 小节力度降到 p，织体回到开头的稀疏，第 114 小节只剩一个 A 小调和弦（B–C–A 的叠置）。高潮的 ff 是全曲唯一一次，和弦要饱满但不要砸；第 112 小节立刻收回，像呼吸断了一下，第 113–114 小节让余音落地。
+
+## 十、尾声（m. 115–116）
+
+```lyl.play
+[title "m. 115-116"]
+
+\staff "2" \clef "bass" \key c \major \numericTimeSignature \time 4/4 \tempo 4=114 a,,1~ \\
+\staff "1" \clef "treble" R1 | %115
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown \grace { e'16[ a c e] g16[ d'16] } b1\fermata \bar "|." \\
 \staff "2" a,,1_\markup "i(add9,11)"\fermata \bar "|." | %116
 ```
 
-第 113 小节力度降到 p，织体回到开头的稀疏。第 114 小节只剩一个 A 小调和弦（B–C–A 的叠置），第 115 小节低音 A 单独持续，第 116 小节才是最后的和弦：A–C–E 之上加了 G、B、D——七音、九音与十一音。这些音不属于 A 小调的主三和弦，它们让最后的和弦没有真正“关上门”。收尾的琶音从 E 起，铺开 A、C、E、G、D，最后落在 B；全曲第一条下行的线，在这里被拆成向上散开的和声，停在半开的门上。尾声的琶音慢下来，踏板一直踩到最后一音，fermata 留足。
+第 115 小节低音 A 单独持续，右手完全空出来，是高潮与收束之后的最后一次呼吸。第 116 小节才是最后的和弦：A–C–E 之上加了 G、B、D——七音、九音与十一音。这些音不属于 A 小调的主三和弦，它们让最后的和弦没有真正“关上门”。收尾的琶音从 E 起，铺开 A、C、E、G、D，最后落在 B；全曲第一条下行的线，在这里被拆成向上散开的和声，停在半开的门上。尾声的琶音慢下来，踏板一直踩到最后一音，fermata 留足。
 
 ## 十一、听感
 
-这首曲子的速度标记是中板；录音里的实际速度略有浮动：几处过门自然放慢一点，高潮前略向前推，第 109 小节到顶后再放宽。力度布局是 mf–p–mp–mf–f，到第 109 小节才第一次出现 ff，尾声立刻回到 p。踏板几乎贯穿全曲，分解和弦之间不留缝，所以听起来没有“重音”，只有一层一层的光。乐评人给林海的评语——“右手东方、左手西方”“肖邦的气质，德彪西的慵懒与优雅”——用在这首曲子上，前半句说的是旋律的歌唱性，后半句说的是和声的模糊：它始终没有把 A 小调说死，直到最后一个和弦也没有。
+这首曲子的速度标记是中板；录音里的实际速度略有浮动：几处过门自然放慢一点，高潮前略向前推，第 109 小节到顶后再放宽。力度布局是 mf–p–mp–mf–f，到第 109 小节才第一次出现 ff，第 113 小节立刻回到 p。踏板几乎贯穿全曲，分解和弦之间不留缝，所以听起来没有“重音”，只有一层一层的光。乐评人给林海的评语——“右手东方、左手西方”“肖邦的气质，德彪西的慵懒与优雅”——用在这首曲子上，前半句说的是旋律的歌唱性，后半句说的是和声的模糊：它始终没有把 A 小调说死，直到最后一个和弦也没有。
 
 ## 参考资料
 
