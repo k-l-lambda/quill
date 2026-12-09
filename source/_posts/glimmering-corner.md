@@ -1,14 +1,16 @@
 ---
 title: 角落里的光
-subtitle: 林海《微光角落》的织体、调性与城市光影
 tags:
   - lin-hai
   - glimmering-corner
   - music-analysis
+subtitle: 林海《微光角落》的织体、调性与城市光影
 categories:
   - 音乐
   - 音乐分析
+date: 2026-12-09 19:10:38
 ---
+
 
 ```lyl
 [staves "{--}"]
