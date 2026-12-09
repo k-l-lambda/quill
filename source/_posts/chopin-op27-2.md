@@ -27,6 +27,9 @@ date: 2026-12-06 16:20:00
 全曲谱面如下（点击 ▶ 可直接试听；记谱由 OMR 标注结果人工校订，共 77 小节）：
 
 ```lyl.play
+[title "Nocturne in D♭ major, Op. 27 No. 2"]
+[composer "Frédéric Chopin"]
+
 \staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 s2. \\
 \staff "1" \clef "treble" s2. \\
 \staff "2" \clef "bass" \stemDown df,,16\sustainOn[ f''(-1-3 af, f'-1 df)-2-4 f,(-5] df[ f' af, f' df f,)] | %1
