@@ -368,6 +368,7 @@ date: 2026-12-08 18:40:13
 ## 三、开篇：没有根音的主和弦（1–8）
 
 ```lyl.play
+[title "m. 1"]
 
 \staff "1" \clef "treble" \key df \major \time 9/8 \time 9/8 \tempo "Andante très expressif" 4=92 r8\pp \staff "2" <f af>(_\markup "T" \staff "1" <f' af>~ <f af>4. <df f>)~ \chords "D♭" \\
 \staff "1" \stemDown s2. s4. \\
@@ -378,6 +379,7 @@ date: 2026-12-08 18:40:13
 按 OMT 的说法，主音可以被回避、被延迟，只在段末或曲末出现，这种情形称为“缺席的主音”（absent tonic）[^omt-fragile]。这首曲子的开篇是教科书式的例子：第 1 小节只给出 F–A♭，即三音与五音；D♭ 直到第三拍才作为 F 下方的音进入，而且仍不在低音。主功能（T）在这里不是一个和弦，而是一对音[^omt]。
 
 ```lyl.play
+[title "m. 2-4"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 <df' f>8[( <c ef> <df f>] <c ef>2.)~ \\
 \staff "2" <gf' bff>2.~_\markup "vii°7/vi" \chords "A°7" <gf bff>4. | %2
@@ -396,6 +398,7 @@ date: 2026-12-08 18:40:13
 于是开篇四小节的功能是：一个没有根音的主和弦，一个指向 vi 的减七，两个下属方向的小七和弦。主音始终没有以根音位置出现，而两次“解决”都落在别的功能上。
 
 ```lyl.play
+[title "m. 5-8"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 c'8[( bf c] bf[ ef bf] af[ bf af~] \\
 \staff "1" gf'2. gf4. \\
@@ -423,6 +426,7 @@ date: 2026-12-08 18:40:13
 ## 四、副句：模进、平行和弦与升高的低音（9–26）
 
 ```lyl.play
+[title "m. 9"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 r8 <f, af>4 \stemNeutral <f'' af>4. <df f>)~ \\
 \staff "2" \stemNeutral <df, af'>8_\markup "I" \chords "D♭" \staff "1" <f' af> \staff "2" \clef "treble" <f' af>~ <f af>2. | %9
@@ -431,6 +435,7 @@ date: 2026-12-08 18:40:13
 半终止之后，第 9 小节把 F–A♭ 原样搬回来，这一次低音是 D♭。同一对音从“没有根音”变成“有根音”，听感立刻不同：前八小节一直在漂，这里第一次落地。这是全曲第一次以根音位置出现主和弦，但它只有三拍，上方随即接上 IV。
 
 ```lyl.play
+[title "m. 10-14"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 \stemUp <df' f>8[( ef f] ef2.)~ \\
 \staff "1" r8 <gf' bf>4~ <gf bf>2. \\
@@ -462,6 +467,7 @@ date: 2026-12-08 18:40:13
 第 10 小节是 G♭–B♭–D♭–F，即 IVmaj7；第 11 小节回到 I6（低音 F）；第 12 小节又是 IV。第 13 小节的和弦是 A♭–D♭–F–C♭：把三音上方的空间让给 C♭，得到 D♭7 的音集，落在 A♭ 低音上。第 14 小节落到 B♭ 小调（B♭–D♭–F，加 E♭）。这一段与开篇的差别在功能次序：开篇是 T–vii°7/vi–vi7–ii7，这里换成 T–IV–I6–IV–I7–vi7[^omt-tsd]。主音出现了，却没有稳住——两次 IV 把它推开，D♭7 又把三音之上的空间让出去。
 
 ```lyl.play
+[title "m. 15-18"]
 
 \staff "1" \time 9/8 \key df \major \tempo "Tempo rubato" 4=92 \stemNeutral \times 3/2 { r8 <f' bf f'>-_(~ } <f bf f'>8[ <ef bf' ef>-_ <ef bf' ef>-_] <ef bf' ef>-_[ <df bf' df>-_ <df bf' df>-_] \\
 \staff "2" \clef "bass" \times 3/2 { r8\pp <f gf bf>-_~ } <f gf bf>[_\markup "parallel" <ef gf bf>-_ <ef gf bf>-_] <ef gf bf>-_[ <df gf bf>-_ <df gf bf>-_] \\
@@ -482,6 +488,7 @@ date: 2026-12-08 18:40:13
 第 15–18 小节是另一种写法：内声部固定一个 F♯（=G♭），上方三声部按同一节奏平行移动，下面在第 15、17 小节各有一次 E♭ 八度持续（E♭₁+E♭₂）。三层各走各的：固定音不动，平行层同向滑动，持续音隔小节回来。功能在这里退到背景，剩下的是色彩与运动。这段音乐之所以不像和声进行，是因为没有一个声部承担根音。
 
 ```lyl.play
+[title "m. 19-24"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 \times 3/2 { <bf' gf' bf>8[( <gf gf'> <af ef' af> <c c'> <bf gf' bf> <gf gf'>]) } \\
 \staff "2" \clef "bass" r8. \stemDown \times 3/2 { gf8[ af c bf gf] } \\
@@ -516,6 +523,7 @@ date: 2026-12-08 18:40:13
 第 19–24 小节把持续音抬起来：A♭（19）–A（20）–B♭（21）–C（22）–D♭（23）–E♭（24），每小节一级。上面的和弦依次是 A♭7、A–C–E♭–G♭（A°7）、G♭/B♭（IV6）、C–E♭–G♭–B♭（viiø7）、G♭/D♭（IV6/4）、E♭m7。低音在走，和弦几乎不动；进行由低音的级进承担，而不是由根音关系承担。第 20 小节的 A°7 值得单独说：它与第 21 小节的 G♭ 三和弦共享 G♭，并解决到后者，按 OMT 的共同音减七判据，它修饰的是 IV[^omt-ct]；Shi 把它记作 vii°7/vi，即视作 B♭ 小调的导七。两种标记的音集相同，分歧在解决方向，而谱面上到达的是 G♭/B♭，不是 B♭ 小调。
 
 ```lyl.play
+[title "m. 25-26"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 \stemNeutral \ottava #1 <af'' df af'>2.-_\arpeggio <af df af'>4.-_\arpeggio \\
 \staff "2" <f af df f>2.-_\arpeggio_\markup "I6" \chords "D♭/F" <ff af bf df ff>4.-_\arpeggio_\markup "i" \chords "D♭m6" | %25
@@ -527,6 +535,7 @@ date: 2026-12-08 18:40:13
 第 25–26 小节收束 A 段。第 25 小节是 I6（D♭/F），第三拍的和弦里出现 F♭（写作 E）：D♭–F♭–A♭ 是主三和弦的小调形态，再加上 B♭，即 ♭6。这是全曲第一次把主和弦改成小调，也是后面升号区的伏笔[^omt-mixture]。第 26 小节先是一组下属和弦（E♭–G♭–D♭），第三拍落到 A♭–C–E♭–G♭，即根音位置的 A♭7，上方停在 A♭。这是全曲第二次在根音位置给出属七（第一次在第 19 小节，未曾解决），也是第一次让它真正解决。
 
 ```lyl.play
+[title "m. 26-27"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 <af'' df af'>2.-_\arpeggio \ottava #0 <af, ef' af>4.-_\arpeggio \\
 \staff "2" <ef gf af df ef>2.-_\arpeggio_\markup "ii" \chords "E♭m7" <af, ef' gf c>4.-_\arpeggio_\markup "V7" \chords "A♭7" | %26
@@ -543,6 +552,7 @@ date: 2026-12-08 18:40:13
 B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同一对音；变化的是伴奏与音区：左手改成三拍一组的琶音，主题落回中音区。London 把 27–50 划为三个八小节的乐段，下面的讨论依这个划分。
 
 ```lyl.play
+[title "m. 27-28"]
 
 \staff "1" \time 9/8 \key df \major \tempo "Un poco mosso" 4=92 \stemUp \pp <f af>2.(_\markup "I (IAC)" \chords "D♭" <af cf>4_\markup "I7" \chords "D♭7" df8) \\
 \staff "2" \clef "bass" \stemNeutral df,,16[( af' df f \staff "1" af df] \staff "2" f,,16[( c' f \staff "1" af c f] \staff "2" af,,16[( ff' af \staff "1" cf ff af] \staff "2" \\
@@ -556,6 +566,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 27–28 小节的和弦是 D♭–F–A♭–C♭，即 D♭7，与第 13 小节是同一个和弦，只是换成琶音伴奏。中段开头复用了 A 段中段的那一步，这个安排很说明问题：德彪西没有为新的段落另造和声，而是把 A 段里那个“不稳定的主音”抽出来，当作新段落的起点。
 
 ```lyl.play
+[title "m. 29-30"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 <f df'>4(\<_\markup "I" \chords "D♭" <af ef'>8 <df f>4. <f, df'>4 <df' f>8) \\
 \staff "2" \clef "bass" df,,16[( af' df f af df] f[ af f df af f] af[ f df af df af]) | %29
@@ -568,6 +579,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 29 小节旋律从 F–A♭ 换到 D♭–E♭–F 的级进上行；第 30 小节的和弦是 E♭–G–B♭（E♭ 大三）、D♭ 大三、B♭ 小调。G♮ 不在降 D 大调音阶内（这一段另一个调外音是第 27 小节的 C♭），E♭ 大三在降 D 里是 II，方向指向 V/V。
 
 ```lyl.play
+[title "m. 31-32"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 bf'2.(\p c4 f8) \\
 \staff "1" \stemDown s2. s4 af'16 f \\
@@ -583,6 +595,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 31–32 小节旋律是 B♭–C–F，低音却在下行：A♭–G♭–F。Stone 把第 31 小节记为 A♭9，谱面确实给出 A♭–C–E♭–G♭–B♭，可以确认。旋律向上、低音向下，两句反向拉开，是这个乐段最有效果的地方。
 
 ```lyl.play
+[title "m. 33-34"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 gf''4.(~ gf8.[ f8. d8. ef8.] \\
 \staff "1" s4. gf''16[ gf, bf f' gf, bf] d[ gf, bf ef gf, bf] \\
@@ -597,6 +610,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 33 小节左手是 E♭ 的持续与琶音，旋律从 F♯（=G♭，♭3）经 F 下行到 D，再上行回 E♭；D 是 E♭ 的导音，把旋律送回主音。第 34 小节低音 D–E♭–A♭，上方两组和弦都是增三和弦：B♭–D–F♯ 与 A♭–C–E。增三和弦没有调内归属，也不解决，只能当色彩听。这类地方正是文献里所说的“不解决的 dissonance”，它不靠准备与解决成立，靠的是对称与音色。
 
 ```lyl.play
+[title "m. 35-36"]
 
 \staff "1" \time 9/8 \key df \major \tempo 4=92 <f' af>2.( <af cf>4_\markup "I7" \chords "D♭7" df8) \\
 \staff "1" s2. s4. \\
@@ -613,6 +627,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 ## 六、升号区：同一个音集的两种读法（37–42）
 
 ```lyl.play
+[title "m. 37-42"]
 
 \staff "1" \key cs \minor \time 9/8 \ottava #1 \tempo "En animant" 4=92 \key cs \minor cs''4(_\markup "i7" \chords "C♯m7" gs8) e'4( cs8) gs'4( e8) \\
 \staff "1" cs''8.[ cs,16 gs' e] e'8.[ e,16 cs' gs] gs'8.[ gs,16 e' b] \\
@@ -649,6 +664,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 ## 七、属持续与延迟的回归（43–50）
 
 ```lyl.play
+[title "m. 43-46"]
 
 \staff "1" \key df \major \time 9/8 \tempo "Calmato" 4=92 \key df \major <df ef>2.( <ef gf>4 <ef gf bf>8) \\
 \staff "1" gf4(\pp af8 bf4 df8 c4.) \\
@@ -670,6 +686,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 43 小节回到五个降号，速度 Calmato，左手从第一拍起就是 A♭ 的重复音型，一直持续到第 46 小节。这是 OMT 所说的“停在属上”：低音不动，上方和弦在 IV、iii、ii 之间移动（第 45–46 小节依次是 G♭–B♭–D♭、A♭–C–F、E♭–G♭–B♭）[^omt-standing]。属持续不解决，它把解决往后推——这首曲子需要的正是这种推迟。
 
 ```lyl.play
+[title "m. 47-50"]
 
 \staff "1" \key df \major \tempo 4=92 \time 9/8 ef'2.( gf4 bf8)_\markup "ii6" \chords "E♭m" \\
 \staff "1" \stemDown ef'16[ ef,( gf bf gf ef)] r ef[( gf bf gf ef)] s4. \\
@@ -697,6 +714,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 ## 八、再现：被压缩的返回（51–65）
 
 ```lyl.play
+[title "m. 51-54"]
 
 \staff "1" \key df \major \time 9/8 \tempo "a Tempo 1º" 4=92 \stemNeutral r4.\ppp \ottava #1 <f'' af>( f~ \\
 \staff "2" \stemUp f16[( af c f af c]_\markup "I6" \chords "D♭/F" \staff "1" af'4. \staff "2" r \\
@@ -720,6 +738,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 51 小节标 a Tempo 1º，主题回到开篇的样子，但立刻显出差别：左手停在 F 上四小节（第 51–54 小节），上方依次是 F–A♭–C（I6）、F–A–C–E♭、F–A♭–C–E♭、E♭m（ii）。与第 9–11 小节相比，这一段少了几小节，主音也更少露面：第 9 小节还有一次 D♭ 低音，这里一次都没有。第 52 小节的 A♮ 是这一段唯一的调外音，它把 I6 变成 F7，方向指向 vi；但第 54 小节落在 ii，并没有去 vi。
 
 ```lyl.play
+[title "m. 55-58"]
 
 \staff "1" \ottava #0 \key df \major \tempo 4=92 \time 9/8 r8 <gf'' bf>[( <af c> bf] ef[ bf af] bf[ af~ \\
 \staff "1" s4. gf'' f~ \\
@@ -744,6 +763,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 55–58 小节是一句模进，低音 D♭–C–G♭–F 下行。第 55 小节的低音虽然是 D♭，上方却没有 F：D♭–E♭–G♭–B♭，主三和弦仍不完整。第 56 小节是 C–E♭–F♯–A，又一个减七，与第 20、50 小节同集。第 57 小节是 G♭ 低音上的 E♭m7（ii6/5），第 58 小节落到 F 小调（iii）。四小节里主和弦只露了半张脸，而且是在低音上露的，三音缺席。
 
 ```lyl.play
+[title "m. 59-62"]
 
 \staff "1" \key df \major \tempo 4=92 \time 9/8 r8 <f, af>4 \stemNeutral <f'' af>4. <df f>)~ \\
 \staff "2" \stemNeutral <df, af'>8[_\markup "I" \chords "D♭" \staff "1" <f' af> \staff "2" \clef "treble" <f' af>]~ <f af>2. \\
@@ -770,6 +790,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 第 59 小节把第 9 小节的姿态原样搬回来：低音 D♭，上方 F–A♭。这是再现段里主三和弦第一次完整地以根音位置出现，距离全曲开头已经五十八个小节。第 60 小节是 IVmaj7，第 61 小节是 D♭7/A♭（加进 C♭），第 62 小节是 B♭m7。第 9–14 小节的六小节在这里被压成四小节（59–62），与 26 : 24 : 22 的整体递减一致。
 
 ```lyl.play
+[title "m. 63-66"]
 
 \staff "1" \key df \major \tempo 4=92 \time 9/8 r8 df( ef <f bf>4. <f df af>) \\
 \staff "1" s8 af4( df4.) s \\
@@ -794,6 +815,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 ## 九、尾声（66–72）
 
 ```lyl.play
+[title "m. 66"]
 
 \staff "1" \key df \major \tempo 4=92 \time 9/8 r4\ppp s8 r4 s8 r4 s8 \\
 \staff "2" \clef "bass" \stemNeutral df,,16[( af' df f_\markup "I" \chords "D♭" \staff "1" af df] \staff "2" f,,16[( c' f \staff "1" af c f] \staff "2" df,,16[( af' df f \staff "1" af df] \staff "2" \\
@@ -803,6 +825,7 @@ B 段的主题从第 27 小节开始，起手仍是 F–A♭，与开篇是同�
 尾声的伴奏就是第 27 小节左手的那一组音，原样搬来：D♭–A♭–D♭–F–A♭–C♯，三拍一组，两小节一次。第 66 小节只有琶音，右手不弹。
 
 ```lyl.play
+[title "m. 67-72"]
 
 \staff "1" \key df \major \tempo 4=92 \time 9/8 r4 s8 cf'4.( df) \\
 \staff "1" s4 s8 af'4. ff \\

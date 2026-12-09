@@ -393,9 +393,49 @@ Hood 另指出一处演奏上的关联：Op.27 两首连奏时，第二首的结
 
 **开篇（1–8）：一次主功能延长，一次半终止**
 
+```lyl.play
+[title "m. 1-4"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 s2. \\
+\staff "1" \clef "treble" s2. \\
+\staff "2" \clef "bass" \stemDown df,,16\sustainOn[_\markup "T" \chords "D♭" f''(-1-3 af, f'-1 df)-2-4 f,(-5] df[ f' af, f' df f,)] | %1
+
+\staff "1" \key df \major \time 6/8 \stemDown f'4.( ef8[ df8. f,16-1]) \\
+\staff "2" \stemDown df,16([ f' af, f' df f,)] df(\mp[ f' af, f' df f,)] | %2
+
+\staff "1" \key df \major \time 6/8 \stemUp af'4.-1-2~ \stemDown af8((\<[ df) f\!)] \\
+\staff "2" \stemDown df,16([ f' af, f' df f,()] df[ f' af, f' df f,)] | %3
+
+\staff "1" \key df \major \time 6/8 \stemDown bf''4.~-5 bf16-4([ af e-2_\markup "me-mi" f-1-3 c df)]_\markup "ti-do" \\
+\staff "2" \stemDown df,16([ f' af, f' df f,)] df([ f' af, f' df f,\sustainOff)] | %4
+```
+
 第 1–4 小节是一个延长的主功能（T———，横线表示延长的跨度）：左手保持 D♭ 上的分解三和弦，右手在其上换位（F–E♭–D♭–F、A♭、B♭、C）。低音不动而上声部改换，即 OMT 所说的换位延长（change-of-figure prolongation）[^omt-prolong]，四个小节在功能上只是一个和弦。旋律从 mi（F）而非 do 进入；Hood 指出这是两首夜曲共同的起法（Hood）。功能上，它使主和弦一开始就带着"尚未落到根音"的引力。
 
+```lyl.play
+[title "m. 4"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown bf''4.~-5 bf16-4([ af e-2_\markup "me-mi" f-1-3 c df)]_\markup "ti-do" \\
+\staff "2" \clef "bass" \stemDown df,16([ f' af, f' df f,)] df([ f' af, f' df f,\sustainOff)] | %4
+```
+
 第 4 小节末两组半音邻音并置：me（E♮）→mi（F）与 ti（C）→do（D♭）。前者是从小调借来的三音，调式交替最轻的一种；后者是必须解决的导音。两个倾向音在同一拍里并排出现，把升、降两个方向的拉力同时摆出。
+
+```lyl.play
+[title "m. 5-8"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemUp a'2.(->_\markup "si" \chords "A/D♭" \\
+\staff "2" \clef "bass" \stemDown df,,16\sustainOn[ gf'' a, gf' ef gf,-5] df-5[ gf' a, gf' ef gf,\sustainOff] | %5
+
+\staff "1" \key df \major \time 6/8 \stemDown bf'4.)_\markup "la" bf16\rest c'(-5[ bf-4 f-1 af-3 gf)\!-2] \\
+\staff "2" \stemDown df,16\sustainOn[ gf' bf, gf' ef gf,] df[ gf' bf, gf' ef gf,\sustainOff] | %6
+
+\staff "1" \key df \major \time 6/8 \stemDown f'4-1 ef8\<-3~ ef-2([ f gf)\!-4] \\
+\staff "2" \stemDown c,16\sustainOn[ gf'' a, gf' ef gf,\sustainOff] bf,\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] | %7
+
+\staff "1" \key df \major \time 6/8 \stemUp \grace { gf''8(\trill\trill\f } \stemDown gf'4.)-5 \stemUp \grace { ef8[ df bff gf ef-3] } \stemDown c16\<-2-.[ df(-3-. d-1-. ef-. f\!-. gf-4-.]) \\
+\staff "2" \stemDown bff,16\sustainOn[_\markup "le" \chords "ii6/4♭5" gf'' bff, gf' df ef,\sustainOff] af,\sustainOn[_\markup "HC" \chords "A♭7" gf'' af, gf' c, ef,\sustainOff] | %8
+```
 
 第 5–8 小节整体转入下属：第 5–6 小节是 ii4/2，第 7 小节的 vii°7 只是经过，把 ii4/2 送到 ii6/4（低音 B♭ 是五音）；第 8 小节前半低音再换成 B♭♭，和弦仍落在 ii 的 6/4 位置上，只是五音被压低成 le，后半落到 A♭7。第 8 小节停在根音位置的属七上，按 OMT 的终止分类，这就是半终止（HC）：乐句以 V 收尾，不解决[^omt-cadence]。
 
@@ -403,45 +443,277 @@ Hood 另指出一处演奏上的关联：Op.27 两首连奏时，第二首的结
 
 **B 段（17–25）：A♮/B♭♭ 从邻音升格为和弦根音**
 
+```lyl.play
+[title "m. 17-18"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemUp \grace { f'32 } \stemDown <f af>8)-. bf,\rest <ef gf>\<->~~ <ef gf>([ <d gf> <df gf>\!] \\
+\staff "2" \clef "bass" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bff,\sustainOn[_\markup "le" \chords "ii6/4♭5" df' ef, df' gf, ef\sustainOff] | %17
+
+\staff "1" \key df \major \time 6/8 \stemDown <c' gf'>8.\f[ <bff bff'>16 <af af'>8(~] <af af'>([ <gf gf'> <df df'>] \\
+\staff "2" \stemDown af,16\sustainOn[_\markup "V7" \chords "A♭7" c' ef, c' gf ef\sustainOff] \stemUp bff4.->\sustainOn \\
+\staff "2" s4. \stemDown bff,16[_\markup "le" bff' ef, bff' gf ef\sustainOff] | %18
+```
+
 第 17 小节后半低音又落回 B♭♭，右手在弱拍给出带重音的 E♭–G♭；Hood 说一个切分的 G♭ 重新挑起了 B♭♭–A♭ 的问题（Hood）。换成功能语言，就是下属区收束时 le 又被推回低音，而属（A♭）迟迟不来。第 18 小节前半出现 A♭7，后半低音第三次写成 B♭♭，和弦是 B♭♭–E♭–G♭，即第 22 小节那个 vii°7 缺了根音 C 的残形。
 
+```lyl.play
+[title "m. 22-25"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown ef'4-3 bf8\rest ef4.(-4-> \\
+\staff "2" \clef "bass" \stemDown c,16(\sustainOn[_\markup "vii°7" \chords "vii°7" ef' gf, ef' bff\sustainOff gf)] cf,(\sustainOn[_\markup "♭VII7" \chords "C♭7" ef' gf, ef' bff gf)\sustainOff] | %22
+
+\staff "1" \key df \major \time 6/8 \stemDown ef'4.( d-4) \\
+\staff "2" \stemDown cf,16\sustainOn[ ef' f, ef' af, f-3] b,\sustainOn[_\markup "V6/5/♭VI" \chords "E7" e'\sustainOff e,-4\sustainOn d'-1 gs,-2 e\sustainOff] | %23
+
+\staff "1" \key df \major \time 6/8 \stemDown cs'4)-3 bf8\rest df4.->~ \\
+\staff "2" \stemDown a,16\sustainOn[_\markup "♭VI" \chords "A" cs' e, cs' a e\sustainOff] bff\sustainOn[_\markup "le" df' ef, df' gf, ef\sustainOff] | %24
+
+\staff "1" \key df \major \time 6/8 \stemDown df'8(-4[ c)-4 bf-3->~] bf16(\<[ af-2 bf c-1 df\! ef)] \\
+\staff "2" \stemDown af,16\sustainOn[_\markup "V" \chords "A♭7" c' ef, c' gf df\sustainOff] af\sustainOn[ af' c, af' gf af,\sustainOff] | %25
+```
+
 第 22 小节前半把它补齐成 vii°7（C–E♭–G♭–B♭♭，以 C 为低音）：le 在这里是导七和弦的七音，OMT 在讲 vii°7 时正是把 le 列为属功能和弦里新出现的倾向音，去向仍是向下到 sol。后半低音落到 C♭（te），四个音成为 C♭–E♭–G♭–B♭♭，可以读成 ♭VII7。B♭♭ 仍是七音，换了一个和弦继续悬着，没有落到 A♭。第 23 小节把低音 C♭ 改写成 B，后半的 E7（E–G♯–B–D，低音 B 的六五位置）是 V6/5/♭VI，直接推向下一小节；第 24 小节落到 a–c♯–e（低音 A），旋律里 C♯ 与 D♭ 并置，后半低音又改回 B♭♭，第 25 小节接 A♭ 属持续。
+
+```lyl.play
+[title "m. 24"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown cs'4)-3 bf8\rest df4.->~ \\
+\staff "2" \clef "bass" \stemDown a,16\sustainOn[_\markup "♭VI" \chords "A" cs' e, cs' a e\sustainOff] bff\sustainOn[_\markup "le" df' ef, df' gf, ef\sustainOff] | %24
+```
 
 这个 A 大三和弦就是 ♭VI。按 OMT 的写法 ♭VI = le–do–me[^omt-mixture]，在降 D 大调里应拼作 B♭♭–D♭–F♭。Hood 说 A♮ 被改写为 B♭♭、C♮ 被改写为 D♭（Hood），说的正是这件事：第 5 小节那个悬在主和弦之上的调外音，在这里成了 ♭VI 的根音。所以第 24 小节不宜只读成"临时拿 A 当主音"：它是这个键第一次从邻音升格为和弦根。谱面在这里写 A，按 Hood 的等音读法即 le，后半小节的 B♭♭ 也把它拼了回来。它只维持到第 26 小节主题回来，但已经把第 34 小节之后的路标立好了。按 OMT 的判据，这还不能算转调：转调必须在新调上出现终止，这里没有；它只是一次临时主音化[^omt-tonicization]。
 
 **副句（9–17）：模进与两个副属和弦**
 
+```lyl.play
+[title "m. 9"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown g''4(-1~ g32[ af bf) af-1] f4.~ \\
+\staff "2" \clef "bass" \stemDown df,,16\sustainOn[_\markup "CT°7" \chords "D♭°7" e'' g, e' bf df,\sustainOff] df,\sustainOn[ f'' af, f' df f,\sustainOff] | %9
+```
+
 第 9 小节的和弦是 D♭–E–G–B♭，等音即 D♭°7，与随后的主和弦共根，是 OMT 所说的共同音减七和弦（CT°⁷）[^omt-ct]：根音不变，只给主功能加一层摩擦。按 OMT 的构造法核对：D♭ 是共同音（所修饰和弦的根音），E 是三音 F 的下方半音邻音，G 与 B♭ 分别是五音 A♭ 的下方半音与上方全音邻音，四个音全部对得上。它是全曲反复出现的减七音响之一，共同音在 do 上；后面第 22 小节的减七是 vii°7（le 作七音），第 41 小节的则落在低音 A 上。
+
+```lyl.play
+[title "m. 10-17"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown <df' f>8(\<[ <ef gf>8.-3\p <bf df>16\>\!-1-2] <c ef>8-1-4[ <df f>-3-5 <a c>\!-1-2]) \\
+\staff "2" \clef "bass" \stemDown bf,16\sustainOn[_\markup "vi" \chords "B♭m" f'' bf, f' df f,\sustainOff] bf,\sustainOn[ f'' a, f' ef f,\sustainOff] | %10
+
+\staff "1" \key df \major \time 6/8 s4. \stemDown bf'8\< \tuplet 3/2 { a16(-1[ bf-2 b)-2] } s8 \\
+\staff "1" \stemDown <c' ef>8-1->[ <bf df>16-2-3] bf32\rest <df bf'> \tuplet 3/2 { <df bf'>16([ <c af'> <bf gf'>)\!] } \stemUp f'4-> \tuplet 3/2 { <c f>16-1-.[ <df f>-2-. <ef f>\!-3-.] } \\
+\staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] f,\sustainOn[_\markup "V7/vi" \chords "F7" f'' c f ef a,\sustainOff] | %11
+
+\staff "1" \key df \major \time 6/8 \stemDown <df' f>8(-2-4[ <ef gf>8.-3-5 <bf df>16(-1-2] \stemUp \grace <bf df>8 \stemDown <df f>16.-2-5[ <c ef>32-1-4] \stemUp \grace f8 \stemDown \tuplet 3/2 { <c ef>16(-2-4[ <bf df> <c ef>)] } <df f>16-.[ bf32\rest <a c>(-1-3] \\
+\staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[ f'' a, f' ef f,\sustainOff] | %12
+
+\staff "1" \key df \major \time 6/8 s2 s8. s32 \stemDown af''] \\
+\staff "1" s4 \stemDown df'8[ d16 af'] \tuplet 3/2 { d,16[ a' d,\!] } af'16 s \\
+\staff "1" \stemDown <c' ef>8-2-4->[ <bf df>16] bf\rest \stemUp bf'8(-3->~[ bf16 cf-2-4] \tuplet 3/2 { bf16(-1-3[ af-2-4 bf)-1-3] } f'16-2-5 af,32\rest bf \\
+\staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[_\markup "V7/ii" \chords "B♭7" af'' bf, af' d, f,\sustainOff] | %13
+
+\staff "1" \key df \major \time 6/8 \stemDown <gf'' bf>8(-2-4[ <af cf>-3-5 <ef gf>)-1-2] \tuplet 3/2 { <gf bf>16-3-5[ <f af> <gf bf> <f af>-1-3 <ef gf> <f af>)] } <gf bf>16-.[ df32\rest <d f>(-1-3] \\
+\staff "2" \stemDown ef,,16\sustainOn[_\markup "ii" \chords "E♭m" gf'' bf, gf' ef gf,\sustainOff] ef\sustainOn[ af' bf, af' d, f,\sustainOff] | %14
+
+\staff "1" \key df \major \time 6/8 \stemDown <f' af>8-2-4[ <ef gf>16)] bf32\rest <gf' ef'>[ \tuplet 3/2 { <gf ef'>16(\>-2-5 <f df'>-1-4 <ef cf'>)\!-2-5] <d bf'>\<_\markup "B♭ pedal"-.[ <bf bf'>-. <b bf'>-.] <c bf'>-.[ <cs bf'>-. <d bf'>-.] <ef bf'>-.[ <e bf'>-. <f bf>)\!-.] } \\
+\staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bf,\sustainOn[ af'' bf, af' d, f,\sustainOff] | %15
+
+\staff "1" \key df \major \time 6/8 \tuplet 5/4 { <gf'' bf>16[ <af cf>16 <gf bf>16 <f af>16 <gf bf>16] } <af cf>16[ r32 <ef gf>32]( \grace <ef gf>8( <gf bf>16[)) r32 <f af>32] \tuplet 3/2 { <f af>16[ <ef gf>16 r32 <f af>32] } \tuplet 3/2 { <f af>16[ <gf bf>16 r32 <d f>32] } \\
+\staff "2" \stemDown ef,,16\sustainOn[_\markup "ii" \chords "E♭m" gf'' bf, gf' ef gf,\sustainOff] ef\sustainOn[ af' bf, af' d, f,\sustainOff] | %16
+
+\staff "1" \key df \major \time 6/8 \stemUp \grace { f'32 } \stemDown <f af>8)-. bf,\rest <ef gf>\<->~~ <ef gf>([ <d gf> <df gf>\!] \\
+\staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bff,\sustainOn[_\markup "le" \chords "ii6/4♭5" df' ef, df' gf, ef\sustainOff] | %17
+```
 
 第 10–13 小节延长 vi：右手成片的三度、六度双音，第 11 小节后半左手给出 F7（低音 F），即 V7/vi——副属和弦，功能仍记在降 D 大调里。第 13 小节后半到第 15 小节换成 V7/ii（B♭7）与 ii（E♭m）交替，把下属短暂地临时主音化；第 16 小节落回 ii。第 15–16 小节上方固定在一个 B♭ 上，下方声部半音级爬升（B–C–C♯–D–E♭–E–F）；第 41–45 小节的顶点会用同一个手法，只是规模大得多。第 17 小节 ii 之后低音又落到 le，副句就在这个未决的音上结束。
 
 **升号区（33–40）：一次没有完成的转调**
 
+```lyl.play
+[title "m. 33-38"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 <g'' e'>8.[ <af f'>16] \tuplet 3/2 { <af f'>16[ <bf gf'>16 r32 <af f'>32] } \grace <af f'>8( <f, df'>4.) \\
+\staff "2" \clef "bass" \stemDown df,,16\sustainOn[_\markup "I" \chords "D♭" f'' af, f' df f,] df[ f' af, f' df af\sustainOff] | %33
+
+\staff "1" \key df \major \time 6/8 \stemDown <e' cs'>8))[ <fs d'>)-2-5 <cs a'>(-1-4] <e cs'>16\<-2-5[ <d b'>-4\prall <cs as'>\!-3 <d b'>-4 <e cs'>)-5 bf32\rest <b gs'>(-1-4] \\
+\staff "2" \stemDown cs,16\sustainOn[_\markup "♭VI6" \chords "A/C♯" e' e,-4 e' a, e\sustainOff] d\sustainOn[ e' e,-4 e' gs, e\sustainOff] | %34
+
+\staff "1" \key df \major \time 6/8 \stemDown <d' b'>8)-2-5-.[ f16\rest <cs a'>(\!-1-4] \tuplet 3/2 { <cs a'>16-1-5[ <cs gs'> <cs fs>)-.] } <d e>8.[ <as e'>16\<-2-5-. <b e>-2-5-. <bs e>\!-1-4] \\
+\staff "2" \stemDown cs,16\sustainOn[ e' e, e' a, e\sustainOff] gs,\sustainOn[ e'' e, e' d e,\sustainOff] | %35
+
+\staff "1" \key df \major \time 6/8 \stemDown <cs' e>4(-2-4 <d fs>16)[ <a cs>] \stemUp \grace { <gs cs> } \stemDown <cs e>16.-3-5[ <b d>32-2-4] \tuplet 3/2 { <b d>16\<-1-4\prall[ <as cs>-2-3 <b d>-1-4] } <b d>32-2-4[ <cs e>)-3-5 b\rest <gs b>(\!-1-2] \\
+\staff "2" \stemDown a,16\sustainOn[ e'' e, e' cs e,\sustainOff] e,\sustainOn[ e'' gs, e' d e,\sustainOff] | %36
+
+\staff "1" \key df \major \time 6/8 \stemDown <b' d>8\>-2-4([ <a cs>\!-1-3)] <cs a'>\<-2-5->~ <cs a'>[ <cs a'> <cs a'>)] \\
+\staff "2" \stemDown a,16\sustainOn[ e'' a, e' cs e,\sustainOff] ds,\sustainOn[_\markup "ii°7" \chords "D♯ø7" fs'' a, fs' cs ds,\sustainOff] | %37
+
+\staff "1" \key df \major \time 6/8 \stemDown cs'4.~ \tuplet 3/2 { cs16[ ds-2 cs-1 } bs8] \stemUp gs'16-4-. bs,32\rest \stemDown <bs ds>(-1-3 \\
+\staff "1" \stemUp gs''8[ a s16 gs] fs8~[ \tuplet 3/2 { fs16( e-2 fs-3] } s8 \\
+\staff "2" \stemDown gs,16\sustainOn[_\markup "V7" \chords "G♯7" fs'' gs, fs' cs ds,\sustainOff] gs,\sustainOn[ fs'' gs, fs' bs,\sustainOff ds,] | %38
+```
+
 第 33 小节还是主和弦；第 34 小节低音原地写成 C♯，和弦是 A–C♯–E，即 ♭VI 的第一转位。Hood 把这一步读作等音改写：D♭ 变成 C♯，降号侧暂时让位给升号侧（Hood）。第 35–36 小节低音走到 G♯ 与 A，第 37 小节出现 D♯ø7（D♯–F♯–A–C♯），正是升 c 小调的 ii°7；第 38 小节是 G♯7，升 c 小调的 V7。耳朵到这里期待的是升 c 小调——也就是第一首夜曲的调（Hood）。
+
+```lyl.play
+[title "m. 39-40"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown <ds' fs>8)\>-2-4~[ \tuplet 3/2 { <ds fs>16(\! <cs e>) } cs32\rest <e cs'>(] \tuplet 3/2 { <e cs'>16[ <gs b>)-2 <fs a>32(-3] <e gs>16)\<-2[ <gs, gs'>(-. <a gs'>-.] <as gs'>-.[ <b gs'>-. <bs gs'>-.] <cs gs'>32-.[ <css gs'>-. <ds gs>-. <e gs>-. <es gs>16)\!-.] } \\
+\staff "2" \clef "bass" \stemDown gs,16\sustainOn[_\markup "on V" \chords "C♯m/G♯" e'' gs, e' cs e,] gs,,[ e''' gs, e' cs e,\sustainOff] | %39
+
+\staff "1" \key df \major \time 6/8 \stemDown <fs' gs>8[ \stemUp \grace { b } \stemDown <fs a>( <fs gs>] <fs ds'>16)-. bf,\rest <e gs>8-.~[ <ds gs>-.] \\
+\staff "2" \stemDown gs,16\sustainOn[ ds'' fs, ds' bs ds,] gs,,-> ds'''[ fs, ds' bs ds,\sustainOff] | %40
+```
 
 但升 c 小调始终没有真正到来：第 39–40 小节是整小节的 G♯ 持续，属被延长成 OMT 所说的"停在属上"[^omt-standing]，而不是解决。按 OMT 的判据，没有新调上的终止就不是转调；这一段因此只能算一次以 ♭VI 为临时主音的扩展，而它最终停在属上，把问题原样递给了顶点。Hood 另有定位：这一整段是第 24–26 小节那个"主题前置段"的放大（Hood）。这与上面的读法吻合——第 24 小节只是把 le 扶成根，第 34 小节则把同一个 ♭VI 铺成了一个调性区域。
 
 **顶点（41–45）：一个减七和弦的连续换名**
 
+```lyl.play
+[title "m. 41"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown ds'4. s \\
+\staff "1" \stemUp gs''4( fs8) bf,\rest \stemDown <c ef gf>\<-.[ <cf ef gf>] \\
+\staff "2" \clef "bass" \stemDown a,16->\sustainOn[_\markup "vii°7" \chords "A-B♯-D♯-F♯" ds' fs, ds' bs\sustainOff ds,] a,->\sustainOn[ ef''' gf, ef' cf\sustainOff ef,] | %41
+```
+
 第 41 小节是全曲等音关系的枢轴。前半低音 A，和弦写作 A–B♯–D♯–F♯，即升 c 小调的 vii°7；后半还是低音 A，和弦改写成 A–C♭–E♭–G♭，上方换回降号侧的拼法。四个音一个没变，名字全换了，这是 Hood 例 5 之前的那一步（Hood）。低音写 A 而不写 B♭♭，下一小节它正是向上走到 B♭：拼法又一次标明了方向（si→la）。
+
+```lyl.play
+[title "m. 42-44"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown <bf' ef gf>8-. \stemUp \grace { gf'\f } \stemDown gf'4(-> gf16()[ d-3] \tuplet 3/2 { ef16-4[ a,-1 bf-2] f-1[ gf-4 d)-2] } \\
+\staff "2" \clef "bass" \stemDown bf,16->\sustainOn[_\markup "ii6/4" \chords "E♭m/B♭" ef' gf, ef' bf gf] bf,,[ ef'' gf, ef' bf ef,\sustainOff] | %42
+
+\staff "1" \key df \major \time 6/8 \stemDown <bff' ef gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4)(-5 gf16()[ d-3] \tuplet 3/2 { ef16-4[ af,-1 bff\!-2] f-1[ gf-4 d)-2] } \\
+\staff "2" \stemDown cf,16->\sustainOn[_\markup "♭VII7" \chords "C♭7" ef' gf, ef' bff ef,] cf,[ ef'' gf, ef' bff ef,\sustainOff] | %43
+
+\staff "2" \key df \major \time 6/8 \stemUp c,4.->\sustainOn cs4->\sustainOn d8->\sustainOn \\
+\staff "1" \stemDown <a' ef' gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4 <a,, cs fs>8 <fs' fs'> <a, c fs> \\
+\staff "2" \stemDown c,16[_\markup "♭VII7" \chords "A°7" ef' gf, ef' a, ef\sustainOff] cs[ cs' fs,\sustainOff a)] d,[ c'\< | %44
+```
 
 从这里开始的低音是一条半音上行：A（41）—B♭（42）—C♭（43）—C/C♯/D（44）—F→A♭（45）。Hood 认为顶点张力的主要来源就是这条位移（Hood）。比"张力"更具体的是，它经过的和弦大多还是那同一个减七：第 43 小节的 C♭–E♭–G♭–B𝄫 与第 41 小节后半的 A–C♭–E♭–G♭ 是同一组音，低音从 A 挪到 C♭，同一个和弦就从"A 上的减七"变成了根音位置的 ♭VII7，A 也随之被拼回 B♭♭（le）；第 44 小节前半的 A–C–E♭–G♭ 又是这组音换回 A 的拼法。减七和弦对称，所以可以随着低音一小节一小节地挪，而和弦性质不变——这正是 OMT 所说的半音模进得以成立的条件[^omt-sequence]。中间只有第 42 小节的 E♭m/B♭（ii6/4）不是减七，它是这一串换名中唯一的稳定点。
 
 顶点因此不是新材料，而是把降号侧那组"借用和弦"用最强力度重说了一遍，只不过借用的核心变成了 A♮/B♭♭ 这个键上的减七。PMJ 从另一个角度给出旁证：高音 G♭ 是整首曲子的顶点音，第 42–45 与 57 小节是它最响的落点（PMJ）；G♭ 恰好是这个减七的七音。
 
+```lyl.play
+[title "m. 45"]
+
+\staff "2" \time 6/8 \tempo "Lento sostenuto" 4.=50 \clef "bass" s8 \stemUp ef,4\sustainOn s4. \\
+\staff "1" \clef "treble" \grace fs'8\sustainOff \stemDown fs'8()-5[ \tuplet 3/2 { gf16() f-5 e-1-4] } \tuplet 3/2 {gf,[ ef'-3 d-5] } \tuplet 3/2 { df-4[ ef, c'(-4-5] } \tuplet 3/2 { bf[ a)-1-4 c,] } \tuplet 3/2 { af'-3[ g\!-4 gf)-3] } \\
+\staff "2" \stemDown f,16 a]_\markup "V7/vi" \chords "F7" ef16[ c' gf af] \stemDown af,16[_\markup "V7" \chords "A♭7" gf'' af, gf' c, ef,\!\sustainOff] | %45
+```
+
 第 45 小节是收口：低音从 F 走到 A♭，和声从 F7（V7/vi）落到 A♭7（V7）；高音先写 F♯、随即改写成 G♭、再落到 F♮（Hood 例 5）。属回来了，A♮/B♭♭ 退场。
 
 **终止（60–62）：属上的四—三悬挂与完满终止**
 
+```lyl.play
+[title "m. 58-61"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown <af' f'>8\<-1-4\p[ <bf gf'>-2-5 <af f'>\!-1-4] <gf ef'>[ <f df'> <df f>] \\
+\staff "2" \clef "bass" \stemDown af,16(\sustainOn[_\markup "I" \chords "D♭" df' f, df' f, af,)-5\sustainOff] bf-4-4\sustainOn[_\markup "vi" \chords "B♭m" df'-1-4 f,-2-5 df'-2 bf-1 bf,-3-5\sustainOff]) | %58
+
+\staff "1" \key df \major \time 6/8 \stemUp <df af'>4. <df ef bf'>-> \\
+\staff "2" \stemDown f,,16(-5\sustainOn[_\markup "I6" \chords "D♭/F" af' df, af' df, f,)\sustainOff] gf(\sustainOn[_\markup "ii6/5" \chords "E♭m7/G♭" bf' df, bf' ef, gf,)\sustainOff] | %59
+
+\staff "1" \key df \major \time 6/8 \stemUp <af df ef>4.((-3 \grace { ef'8(\<[ af))-! df ef af } \ottava #1 \grace { df[ ef af)\! df] } \stemDown ef4(-5-> \stemUp \grace { df8\>[ af ef] \ottava #0 df[ af ef df af\!] } \\
+\staff "2" \stemDown af,,16(\sustainOn[_\markup "V 4-3" \chords "A♭" df'' ef, df' af ef] af,([ df' ef, df' af ef)\sustainOff]) | %60
+
+\staff "1" \key df \major \time 6/8 \stemUp ef4.-> <af, af'>-1-4-5 \\
+\staff "1" s4. \stemDown f8.([ ef16] \tuplet 3/2 { f16[ ef df)] } \\
+\staff "2" \stemDown af,,16->\sustainOn[_\markup "V7" \chords "A♭7" df'' ef, df' gf, ef\sustainOff] af,(\sustainOn[ c' ef, c' gf af,)\sustainOff] | %61
+```
+
 第 58–59 小节是顶点之后的退潮：I6–vi–I6–ii6/5，功能从主滑到下属，力度与音区一起收。第 60–61 小节把属铺满：低音 A♭，上面叠着 D♭（四音）与 E♭（五音），第 61 小节再加入 G♭ 与 C，成为 A♭7。四音 D♭ 一直悬在属上，低音 A♭ 反复出现，OMT 把这种写法归入 compound cadence（复合终止）的第一种形式，即属上的 4–3 悬挂——正是这里发生的事。
+
+```lyl.play
+[title "m. 62"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemUp df4 bf''8\rest \stemDown df(-4-> g,4) \\
+\staff "2" \clef "bass" \stemDown df,,16(\sustainOn[_\markup "PAC" \chords "D♭" f''\p af, f' df\sustainOff f,)] df(\sustainOn[ ff' bf, ff' df g,)-4] | %62
+```
 
 第 62 小节落到 D♭，高音是 do，属在前、主在后且都在根音位置——按 OMT 的分类这是完满正格终止（PAC）。Hood 强调第二首比第一首结实（Hood），在功能上就是这一点：第一首的收尾没有根音位置的属支撑，这里有一个完整的 V7–I。
 
 **尾声（62–77）：半音模进与两次落点**
 
+```lyl.play
+[title "m. 62-64"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemUp df4 bf''8\rest \stemDown df(-4-> g,4) \\
+\staff "2" \clef "bass" \stemDown df,,16(\sustainOn[_\markup "PAC" \chords "D♭" f''\p af, f' df\sustainOff f,)] df(\sustainOn[ ff' bf, ff' df g,)-4] | %62
+
+\staff "2" \key df \major \time 6/8 \ottava #0 \stemDown df,16(-5\sustainOn[ ef' a, ef' c gf-4\sustainOff)] \stemUp df4.-5\sustainOn \\
+\staff "1" \stemDown c''8(->_\markup "C-G♭" gf4) cf8(->_\markup "C♭-F" f,4) \\
+\staff "2" s4. \stemDown df,16([ d' af d cf f,)-4\sustainOff] | %63
+
+\staff "2" \key df \major \time 6/8 \stemUp df,4.-5\sustainOn df\sustainOn \\
+\staff "1" \stemDown bf''8(->_\markup "B♭-E" e,4)-! bff'8(->_\markup "B♭♭-E♭" ef,4)-2 \\
+\staff "2" \stemDown df,16[ df' g, ef' bf e,\sustainOff] df([ df' gf, df' bff ef,)\sustainOff] | %64
+```
+
 第 62 小节后半开始，右手连续给出四对三全音：C–G♭、C♭–F、B♭–E、B♭♭–E♭，两个声部各自半音下行（C–C♭–B♭–B♭♭ 与 G♭–F–E–E♭）。OMT 把保持音程大小与性质、整体移位的手法叫半音模进；这里移位的单位正是半音，而音程始终是三全音。
 
+```lyl.play
+[title "m. 65-70"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemUp af''2.~_\markup "V" \chords "A♭7/D♭" \\
+\staff "2" \clef "bass" \stemUp df,4.\sustainOn df \\
+\staff "1" bf'4\rest \stemDown af16(\<-1[ bf-.] c-1-.[ df d-1-.-. ef-. f)\! gf-4] \\
+\staff "2" \stemDown df,16([ c' gf c af ef)] df([ c' gf c af ef)\sustainOff] | %65
+
+\staff "1" \key df \major \time 6/8 \stemUp af''4 bf,8\rest bf\rest \ottava #1 \stemDown df'[ \stemUp \grace { bf'( } \stemDown g,)] \\
+\staff "1" \stemDown f'4  s2 \\
+\staff "2" \stemDown df,,16\sustainOn[ f'' af, f' df f,\sustainOff] df\sustainOn[ ff' bf, ff' df g,\sustainOff] | %66
+
+\staff "1" \key df \major \time 6/8 bf''8\rest \stemDown c[ \stemUp \grace { a'( } \stemDown gf,]) c\rest cf->[ \stemUp \grace { af'( } \stemDown f,]) \\
+\staff "2" \stemUp df,4.\sustainOn df4\sustainOn s8 \\
+\staff "2" \stemDown df,16[ ef' a, ef' c gf\sustainOff] df[ d' af d cf f,-.\sustainOff] | %67
+
+\staff "1" \key df \major \time 6/8 bf''8\rest \stemDown bf->[ \stemUp \grace { g'( } \stemDown e,]) bf'\rest bff->[ \stemUp \grace { gf'( } \stemDown ef,)] \ottava #0 \\
+\staff "2" \stemUp df,4.\sustainOn df\sustainOn \\
+\staff "2" \stemDown df,16[ df' g, df' bf e,\sustainOff] df[ df' gf, df' bff ef,\sustainOff] | %68
+
+\staff "1" \key df \major \time 6/8 \ottava #0 \stemDown af''4.~ af16(-.[ g-3-. gf-1-2-. f-. ef-2-.-. f-3]) \\
+\staff "1" \stemUp af''2.-4->\sustainOn~_\markup "V" \chords "A♭/D♭" \\
+\staff "2" \stemUp df,4.\sustainOn df \\
+\staff "2" \stemDown df,16[ c' gf c af ef] df[ c' gf c af ef\sustainOff] | %69
+
+\staff "1" \key df \major \time 6/8 \stemDown df'2.-1 \\
+\staff "1" \stemUp af''4.( f16(\<[ gf-2-3 g-4 af c-3-5 bf)] \\
+\staff "2" \stemDown df,,16\sustainOn[_\markup "I" \chords "D♭" df'' df, df' f, af,] df,[ df'' df, df' f, af,\sustainOff] | %70
+```
+
 这组模进出现两遍：第 62–64 小节一遍，第 66–68 小节原样一遍（第 65 小节是两次之间的属和弦）。谱面上的两遍正对应 Hood 的"两次尝试"：第一次要落下的 d♭₂ 没有落成，第 69 小节的 A♭ 占了整整一小节的分量（Hood）；第二次在第 70 小节成功，强拍上 D♭ 在 A♭ 之下到达（Hood）。这个收束里裹着 B♭♭–A♭–D♭，正是第 8 小节做过的动作。
+
+```lyl.play
+[title "m. 71-77"]
+
+\staff "1" \clef "treble" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 \stemDown c'16(-2[ df( d-1-2 ef gf f)-3] ef4 af,8-. \\
+\staff "1" \stemUp af''4.-1-3-5~_\markup "T" \chords "D♭" af16-2-5[ g-4 gf-3 f-5 ef f] \\
+\staff "2" \clef "bass" \stemDown df,,16\sustainOn[ c'' ef, c' gf af,\sustainOff] df,\sustainOn[ c'' ef, c' gf af,\sustainOff] | %71
+
+\staff "1" \key df \major \time 6/8 \stemDown bf'16[ af_\markup "B♭-A♭" g-1 af( \stemUp \grace { c8-2 } \stemDown bf16)-2 af] af4. \\
+\staff "1" \stemUp df'4.()-1-4 f16[ gf-3-5 g af-4 c-3 bf] \\
+\staff "2" \stemDown df,,16\sustainOn[ df'' df, df' f, af,] df,[ df'' df, df' f, af,\sustainOff] | %72
+
+\staff "1" \key df \major \time 6/8 \stemDown c'16-2[ df d-1-2 ef gf-4 f] ef4 af,8 \\
+\staff "1" \stemUp af''4.-1-3-5~ af16[ g-4 gf-3 f-5 ef f] \\
+\staff "2" \stemDown df,,16\sustainOn[ c'' ef, c' gf af,\sustainOff] df,\sustainOn[ c'' ef, c' gf af,\sustainOff] | %73
+
+\staff "1" \key df \major \time 6/8 \stemUp <f df'>2.)_\markup "T" \chords "D♭" \\
+\staff "2" \stemDown df,,16\sustainOn[ df'' df, df' f, af,] df,[ df'' df, df' f, af,] | %74
+
+\staff "1" \key df \major \time 6/8 \tuplet 7/6 { <af' f'>16-1-3([ <bf gf'>-1-4 <c af'>-2-5 <df bf'>-1-4 <ef c'>-2-5 <f df'>-1-4 <gf ef'>-2-5)] } \ottava #1 \tuplet 7/6 { <af f'>16[ <bf gf'> <c af'> <df bf'> <ef c'> <f df'> <gf ef'>] } \\
+\staff "2" \stemDown df,,16[ df'' df, df' f, af,] df,[ df'' df, df' f, af,] | %75
+
+\staff "1" \key df \major \time 6/8 \stemDown <bf''' f'>4-2-5 \ottava #0 bf,,8\rest <af f'>4.(( \\
+\staff "2" \stemUp df,,4 df'8\rest \stemDown <af af'>4.~ | %76
+
+\staff "1" \key df \major \time 6/8 \stemUp <f df'>2.))\fermata_\markup "I" \chords "D♭" \bar "|." \\
+\staff "2" \stemDown <df, af'>2.)\fermata \bar "|." | %77
+```
 
 第 71–77 小节是最后的主功能延长：低声部在第 72 小节再提醒一次 B♭–A♭（Hood 把这句比作第一首夜曲第 22、89 小节的动机），第 74 小节左手独自把分解走完，第 75 小节把音区推到全曲最高，第 77 小节落在 D♭ 大三和弦上，高音是 do。开头那个"从三音进入、迟迟不落到根上"的悬念，最后用主和弦加一个明确的 do 收住。
 
