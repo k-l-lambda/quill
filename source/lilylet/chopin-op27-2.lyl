@@ -1,7 +1,7 @@
 [title "Nocturne in D♭ major, Op. 27 No. 2"]
 [composer "Frédéric Chopin"]
 
-\staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 s2. \\
+\staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4=60 s2. \\
 \staff "1" \clef "treble" s2. \\
 \staff "2" \clef "bass" \stemDown df,,16\sustainOn[ f''(-1-3 af, f'-1 df)-2-4 f,(-5] df[ f' af, f' df f,)] | %1
 
@@ -132,10 +132,10 @@
 \staff "1" \stemUp gs''4( fs8) bf,\rest \stemDown <c ef gf>\<-.[ <cf ef gf>] \\
 \staff "2" \stemDown a,16->\sustainOn[ ds' fs, ds' bs\sustainOff ds,] a,->\sustainOn[ ef''' gf, ef' cf\sustainOff ef,] | %41
 
-\staff "1" \key df \major \time 6/8 \stemDown <bf' ef gf>8-. \stemUp \grace { gf'\f } \stemDown gf'4(-> gf16()[ d-3] \tuplet 3/2 { ef16-4[ a,-1 bf-2] f-1[ gf-4 d)-2] } \\
+\staff "1" \key df \major \time 6/8 \stemDown <bf' ef gf>8-. \stemUp \grace { gf'\f } \stemDown gf'4~-> gf16[ d-3] \tuplet 3/2 { ef16-4[ a,-1 bf-2] f-1[ gf-4 d)-2] } \\
 \staff "2" \stemDown bf,16->\sustainOn[ ef' gf, ef' bf gf] bf,,[ ef'' gf, ef' bf ef,\sustainOff] | %42
 
-\staff "1" \key df \major \time 6/8 \stemDown <bff' ef gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4)(-5 gf16()[ d-3] \tuplet 3/2 { ef16-4[ af,-1 bff\!-2] f-1[ gf-4 d)-2] } \\
+\staff "1" \key df \major \time 6/8 \stemDown <bff' ef gf>8(-1-3-4-. \stemUp \grace { gf'\f } \stemDown gf'4)~-5 gf16[ d-3] \tuplet 3/2 { ef16-4[ af,-1 bff\!-2] f-1[ gf-4 d)-2] } \\
 \staff "2" \stemDown cf,16->\sustainOn[ ef' gf, ef' bff ef,] cf,[ ef'' gf, ef' bff ef,\sustainOff] | %43
 
 \staff "2" \key df \major \time 6/8 \stemUp c,4.->\sustainOn cs4->\sustainOn d8->\sustainOn \\
@@ -164,10 +164,10 @@
 \staff "1" \key df \major \time 6/8 \stemDown ef'4.(-3-> df4\trill) \grace { ef8([ df c df ef f gf-1 af bf c df ef f gf)-1] } \\
 \staff "2" \stemDown df,,16\sustainOn[ f'' af, f' cf f,] df[ f' af, f' cf f,] | %51
 
-\staff "1" \key df \major \time 6/8 bf''16[ af32 cf32 gf32 af32 gf32 css32 gf32 aff32 gf32 css32 f,32 gf32 f32 <aff css>32 e32 f32 e32 css'32 ef,32 ff32 ef32 css'32 ef,32 df32 eff32 df32 c32 df32 eff32 f32 gf32 f32 gf32 af32 bf32 dss32 css32 bf32 af32 af32 f32 df32 cf32 af'32 f32 df32 cf32] \\
+\staff "1" \key df \major \time 6/8 \times 24/49 { bf''16[ af32 cf32 gf32 af32 gf32 css32 gf32 aff32 gf32 css32 f,32 gf32 f32 <aff css>32 e32 f32 e32 css'32 ef,32 ff32 ef32 css'32 ef,32 df32 eff32 df32 c32 df32 eff32 f32 gf32 f32 gf32 af32 bf32 dss32 css32 bf32 af32 af32 f32 df32 cf32 af'32 f32 df32 cf32 ] } \\
 \staff "2" \stemDown df,16[ f' af, f' cf f,] df[ f' af, f' cf f,\sustainOff] | %52
 
-\staff "1" \key df \major \time 6/8 bf'16[ a32 bf32] cf32[ \tuplet 3/2 { bf16 df16 cf16 bf16] } bf16 bf'16 \\
+\staff "1" \key df \major \time 6/8 bf'16[ a32 bf32] cf32[ \tuplet 3/2 { bf16 df16 cf16 bf16] } bf4 bf'8 \\
 \staff "2" \stemDown d,16\sustainOn[ f' af, f' bf, f] d[ f' af, f' bf, f\sustainOff] | %53
 
 \staff "1" \key df \major \time 6/8 \ottava #0 \stemDown <gf'' bf>8(\>-2-4[ <af cf>-3-5 <ef gf>)\!-1-3] <gf bf>16\<[ f32\rest <f af>-1-3-4\prall] \tuplet 3/2 { <f af>16(-2[ <ef gf> <f af>] } <gf bf>16)-.[ df32\rest <d f>\!-1-3] \\
