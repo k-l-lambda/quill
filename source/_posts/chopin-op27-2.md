@@ -1,15 +1,16 @@
 ---
 title: 一首夜曲的两个身份
-subtitle: 肖邦《降 D 大调夜曲》Op.27 No.2 的和声、变奏与呼吸
 tags:
   - chopin
   - nocturne
   - music-analysis
+subtitle: 肖邦《降 D 大调夜曲》Op.27 No.2 的和声、变奏与呼吸
 categories:
   - 音乐
   - 音乐分析
 date: 2026-12-06 16:20:00
 ---
+
 
 ```lyl
 \staff "1" \key df \major \time 6/8 \tempo "Lento sostenuto" 4.=50 s2. \\
