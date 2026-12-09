@@ -39,17 +39,32 @@ hexo.extend.filter.register('before_post_render', data => {
 
 // Use the plugin's public async prerender API after Markdown-it has emitted its
 // placeholders. This preserves build-time MEI without a custom plugin adapter.
+//
+// Hexo's built-in excerpt filter runs at priority 10, so by the time this filter
+// (priority 15) runs, `data.excerpt`/`data.more` are already snapshots of the
+// content with placeholders still in it. The index/archive pages render those
+// snapshots, so prerender every field — not just `content` — or the homepage
+// shows raw source while the post page plays.
 const lilylet = require('../markdown/lilylet.cjs');
+const PENDING_BLOCK = /<div\b(?=[^>]*\bdata-lilylet-pending\b)[^>]*>[\s\S]*?<\/div>/g;
 hexo.extend.filter.register('after_post_render', async data => {
-  const blocks = data.content.match(/<div\b(?=[^>]*\bdata-lilylet-pending\b)[^>]*>[\s\S]*?<\/div>/g);
-  if (!blocks) return data;
+  const fields = ['content', 'excerpt', 'more'].filter(field => typeof data[field] === 'string' && data[field].includes('data-lilylet-pending'));
+  if (!fields.length) return data;
   const md = require('markdown-it')().use(lilylet);
-  for (const block of blocks) {
-    const opening = block.slice(0, block.indexOf('>') + 1);
-    const source = opening.match(/\bdata-source="([^"]*)"/);
-    if (!source) continue;
-    const rendered = await md.lilylet.prerenderCode(source[1].replace(/&(?:#x[0-9a-f]+|#\d+|[a-z][a-z0-9]+);/gi, entity => md.utils.unescapeAll(entity)), /\sdata-playable(?:\s|>)/.test(opening));
-    data.content = data.content.replace(block, () => rendered);
+  const cache = new Map();
+  for (const field of fields) {
+    const blocks = data[field].match(PENDING_BLOCK) || [];
+    for (const block of blocks) {
+      const opening = block.slice(0, block.indexOf('>') + 1);
+      const source = opening.match(/\bdata-source="([^"]*)"/);
+      if (!source) continue;
+      let rendered = cache.get(block);
+      if (!rendered) {
+        rendered = await md.lilylet.prerenderCode(source[1].replace(/&(?:#x[0-9a-f]+|#\d+|[a-z][a-z0-9]+);/gi, entity => md.utils.unescapeAll(entity)), /\sdata-playable(?:\s|>)/.test(opening));
+        cache.set(block, rendered);
+      }
+      data[field] = data[field].replace(block, () => rendered);
+    }
   }
   return data;
 }, 15);
