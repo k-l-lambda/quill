@@ -100,7 +100,7 @@
 \staff "1" \key df \major \time 6/8 \stemDown f'4\> ef8(\! ef16\<[ d ef e f16. gf32)\!] \\
 \staff "2" \stemDown c,16\sustainOn[ gf'' a, gf' ef gf,\sustainOff] bf,\sustainOn[ gf'' bf, gf' ef gf,\sustainOff] | %31
 
-\staff "1" \key df \major \time 6/8 \stemUp \grace gf''8 \stemDown gf'8[~ \tuplet 3/2 { gf16 ef16 df16 bff16 gf16 ef16] } c16 bff32\rest af32 ef'32[ c'32 a,32] e'32[ df'32 bf,32] f'32[ d'32 b,32] gf'32[ ef'32 c,32] \\
+\staff "1" \key df \major \time 6/8 \stemUp \grace gf''8 \stemDown gf'8[~ \tuplet 3/2 { gf16 ef16 df16 bff16 gf16 ef16] } c16 bff32\rest af32 \tuplet 3/2 { ef'32[ c'32 a,32] } \tuplet 3/2 { e'32[ df'32 bf,32] } \tuplet 3/2 { f'32[ d'32 b,32] } \tuplet 3/2 { gf'32[ ef'32 c,32] } \\
 \staff "2" \stemDown bff,16->\sustainOn[ gf'' bff, gf' df ef,\sustainOff] af,\sustainOn[ gf'' af, gf' c, ef,\sustainOff] | %32
 
 \staff "1" \key df \major \time 6/8 <g'' e'>8.[ <af f'>16] \tuplet 3/2 { <af f'>16[ <bf gf'>16 r32 <af f'>32] } \grace <af f'>8( <f, df'>4.) \\
