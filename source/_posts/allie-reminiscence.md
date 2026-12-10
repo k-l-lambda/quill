@@ -13,6 +13,8 @@ date: 2026-12-10 11:28:16
 
 
 ```lyl
+[staves "harp"]
+[instrument-harp "Harp" "Harp"]
 
 \key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" \stemUp e,8 b'8 g'8 e'8 d8 fs,8 e8 c'8 | %1
 ```
@@ -54,9 +56,11 @@ date: 2026-12-10 11:28:16
 ```lyl.play
 [title "m. 1-4"]
 [staves "harp,strings"]
+[instrument-harp "Harp" "Harp"]
+[instrument-strings "Strings" "Str."]
 
 \key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" \stemUp e,8 ^\markup "Introduction" b'8 g'8 e'8 d8 fs,8 e8 c'8 \chords "Em" \\\
-\key e \minor \numericTimeSignature \time 4/4 \clef "treble" r1 | % 1
+\key e \minor \numericTimeSignature \time 4/4 \clef "bass" r1 | % 1
 
 \stemUp b'8 d,8 c8 a'8 g8 b,8 a8 fs'8 \chords "Bm7" \\\
 r1 | % 2
@@ -76,7 +80,8 @@ r1 | % 2
 
 ```lyl.play
 [title "m. 5-8"]
-[staves "{--}"]
+[staves "{pr-pl}"]
+[instrument-pr-pl "Piano" "Pno."]
 
 \key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" \stemUp <e b' g' b>2 \chords "Em" a'4 g4 \\
 \staff "2" \clef "bass" r1 | % 5
@@ -95,7 +100,8 @@ r1 | % 2
 
 ```lyl.play
 [title "m. 9-12"]
-[staves "{--}"]
+[staves "{pr-pl}"]
+[instrument-pr-pl "Piano" "Pno."]
 
 \key e \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \stemUp <g' ef' fs g>2~ \chords "Cm" <g ef' fs g>8 f'4 ef8~ \\
 \staff "2" \clef "bass" \stemDown <c, g' c>1 | % 9
@@ -123,6 +129,8 @@ A 段没有终止。第 12 小节的 Dsus4 停在属准备上，既没有解决�
 ```lyl.play
 [title "m. 13-16"]
 [staves "vib,harp"]
+[instrument-vib "Vibraphone" "Vib."]
+[instrument-harp "Harp" "Harp"]
 
 \key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \ottava #1 \clef "treble" \stemUp b'''2 \chords "Em" a4 g4 \\\
 \key e \minor \numericTimeSignature \time 4/4 \clef "treble" \stemUp <e, b''>8 b'8 fs'8 g8 e8 b4~ b8 | % 13
@@ -144,6 +152,8 @@ a,8 <e' a'>8 b'8 c8 a8 e4~ e8 | % 16
 ```lyl.play
 [title "m. 17-20"]
 [staves "vib,harp"]
+[instrument-vib "Vibraphone" "Vib."]
+[instrument-harp "Harp" "Harp"]
 
 \key e \minor \numericTimeSignature \time 4/4 \ottava #1 \clef "treble" \stemUp g'''2~ \chords "Cm" g8 f4 ef8 \\\
 \key e \minor \numericTimeSignature \time 4/4 \clef "treble" r32 c,16~ c32 g'8 f'8 g8 ef8 c4~ c8 | % 17
@@ -166,7 +176,8 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 
 ```lyl.play
 [title "m. 21-24"]
-[staves "{--}"]
+[staves "{pr-pl}"]
+[instrument-pr-pl "Piano" "Pno."]
 
 \key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" \stemUp <a' b g' b>4 \chords "G" g,8 a8 b8 <b' b'>8 <d, b' d b'>8 <a' a'>8~ \\
 \staff "2" \clef "bass" \stemDown g,8 d'2~ d4 b'8 | % 21
@@ -185,7 +196,8 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 
 ```lyl.play
 [title "m. 25-28"]
-[staves "{--}"]
+[staves "{pr-pl}"]
+[instrument-pr-pl "Piano" "Pno."]
 
 \key e \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \stemUp <b' d g b>4~ \chords "G" <b d g b>8 b,8 d8 <b b' b'>8 <b' b'>8 <a a'>8 \\
 \staff "2" \clef "bass" \stemDown <g, g'>8 d'8 g2 g'8 d8 | % 25
@@ -204,7 +216,8 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 
 ```lyl.play
 [title "m. 29-34"]
-[staves "{--}"]
+[staves "{pr-pl}"]
+[instrument-pr-pl "Piano" "Pno."]
 
 \key e \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \stemUp <fs' fs'>8 \chords "C" <e e'>8 <e e'>4~ <e e'>8 e'8 <e, e'>8 <fs fs'>8 \\
 \staff "2" \clef "bass" \stemDown <c,, b''>8 g'8 c8 e8 g8 c,8 c'8 g8 | % 29
@@ -231,7 +244,9 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 
 ```lyl.play
 [title "m. 35-36"]
-[staves "harp,{--}"]
+[staves "harp,{pr-pl}"]
+[instrument-harp "Harp" "Harp"]
+[instrument-pr-pl "Piano" "Pno."]
 
 \key e \minor \numericTimeSignature \time 4/4 \tempo 4=76 \clef "treble" \stemUp e,8 b'8 g'8 e'8 d8 fs,8 e8 c'8 \chords "Em" \\\
 \key e \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \stemUp <b'' a'>4~ <b a'>8 r2 r8 \\
