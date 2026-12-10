@@ -24,7 +24,7 @@ r1 \\\
 r1 \\\
 r1 | % 2
 
-\stemUp r2 r4 r8 ef''8~ \chords "Dm" \\\
+\stemUp r2 r4 r8 ef''8~ \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \clef "bass" \stemUp e8 g,8 fs8 d'8 c8 e,8 ef8 b'8 \\
@@ -32,7 +32,7 @@ r1 | % 2
 \stemUp r2 r4 r8 <a'' fs'>8~ \\\
 r1 | % 3
 
-\stemUp ef''1 \chords "Am" \\\
+\stemUp ef''1 \chords "B7" \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \clef "treble" \stemUp b8 fs'8 b8 fs'2~ fs8 \\\
@@ -40,104 +40,104 @@ r1 | % 3
 r1 | % 4
 
 r1 \\\
-\staff "1" \stemUp <e b' g' b>2 \chords "Cm" ^\markup "A — descending minor-pair sequence" a'4 g4 \\
+\staff "1" \stemUp <e b' g' b>2 \chords "Em" ^\markup "A — descending minor-pair sequence" a'4 g4 \\
 \staff "2" r1 \\\
 r1 \\\
 r1 \\\
 r1 | % 5
 
 r1 \\\
-\staff "1" \stemUp <a' d fs>2~ \chords "Gm/Bb" <a d fs>4 r8 fs'16 g16 \\
+\staff "1" \stemUp <a' d fs>2~ \chords "Bm7" <a d fs>4 r8 fs'16 g16 \\
 \staff "2" \stemDown b2~ b4~ b8 r8 \\\
 r1 \\\
 r1 \\\
 r1 | % 6
 
 r1 \\\
-\staff "1" \stemUp <d a' d f a>2 \chords "Am7" g'4 f4 \\
+\staff "1" \stemUp <d a' d f a>2 \chords "Dm" g'4 f4 \\
 \staff "2" r1 \\\
 r1 \\\
 r1 \\\
 r1 | % 7
 
 r1 \\\
-\staff "1" \stemUp <e a c e>2~ \chords "Dsus4" <e a c e>4~ <e a c e>8 e'16 fs16~ \\
+\staff "1" \stemUp <e a c e>2~ \chords "Am" <e a c e>4~ <e a c e>8 e'16 fs16~ \\
 \staff "2" \stemDown a2~ a4~ a8 r8 \\\
 r1 \\\
 r1 \\\
 r1 | % 8
 
 r1 \\\
-\staff "1" \stemUp <g' ef' fs g>2~ \chords "Em" <g ef' fs g>8 f'4 ef8~ \\
+\staff "1" \stemUp <g' ef' fs g>2~ \chords "Cm" <g ef' fs g>8 f'4 ef8~ \\
 \staff "2" \stemDown <c, g' c>1 \\\
 r1 \\\
 r1 \\\
 r1 | % 9
 
 r1 \\\
-\staff "1" \stemUp <g' d' ef g>2~ \chords "Bm7" <g d' ef g>8 ef'8 ef8 f8 \\
+\staff "1" \stemUp <g' d' ef g>2~ \chords "Gm/Bb" <g d' ef g>8 ef'8 ef8 f8 \\
 \staff "2" \stemDown <bf, g'>1 \\\
 r1 \\\
 r1 \\\
 r1 | % 10
 
 r1 \\\
-\staff "1" \stemUp <g' c g'>2~ \chords "Dm" <g c g'>8 f'8 f8 c8 \\
+\staff "1" \stemUp <g' c g'>2~ \chords "Am7" <g c g'>8 f'8 f8 c8 \\
 \staff "2" \stemDown <a, g'>1 \\\
 r1 \\\
 r1 \\\
 r1 | % 11
 
 r1 \\\
-\staff "1" \stemUp <d g a d>2 \chords "Am" fs2 \\
+\staff "1" \stemUp <d g a d>2 \chords "Dsus4" fs2 \\
 \staff "2" \stemDown <d, a'>1 \\\
 \stemUp r2 r8 d8 a'8 d8 \\\
 r1 \\\
 r1 | % 12
 
-\ottava #1 \stemUp b'''2 \chords "Cm" ^\markup "A′ — recomposed return" a4 g4 \\\
+\ottava #1 \stemUp b'''2 \chords "Em" ^\markup "A′ — recomposed return" a4 g4 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp <e, b''>8 b'8 fs'8 g8 e8 b4~ b8 \\\
 r1 \\\
 r1 | % 13
 
-\ottava #1 \stemUp fs''2~ \chords "Cm7/Bb" fs4 r8 fs16 g16 \\\
+\ottava #1 \stemUp fs''2~ \chords "Bm7" fs4 r8 fs16 g16 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp b,8 a'8 e'8 fs8 d8 a4~ a8 \\\
 r1 \\\
 r1 | % 14
 
-\ottava #1 \stemUp a'''2 \chords "A7" g4 f4 \\\
+\ottava #1 \stemUp a'''2 \chords "Dm" g4 f4 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp d,8 a'8 e'8 f8 d8 <a a'>4 a'8 \\\
 r1 \\\
 r1 | % 15
 
-\ottava #1 \stemUp e''2~ \chords "D7" e4~ e8 e16 fs16 \\\
+\ottava #1 \stemUp e''2~ \chords "Am" e4~ e8 e16 fs16 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp a,8 <e' a'>8 b'8 c8 a8 e4~ e8 \\\
 r1 \\\
 r1 | % 16
 
-\ottava #1 \stemUp g'''2~ \chords "G" ^\markup "B — G-major I–vi–IV–V–I" g8 f4 ef8 \\\
+\ottava #1 \stemUp g'''2~ \chords "Cm" ^\markup "B — G-major I–vi–IV–V–I" g8 f4 ef8 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp r32 c,16~ c32 g'8 f'8 g8 ef8 c4~ c8 \\\
 \clef "bass" \stemUp ef,1 \\\
 r1 | % 17
 
-\ottava #1 \stemUp g'''2~ \chords "Em" g8 ef8 ef8 f8 \\\
+\ottava #1 \stemUp g'''2~ \chords "Cm7/Bb" g8 ef8 ef8 f8 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp bf,8 g'8 f'8 g8 ef8 c4~ c8 \\\
 \clef "treble" r1 \\\
 r1 | % 18
 
-\ottava #1 \stemUp g'''2~ \chords "C" g8 g8 g8 fs8 \\\
+\ottava #1 \stemUp g'''2~ \chords "A7" g8 g8 g8 fs8 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 \\\
@@ -166,49 +166,49 @@ r1 \\\
 r1 | % 22
 
 r1 \\\
-\staff "1" \stemUp <e g c a' c>8 \chords "Bm7" g,8 <b' b'>8 e,4 e8 <c a' a'>8 <g g' g'>8 \\
+\staff "1" \stemUp <e g c a' c>8 \chords "C" g,8 <b' b'>8 e,4 e8 <c a' a'>8 <g g' g'>8 \\
 \staff "2" \stemDown c,,8 g'8 c8 e8 g8 e4~ e8 \\\
 r1 \\\
 \stemUp <c, d'>2~ <c, c''>2 \\\
 r1 | % 23
 
 r1 \\\
-\staff "1" \stemUp <d, d' a' d>8 \chords "Bm7" <a a'>8 c''8 <g, g'>8 <fs' d'>8 fs,8 <a a'>8 <d d' fs>8 \\
+\staff "1" \stemUp <d, d' a' d>8 \chords "D7" <a a'>8 c''8 <g, g'>8 <fs' d'>8 fs,8 <a a'>8 <d d' fs>8 \\
 \staff "2" \stemDown d,,4 d'4 d2 \\\
 r1 \\\
 \stemUp <c, a' g'>2 d,2 \\\
 r1 | % 24
 
 r1 \\\
-\staff "1" \stemUp <b' d g b>4~ \chords "C" <b d g b>8 b,8 d8 <b b' b'>8 <b' b'>8 <a a'>8 \\
+\staff "1" \stemUp <b' d g b>4~ \chords "G" <b d g b>8 b,8 d8 <b b' b'>8 <b' b'>8 <a a'>8 \\
 \staff "2" \stemDown <g, g'>8 d'8 g2 g'8 d8 \\\
 r1 \\\
 \stemUp <b a'>4 b4 <g,, g'''>4~ <g g'''>8~ <g g'''>16 e''16~ \\\
 r1 | % 25
 
 r1 \\\
-\staff "1" \stemUp <c' e c'>4 \chords "G" <b b'>2 <e, a a'>8~ <g g'>8 \\
+\staff "1" \stemUp <c' e c'>4 \chords "Em" <b b'>2 <e, a a'>8~ <g g'>8 \\
 \staff "2" \stemDown <e,, e'>8 b'8 e8 g8 <e b'>8 g4 b8 \\\
 r1 \\\
 \stemUp <e, g fs'>2~ <e, e''>2 \\\
 r1 | % 26
 
 \ottava #1 \stemUp r8 b''''8 a8 c8 b8 cs,8 r4 \\\
-\staff "1" \stemUp <e d' fs a d>2~ <e d' fs a d>8 cs4~ cs8 \\
+\staff "1" \stemUp <e d' fs a d>2~ \chords "Bm7" <e d' fs a d>8 cs4~ cs8 \\
 \staff "2" \stemDown b,,4 <d' b'>4 b'8 fs8 d8 b'8~ \\\
 r1 \\\
 \stemUp <b, fs' g d' a'>2~ <b, cs''>2~ \\\
 r1 | % 27
 
 \ottava #1 \stemUp r8 b''''8 a8 cs8 b8 cs,8 r4 \\\
-\staff "1" \stemUp r2 r8 <fs fs'>8 <fs fs'>8 <g g'>8 \\
+\staff "1" \stemUp r2 r8 <fs fs'>8 \chords "Bm7" <fs fs'>8 <g g'>8 \\
 \staff "2" \stemDown b8 b,8 d8 fs8 <b, b'>8 fs'8 d8 fs8 \\\
 r1 \\\
 \stemUp <b,, b' e' a>2 <b d''>2 \\\
 r1 | % 28
 
 \ottava #0 r1 \\\
-\staff "1" \stemUp <fs' fs'>8 \chords "G" <e e'>8 <e e'>4~ <e e'>8 e'8 <e, e'>8 <fs fs'>8 \\
+\staff "1" \stemUp <fs' fs'>8 \chords "C" <e e'>8 <e e'>4~ <e e'>8 e'8 <e, e'>8 <fs fs'>8 \\
 \staff "2" \stemDown <c,, b''>8 g'8 c8 e8 g8 c,8 c'8 g8 \\\
 r1 \\\
 \clef "treble" \stemUp fs2 e2 \\\
@@ -222,28 +222,28 @@ r1 \\\
 r1 | % 30
 
 r1 \\\
-\staff "1" \stemUp <cs' g' b>8 \chords "Em" ^\markup "Introduction return" <e, fs'>8 <b a'>8 e'8 e,4 e'8 g8 <a,, e'>32~ \\
+\staff "1" \stemUp <cs' g' b>8 \chords "A9" ^\markup "Introduction return" <e, fs'>8 <b a'>8 e'8 e,4 e'8 g8 <a,, e'>32~ \\
 \staff "2" \stemDown a,8 g'4 cs2~ cs8 c32~ \\\
 r1 \\\
 \stemUp a,,4~ a8~ a16~ a32 b'''32 b2 \\\
 r1 | % 31
 
 r1 \\\
-\staff "1" \stemUp <a e' g b c b'>8 \chords "Bm7" d'8 c4 <e, a c a'>4~ <e a c a'>8 g'8 \\
+\staff "1" \stemUp <a e' g b c b'>8 \chords "D7sus4" d'8 c4 <e, a c a'>4~ <e a c a'>8 g'8 \\
 \staff "2" \stemDown c8 g4~ g8 <d c'>2 \\\
 r1 \\\
 \stemUp <d,, d' b'>4~ <d d' b'>8~ <d d' b'>16~ <d d' b'>32 a''32 a2 \\\
 r1 | % 32
 
 r1 \\\
-\staff "1" \stemUp <g d' g b d g>8 \chords "Dm" d8 <b' d'>8 b8 <g g' b g'>8 b8 <g d' b' d g>4~ \\
+\staff "1" \stemUp <g d' g b d g>8 \chords "G" d8 <b' d'>8 b8 <g g' b g'>8 b8 <g d' b' d g>4~ \\
 \staff "2" \stemDown g,4~ g'2~ g4 \\\
 r1 \\\
 \stemUp <g,, g' b'>2~ <g g' b'>4~ <d' d'>4 \\\
 r1 | % 33
 
 r1 \\\
-\staff "1" \stemUp <g d'' g b d>8 \chords "Am" d8 <b' b' g' b>8 b''8 <g,, g' b g'>8 <b e''>8 <d d' g'>8 a'''8~ \\
+\staff "1" \stemUp <g d'' g b d>8 \chords "G" d8 <b' b' g' b>8 b''8 <g,, g' b g'>8 <b e''>8 <d d' g'>8 a'''8~ \\
 \staff "2" \stemDown g,4~ g8 b'2~ b8 \\\
 r1 \\\
 \stemUp <g,, g' a'>1 \\\
@@ -264,14 +264,14 @@ r1 \\\
 r1 | % 36
 
 r1 \\\
-\staff "1" \stemUp e16 \chords "B7/E" ^\markup "E pedal — unresolved B7/E" b'16 g'16 e'16 d16 fs,16 e16 c'16 b16 d,16 c16 a'16 g16 b,16 a16 fs'16 \\
+\staff "1" \stemUp e16 \chords "Em" ^\markup "E pedal — unresolved B7/E" b'16 g'16 e'16 d16 fs,16 e16 c'16 b16 d,16 c16 a'16 g16 b,16 a16 fs'16 \\
 \staff "2" \stemDown e,,1~ \\\
 r1 \\\
 \stemUp e,,,1~ \\\
 r1 | % 37
 
 r1 \\\
-\staff "1" \stemUp e'16 \chords "B7/E" g,16 fs16 d'16 c16 e,16 d16 b'16 a16 c,16 b16 g'16 fs16 a,16 g16 e'16 \\
+\staff "1" \stemUp e'16 \chords "Em" g,16 fs16 d'16 c16 e,16 d16 b'16 a16 c,16 b16 g'16 fs16 a,16 g16 e'16 \\
 \staff "2" \stemDown e,,1~ \\\
 r1 \\\
 \stemUp e,,,1 \\\
