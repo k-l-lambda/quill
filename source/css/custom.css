@@ -234,12 +234,16 @@ html[color-scheme='dark'] .share-body img[data-srcset$='/x.svg'] {
 /* Post subtitle, spliced in after the <h1> by scripts/post-subtitle.js.
    Geomentry follows klblog (Yilia): a smaller grey line under the title,
    prefixed with an em dash, clearly separated from it. */
+:root {
+  --color-subtitle: var(--color-p);
+}
+
 .article-meta .post-subtitle {
   margin: 0.45rem 0 1.15rem;
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.5;
-  color: var(--color-text-secondary, #696969);
+  color: var(--color-subtitle);
   letter-spacing: 0.02em;
 }
 
