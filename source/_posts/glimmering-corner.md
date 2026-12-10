@@ -140,28 +140,28 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 12-18"]
 
-\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 c''2~ c8[ e, a c] \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 c''2~ \chords "Am" c8[ e, a c] \\
 \staff "2" \clef "bass" \stemDown a,8([ e' b' c] <e a>2)_\markup "i" | %12
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown b''2 e,4 f8[ g] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown b''2 \chords "Em/G" e,4 f8[ g] \\
 \staff "2" \stemDown g,8([ b' e g] b2) | %13
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown c'8[_\markup "VI" b c d] c[ a' g f] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown c'8[_\markup "VI" b c d] \chords "F" c[ a' g f] \\
 \staff "2" \stemDown f,,8([ c' a' c] a'2) \\
 \staff "1" \stemUp a''2~ a8[ c b a] | %14
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <f' g>8[_\markup "III" e e d] \stemUp c4 d8[ e] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <f' g>8[_\markup "III" e e d] \stemUp \chords "C" c4 d8[ e] \\
 \staff "2" \stemDown c,8([ g' d' e] g2) \\
 \staff "1" \stemUp g''4 s2. | %15
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' f'>2~_\markup "iv" <a f'>8[ <d f> <e g> <d f>] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' f'>2~_\markup "iv" \chords "Dm" <a f'>8[ <d f> <e g> <d f>] \\
 \staff "2" \stemUp d,,8([ a' f' a] \stemDown d[ e] f4) | %16
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown e'8[ c b a] gs[ b d f] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown e'8[ c b a] \chords "E7" gs[ b d f] \\
 \staff "2" \stemDown <e, d'>2_\markup "V7" \stemUp e, \\
 \staff "1" \stemUp d'2 e8[ gs b d] | %17
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 <g'' bf cs f>1_\markup "iiø7/VI"\arpeggio \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 <g'' bf cs f>1_\markup "iiø7/VI"\arpeggio \chords "Gm7b5" \\
 \staff "2" \stemDown a,8[ g' a bf] c[ cs f g] | %18
 ```
 
@@ -172,22 +172,22 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 19-24"]
 
-\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 <g'' a e'>2~_\markup "V7/iv" <g a e'>8[ e'( f g)] \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 <g'' a e'>2~_\markup "V7/iv" \chords "A7" <g a e'>8[ e'( f g)] \\
 \staff "2" \clef "treble" \stemDown <a a'>8[ b' cs e] a2 | %19
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown g'''4 f~ f8[ e d c] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown g'''4 f~ f8[ e d c] \chords "Dm7" \\
 \staff "2" \stemUp <d e'>8[_\markup "iv7" a' <f d'> a] d[ a f a] | %20
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown b''2 b,8\rest g'( fs[ g)] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown b''2 \chords "G" b,8\rest g'( fs[ g)] \\
 \staff "2" \stemUp <g a'>8[_\markup "VII" d' g d] g[ d b d] | %21
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown f''4 e~ e8[ d c b] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown f''4 \chords "C" e~ e8[ d c b] \\
 \staff "2" \stemUp <c d'>8[_\markup "III" g' <e c'> g] c[ g e g] | %22
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown a''2 e8([ f a c)] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown a''2 \chords "F" e8([ f a c)] \\
 \staff "2" \stemUp <f, g'>8[_\markup "VI" c' <a f'> c] f[ c a c] | %23
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown e''4_\markup "iv" d2 a4 \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown e''4_\markup "iv" \chords "Dm" d2 a4 \\
 \staff "2" \stemUp b8[ a' f a] d[ a f b,] | %24
 ```
 
@@ -199,34 +199,34 @@ date: 2026-12-09 19:10:38
 \staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=112 gs''4 <gs f'>_\markup "V7♭9" <a e'> <b d> \\
 \staff "2" \clef "bass" \stemDown e,8[ b'] d e4 e,8 \stemUp e,4 | %25
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 <a'' e'>1_\markup "i" \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 <a'' e'>1_\markup "i" \chords "Am" \\
 \staff "2" \stemDown a,8([ e' g a] b[ d e g)] | %26
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 b'16\rest \stemDown a([ b cs] d[ e f g] a8)[ <g e'>( <a f'> <bf g'>)] \\
 \staff "2" \stemDown <a cs g'>2 \stemUp a, | %27
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <bf'' g'>4_\markup "♭VII" <a f'>~ <a f'>8[ <g e'> <f d'> <e c'>] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <bf'' g'>4_\markup "♭VII" \chords "Gm/D" <a f'>~ <a f'>8[ <g e'> <f d'> <e c'>] \\
 \staff "2" \stemUp d,,8[ a' f' a] \stemDown d[ e] f4 | %28
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown d'8[ e f g] a[ g fs g] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown d'8[ e f g] \chords "G" a[ g fs g] \\
 \staff "2" \stemDown g,8([ f' b d] <f g b>2) | %29
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a'' f'>4_\markup "VI" <g e'>~ <g e'>8[ <f d'> <e c'> <d b'>] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a'' f'>4_\markup "VI" \chords "F" <g e'>~ <g e'>8[ <f d'> <e c'> <d b'>] \\
 \staff "2" \stemDown c,8([ g' d' e] <g c>2) | %30
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown c'8[ b c d] c2 \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown c'8[ b c d] \chords "Am" c2 \\
 \staff "1" \stemUp a''2 a8\rest e ds[ e] \\
 \staff "2" \stemDown f,,8([ c' a' c] <e a>2)_\markup "VI–i–V" | %31
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 s4 \stemDown f'8[ f~] f[ e d c] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 s4 \stemDown f'8[ f~] \chords "Am" f[ e d c] \\
 \staff "1" \stemUp <g'' e'>4_\markup "i–V" d'~ d8[ c b a] \\
 \staff "2" \stemDown b,8([ a' d e] f a4.) | %32
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \tempo 4=107 \stemDown b'8[\p c cs d] ds e4 d8 \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \tempo 4=107 \stemDown b'8[\p c cs d] \chords "E7" ds e4 d8 \\
 \staff "1" \stemUp gs''2 s4 c8[ b] \\
 \staff "2" \stemDown <e, d'>2_\markup "V7" \stemUp e, | %33
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <c' a'>2_\markup "i" s2 \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <c' a'>2_\markup "i" s2 \chords "Am" \\
 \staff "2" \stemDown a,8[ e' b' c] s2 | %34
 ```
 
@@ -463,7 +463,7 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 88"]
 
-\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=114 <fs' g b d fs>4_\markup "ii9" <e g b e> <e g b d> <b d e g b> \\
+\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=114 <fs' g b d fs>4_\markup "ii9" \chords "Em9" <e g b e> <e g b d> <b d e g b> \\
 \staff "2" \clef "bass" \stemUp e,,8([ b' g' b] \stemDown d e4.) | %88
 ```
 
@@ -472,32 +472,32 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 89-96"]
 
-\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <fs g b d fs>4_\markup "IV7" b8[ d] fs[ as cs e] \\
+\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <fs g b d fs>4_\markup "IV7" \chords "Gmaj7" b8[ d] fs[ as cs e] \\
 \staff "1" g2\rest \stemDown <fs' as cs> \\
 \staff "2" \clef "bass" \stemDown <a, g'>2 <as fs' as> | %89
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown d''2~ d8[ fs, b d] \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown d''2~ \chords "Bm" d8[ fs, b d] \\
 \staff "2" \stemDown b,8([ fs' cs' d] <fs b>2)_\markup "vi" | %90
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown cs''2 fs,4 g8[ a] \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown cs''2 fs,4 g8[ a] \chords "Bm" \\
 \staff "2" \stemDown a,8([ fs' cs' fs] <a cs>2) | %91
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown d'8[ cs d e] d[ b' a g] \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown d'8[ cs d e] \chords "G" d[ b' a g] \\
 \staff "1" \stemUp b''2~ b8[ d cs b] \\
 \staff "2" \stemDown g,8([ d' b' d] <g b>2) | %92
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' a>8[_\markup "IV" fs fs e] \stemUp d4 e8[ fs] \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' a>8[_\markup "IV" fs fs e] \stemUp \chords "G" d4 e8[ fs] \\
 \staff "1" \stemUp a''4 s2. \\
 \staff "2" \stemDown d,8([ a' e' fs] a2) | %93
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <b' g'>2(~_\markup "ii" <b g'>8[ <b g'> <cs a'> <b g'>)] \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <b' g'>2(~_\markup "ii" <b g'>8[ <b g'> <cs a'> <b g'>)] \chords "Em" \\
 \staff "2" \stemUp e,,8([ b' g' b] \stemDown e[ fs] g4) | %94
 
 \staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown fs'8[ d cs b] as[ cs e g] \\
-\staff "1" \stemUp fs'2 fs8[ as cs e] \\
+\staff "1" \stemUp fs'2 fs8[ as cs e] \chords "F#7" \\
 \staff "2" \stemDown <fs, e'>2_\markup "V7/vi" \stemUp fs, | %95
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' e'>4_\markup "vi" <fs d'>2 <cs fs>4 \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' e'>4_\markup "vi" \chords "Bm" <fs d'>2 <cs fs>4 \\
 \staff "2" \stemDown b,8([ fs' cs' d] fs a4.) | %96
 ```
 
@@ -506,25 +506,25 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 97-103"]
 
-\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <f gs b f'>4_\markup "vii°7" \stemDown <d' f gs d'> <cs f gs cs> \stemUp <f, gs b f'> \\
+\staff "1" \clef "treble" \key d \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <f gs b f'>4_\markup "vii°7" \stemDown \chords "G#dim7" <d' f gs d'> <cs f gs cs> \stemUp <f, gs b f'> \\
 \staff "2" \clef "bass" \stemDown cs,8[ gs' b cs] e[ b gs cs,] | %97
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <fs a c fs>4_\markup "V7" <e' fs a c e> <d fs a d> <fs, a c fs> \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <fs a c fs>4_\markup "V7" \chords "D7" <e' fs a c e> <d fs a d> <fs, a c fs> \\
 \staff "2" \stemDown d,8[ a' e' fs] cs'[ e, a, d,] | %98
 
-\staff "1" \key d \major \time 2/4 \stemDown <g' b cs g'>4_\markup "♭II" <f' bf cs f> \\
+\staff "1" \key d \major \time 2/4 \stemDown <g' b cs g'>4_\markup "♭II" \chords "Eb" <f' bf cs f> \\
 \staff "2" \stemDown ef,8([ bf' cs g')] | %99
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <fs' g b d fs>4_\markup "ii9" <d fs g b d> <b d fs b> <b d g> \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <fs' g b d fs>4_\markup "ii9" \chords "Em9" <d fs g b d> <b d fs b> <b d g> \\
 \staff "2" \stemUp e,,8([ b' g' b] \stemDown d[ e] g4) | %100
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' c ef g>4_\markup "iv6/4" <ef g c ef> <c ef g c> <af c ef af> \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <g'' c ef g>4_\markup "iv6/4" \chords "Cm" <ef g c ef> <c ef g c> <af c ef af> \\
 \staff "2" \stemDown f,,8[ c' af' c] ef[ g] d,4\rest | %101
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <gs'' b ds gs>4_\markup "vi–I" <fs b ds fs> <ds fs b ds> <cs ds gs cs> \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <gs'' b ds gs>4_\markup "vi–I" \chords "G#m" <fs b ds fs> <ds fs b ds> <cs ds gs cs> \\
 \staff "2" \stemUp b,,8[ b' fs' a] \stemDown b[ ds] fs4 | %102
 
-\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <b' d>4_\markup "V7" <gs b> <gs b>8 g\rest g4\rest \bar "||" \\
+\staff "1" \key d \major \numericTimeSignature \time 4/4 \stemDown <b' d>4_\markup "V7" \chords "E7" <gs b> <gs b>8 g\rest g4\rest \bar "||" \\
 \staff "2" \stemUp e,,8([ b' gs' gs] \stemDown <d' e>4) \stemUp e,16[ d c b] \bar "||" \\
 \staff "1" \stemUp <fs' b>4 <d gs> e8[ e] fs16[ gs a b] \bar "||" | %103
 ```
@@ -563,23 +563,23 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 109-114"]
 
-\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <e gs e'>2_\markup "V"\ff\accent \stemDown <e' gs e'>8([ <gs b gs'> <b d b'> <d f d'>)] \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemUp \tempo 4=114 <e gs e'>2_\markup "V"\ff\accent \stemDown \chords "E" <e' gs e'>8([ <gs b gs'> <b d b'> <d f d'>)] \\
 \staff "2" \clef "bass" \stemUp e,,8([ b' gs' b] \stemDown e4) <e,, e'> | %109
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <d'' f d'>4_\markup "iv7"\accent <c e c'>2 <e, g e'>4 \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <d'' f d'>4_\markup "iv7"\accent \chords "Dm7" <c e c'>2 <e, g e'>4 \\
 \staff "2" \stemDown <a,, a'>8([ e'' b' c] e[ g] b4) | %110
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <ds' fs ds'>4_\markup "V/V"\accent <c' ef c'>\accent <b d b'> <e, gs e'> \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <ds' fs ds'>4_\markup "V/V"\accent \chords "B" <c' ef c'>\accent <b d b'> <e, gs e'> \\
 \staff "2" \stemDown <b, a'>2 <e gs d' e> | %111
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown d'8[ c c b] c4 <c, e>_\markup "i" \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown d'8[ c c b] \chords "Am" c4 <c, e>_\markup "i" \\
 \staff "2" \stemDown <a e'>2 d,4\rest <a g'> \\
 \staff "1" \stemUp <a'' c a'>2. a4\rest | %112
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp ds4\p \stemDown c' \stemUp <d, b'>_\markup "i" e \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp ds4\p \stemDown \chords "Am" c' \stemUp <d, b'>_\markup "i" e \\
 \staff "2" \stemDown <b, fs' a>2 <e gs> | %113
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 <b c a'>1_\markup "i" \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 <b c a'>1_\markup "i" \chords "Am" \\
 \staff "2" <a, e'>1 | %114
 ```
 
