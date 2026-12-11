@@ -167,13 +167,31 @@ feed:
   order_by: -date
 
 # Search index consumed by Volantis (/content.json)
+#
+# Volantis 6's search (source/js/search/hexo.js) reads the file as an object
+# with `posts`, `pages` and `tags` arrays, and builds each hit from `permalink`
+# and `updated`.  Two settings below are load-bearing:
+#   * `meta: true` (or a non-false `pages`) — without one of them the generator
+#     emits a bare array of posts instead of the object, and the search front end
+#     finds no data.posts at all.
+#   * explicit `posts`/`pages` objects — `true` is not enough, the generator runs
+#     Object.getOwnPropertyNames(true) and produces empty entries.
 jsonContent:
-  meta: false
-  pages: false
+  meta: true
+  pages:
+    title: true
+    date: true
+    updated: true
+    path: true
+    permalink: true
+    text: true
+    excerpt: true
   posts:
     title: true
     date: true
+    updated: true
     path: true
+    permalink: true
     text: true
     raw: false
     content: false
