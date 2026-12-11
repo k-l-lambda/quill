@@ -291,3 +291,10 @@ i.qi {
 .qi-music {
   --qi-icon: url(../images/icons/music.svg);
 }
+
+/* The cover dock tiles sit beside a 40px avatar image, so match that footprint
+   instead of inheriting the 1em default (1.5rem here, i.e. 24px). */
+.cover-body .menu .list-h i.qi {
+  width: 40px;
+  height: 40px;
+}
