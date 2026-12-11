@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+     fill="none" stroke="#000" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Maths: a triangle inscribed in a circle, the same object the
+       automorphic-form series and the cover's crystal ball are both about.
+       No double hyphen anywhere: XML comments forbid it and a single one
+       makes the whole file unparseable, which browsers drop silently. -->
+  <circle cx="12" cy="12" r="8.3"/>
+  <path d="M12 6.2 7.2 14.5h9.6z"/>
+</svg>
