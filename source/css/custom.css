@@ -293,8 +293,16 @@ i.qi {
 }
 
 /* The cover dock tiles sit beside a 40px avatar image, so match that footprint
-   instead of inheriting the 1em default (1.5rem here, i.e. 24px). */
+   instead of inheriting the 1em default (1.5rem here, i.e. 24px).  The theme
+   gives the tile icons an 8px margin and the tile image only 4px, which leaves
+   the three boxes different sizes; align the image to the icon. */
 .cover-body .menu .list-h i.qi {
   width: 40px;
   height: 40px;
+}
+
+.cover-body .menu .list-h a img {
+  margin: 8px;
+  min-width: 40px;
+  max-width: 40px;
 }
