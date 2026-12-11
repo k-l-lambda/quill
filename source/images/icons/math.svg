@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
-     fill="none" stroke="#000" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Maths: a triangle inscribed in a circle, the same object the
-       automorphic-form series and the cover's crystal ball are both about.
-       No double hyphen anywhere: XML comments forbid it and a single one
-       makes the whole file unparseable, which browsers drop silently. -->
-  <circle cx="12" cy="12" r="8.3"/>
-  <path d="M12 6.2 7.2 14.5h9.6z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 22 22" width="24" height="24"
+     fill="none" stroke="#000" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Open maths book with a triangle and circle, a plus and a root on the
+       pages.  No double hyphen in this comment: XML forbids it and one would
+       make the whole file unparseable, which browsers drop silently. -->
+  <path d="M12 4.9 3.5 6.5v10.4L12 19.1"/>
+  <path d="M12 4.9l8.5 1.6v10.4L12 19.1"/>
+  <path d="M8.6 7.4 6.6 11.4h4z"/>
+  <circle cx="10.3" cy="11.5" r="2.1"/>
+  <path d="M14.5 8.7h3M16 7.2v3"/>
+  <path d="M13.3 13.1l1.4 2.4 2.5-4.8h2.2"/>
 </svg>
