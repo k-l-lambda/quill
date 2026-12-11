@@ -268,14 +268,13 @@ html[color-scheme='dark'] .share-body img[data-srcset$='/x.svg'] {
   opacity: 0.75;
 }
 
-/* Hand-drawn navbar icons (source/images/icons), used from
-   scripts/navbar-menu.js.  The theme only emits <i class="...">, so each glyph
-   is a class painted as a mask: the shape is the SVG's alpha and the colour
-   comes from currentColor, which keeps them in step with the theme's palette
-   and the dark-mode toggle.  Relative URLs on purpose — this file is served
-   from <root>/css/, and config.root is /quill/. */
-.nav-main .menuitem .qi,
-.menu-phone .menuitem .qi {
+/* Hand-drawn icons (source/images/icons), used from scripts/navbar-menu.js and
+   scripts/cover-features.js.  The theme only emits <i class="...">, so each
+   glyph is a class painted as a mask: the shape is the SVG's alpha and the
+   colour comes from currentColor, which keeps them in step with the theme's
+   palette and the dark-mode toggle.  Relative URLs on purpose — this file is
+   served from <root>/css/, and config.root is /quill/. */
+i.qi {
   display: inline-block;
   width: 1em;
   height: 1em;
