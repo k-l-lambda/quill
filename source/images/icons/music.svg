@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#000">
-  <!-- Music: a beamed pair of eighth notes. -->
-  <rect x="10.1" y="9.2" width="1.7" height="8"/>
-  <rect x="17.9" y="6.9" width="1.7" height="8.7"/>
-  <path d="M10.1 9.2 19.6 6.9v2.3L10.1 11.5z"/>
-  <ellipse cx="8.8" cy="17.2" rx="2.9" ry="2.3"/>
-  <ellipse cx="16.6" cy="15.6" rx="2.9" ry="2.3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#000">
+  <!-- Music: a single solid eighth note, in the style of the reference artwork.
+       Fat near-circular head, thick stem with a rounded tip, and a long tapered
+       crescent flag.  The reference shows three notes in a cascade; at 16 px
+       their flags collided and turned to mush, so one note carries the style.
+       Solid shapes only, drawn to overlap: the flag starts on the stem's
+       centreline so no two antialiased edges ever coincide and leave a seam.
+       This file is used as a CSS mask, where its alpha is the glyph and the
+       theme supplies the colour via currentColor.
+       No double hyphen anywhere in this comment. XML forbids it, and a single
+       one makes the file unparseable, which browsers drop with no error. -->
+  <!-- head -->
+  <ellipse cx="9.084" cy="18.03" rx="3.6" ry="3.528"/>
+  <!-- stem, rounded at the tip -->
+  <path d="M10.524 4.566A1.116 1.116 0 0 1 12.756 4.566V18.462H10.524Z"/>
+  <!-- flag, hung from the stem's centreline -->
+  <path d="M11.64 3.45C15.924 4.134 18.084 6.87 18.516 9.678C18.552 11.01 18.084 12.63 17.436 14.07C16.104 11.01 14.34 9.03 11.64 8.67Z"/>
 </svg>
