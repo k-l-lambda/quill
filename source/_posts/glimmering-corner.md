@@ -338,70 +338,84 @@ date: 2026-12-09 19:10:38
 ```lyl.play
 [title "m. 57-60"]
 
-\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \tempo 4=106 \stemUp <fs b>4\mp( a8[ b] <d, e>4) b'\rest \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \tempo 4=106 \stemUp <fs b>4\mp( \chords "D13" a8[ b] <d, e>4) \chords "Cadd9" b'\rest \\
 \staff "2" \clef "bass" \stemDown <d, c'>2 <c g'>4 d\rest | %57
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' e'>4( d8[ g] <b, e>4) b\rest \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' e'>4( \chords "Fmaj9" d8[ g] <b, e>4) \chords "G6" b\rest \\
 \staff "2" \stemDown <f, c'>2 <g d'>4 d\rest | %58
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <b' c>8([ d e c] \stemUp <e, a>) b'\rest <d, g> b'\rest \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <b' c>8([ \chords "Am" d e c] \stemUp <e, a>) \chords "Fmaj7" b'\rest <d, g> \chords "Em7" b'\rest \\
 \staff "2" \stemDown <a e'>2 <f c'>8 d\rest <e b'> d\rest | %59
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <e f a>2 b'4\rest \stemDown e8[ g] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <e f a>2 \chords "Dm9" b'4\rest \stemDown e8[ g] \\
 \staff "2" \stemDown <d, c'>2 d\rest | %60
 ```
 
-第 57–60 小节是新的过渡：右手是几个短小的和弦音型，左手停在低音，力度降到 mp；这一段没有旋律，只有和声在换色——B 小调与 D 大调的色彩交替出现。
+第 57–60 小节是新的过渡：右手是几个短小的和弦音型，左手停在低音，力度降到 mp。这一段没有旋律，只有和声在换色，而且每个和弦都带着九音或六音，听起来很“软”：D13–Cadd9｜Fmaj9–G6｜Am–Fmaj7–Em7｜Dm9，放在 A 小调里是 IV–III｜VI–VII｜i–VI–v｜iv。开头的 D 和弦带 F♯，是多利亚调式的大 IV，不是自然小调的 iv；到第 60 小节又回到 D 小三和弦（Dm9）。同一个根音换了一次三音，这就是这四小节的“换色”。低音线也很清楚：D–C，F–G–A 上行，再 F–E–D 下行回到起点，四小节画了一个圈。第 59 小节的 Em7 是小属和弦，没有 G♯，所以整段都没有真正的属功能。
 
 ```lyl.play
-[title "m. 61-73"]
+[title "m. 61-63"]
 
-\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=106 <c' d a'>4. <a c>8~ <a c>4 e'8[ g] \\
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \stemDown \tempo 4=106 <c' d a'>4. \chords "Bbmaj9" <a c>8~ <a c>4 e'8[ g] \\
 \staff "2" \clef "bass" \stemDown bf,8([ f' d' f~] f2) | %61
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <cs' ds a'>4. \stemUp <fs, a cs>8~ <fs a cs>2 \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <cs' ds a'>4. \chords "B9" \stemUp <fs, a cs>8~ <fs a cs>2 \\
 \staff "2" \stemDown b,8([ fs' cs' ds~] ds2) | %62
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <d' e b'>4 a'8[ g] e4 g \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <d' e b'>4 \chords "Cmaj9" a'8[ g] e4 g \\
 \staff "2" \stemDown c,8([ g' d' e] g[ d')] d,,4\rest | %63
+```
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <g' a d>2(~ \stemDown <g a d>8[ c d e)] \\
-\staff "2" \stemDown f,,8([ c' a' c] d[ a')] d,,4\rest | %64
+第 61–63 小节开始推进。左手改成八分音符的琶音，每小节换一个和弦：B♭maj9–B9–Cmaj9，低音 B♭–B–C 半音上行。B♭ 大七和弦是 A 小调的 ♭II（拿坡里和弦，这里用大七形式），一下子把颜色压暗；第 62 小节把同一个九和弦形状整体上移半音，变成 B9，也就是 V/V（E 的属和弦）。按功能它该去 E，却继续上滑半音到 Cmaj9（III）。三个和弦形状几乎一样，只是平行移动（平行和弦，planing）——这是德彪西式的写法：和弦不按功能连接，而是作为一块颜色整体滑动。右手的 A 一直是共同音：第 61 小节它是 B♭ 的大七音，第 62 小节是 B 的七音，第 63 小节是 C 的六音。同一个音没有动，身份却在三个和弦里不断改变。
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \tempo 4=114 \stemDown <a' b e>2\mf b8\rest b( e[ g)] \\
+```lyl.play
+[title "m. 64-67"]
+
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \tempo 4=106 \stemUp <g' a d>2(~ \chords "F6/9" \stemDown <g a d>8[ c d e)] \\
+\staff "2" \clef "bass" \stemDown f,,8([ c' a' c] d[ a')] d,,4\rest | %64
+
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \tempo 4=114 \stemDown <a' b e>2\mf \chords "G6/9" b8\rest b( e[ g)] \\
 \staff "2" \stemDown g,8([ \ottava #0 d' a' b] e2) | %65
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <a' c e a>2 <e a> \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <a' c e a>2 \chords "Fmaj7" <e a> \\
 \staff "1" c8\rest c4\rest \stemUp a'''8~ <a a'>4 \stemDown e,8[ g] \\
 \staff "2" \stemDown f,,8([ c' a' c)] d,2\rest | %66
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <a' c e a>2 <a c>4 e\rest \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <a' c e a>2 \chords "D9" <a c>4 e\rest \\
 \staff "1" b4\rest b8\rest \stemUp a'''~ <a a'>4 <e, c'> \\
 \staff "2" \stemDown d,,8([ fs' c' e)] d,2\rest | %67
+```
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' f'>2 <e g b> \\
+第 64–67 小节是第一个高点：F6/9–G6/9｜Fmaj7–D9，即 VI–VII｜VI–IV（大 IV，多利亚色彩）。第 65 小节力度升到 mf，速度略推到 ♩=114。第 66–67 小节右手跳到全曲最高音 A，但下面的和声是 F 和 D，不是 A 小三和弦：最高音是主音，和声却刻意避开主和弦，主音被当成 F 的三音、D 的五音来用，高点因此是“亮”的，而不是“落地”的。D9 里的 F♯ 呼应第 57 小节开头的 D13，过门二的前两段都用这个大 IV 收住。
+
+```lyl.play
+[title "m. 68-73"]
+
+\staff "1" \clef "treble" \key c \major \numericTimeSignature \time 4/4 \tempo 4=114 \stemDown <a' f'>2 \chords "B7#11" <e g b> \chords "Cmaj9" \\
 \staff "1" \stemUp b''4 a8[ g] d4 g \\
-\staff "2" \stemDown <b, fs' ds'>2 <c g'> | %68
+\staff "2" \clef "bass" \stemDown <b, fs' ds'>2 <c g'> | %68
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <e gs>2 <e fs c'> \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <e gs>2 \chords "C#m7" <e fs c'> \chords "D9" \\
 \staff "1" \stemUp e'4 d8[ e] c2 \\
 \staff "2" \stemDown <cs, b'>2 <d a'> | %69
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <e a>2 <b e> \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <e a>2 \chords "F#7b5#9" <b e> \chords "G13" \\
 \staff "1" \stemUp c'8([ d e c] a4 g) \\
 \staff "2" \stemDown <fs,, bf'>2 <g f'> | %70
 
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <cs fs a>2 b'4\rest \stemDown a'8([ b)] \\
+\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemUp <cs fs a>2 \chords "A13" b'4\rest \stemDown a'8([ b)] \\
 \staff "2" \stemDown <a, g'>2 d\rest | %71
 
 \staff "2" \key c \major \numericTimeSignature \time 4/4 \clef "bass" s1 \\
 \stemUp <f' c'>8[ d' e c] <g d'>4 g \\
-\stemDown <d a'>2 <e b'> | %72
+\stemDown <d a'>2 \chords "Dm9" <e b'> \chords "Em7" | %72
 
-\staff "2" \key c \major \numericTimeSignature \time 4/4 \clef "bass" <a e'>1 | %73
+\staff "2" \key c \major \numericTimeSignature \time 4/4 \clef "bass" <a e'>1 \chords "A5" | %73
 ```
 
-第 61–73 小节是第二次推进：音区一路往上，第 66–67 小节到全曲最高音，然后落回。第 72 小节只剩左手的琶音织体，第 73 小节停在 A–E 的持续和弦上，右手的副歌主题随即进入——这一小节既是过门二的终点，也是副歌再现的起点。它是全曲最长的一次过门，也是唯一一次“越走越高”的过渡；紧接着的副歌再现（73–87）就是从这条高音线上下来的。分解曲谱在过门二末尾只给出第 73 小节的持续和弦，右手的主题留给下一段，以显示两段的重叠。推进时不要赶，第 66–67 小节到最高音后放松；踏板跟着和声换，别让高音区的和弦糊在一起。
+第 68–73 小节是第二次推进，也是全曲和声最密的一段。第 68–70 小节每小节前半是一个变化和弦，后半落在一个自然音级的和弦上，低音都向上走半音：B7♯11→Cmaj9（B–C），C♯m7→D9（C♯–D），F♯7(♭5♯9)→G13（F♯–G）。前半的和弦都不按传统功能解决——B7♯11 本该去 E，C♯m7 和 F♯7 也都不是 D、G 的属和弦——它们靠的是低音的导音式半音上行，像一连串和弦层面的倚音。连起来看，低音从 B 半音爬到 D（B–C–C♯–D），再从 F♯ 爬到 G、A。第 71 小节的 A13（A–C♯–G–F♯）是全段第一个完整的属七和弦，但它是 iv 的属（V7/iv），指向 D；第 72 小节果然是 Dm9，接 Em7，第 73 小节落在 A–E 空五度上。iv–v–i 本身就是绕开导音的终止：Em7 没有 G♯，空五度没有三音，A 小调又一次没有被说死。这个空五度随即被副歌再现补全：右手先给出 D（挂四），再落到 C♯，A 成了大三和弦，也就是副歌开头 A7→Dm 的那个属。所以第 73 小节既是过门二的终点，也是副歌再现的起点；分解曲谱在这里只给出左手的持续和弦，右手的主题留给下一段，以显示两段的重叠。
+
+过门二是全曲最长的一次过门，也是唯一一次“越走越高”的过渡。和声上它用三种办法离开 A 小调又回来：第 57–60 小节只用柔和的自然音级和弦，加上多利亚的大 IV；第 61–63 小节让九和弦平行滑动；第 68–70 小节用低音半音上行串起一组变化和弦。整整十七小节里没有一个 E 大三和弦：主调的属功能从未出现，出现的只是副属和弦——V/V（B9、B7♯11）两次都被半音上滑绕开，唯一按功能解决的是第 71 小节的 V7/iv。紧接着的副歌再现（73–87）就是从这条高音线上下来的。推进时不要赶，第 66–67 小节到最高音后放松；踏板跟着和声换，第 68–70 小节每小节要换两次，别让半音相邻的和弦糊在一起。
 
 ## 七、副歌再现（m. 73–87）
 
