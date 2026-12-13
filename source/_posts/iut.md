@@ -97,7 +97,7 @@ $$z^{n}\le K\cdot(z^{3})^{7/6}=K\cdot z^{3.5},\qquad\text{即}\qquad z^{\,n-3.5}
 
 （这里 $K$ 就是 abc 猜想里取 $\varepsilon=1/6$ 时的常数 $K_{1/6}$。）当 $n\ge 4$ 时，左边至少是 $z^{1/2}$，所以 $z$ 有界；$z\ge 2$ 又让 $n$ 有界。**费马方程在 $n\ge 4$ 时只有有限多个解。** 如果 $K$ 能具体算出来，这有限多种情形可以交给计算机逐一排除；$n=3$ 不在这个论证的覆盖范围内（此时 $z^{-1/2}\le K$ 不提供任何约束），但它早在 18 世纪就被 Euler 解决了。两者合起来，费马大定理就完全证完了。
 
-胖丹数学的视频里讲了这个论证的一个简化版。上面的版本补上了 $\varepsilon$ 和常数 $K$，这两个东西在后文会变成主角。
+[胖丹数学的视频](https://www.youtube.com/watch?v=GratjNAQ4Vw)里讲了这个论证的一个简化版。上面的版本补上了 $\varepsilon$ 和常数 $K$，这两个东西在后文会变成主角。
 
 Faltings 定理（Mordell 猜想）、Roth 定理、Fermat–Catalan 猜想都能用类似的方式从 abc 推出来。一个只涉及加法和乘法的陈述，能推出这么多深刻的定理，这是它被称为"丢番图分析中最重要的未解问题"的原因。
 
@@ -513,7 +513,7 @@ $$\text{第 (xi) 步}\iff(s-1)\,\alpha\le V .$$
 - Peter Scholze, Jakob Stix, *Why abc is still a conjecture*（2018 年 7 月）。§1.3 的式 (1.5)(1.6) 和 §2.2 的图是本文"两把尺子"一节的出处。
 - Shinichi Mochizuki, *Report on discussions, held during the period March 15–20, 2018, concerning inter-universal Teichmüller theory*（2019 年 2 月）。§2 的 (Smm) 模型与 (GLR1)(GLR2)。
 - `adrianvalentim/Mochizuki-ABC-formalization`，2026 年 12 月 11 日版本（`0cf5c74`）。`README.md`、`STEP_XI_AUDIT.md`、`GAUSSIAN_LOCALIZATION.md`；`lean/MochizukiABC/Reduction.lean`（`abc_of_variant`）；`lean/vendor/iut/Iut/WallEquiv/NonDerivable.lean`（`xi_iff`、`exists_package_not_xi`）与同目录的 `README.md`。
-- 胖丹数学，《ABC猜想與費馬大定理，加法與乘法的互毆》（视频，2026 年 12 月）。本文第一节的讲法参考了它。
+- 胖丹数学，[《ABC猜想與費馬大定理，加法與乘法的互毆》](https://www.youtube.com/watch?v=GratjNAQ4Vw)（YouTube 视频，2026 年 12 月）。本文第一节的讲法参考了它。
 
 [^thm110]: 论文把 Corollary 3.12 写成一个等价形式：若实数 $C_{\Theta}$ 满足 $-|\log\underline\Theta|\le C_{\Theta}\,|\log\underline q|$，则 $C_{\Theta}\ge-1$。IUT IV Theorem 1.10 给出了一个具体的 $C_{\Theta}$：
     $$C_{\Theta}=\frac{\ell+1}{4\,|\log\underline q|}\Big\{\Big(1+\frac{12d_{\mathrm{mod}}}{\ell}\Big)(\log\mathfrak d+\log\mathfrak f)+10\,(e^{*}_{\mathrm{mod}}\,\ell+\eta_{\mathrm{prm}})-\frac16\Big(1-\frac{12}{\ell^{2}}\Big)\log\mathfrak q\Big\}-1,$$
