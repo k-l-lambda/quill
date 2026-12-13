@@ -7,7 +7,7 @@ tags:
   - lean
 categories:
   - 数学
-subtitle: 从 1 + 8 = 9 到 Corollary 3.12
+subtitle: abc 猜想的证明与争议
 date: 2026-12-13 10:23:24
 ---
 
