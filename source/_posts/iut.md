@@ -8,8 +8,9 @@ tags:
 categories:
   - 数学
 subtitle: 从 1 + 8 = 9 到 Corollary 3.12
-date: 2026-12-13 12:00:00
+date: 2026-12-13 10:23:24
 ---
+
 
 
 2012 年 8 月，京都大学数理解析研究所的望月新一在个人主页上挂出四篇论文，总长五百多页，标题叫"宇宙际 Teichmüller 理论"（Inter-universal Teichmüller Theory，下文简称 IUT）。论文的终点是数论里最著名的猜想之一：abc 猜想。
