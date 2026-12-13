@@ -481,16 +481,96 @@ $$\text{第 (xi) 步}\iff(s-1)\,\alpha\le V .$$
 
 ---
 
+## 展望：abc 的另外几条路
+
+本文写到这里，讲的都是 IUT 内部的事。但就在本文成稿的这一周，abc 猜想本身的局面变了：两个看不出与 IUT 有任何关联的团队先后宣布证明了它。这一节把这些新进展，连同望月自己今年的形式化计划，放在同一张表里看。所有状态都截至 2026 年 12 月 13 日，后面每一条都可能很快过时。
+
+### 三条路线，一张表
+
+| | 望月：IUT 的 Lean 化 | Alpöge（与一位匿名合作者） | OpenAI |
+|---|---|---|---|
+| 时间 | 2026 年 4 月进展报告 | 2026 年 12 月 7 日，X 上的公告 | 2026 年 12 月 12 日上传到公开数学仓库（论文落款 12 月 11 日） |
+| 公开了什么 | 一份 14 页的报告；骨架代码**未公开** | 41 个 Lean **陈述**文件，共 7424 行 | 一篇 82 页的论文，加一个 Lean 库 |
+| 证明是否公开 | 否 | 否（每个文件都以 `sorry` 结尾） | 是 |
+| abc 的形式 | 经由 Corollary 3.12 | 显式常数：三层 $2$ 的幂 | 显式门槛：六层 $2$ 的幂 |
+| 与 IUT 的关系 | 就是 IUT | 看不出关联（陈述里没有 IUT 的对象；作者只说关键是"找到了正确的定义"） | 无关（全文没有用到 Θ-link、Hodge 剧场或多放射算法） |
+| 独立核验 | 无 | 无从核验 | abc 部分暂无公开的独立核验 |
+
+下面逐条解释这张表。
+
+### 望月：把 Lean 当作沟通工具
+
+望月 2026 年 4 月发布了一份《IUT 的形式化：初步进展报告》，合作者包括星裕一郎、山下刚等人。报告最值得注意的是开头的定位：他认为对 IUT 来说，形式化的意义"不在验证，而在沟通"。在他看来，IUT 的逻辑"其实相当简单"，困难在于别人不肯相信，而 Lean 是第一种能"不受人际与社会因素干扰地"记录这种逻辑的技术。
+
+报告把整个形式化分成五个阶段：先做 Theorem 3.11 ⇒ Corollary 3.12，再做 Theorem 3.11 本身，然后依次是 IUT I–II、更早的远阿贝尔几何论文、IUT IV 的数值部分。截至报告发布，项目还处在**第一阶段的骨架期**，代码"还不适合向公众发布"。
+
+报告里有一个很好的玩具模型，正好可以和本文的 (★) 对照。设想用 $N$ 次方映射 $x\mapsto x^{N}$ 把两份整数环的乘法幺半群粘起来。这个粘法保持乘法，不保持加法，扮演 Θ-link 的角色。把 $\log|x|$ 叫作 $x$ 的高度，$N$ 次方就是把高度乘以 $N$。多放射算法的作用，按望月的说法，是证明对**那个特定的元素**（在 IUT 里就是 $q$ 参数），"高度乘以 $N$ 之后基本不变"：$N\log|x|\le\log|x|+\text{误差}$，即 $(N-1)\log|x|\le\text{误差}$，于是它的高度有界。在本文的记号里，$N$ 就是 $s$，$\log|x|$ 就是 $|\log\underline q|$，误差就是 $V$，结论就是 $(s-1)|\log\underline q|\le V$。
+
+报告还把第一阶段拆成四小步，每一步画成一个交换的三角形图，所以他称之为"四个三角形"。为此他在 Theorem 3.11 和 Corollary 3.12 之间插入了一个中间命题，记作"3.11.5"（论文里没有这个编号，是报告新拆出来的），把"取全纯壳"以及随后的一步挪进去。那一步是取行列式。本文前面为简洁起见，把"取全纯壳、再算体积"说成了一步；论文里其实还夹着一步：全纯壳是若干个多维线性空间里的区域，$q$-pilot 却来自一条"线"，论文（第 (xi-d) 步）先对前者取行列式（多维空间的"体积形式"），把它变成和后者同类的一维对象，再取 log-volume。望月的报告把这一步提前，放进了"3.11.5"。最后一步 "3.11.5 ⇒ 3.12"，内容是"在同一个环结构下同时比较 Θ-pilot 与 $q$-pilot"。去掉被提前的 (xi-d) 之后，它正是本文所说的争议所在，即 (xi-e)→(xi-f)，也正是 Valentim 的仓库和 LANA 项目证明"Theorem 3.11 的已知性质推不出来"的那一步。所以两边的形式化工作，在对准同一个位置。区别在于：LANA 把那一步写成了一行可以检验的不等式，并证明它独立于其余部分；望月一方的骨架代码尚未公开，外界还无法看到他如何在 Lean 里写这一步。
+
+### Alpöge：只有陈述，没有证明
+
+Levent Alpöge 是 Anthropic 的数学家。2026 年 11 月 20 日，他发布了一个约 1700 万行的 Lean 库，声称证明了 Riemann 猜想；第二天，Lean FRO（维护 Lean 语言本身的机构）与 Mathlib Initiative（维护 Lean 的标准数学库 Mathlib 的组织）联合发表声明，确认这个库能编译、证明的确实是 Mathlib 里标准的 Riemann 猜想陈述、并通过了多个独立证明检查器。这件事本身是另一个故事，本文不展开；它在这里的意义是：Alpöge 这次的公告因此受到认真对待。
+
+12 月 7 日，他在 X 上宣布，他和一位"暂时匿名的同事"在"大量使用 Claude"的情况下，得到了一串结果，第一条就是"abc（在数域上，一致，一阶最优，Szpiro，……）"（他没有解释这几个词；按通常的用法，"一致"大概指常数只依赖于数域的次数、不依赖于具体是哪个数域，"一阶最优"大概指主项的指数 $1$ 不能再改小），后面还有有效 Roth、有效 Mordell、有效 Zilber–Pink 等丢番图几何里的著名问题（这里"有效"指常数可以明确写出来；这些问题本文不展开）。他附带的陈述文件里还有一份 `VojtaConjecture.lean`，即下文要说的 Vojta 猜想。他说关键是"找到了正确的定义"，但没有说那个定义是什么。
+
+公告附了一个压缩包，里面是 41 个 Lean 文件。本文作者下载核对过：41 个文件全部以 `theorem statement : Statement := sorry` 结尾，也就是说，**只有陈述，没有一行证明**。有理数版本的 abc 陈述写的是：对每个自然数 $n$，取 $\varepsilon=\frac{1}{n+1}$，对所有互素的 $a+b=c$ 都有
+
+$$c\ \le\ 2^{2^{2^{12n+90}}}\cdot\operatorname{rad}(abc)^{1+\varepsilon}.$$
+
+这是一个**有效**的 abc：常数完全写了出来。它确实推出通常的 abc：给定任意 $\varepsilon'>0$，取 $n$ 使 $\frac{1}{n+1}\le\varepsilon'$，由于 $\operatorname{rad}(abc)\ge1$，指数变大只会让右边变大。
+
+这份陈述的价值在于把"他究竟声称了什么"钉死了，不容事后改口；它本身不提供任何证据。截至本文成稿，证明尚未发布。
+
+### OpenAI：有证明，待核验
+
+12 月 12 日，OpenAI 在它的公开数学仓库里新增了 12 篇论文，其中一篇题为《The abc conjecture》，82 页，署名就是 "OpenAI"。仓库说明写着，这些论文由"一个未命名的内部模型"产生，应当被看作"原始研究数据，而不是打磨过的学术论文"，并且"一些未形式化的结果可能有问题"。
+
+论文的 Theorem A 是一个显式版本：记 $M=1+\lceil1/\varepsilon\rceil$，对所有互素的 $a+b=c$，
+
+$$c\ \le\ \max\big\{\mathrm{tow}_{6}(10^{15}M),\ \operatorname{rad}(abc)^{1+\varepsilon}\big\}.$$
+
+这里 $\mathrm{tow}$ 是幂塔：$\mathrm{tow}_{0}(t)=t$，$\mathrm{tow}_{j+1}(t)=2^{\mathrm{tow}_{j}(t)}$，所以 $\mathrm{tow}_{6}(10^{15}M)$ 是六个 $2$ 叠起来、塔顶是 $10^{15}M$。（Alpöge 陈述里的常数按同样的写法是 $\mathrm{tow}_{3}(12n+90)$。）也就是说，一旦 $c$ 超过一个巨大但明确的门槛，不等式的常数就是 $1$。由于 $\max\{T,R\}\le T\cdot R$（两者都 $\ge1$），这推出通常的 abc，取 $K_{\varepsilon}=\mathrm{tow}_{6}(10^{15}M)$ 即可。
+
+论文的方法是证明一个 **Vojta 型不等式**。这类不等式原本是 Vojta 提出的猜想，前文提到 IUT IV 的 Corollary 2.3 也是这样一个不等式（IUT 声称证明了它）。对直线上的点，它说的是：点的高度，至多是"它在哪些素数处碰到指定的几个点"的 $\log p$ 之和（每个素数只数一次）再乘 $1+\varepsilon$。所谓点 $\lambda$ 在素数 $p$ 处"碰到"点 $0$，是指 $\lambda$ 模 $p$ 等于 $0$。取 $\lambda=a/c$，并标出 $0,1,\infty$ 三点：$\lambda\equiv0$ 即 $p\mid a$，$\lambda\equiv1$ 即 $p\mid b$（因为 $1-\lambda=b/c$），$\lambda\equiv\infty$ 即 $p\mid c$。所以那个 $\log p$ 之和正好是 $\log\operatorname{rad}(abc)$，不等式正好是 abc。OpenAI 声称证明了这个不等式的一个常数可算的版本，核心是一个构造整数矩阵、并在许多素数处做逼近的论证。全文没有用到 Θ-link、Hodge 剧场或多放射算法。
+
+与 Alpöge 不同，这里有 Lean 证明。仓库的说明页称其 Lean 库证明了上面的显式界。前面说过"含 `sorry` 的证明不算证完"，这里有一个需要区分的地方：OpenAI 另外提供了几个**陈述文件**，里面的定理只写题目、以 `sorry` 结尾，这是故意留的"考题"。社区有一个叫 comparator 的检查工具，它在一个只导入 Mathlib 的干净环境里读入这道考题，再去 OpenAI 的库里找对应的定理，确认两者是同一个命题，并且库里那个定理有完整的、不含 `sorry` 的证明。Alpöge 的文件只有考题，没有可供比对的库；OpenAI 两样都有。
+
+OpenAI 这次的 12 篇论文里也有一篇关于（广义）Riemann 猜想的。截至本文成稿，据报道它的 Lean 文件已经有人用上述方法独立复核通过（本文未核实该复核本身）；**abc 那部分还没有公开的独立复核**。
+
+### 这对 IUT 意味着什么
+
+假设 OpenAI 的 abc 证明经受住了检验，这件事对本文的主题有三层含义。
+
+**第一，abc 本身不再悬而未决，但 IUT 的争议不会因此消失。** 有人证明了 abc，并不说明 IUT 对，也不说明它错。第 (xi) 步是否成立，是一个关于 IUT 自身的数学问题，它不依赖于 abc 的真假：一个正确的定理，完全可以有一个错误的证明。
+
+**第二，新证明不会直接告诉我们 (★) 对不对。** 前文说 (★) "有 abc 那么强"，更准确地说是至少一样强，而且更精细：前文"辅助素数 $\ell$ 怎么选"一节说过，(★) 对所有数据成立、再把 $\ell$ 取在 $\sqrt h$ 附近，推出的不只是"对每个 $\varepsilon$ 存在常数"，而是误差只有 $\sqrt{\log\mathfrak f}$ 量级（再乘一个对数）的 abc。OpenAI 的 Theorem A 推不出这样的误差阶：给定 $c$，能用的 $\varepsilon$ 要小到 $\mathrm{tow}_{6}(10^{15}M)<c$，大约 $1/\varepsilon$ 只是 $c$ 取六次 $\log_{2}$ 再除以 $10^{15}$，相应的误差 $\varepsilon\log\operatorname{rad}(abc)$ 远大于 $\sqrt{\log\mathfrak f}$。所以即使新证明成立，(★) 在"对所有数据、且 $\ell$ 取在 $\sqrt h$ 附近"这个推出 abc 所需的情形下是否为真，仍是开放的。（前文说过，对每个固定的点、只要 $\ell$ 足够大，它是成立的；那和这里说的是两回事。）
+
+这里要分清两件事。"(★) 在数值上为真"，在前文的数据包里等价于第 (xi) 步的**结论**为真；但它不说明论文那一步的**推理**有效，也就是不说明 (★) 能从 IUT 允许的操作里推出来。真正要回答的是后者。
+
+**第三，它改变了"形式化"在这场争论里的位置。** 十几年来，IUT 争论的困难在于双方都无法让对方检查自己的推理。现在，Lean 已经足以承载一个完整的 abc 证明，那么"把第 (xi) 步写成 Lean，交给机器检查"就不再是一个遥远的愿望。望月的五阶段计划、LANA 的不可推导性定理、Valentim 的条件归约，指向的都是同一个可以被检查的位置。
+
+### 还有什么没有解决
+
+即使 abc 被某条路线证明，下面这些问题仍然开着：
+
+- **常数能不能变小.** OpenAI 的门槛是六层的 $2$ 的幂塔，Alpöge 的陈述是三层。两者都远超任何计算机能检验的范围。数论学家真正想要的是"合理大小"的常数，比如能直接用于解具体的丢番图方程。这一点上，两条新路线都还差得很远。
+- **误差项的阶.** 本文前面提到，IUT IV 给出的误差是 $\sqrt{\log}$ 量级，与已知例子相容。上面说过，新证明的主定理陈述给不出这样的阶；论文正文里是否有更细的界，是否最优，还需要专家去读。
+- **更一般的猜想.** 上面说过，abc 是 Vojta 不等式在"直线标出三点"时的特例；Vojta 猜想把它推广到任意维数的代数簇。两条新路线都声称处理了更一般的情形：Alpöge 的陈述文件里有 `VojtaConjecture.lean`；OpenAI 同一批论文里有一篇《Vojta’s conjecture and strong Bombieri–Lang》，其 Lean 说明页称证明了数域上次数有界的点在光滑真代数簇上的 Vojta 型高度不等式。如果属实，它们的影响会远超 abc 本身。
+- **IUT 的第 (xi) 步.** 它仍然需要一个论证，或者一个反驳。
+
+---
+
 ## 结语
 
 回到标题。IUT 的争议持续了十几年，常被描述成"一种外星语言的理解问题"。形式化给出的图景要具体得多：
 
 1. 从 Corollary 3.12 到 abc，链条是对的，Lean 已经检查过。
 2. Corollary 3.12 的证明里，真正承担内容的是第 (xi) 步。
-3. 在形式化模型里，第 (xi) 步等价于一行不等式 $(s-1)|\log\underline q|\le V$；它和 Theorem 3.11 的形式性质独立，强度和 abc 相当。
+3. 在形式化模型里，第 (xi) 步等价于一行不等式 $(s-1)|\log\underline q|\le V$；它和 Theorem 3.11 的形式性质独立，强度至少和 abc 相当。
 4. 双方的分歧是：比较体积时用哪把尺子。两把尺子差一个因子 $s=\ell(\ell+1)/12$，而这个因子正是 theta 值 $\underline q^{\,j^{2}}$ 的平均权重。
 
-这个图景没有判决谁对谁错。它做的是把"要证什么"写成了任何人都能检查的形式。如果有一天有人构造出 IUT 算法偏离等同副本模型的那个具体机制，并在 Lean 里证明 (★)，那就是 abc 猜想的证明；如果有人证明在 IUT 允许的一切操作下 (★) 都推不出来，那就是第 (xi) 步的反驳。两种结局，现在都有了明确的形状。
+这个图景没有判决谁对谁错。它做的是把"要证什么"写成了任何人都能检查的形式。上一节的新进展也没有改变这一点：即使 abc 经由别的路线被证明，第 (xi) 步的推理是否有效，仍然是一个需要单独回答的问题。如果有一天有人构造出 IUT 算法偏离等同副本模型的那个具体机制，并在 Lean 里用它从 IUT 的构造**推出** (★)，那就是第 (xi) 步的证明；再把 Theorem 3.11 及它依赖的 IUT I–II 和更早的远阿贝尔几何论文也形式化（望月计划的第二到第四阶段；IUT IV 的数值部分即第五阶段，前文说过已在 Valentim 的仓库里检查过），就是一条完整的 IUT 路线的 abc 证明。如果有人证明在 IUT 允许的一切操作下 (★) 都推不出来，那就是第 (xi) 步的反驳。两种结局，现在都有了明确的形状。
 
 ---
 
@@ -514,6 +594,10 @@ $$\text{第 (xi) 步}\iff(s-1)\,\alpha\le V .$$
 - Shinichi Mochizuki, *Report on discussions, held during the period March 15–20, 2018, concerning inter-universal Teichmüller theory*（2019 年 2 月）。§2 的 (Smm) 模型与 (GLR1)(GLR2)。
 - `adrianvalentim/Mochizuki-ABC-formalization`，2026 年 12 月 11 日版本（`0cf5c74`）。`README.md`、`STEP_XI_AUDIT.md`、`GAUSSIAN_LOCALIZATION.md`；`lean/MochizukiABC/Reduction.lean`（`abc_of_variant`）；`lean/vendor/iut/Iut/WallEquiv/NonDerivable.lean`（`xi_iff`、`exists_package_not_xi`）与同目录的 `README.md`。
 - 胖丹数学，[《ABC猜想與費馬大定理，加法與乘法的互毆》](https://www.youtube.com/watch?v=GratjNAQ4Vw)（YouTube 视频，2026 年 12 月）。本文第一节的讲法参考了它。
+- Shinichi Mochizuki, [*On the formalization of IUT: a preliminary progress report*](https://www.kurims.kyoto-u.ac.jp/~motizuki/Formalization%20of%20IUT%20%282026-04%29.pdf)（2026 年 4 月）。§1 的"沟通工具"定位，§2 的五阶段计划，§3 的 $N$ 次方玩具模型，§4 的 "3.11.5 ⇒ 3.12"。
+- Levent Alpöge, [X 上的公告](https://x.com/__alpoge__/status/2130080183470411888)（2026 年 12 月 7 日）与[陈述文件包](https://alpo.ge/statements_only.tar.gz)。本文引用的 abc 陈述见其中的 `AbcInequalityRationals.lean`。
+- Lean FRO 与 Mathlib Initiative，[*Lean verification of the Riemann Hypothesis*](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)（2026 年 11 月 21 日）。
+- OpenAI, [*The abc conjecture*](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)（2026 年 12 月 11 日），以及 [`openai/math`](https://github.com/openai/math) 仓库的 `README.md` 与 [`lean/docs/383.md`](https://github.com/openai/math/blob/main/lean/docs/383.md)。
 
 [^thm110]: 论文把 Corollary 3.12 写成一个等价形式：若实数 $C_{\Theta}$ 满足 $-|\log\underline\Theta|\le C_{\Theta}\,|\log\underline q|$，则 $C_{\Theta}\ge-1$。IUT IV Theorem 1.10 给出了一个具体的 $C_{\Theta}$：
     $$C_{\Theta}=\frac{\ell+1}{4\,|\log\underline q|}\Big\{\Big(1+\frac{12d_{\mathrm{mod}}}{\ell}\Big)(\log\mathfrak d+\log\mathfrak f)+10\,(e^{*}_{\mathrm{mod}}\,\ell+\eta_{\mathrm{prm}})-\frac16\Big(1-\frac{12}{\ell^{2}}\Big)\log\mathfrak q\Big\}-1,$$
