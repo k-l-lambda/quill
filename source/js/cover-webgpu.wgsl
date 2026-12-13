@@ -28,7 +28,8 @@ struct Uniforms {
   misc0 : vec4f,   // x bloom, y caustic gain, z dispersion, w ball radius
   misc1 : vec4f,   // x table top y, y caustic profile radius, z shadow softness
   foot  : vec4f,   // xyz where the sun axis pierces the table
-  m0    : vec4f,   // w = spectral evenness; xyz unused, layout kept
+  m0    : vec4f,   // x light-mode ball contrast, y light-mode ball saturation,
+                   // z contrast pivot, w spectral evenness
   m1    : vec4f,   // w = table roughness (cone half-angle, radians); xyz unused
   m2    : vec4f,   // x sun strength, y accumulation seed, z 1/sample count
   misc2 : vec4f,   // x caustic elevation slot, yzw 1/sum(CMF) per channel
@@ -615,10 +616,13 @@ fn fs_scene(@builtin(position) frag : vec4f) -> @location(0) vec4f {
     if (cover < 0.999) {
         col = mix(traceWorld(ro, rd, true), col, cover);
     }
+    // Alpha carries the ball's coverage through the resolve to the composite,
+    // which grades the ball (and only the ball) in light mode.
+    return vec4f(col, cover);
   } else {
     col = traceWorld(ro, rd, true);
   }
-  return vec4f(col, 1.0);
+  return vec4f(col, 0.0);
 }
 
 // Temporal resolve: exponential average of this frame over the previous one.
@@ -628,9 +632,9 @@ fn fs_scene(@builtin(position) frag : vec4f) -> @location(0) vec4f {
 @fragment
 fn fs_resolve(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   let uv = frag.xy / u.res.xy;
-  let cur = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb;
-  let prev = textureSampleLevel(histTex, bloomSmp, uv, 0.0).rgb;
-  return vec4f(mix(prev, cur, clamp(u.m2.z, 0.0, 1.0)), 1.0);
+  let cur = textureSampleLevel(srcTex, bloomSmp, uv, 0.0);
+  let prev = textureSampleLevel(histTex, bloomSmp, uv, 0.0);
+  return mix(prev, cur, clamp(u.m2.z, 0.0, 1.0));
 }
 
 // 4x4 box downsample with a soft-knee threshold, used to seed the bloom chain.
@@ -678,7 +682,8 @@ fn aces(x : vec3f) -> vec3f {
 @fragment
 fn fs_composite(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   let uv = frag.xy / u.res.xy;
-  var col = textureSampleLevel(srcTex, bloomSmp, uv, 0.0).rgb;
+  let src = textureSampleLevel(srcTex, bloomSmp, uv, 0.0);
+  var col = src.rgb;
   let bw = u.misc0.x;
   col = col + textureSampleLevel(bloomTex1, bloomSmp, uv, 0.0).rgb * (0.85 * bw);
   col = col + textureSampleLevel(bloomTex2, bloomSmp, uv, 0.0).rgb * (0.70 * bw);
@@ -692,6 +697,32 @@ fn fs_composite(@builtin(position) frag : vec4f) -> @location(0) vec4f {
   col = col * (1.0 - 0.30 * pow(clamp(length(q) * 1.35, 0.0, 1.0), 2.4));
 
   col = pow(max(col, vec3f(0.0)), vec3f(1.0 / 2.2));
+
+  // Light mode only: against the pale sky the refracted image sits in a narrow
+  // band just below white and reads as flat grey.  Stretch it about a pivot and
+  // lift its chroma, inside the ball's coverage mask; dark mode (theme 0) and
+  // everything outside the ball are left exactly as they were.
+  let m = clamp(src.a, 0.0, 1.0) * clamp(u.res.w, 0.0, 1.0);
+  if (m > 0.0) {
+    // Contrast acts on luminance only, so it does not also scale the chroma
+    // (stretching each channel would multiply the colour differences by the
+    // same gain and leave saturation nothing to do).
+    let lw = vec3f(0.2126, 0.7152, 0.0722);
+    let l0 = dot(col, lw);
+    var l1 = u.m0.z + (l0 - u.m0.z) * u.m0.x;
+    // Soft shoulder above 0.88 so the stretch never flattens highlights to white.
+    let s0 = 0.88;
+    if (l1 > s0) { l1 = s0 + (1.0 - s0) * (1.0 - exp(-(l1 - s0) / (1.0 - s0))); }
+    var g = col + vec3f(max(l1, 0.0) - l0);
+    // Vibrance-style: the near-neutral body of the ball only gets part of the
+    // boost, so the faint sky tint does not turn into a uniform colour cast,
+    // while the dispersion fringes (already chromatic) get all of it.
+    let gl = dot(g, lw);
+    let chroma = max(g.r, max(g.g, g.b)) - min(g.r, min(g.g, g.b));
+    let sat = mix(1.0 + (u.m0.y - 1.0) * 0.35, u.m0.y, smoothstep(0.02, 0.08, chroma));
+    g = vec3f(gl) + (g - vec3f(gl)) * sat;
+    col = mix(col, clamp(g, vec3f(0.0), vec3f(1.0)), m);
+  }
 
   // Ordered-ish dither: without it the near-black gradient bands badly on
   // 8-bit displays.

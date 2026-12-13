@@ -50,6 +50,11 @@ const CFG = {
   causticGain: 0.78,
   bloom: 1.0,
   flags: 63,
+  // Light-mode grade of the ball only (fs_composite, masked by ball coverage).
+  // In display space: stretch about the pivot, then scale chroma about luma.
+  lightContrast: 4.0,
+  lightSaturation: 6.0,
+  lightPivot: 0.80,
   bloomThreshold: 1.1,
   // Samples to accumulate before the picture is considered converged.
   accMax: 24,
@@ -621,7 +626,8 @@ function createRenderer(device, canvas, canvasFormat, code, lut) {
     f[22] = foot[2];
     f[23] = 0;
     // The old spectral matrix rows are gone; these vec4s now carry scalars.
-    f[24] = 0; f[25] = 0; f[26] = 0; f[27] = CFG.spectralEvenness;
+    f[24] = CFG.lightContrast; f[25] = CFG.lightSaturation; f[26] = CFG.lightPivot;
+    f[27] = CFG.spectralEvenness;
     f[28] = 0; f[29] = 0; f[30] = 0; f[31] = CFG.tableRoughness;
     f[32] = CFG.sunStrength;
     f[33] = state.accN;        // seed: a different jitter every sample
@@ -1091,6 +1097,12 @@ window.__coverWebGPU = {
   setSun(elev, azim) {
     CFG.sunElev = CFG.sunElevTarget = elev;
     CFG.sunAzim = CFG.sunAzimTarget = azim;
+    invalidate();
+  },
+  setLightGrade(contrast, saturation, pivot) {
+    if (contrast !== undefined) CFG.lightContrast = contrast;
+    if (saturation !== undefined) CFG.lightSaturation = saturation;
+    if (pivot !== undefined) CFG.lightPivot = pivot;
     invalidate();
   },
   setFlags(v) {
