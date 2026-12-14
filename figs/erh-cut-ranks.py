@@ -6,7 +6,8 @@
   3. 但几何值把它们分开：w(Y) = (3/2)log2 d，而 P(U) ≤ log2(d−1) + (3/2)log2 3。
   4. 差额 (3/2)log2 d − log2(d−1) − (3/2)log2 3 随 d 发散，增长速率为 (1/2)log2 d。
      所以任何只由切秩拼出来的界都不可能证明 ATG 的定理 1.1。
-数据性质：精确（log2 直接计算）；d ≲ 50 时该上界是空的，图中以灰区标明。
+数据性质：精确（log2 直接计算）；d < 25 时该上界是空的，图中以灰区标明
+          （精确交界：d=24 时差额 −0.0236，d=25 时 +0.0034）。
 """
 import numpy as np
 import matplotlib
@@ -88,7 +89,7 @@ ax.annotate('差额 $\\to\\infty$\n增长速率 $\\frac{1}{2}\\log_2 d$',
                             shrinkA=8, shrinkB=4,
                             connectionstyle='arc3,rad=0.22'))
 
-ax.text(2.05, 0.15, '$d \\lesssim 50$ 时上界是空的：\n两条曲线分不开',
+ax.text(2.05, 0.15, '$d<25$ 时上界是空的：\n两条曲线分不开',
         fontproperties=FP, fontsize=8.6, color=GREY, va='bottom',
         linespacing=1.6)
 

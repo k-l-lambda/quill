@@ -1,10 +1,10 @@
 """erh-wire-length.svg — 一个下标被几个地方共用，要花多少长度
 
 断言：
-  1. 一个 r 值下标只被两处共用时，成本是 log r（就是单位矩阵的秩）。
-  2. 被三处共用、三点共线时成本仍是 log r（复制到线段内部不涨价）。
-  3. 被三处共用、三点成单位正三角形时成本是 (3/2)log r —— 多出半份。
-  4. 一般规则：成本 = 半周长 × log r。右图给出第三点抬高时成本的连续曲线，
+  1. 一个 d 值下标只被两处共用时，成本是 log d（即单位矩阵的秩 d 的对数）。
+  2. 被三处共用、三点共线时成本仍是 log d（复制到线段内部不涨价）。
+  3. 被三处共用、三点成单位正三角形时成本是 (3/2)log d —— 多出半份。
+  4. 一般规则：成本 = 半周长 × log d。右图给出第三点抬高时成本的连续曲线，
      h = 0 处为 1，h = √3/2 处恰为 3/2。
 数据性质：全部精确（每点数值由半周长公式与高斯平均宽度公式双重核算）。
 """
@@ -91,11 +91,11 @@ def draw_points(ax, P, labels, color, cost, note, ys=(-0.52, -0.66)):
             color=GREY, fontproperties=FP)
 
 
-draw_points(axes[0], SEG, ['A', 'B'], BLUE, '1 · log r',
-            '一个 r 值下标只被两处共用：\n就是单位矩阵，成本等于它的秩')
-draw_points(axes[1], COLL, ['A', 'C', 'B'], GREEN, '1 · log r',
+draw_points(axes[0], SEG, ['A', 'B'], BLUE, '1 · log d',
+            '一个 d 值下标只被两处共用：\n就是单位矩阵，成本是它的秩 d 的对数')
+draw_points(axes[1], COLL, ['A', 'C', 'B'], GREEN, '1 · log d',
             '三点共线：复制到线段内部\n一个字节也不多花')
-draw_points(axes[2], TRI, ['A', 'B', 'C'], ORANGE, '3/2 · log r',
+draw_points(axes[2], TRI, ['A', 'B', 'C'], ORANGE, '3/2 · log d',
             '三点成单位正三角形：\n同一个下标多花了半份')
 
 # ── 右：第三点抬高时成本连续变化 ─────────────────────────────
@@ -114,7 +114,7 @@ ax.annotate('正三角形\nh = √3/2，成本 3/2', xy=(H3, 1.5), xytext=(H3 + 
                             shrinkA=0, shrinkB=3))
 ax.text(0.03, 1.035, '三点共线：成本 1', fontproperties=FP, fontsize=9.2, color=BLUE)
 ax.set_xlabel('第三点离底边的高度 h（底边长度为 1）', fontproperties=FP, fontsize=9.6, color=INK)
-ax.set_ylabel('半周长 ÷ log r', fontproperties=FP, fontsize=9.6, color=INK)
+ax.set_ylabel('半周长 ÷ log d', fontproperties=FP, fontsize=9.6, color=INK)
 ax.set_title('成本随几何位置连续变化', fontproperties=FP, fontsize=10.5, color=INK, pad=6)
 ax.set_xlim(0, 1.25)
 ax.set_ylim(0.9, 1.72)

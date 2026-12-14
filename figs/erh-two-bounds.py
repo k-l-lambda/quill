@@ -80,7 +80,7 @@ ax.fill_between(DEL * 1e3, VAL, 1.0, where=(VAL < 1.0), color=GREEN,
                 alpha=0.16, zorder=2)
 ax.text(0.55, 1.00004, '恰等于 1：$\\delta=0$ 时没有余地',
         fontproperties=FP, fontsize=8.8, color=RED, va='bottom')
-ax.text(0.62, 0.99935, '有正余量（绿色），\n但随 $\\delta$ 增大很快耗尽',
+ax.text(0.62, 0.99935, '只要 $\\delta>0$ 就有余量，\n而且 $\\delta$ 越大余量越大',
         fontproperties=FP, fontsize=8.8, color=GREEN, va='top',
         linespacing=1.7)
 ax.plot([0.0], [1.0], 'o', ms=7, color=RED, zorder=5,
@@ -106,7 +106,7 @@ fig.savefig(OUT, format='svg', bbox_inches='tight', pad_inches=0.14,
 assert (2 + 50 * 0) * 0.5 == 1.0
 for d in (1e-4, 1e-3):
     assert (2 + 50 * d / 1000) * (0.5 - d) < 1.0
-# 余量随 δ 单调减小（在 δ ≪ 1 范围内）
+# 值随 δ 单调下降；余量 1−值 随 δ 单调上升（δ=0 处恰为 1）
 vals = [(2 + 50 * d / 1000) * (0.5 - d) for d in np.linspace(1e-4, 1e-3, 50)]
 assert np.all(np.diff(vals) < 0)
 print('wrote', OUT, ' Delta =', DELTA)
