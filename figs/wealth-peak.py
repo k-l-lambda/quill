@@ -91,7 +91,6 @@ OTHERS = [
     ('乔·拜登', 10e6, 'Forbes 2024 估计'),
     ('拉胡尔·甘地', (20.39e7 - 0.4979e7) / INR_2024, '2024 竞选申报'),
     ('莫迪', 3.02e7 / INR_2024, '2024 竞选申报'),
-    ('何塞·穆希卡', 322883, '2014 财产申报'),
 ]
 
 
@@ -136,7 +135,7 @@ for k in range(0, 13):
 CN_LO, US_LO = 28000, 50000
 ax.axhspan(CN_LO, CN_LO * 10, color=GREEN, alpha=0.10, lw=0, zorder=1)
 ax.axhspan(US_LO, US_LO * 10, facecolor='none', edgecolor=BLUE, alpha=0.55, lw=0.9, ls=(0, (4, 3)), zorder=1)
-ax.text(1.0, CN_LO / 1.06, f'中国中产  $2.8 万–28 万 / 成年人（≈ ¥{CN_LO * FX / 1e4:.0f} 万–{CN_LO * 10 * FX / 1e4:.0f} 万）',
+ax.text(1.0, CN_LO / 1.06, f'中国中产  $2.8 万–28 万 / 成年人（≈ ¥{CN_LO * FX / 1e4:.1f} 万–{CN_LO * 10 * FX / 1e4:.0f} 万）',
         fontproperties=FP, fontsize=9.5, color=GREEN, va='top', zorder=6)
 ax.text(1.0, US_LO * 10 / 1.25, '美国中产  $5 万–50 万 / 成年人（虚线框）',
         fontproperties=FP, fontsize=9.5, color=BLUE, va='top', zorder=6)
@@ -340,17 +339,17 @@ ins.text(P_ONE + 0.6, -150, f'p0–p{P_ONE:.1f}：约 {(N - R_ONE) / 1e8:.1f} �
 ins.text(29.5, POV / 1.4, '贫困线 $1,095/年', fontproperties=FP, fontsize=7.2, color=RED, ha='right', va='top')
 
 # ---- 标题与出处
-fig.text(0.075, 0.958, '从马斯克到最贫困的人：全球成年人财富排名（双对数）', fontproperties=FPB, fontsize=17,
+fig.text(0.075, 0.958, '从马斯克到不名一文的人：全球成年人财富排名（双对数）', fontproperties=FPB, fontsize=17,
          color=INK, va='bottom')
 fig.text(0.075, 0.932, f'横轴是名次，纵轴是净财富（资产 − 负债）。左端一个人 {usd(f_w[0])}，'
          f'右端是 {N / 1e8:.1f} 亿成年人里的最后 {(N - R_ONE) / 1e8:.1f} 亿人，净财富不到 $1。',
          fontproperties=FP, fontsize=10.5, color=INK, va='bottom')
 src = ('数据：Forbes Real-Time Billionaires（抓取于 {f}）；World Inequality Database，WID_data_WO-MER，thweal992j（{y} 年，'
        '20 岁以上成年人，夫妻均分，美元）；\n'
-       '世界银行 June 2025 Update to Global Poverty Lines 与 Poverty, Prosperity, and Planet Report 2026；瑞信 Global Wealth Report 2015；'
-       '拜登：Forbes 2024-06；莫迪、拉胡尔·甘地：2024 年人民院选举宣誓书（按 1 美元 = {inr} 卢比折算）；\n'
-       '穆希卡：2014 年乌拉圭透明与公共道德委员会申报（与妻子合计）。Forbes 段为 {d} 当日数据，WID 段为 {y} 年分布，两者口径与年份不同，'
-       '衔接处以虚线示意。').format(f=D['fetched'], y=WYEAR, inr=INR_2024, d=D['fetched'])
+       '世界银行 June 2025 Update to Global Poverty Lines 与 Poverty, Prosperity, and Planet Report 2026；瑞信 Global Wealth Report 2015；\n'
+       '拜登：Forbes 2024-06；莫迪、拉胡尔·甘地：2024 年人民院选举宣誓书（按 1 美元 = {inr} 卢比折算）。'
+       'Forbes 段为 {d} 当日数据，WID 段为 {y} 年分布，两者口径与年份不同，衔接处以虚线示意；\n'
+       '人物均为在世者。').format(f=D['fetched'], y=WYEAR, inr=INR_2024, d=D['fetched'])
 fig.text(0.075, 0.018, src, fontproperties=FP, fontsize=7.6, color=GREY, va='bottom', linespacing=1.5)
 
 fig.savefig(OUT, facecolor='white')
