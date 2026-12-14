@@ -26,8 +26,9 @@ hexo.extend.injector.register('body_end', () => {
 
 hexo.extend.filter.register('after_render:html', function (html) {
   if (!html.includes(PLACEHOLDER)) return html;
-  // `annotations_host` overrides the API host only (e.g. a Vercel preview while
-  // the API is under development); login keeps using `giscus_host`.
+  // `annotations_host` overrides the API host only, for pointing the page at a
+  // preview deployment while the API is under development; login keeps using
+  // `giscus_host`. Normally unset, so both use the same host.
   const tc = hexo.theme.config;
   const login = (tc.giscus_host || '').replace(/\/+$/, '');
   const host = (tc.annotations_host || login).replace(/\/+$/, '');
