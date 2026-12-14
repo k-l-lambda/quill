@@ -1,0 +1,194 @@
+/* Text-selection annotations (source/js/annotations.js). */
+
+:root {
+  --qa-accent: #6366f1;
+  --qa-mark: rgba(250, 204, 21, 0.32);
+  --qa-mark-hover: rgba(250, 204, 21, 0.55);
+  --qa-mark-line: #eab308;
+  --qa-bg: #ffffff;
+  --qa-fg: #1f2937;
+  --qa-muted: #6b7280;
+  --qa-border: rgba(15, 23, 42, 0.12);
+  --qa-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+}
+
+html[color-scheme='dark'] {
+  --qa-accent: #818cf8;
+  --qa-mark: rgba(250, 204, 21, 0.18);
+  --qa-mark-hover: rgba(250, 204, 21, 0.32);
+  --qa-mark-line: #ca8a04;
+  --qa-bg: #1e2130;
+  --qa-fg: #e5e7eb;
+  --qa-muted: #9ca3af;
+  --qa-border: rgba(255, 255, 255, 0.12);
+  --qa-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+mark.qa-mark {
+  background: var(--qa-mark);
+  color: inherit;
+  border-bottom: 2px solid var(--qa-mark-line);
+  padding: 0;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+mark.qa-mark:hover {
+  background: var(--qa-mark-hover);
+}
+
+mark.qa-mark-new {
+  animation: qa-flash 1.6s ease-out 1;
+}
+
+mark.qa-mark-draft {
+  background: transparent;
+  border-bottom-style: dashed;
+}
+
+@keyframes qa-flash {
+  0% { background: var(--qa-accent); }
+  100% { background: var(--qa-mark); }
+}
+
+.qa-pick {
+  position: absolute;
+  z-index: 1000;
+  display: none;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--qa-accent);
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.6;
+  box-shadow: var(--qa-shadow);
+  cursor: pointer;
+}
+
+.qa-pop {
+  position: absolute;
+  z-index: 1001;
+  width: min(380px, calc(100vw - 24px));
+  max-height: 60vh;
+  overflow: auto;
+  padding: 12px;
+  border: 1px solid var(--qa-border);
+  border-radius: 10px;
+  background: var(--qa-bg);
+  color: var(--qa-fg);
+  box-shadow: var(--qa-shadow);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.qa-quote {
+  margin: 0 0 8px;
+  padding: 4px 10px;
+  border-left: 3px solid var(--qa-mark-line);
+  color: var(--qa-muted);
+  font-size: 13px;
+}
+
+.qa-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 84px;
+  padding: 8px;
+  border: 1px solid var(--qa-border);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}
+
+.qa-status {
+  min-height: 1.4em;
+  margin: 4px 0;
+  color: var(--qa-muted);
+  font-size: 12px;
+}
+
+.qa-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.qa-btn {
+  padding: 4px 14px;
+  border: 1px solid var(--qa-accent);
+  border-radius: 6px;
+  background: var(--qa-accent);
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.qa-btn[disabled] {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.qa-btn-ghost {
+  background: transparent;
+  color: var(--qa-accent);
+}
+
+.qa-card + .qa-card {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--qa-border);
+}
+
+.qa-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qa-avatar {
+  border-radius: 50%;
+}
+
+.qa-author {
+  font-weight: 600;
+  color: inherit;
+}
+
+.qa-date {
+  color: var(--qa-muted);
+  font-size: 12px;
+}
+
+.qa-body {
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+
+.qa-body > :first-child { margin-top: 0; }
+.qa-body > :last-child { margin-bottom: 0; }
+
+.qa-card-foot {
+  font-size: 12px;
+}
+
+.qa-link {
+  color: var(--qa-accent);
+}
+
+.qa-orphans {
+  margin-top: 2em;
+  padding-top: 1em;
+  border-top: 1px dashed var(--qa-border);
+}
+
+.qa-orphans-title {
+  font-size: 1em;
+  color: var(--qa-muted);
+}
+
+.qa-orphans .qa-card {
+  margin-bottom: 1.2em;
+}

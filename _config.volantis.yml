@@ -67,6 +67,13 @@ comments:
     emit-metadata: "0"
     lang: "zh-CN"
 
+# Self-hosted giscus (k-l-lambda/giscus-quill on Vercel, GitHub App kl-quill).
+# scripts/giscus-host.js swaps it in for https://giscus.app after render; leave
+# empty to fall back to the public instance.
+giscus_host: https://giscus-quill-k-l-lambda.vercel.app
+# Temporary: annotations API on the Vercel preview of the `annotations` branch.
+annotations_host: https://giscus-quill-git-annotations-k-l-lambda.vercel.app
+
 # Navbar logo: the tile version of the favicon mark.
 navbar:
   logo:
