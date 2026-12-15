@@ -170,9 +170,28 @@ mark.qa-mark-draft {
 .qa-body > :first-child { margin-top: 0; }
 .qa-body > :last-child { margin-bottom: 0; }
 
+.qa-replies {
+  margin: 8px 0 6px;
+  padding-left: 10px;
+  border-left: 2px solid var(--qa-border);
+}
+
+.qa-reply + .qa-reply {
+  margin-top: 8px;
+}
+
+.qa-reply {
+  font-size: 13px;
+}
+
+.qa-reply .qa-body {
+  margin: 2px 0 0;
+}
+
 .qa-card-foot {
   font-size: 12px;
 }
+
 
 .qa-link {
   color: var(--qa-accent);

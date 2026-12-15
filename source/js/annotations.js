@@ -184,29 +184,57 @@
     }
   }
 
+  function avatarImage(author, size) {
+    const avatar = el('img', 'qa-avatar');
+    avatar.src = author.avatarUrl + (author.avatarUrl.includes('?') ? '&' : '?') + 's=' + size * 2;
+    avatar.alt = '';
+    avatar.width = size;
+    avatar.height = size;
+    return avatar;
+  }
+
+  function authorLink(author) {
+    const who = el('a', 'qa-author', author.login);
+    who.href = author.url;
+    who.target = '_blank';
+    who.rel = 'noopener';
+    return who;
+  }
+
+  // Replies live in the issue thread; the API ships the newest few so a
+  // continued discussion reads on the page without a trip to GitHub.
+  function replyItem(r) {
+    const item = el('div', 'qa-reply');
+    const head = el('div', 'qa-card-head');
+    head.append(avatarImage(r.author, 20), authorLink(r.author), el('span', 'qa-date', formatDate(r.createdAt)));
+    const body = el('div', 'qa-body');
+    // GitHub sanitises body_html server-side before returning it.
+    body.innerHTML = r.bodyHTML;
+    item.append(head, body);
+    return item;
+  }
+
   function annotationCard(a) {
     const card = el('div', 'qa-card');
     const head = el('div', 'qa-card-head');
-    const avatar = el('img', 'qa-avatar');
-    avatar.src = a.author.avatarUrl + (a.author.avatarUrl.includes('?') ? '&' : '?') + 's=48';
-    avatar.alt = '';
-    avatar.width = 24;
-    avatar.height = 24;
-    const who = el('a', 'qa-author', a.author.login);
-    who.href = a.author.url;
-    who.target = '_blank';
-    who.rel = 'noopener';
-    head.append(avatar, who, el('span', 'qa-date', formatDate(a.createdAt)));
+    head.append(avatarImage(a.author, 24), authorLink(a.author), el('span', 'qa-date', formatDate(a.createdAt)));
     const body = el('div', 'qa-body');
     // GitHub sanitises body_html server-side before returning it.
     body.innerHTML = a.bodyHTML;
+    card.append(head, body);
+    const replies = Array.isArray(a.replies) ? a.replies : [];
+    if (replies.length) {
+      const thread = el('div', 'qa-replies');
+      replies.forEach((r) => thread.appendChild(replyItem(r)));
+      card.appendChild(thread);
+    }
     const foot = el('div', 'qa-card-foot');
     const link = el('a', 'qa-link', a.comments ? `在 GitHub 上回复（${a.comments}）` : '在 GitHub 上回复');
     link.href = a.url;
     link.target = '_blank';
     link.rel = 'noopener';
     foot.append(link);
-    card.append(head, body, foot);
+    card.append(foot);
     return card;
   }
 
