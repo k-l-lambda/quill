@@ -19,6 +19,14 @@
   if (!HOST) return;
 
   const LOGIN_HOST = (CFG.login || HOST).replace(/\/+$/, '');
+  const BASE = (function () {
+    // Prefer the script's own URL: it survives an injector config rendered by an
+    // older build, which would otherwise point at a stale root.
+    const src = (document.currentScript && document.currentScript.src) || '';
+    const at = src.indexOf('js/annotations.js');
+    if (at > 0) return src.slice(0, at);
+    return (CFG.base || '/').replace(/\/*$/, '/');
+  })();
   const API = HOST + '/api/annotations';
   const SESSION_KEY = 'giscus-session';
   const DRAFT_KEY = 'quill-annotation-draft';
@@ -167,6 +175,46 @@
 
   // ------------------------------------------------------------- rendering
 
+  // The post's own formulas are rendered when the site is built; annotation
+  // bodies arrive from GitHub as HTML with `$…$` still literal, so they are
+  // rendered here, with KaTeX loaded only when a card actually contains math.
+  let katexLoading = null;
+
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.onload = resolve;
+      script.onerror = () => reject(new Error('Failed to load ' + src));
+      document.head.appendChild(script);
+    });
+  }
+
+  function hasMath(text) {
+    return text.indexOf('$') !== -1 || text.indexOf('\\(') !== -1 || text.indexOf('\\[') !== -1;
+  }
+
+  function renderMath(node) {
+    if (!hasMath(node.textContent || '')) return;
+    if (!katexLoading) {
+      katexLoading = loadScript(BASE + 'katex/katex.min.js')
+        .then(() => loadScript(BASE + 'katex/auto-render.min.js'));
+    }
+    katexLoading.then(() => {
+      if (typeof window.renderMathInElement !== 'function' || !node.isConnected) return;
+      window.renderMathInElement(node, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '$', right: '$', display: false },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false },
+        ],
+        throwOnError: false,
+        ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code', 'option'],
+      });
+    }).catch(() => { /* math is optional; leave the source text */ });
+  }
+
   function el(tag, cls, text) {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -210,6 +258,7 @@
     const body = el('div', 'qa-body');
     // GitHub sanitises body_html server-side before returning it.
     body.innerHTML = r.bodyHTML;
+    renderMath(body);
     item.append(head, body);
     return item;
   }
@@ -221,6 +270,7 @@
     const body = el('div', 'qa-body');
     // GitHub sanitises body_html server-side before returning it.
     body.innerHTML = a.bodyHTML;
+    renderMath(body);
     card.append(head, body);
     const replies = Array.isArray(a.replies) ? a.replies : [];
     if (replies.length) {
