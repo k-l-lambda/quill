@@ -32,6 +32,6 @@ hexo.extend.filter.register('after_render:html', function (html) {
   const tc = hexo.theme.config;
   const login = (tc.giscus_host || '').replace(/\/+$/, '');
   const host = (tc.annotations_host || login).replace(/\/+$/, '');
-  const cfg = host ? JSON.stringify({ host, login: login || host, base: root }) : 'null';
+  const cfg = host ? JSON.stringify({ host, login: login || host }) : 'null';
   return html.split(PLACEHOLDER).join(cfg);
 });
