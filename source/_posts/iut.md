@@ -83,6 +83,13 @@ $Q<1$ 是正常，$Q>1$ 是例外。上面四行的质量分别是 $0.68$、$1.2
 > **abc 猜想.** 对任意 $\varepsilon>0$，只有有限多个互素三元组 $a+b=c$ 满足 $Q(a,b,c)>1+\varepsilon$。等价地，存在只依赖于 $\varepsilon$ 的常数 $K_{\varepsilon}$，使得对所有互素三元组
 > $$c\le K_{\varepsilon}\cdot\operatorname{rad}(abc)^{1+\varepsilon}.$$
 
+这两个符号要交代清楚，不然后面会一直悬着。
+
+$\varepsilon$ 是**任给的正数**，含义是"允许超出多少"的预算：它出现在指数 $1+\varepsilon$ 上，$\varepsilon$ 越小，容许的质量阈值 $1+\varepsilon$ 越紧。注意猜想的对象是"对每个 $\varepsilon$"，不是一个固定的 $\varepsilon$。
+
+$K_{\varepsilon}$ 则**不是某个固定的数**：对每一个选定的 $\varepsilon$，各有一个自己的常数，下标就是这个意思。它只许依赖 $\varepsilon$，不许依赖具体的三元组 $(a,b,c)$——否则不等式就是废话（取 $K=c$ 即可）。猜想只断言它**存在**，不断言它等于多少，也不给计算方法；这正是 abc 极难的地方之一。本文后面会看到一个把它算出来的路子：$K_{\varepsilon}=e^{C_{\varepsilon}}$，再往下具体到 $K_{\varepsilon}=\operatorname{tow}_6(10^{15}M)$ 这样的显式值。（$\operatorname{rad}$ 是"去掉指数的脂肪"，$Q=\log c/\log\operatorname{rad}(abc)$ 是质量，下一节会专门讲。）
+
+
 ### 为什么大家在乎：十行证明费马大定理
 
 设 $x^{n}+y^{n}=z^{n}$，$x,y,z$ 互素。令 $a=x^{n}$，$b=y^{n}$，$c=z^{n}$。
