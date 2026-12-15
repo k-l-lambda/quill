@@ -18,7 +18,7 @@ date: 2026-12-15 10:04:04
   <img src="/images/wealth-peak/wealth-peak.svg" alt="从马斯克到不名一文的人：全球成年人财富排名（双对数）">
 </picture>
 
-<--more-->
+<!-- more -->
 
 几点说明，都在图里，也在这里写清楚：
 
