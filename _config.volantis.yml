@@ -48,7 +48,7 @@ plugins:
 # Home cover (hero) text. Volantis renders theme.cover.* there, not config.subtitle.
 cover:
   title: Quill
-  subtitle: 'AI协助 知识反哺'
+  subtitle: '借AI之眼 看见更大世界'
   # Shown until the WebGPU canvas has painted its first frame, and permanently
   # on browsers without WebGPU.  A flat stand-in beats the theme's photo.
   background: /images/cover-placeholder.svg
