@@ -89,7 +89,6 @@ $\varepsilon$ 是**任给的正数**，含义是"允许超出多少"的预算：
 
 $K_{\varepsilon}$ 则**不是某个固定的数**：对每一个选定的 $\varepsilon$，各有一个自己的常数，下标就是这个意思。它只许依赖 $\varepsilon$，不许依赖具体的三元组 $(a,b,c)$——否则不等式就是废话（取 $K=c$ 即可）。猜想只断言它**存在**，不断言它等于多少，也不给计算方法；这正是 abc 极难的地方之一。本文后面会看到一个把它算出来的路子：$K_{\varepsilon}=e^{C_{\varepsilon}}$，再往下具体到 $K_{\varepsilon}=\operatorname{tow}_6(10^{15}M)$ 这样的显式值。（$\operatorname{rad}$ 是"去掉指数的脂肪"，$Q=\log c/\log\operatorname{rad}(abc)$ 是质量，下一节会专门讲。）
 
-
 ### 为什么大家在乎：十行证明费马大定理
 
 设 $x^{n}+y^{n}=z^{n}$，$x,y,z$ 互素。令 $a=x^{n}$，$b=y^{n}$，$c=z^{n}$。
