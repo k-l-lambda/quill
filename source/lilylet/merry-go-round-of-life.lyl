@@ -2455,7 +2455,7 @@ R2. \\\
 bf'4\rest \stemUp <ef, g c> <ef g bf> \\\
 d,4\rest \stemDown e e \\\
 \stemDown ef,4( g d') \\\
-c,,2\rest d'\rest | %93
+R2. | %93
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
@@ -3104,7 +3104,7 @@ s8 \stemUp <bf g'>) bf'2\rest \\\
 \stemUp <bf, g'>8) \stemDown f'4. \stemUp bf,4 \\\
 s8 \stemUp <af c ef g>4.-> <af c d f>4-> \\\
 s8 \stemUp <c ef g>4.-> <c d f>4-> \\\
-s8 \stemDown <g af>4.-> <f af>-1 s16 \\\
+s8 \stemDown <g af>4.-> <f af>4-1 \\\
 s8 \stemUp f,,4.-> bf4-> \\\
 R2. \\\
 R2. \\\
@@ -3166,7 +3166,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <a' ef' g>-! <a ef' g>-! \\\
+r4. \stemUp <a' ef' g>8-! <a ef' g>8-! r8 \\\
 \stemDown g''4\> a f8([ ef] \\\
 R2. \\\
 \stemDown g''4\< a f8[ ef] \\\
@@ -3436,7 +3436,7 @@ R2. \\\
 \tuplet 3/2 { <g e'>2. } \\\
 \tuplet 3/2 { d2. } \\\
 \stemUp d,,2 | %130
-R2. \\\
+\tuplet 3/2 { d''8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
 \stemDown d'4)-. bf2\rest \\\
 d4) c2\rest \\
 \tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
@@ -3466,20 +3466,20 @@ R4 \\\
 
 \key bf \major \time 3/4 s4 bf'\rest bf\rest \bar "||" \\\
 R2. \\\
-d4) bf\'\rest bf\rest \bar "||" \\\
-d4) bf\'\rest bf\rest \bar "||" \\\
+d4) bf'\rest bf\rest \bar "||" \\\
+d4) bf'\rest bf\rest \bar "||" \\\
 \stemDown d,4\> d\rest \stemUp a \bar "||" \\\
 bf'4\rest \stemUp <fs, a d fs>-1 <a d fs a>-1 \bar "||" \\\
 bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \bar "||" \\\
-\stemDown d,4 a\'4 a,4 \bar "||" \\\
-d,,4\> d\'\rest a, \bar "||" \\\
-d,,2\>-> a\'4 \bar "||" \\\
+\stemDown d,4 a'4 a,4 \bar "||" \\\
+d,,4\> d'\rest a, \bar "||" \\\
+d,,2\>-> a'4 \bar "||" \\\
 R2. \bar "||" \\\
 c4\rest \stemUp c8[ c] c4 \bar "||" \\\
 R2. \bar "||" \\\
 R2. \bar "||" \\\
-<d,, d\'>4 d\'\rest d\rest \bar "||" \\\
-bf\'\rest \stemDown <d\' a\' d>\arpeggio <d a\' d>\arpeggio \bar "||" \\\
+<d,, d'>4 d'\rest d\rest \bar "||" \\\
+bf'\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \bar "||" \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -3578,7 +3578,7 @@ b'4\rest \stemUp <e, f a>-1 <e f a>-1 \\\
 \stemDown d,4 <a' c>-1 <a c>-1 \\\
 \stemUp d,,4\f d'2\rest \\\
 \stemUp d,,4->\ff d'2\rest \\\
-\stemUp b'2. \\\
+R2. \\\
 \stemUp c4\mf c c \\\
 \stemUp c2. \\\
 R2. \\\
@@ -3958,7 +3958,7 @@ R2. \\\
 \stemDown e2.( \\\
 \stemUp e,,2. | %150
 R2. \\\
-\stemDown e''8 \tuplet 3/2 { d8[ c b] } \tuplet 3/2 { a8[ gs fs] } \tuplet 3/2 { e8[ d] } \\\
+\tuplet 3/2 { e''8[ d c] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e d] } \\\
 \tuplet 3/2 { e'8[ d c] } \tuplet 3/2 { b8[ a g] } \tuplet 3/2 { fs8[ e ds] } \\
 \stemDown e'4-. s2 \\\
 \tuplet 3/2 { e'8[ d c] } \tuplet 3/2 { b8[ a g] } \tuplet 3/2 { fs8[ e ds] } \\
@@ -4023,7 +4023,7 @@ b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \bar "||" \\\
 \stemUp e,4 <e b'>-! <e b' b,>-! \bar "||" \\\
 \stemUp e,,4 d'\rest b, \bar "||" \\\
 \stemUp e,,2-> b'4 \bar "||" \\\
-b'4\rest \stemUp b s \bar "||" \\\
+R2. \bar "||" \\\
 s4 \stemUp c c \bar "||" \\\
 R2. \\\
 R2. \\\
@@ -4253,23 +4253,23 @@ R4 \\\
 \clef "bass" R2. | %161
 \stemDown e''4-! r4 ds4-! \\\
 \stemDown e'4 r4 ds4 \\\
-\stemUp e4-1 s2 \\\
-s8 s32 s512 b'4\rest \stemUp ds-1-! s16 s64. s256 s1024 \\
+\stemUp e4-1 b\rest ds4 \\\
+b'2\rest \stemUp ds4-1-! \\
 \stemUp e'4-1-! s2 \\\
-\stemDown e,4-1 s2 \\\
-\stemUp <e, gs b e>4-1 s2 \\\
+\stemDown e,4-1 d\rest ds4 \\\
+\stemUp <e, gs b e>4-1 b\rest <ds fs a ds>4-1 \\\
 r4 \tuplet 3/2 { <b b' b'>8 <b b' b'> <b b' b'> } \tuplet 3/2 { <b b' b'>8 <b b' b'> <b b' b'> } \\\
-\stemDown e,4-1 s2 \\\
-\stemUp e,,4-1 s2 \\\
-\stemUp e,,4 s2 \\\
-s8 s32 s512 b'4\rest \stemUp ds,-1 s16 s64. s256 s1024 \\\
-\stemUp c4 s2 \\\
-\stemUp c4 s2 \\\
+\stemDown e,4-1 d\rest b'4 \\\
+\stemUp e,,4-1 d'\rest b'4 \\\
+\stemUp e,,4 d'\rest b'4 \\\
+R2. \\\
+\stemUp c4 \tuplet 3/2 { c8 c c } \tuplet 3/2 { c8 c c } \\\
+\stemUp c4 c\rest c4 \\\
 R4 \\\
-d,1\rest d,,,4\rest s16 s64. s256 s1024 \\\
-s8 s32 s512 \stemDown b''8[ b'] b,,4\rest s16 s64. s256 s1024 \\\
-\stemDown b8[ b'] d,,2\rest s16. s64 s256 \\\
-\stemDown e4-! s8 s32 s512 ds4-! s16 s64. s256 s1024 \\\
+R2. \\\
+r4 \stemDown b''8[ b'] b,,4\rest \\\
+\stemDown b8[ b'] d,,2\rest \\\
+R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
