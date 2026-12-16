@@ -113,12 +113,21 @@ def cn_count(n):
 
 
 # ================= 画布
-fig = plt.figure(figsize=(13.5, 11))
-ax = fig.add_axes([0.075, 0.12, 0.83, 0.69])
-ax.set_xscale('log')
-ax.set_yscale('log')
 XMIN, XMAX = 0.7, 1.6e10
 YMIN, YMAX = 0.35, 3e12
+# 让横纵每个数量级（decade）的像素长度相等：坐标区的高/宽必须等于
+# log10(YMAX/YMIN) / log10(XMAX/XMIN)，不能再用拍脑袋的 0.69 高度。
+FIG_W, FIG_H = 13.5, 18.0
+AX_LEFT, AX_WIDTH = 0.075, 0.83
+AX_BOTTOM = 0.10
+XDEC = np.log10(XMAX / XMIN)
+YDEC = np.log10(YMAX / YMIN)
+AX_PER_DECADE = FIG_W * AX_WIDTH / XDEC
+AX_HEIGHT = AX_PER_DECADE * YDEC / FIG_H
+fig = plt.figure(figsize=(FIG_W, FIG_H))
+ax = fig.add_axes([AX_LEFT, AX_BOTTOM, AX_WIDTH, AX_HEIGHT])
+ax.set_xscale('log')
+ax.set_yscale('log')
 ax.set_xlim(XMIN, XMAX)
 ax.set_ylim(YMIN, YMAX)
 for s in ax.spines.values():
@@ -302,7 +311,7 @@ h += [Line2D([], [], marker='o', ls='', color=ORANGE, mec='white', ms=7),
       Line2D([], [], marker='D', ls='', color=PURPLE, mec='white', ms=6)]
 l += ['人物：Forbes 实时榜', '人物：公开申报或 Forbes 单篇估计（名次由曲线反查）']
 order = [0, 1, 2, 3, 4]
-leg = fig.legend([h[k] for k in order], [l[k] for k in order], loc='lower left', bbox_to_anchor=(0.07, 0.842),
+leg = fig.legend([h[k] for k in order], [l[k] for k in order], loc='lower left', bbox_to_anchor=(0.07, 0.9034),
                  ncol=2, prop=FP, frameon=False, columnspacing=1.6, handlelength=2.4)
 for t in leg.get_texts():
     t.set_fontproperties(FP)
@@ -310,7 +319,7 @@ for t in leg.get_texts():
     t.set_color(INK)
 
 # ---- 插图：最底层 30%，symlog 画出负资产
-ins = fig.add_axes([0.128, 0.152, 0.387, 0.118])
+ins = fig.add_axes([0.128, 0.1361, 0.387, 0.1329])
 lo = P <= 30
 ins.set_yscale('symlog', linthresh=10, linscale=0.6)
 ins.axhspan(-2e5, 1, color=RED, alpha=0.06, lw=0)
@@ -339,9 +348,9 @@ ins.text(P_ONE + 0.6, -150, f'p0–p{P_ONE:.1f}：约 {(N - R_ONE) / 1e8:.1f} �
 ins.text(29.5, POV / 1.4, '贫困线 $1,095/年', fontproperties=FP, fontsize=7.2, color=RED, ha='right', va='top')
 
 # ---- 标题与出处
-fig.text(0.075, 0.958, '从马斯克到不名一文的人：全球成年人财富排名（双对数）', fontproperties=FPB, fontsize=17,
+fig.text(0.075, 0.9743, '从马斯克到不名一文的人：全球成年人财富排名（双对数）', fontproperties=FPB, fontsize=17,
          color=INK, va='bottom')
-fig.text(0.075, 0.932, f'横轴是名次，纵轴是净财富（资产 − 负债）。左端一个人 {usd(f_w[0])}，'
+fig.text(0.075, 0.9584, f'横轴是名次，纵轴是净财富（资产 − 负债）。左端一个人 {usd(f_w[0])}，'
          f'右端是 {N / 1e8:.1f} 亿成年人里的最后 {(N - R_ONE) / 1e8:.1f} 亿人，净财富不到 $1。',
          fontproperties=FP, fontsize=10.5, color=INK, va='bottom')
 src = ('数据：Forbes Real-Time Billionaires（抓取于 {f}）；World Inequality Database，WID_data_WO-MER，thweal992j（{y} 年，'
@@ -350,7 +359,7 @@ src = ('数据：Forbes Real-Time Billionaires（抓取于 {f}）；World Inequa
        '拜登：Forbes 2024-06；莫迪、拉胡尔·甘地：2024 年人民院选举宣誓书（按 1 美元 = {inr} 卢比折算）。'
        'Forbes 段为 {d} 当日数据，WID 段为 {y} 年分布，两者口径与年份不同，衔接处以虚线示意；\n'
        '人物均为在世者。').format(f=D['fetched'], y=WYEAR, inr=INR_2024, d=D['fetched'])
-fig.text(0.075, 0.018, src, fontproperties=FP, fontsize=7.6, color=GREY, va='bottom', linespacing=1.5)
+fig.text(0.075, 0.011, src, fontproperties=FP, fontsize=7.6, color=GREY, va='bottom', linespacing=1.5)
 
 fig.savefig(OUT, facecolor='white')
 print(OUT)
