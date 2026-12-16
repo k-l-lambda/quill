@@ -1,3 +1,8 @@
+% Transcribed by STARRY OMR from the printed orchestral score (The Merry-Go-Round of Life, orchestra).
+% Meter is 3/4 throughout, verified against the printed score; tempi come from the PDF text layer and the measured barlines.
+% Sections pp.29-65 break the system one staff earlier (Accordion starts the lower page), so staff-to-instrument mapping is per page pair.
+[title "The Merry-Go-Round of Life (Orchestra)"]
+[composer "JOE HISAISHI"]
 [staves "<piccolo,flute,oboe,clarinet,bassoon>,<horn,trumpet,trombone,tuba>,timpani,<glockenspiel,snare,cymbal>,{piano1-piano2},{harp1-harp2},banjo,{accordion1-accordion2},mandolin,<violin,viola,cello,contrabass>"]
 [instrument-piccolo "Piccolo" "Picc."]
 [instrument-flute "Flute" "Flt."]
@@ -21,11 +26,7 @@
 [instrument-viola "Viola" "Vla."]
 [instrument-cello "Cello" "Vc."]
 [instrument-contrabass "Contrabass" "Cb."]
-% Transcribed by STARRY OMR from the printed orchestral score (The Merry-Go-Round of Life, orchestra).
-% Meter is 3/4 throughout, verified against the printed score; tempi come from the PDF text layer and the measured barlines.
-% Sections pp.29-65 break the system one staff earlier (Accordion starts the lower page), so staff-to-instrument mapping is per page pair.
-[title "The Merry-Go-Round of Life (Orchestra)"]
-[composer "JOE HISAISHI"]
+
 
 \key bf \major \time 3/4 \clef "treble" \tempo 4=115 R4 \\\
 \key bf \major R2. \\\
@@ -3438,6 +3439,7 @@ R2. \\\
 \stemDown <fs d'>2.~ \\\ % Viola
 \stemDown d2.~ \\\ % Cello
 \stemUp d,,2 | %130
+
 \stemDown \tuplet 3/2 { d'''8([ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Piccolo
 \stemDown d'4)-. bf2\rest \\\ % Flute
 d4) c2\rest \\
