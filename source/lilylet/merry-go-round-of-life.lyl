@@ -3950,8 +3950,8 @@ R4 \\\
 \stemUp c4 c c \\\
 \stemUp c4 c2\rest \\\
 R2. \\\
-s4 \stemDown <f,,, b e>\arpeggio <f c' e>\arpeggio \\\
-b'4\rest \stemUp <e' b'>\arpeggio <e b'>\arpeggio \\\
+R2. \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
 R2. \\\
 R4 \\\
 \stemDown e'2.)~ \\\
@@ -3961,6 +3961,7 @@ R2. \\\
 \stemDown <gs' e'>2.~ \\\
 \stemDown e2.~ \\\
 \stemUp e,,2. | %150
+
 R2. \\\
 \tuplet 3/2 { e''8[ d c] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e d] } \\\
 \tuplet 3/2 { e'8[ d c] } \tuplet 3/2 { b8[ a g] } \tuplet 3/2 { fs8[ e ds] } \\
@@ -3977,8 +3978,8 @@ R2. \\\
 c4\rest \stemUp c c \\\
 \stemUp e,4 <e c>-! <e c>-! \\\
 R2. \\\
-s4 \stemDown <f,,, b e>\arpeggio <e b' e>\arpeggio \\\
-b'4\rest \stemUp <e' b'>\arpeggio <e b'>\arpeggio \\\
+R2. \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
 R4 \\\
 R4 \\\
 \stemDown e'2.~ \\\
@@ -4006,7 +4007,7 @@ R2. \\\
 \stemUp c4 c2\rest \\\
 R2. \\\
 R2. \\\
-b'4\rest \stemUp <e' b'>\arpeggio <e b'>\arpeggio \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
 R2. \\\
 R2. \\\
 \stemDown e'2. \\\
@@ -4031,8 +4032,8 @@ R2. \bar "||" \\\
 s4 \stemUp c c \bar "||" \\\
 R2. \\\
 R2. \\\
-s4 \stemDown <b,, e>\arpeggio <f c' e>\arpeggio \bar "||" \\\
-b'4\rest \stemUp <e' b'>\arpeggio <e b'>\arpeggio \bar "||" \\\
+R2. \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
 R2. \\\
 R2. \\\
 R2. \\\
