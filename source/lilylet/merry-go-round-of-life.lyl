@@ -2254,9 +2254,10 @@ R2. \\\
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
-R4 \\\
 R2. \\\
-\tuplet 5/3 { <c c'>4( <d d'> <g, bf d f> <bf d e g>-. <e e'> } \\\
+R2. \\\
+\stemDown <c c'>4( <d d'> <e e'> \\
+s4 \stemUp <g bf d f>4 <bf d e g>-. \\\
 \stemDown <g' c e>4 <a d f> <bf e g> \\\
 \stemUp c,2 d4\rest \\\
 \stemUp c,,2. \\\
