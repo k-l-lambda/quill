@@ -43,8 +43,8 @@
 \key bf \major R2. \\\
 \clef "percussion" \staffLineCount #1 R2. \\\
 \clef "percussion" \staffLineCount #1 R2. \\\
-\clef "treble" \key bf \major \stemDown d'8(\<[ ef] d[ ef] d[ ef)] \\\
-\clef "treble" \key bf \major \stemDown bf'8(\<[ c] bf[ c] bf[ c)] \\\
+\clef "treble" \key bf \major \stemDown d'8(\<[ ef] d[ ef] d[ ef)] \\\ % Piano 1
+\clef "treble" \key bf \major \stemDown bf'8(\<[ c] bf[ c] bf[ c)] \\\ % Piano 2
 \key bf \major R2. \\\
 \key bf \major R2. \\\
 \key bf \major R2. \\\
@@ -69,8 +69,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'8([ d] c[ d] c[ d)] \\\
-\stemUp a'8([ bf] a[ bf] a[ bf)] \\\
+\stemDown c'8([ d] c[ d] c[ d)] \\\ % Piano 1
+\stemUp a'8([ bf] a[ bf] a[ bf)] \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -95,8 +95,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown bf'8([ c] bf[ c] bf[ c)] \\\
-\stemUp g'8([ a] g[ a] g\![ a)] \\\
+\stemDown bf'8([ c] bf[ c] bf[ c)] \\\ % Piano 1
+\stemUp g'8([ a] g[ a] g\![ a)] \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -121,8 +121,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a'16([ g-> fs8~] fs2) \\\
-\stemUp fs16(->[ ef d8~] d2) \\\
+\stemUp a'16([ g-> fs8~] fs2) \\\ % Piano 1
+\stemUp fs16(->[ ef d8~] d2) \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -149,7 +149,7 @@ R2. \\\
 R2. \\\
 s2. \\\
 \clef "bass" \stemUp a8\rest a,( d[ fs] <a d fs>4)~ \\
-\stemDown d,,2.~ \\\
+\stemDown d,,2.~ \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -176,7 +176,7 @@ R2. \\\
 R2. \\\
 s2. \\\
 \stemUp <a d fs>2. \bar "||" \\
-\stemDown d,,2. \bar "||" \\\
+\stemDown d,,2. \bar "||" \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -201,7 +201,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp d4(\mf g \stemDown bf) \\\
+\stemUp d4(\mf g \stemDown bf) \\\ % Piano 1
 R2. \\\
 R2. \\\
 R2. \\\
@@ -227,8 +227,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d'2 d4 \\\
-\stemUp c,,4 \stemDown <ef' g bf d>2 \\\
+\stemDown d'2 d4 \\\ % Piano 1
+\stemUp c,,4 \stemDown <ef' g bf d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -253,8 +253,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4 bf \stemUp a \\\
-\stemUp d,,4 \stemDown <f' a c ef>2 \\\
+\stemDown c'4 bf \stemUp a \\\ % Piano 1
+\stemUp d,,4 \stemDown <f' a c ef>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -279,8 +279,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown bf'2. \\\
-\stemUp g,4 \stemDown <f' a bf d>2 \\\
+\stemDown bf'2. \\\ % Piano 1
+\stemUp g,4 \stemDown <f' a bf d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -305,8 +305,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4.\rest \stemUp g8( \stemDown bf[ d)] \\\
-\stemUp g4 \stemDown <bf d>2 \\\
+bf'4.\rest \stemUp g8( \stemDown bf[ d)] \\\ % Piano 1
+\stemUp g4 \stemDown <bf d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -331,8 +331,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''2 g4 \\\
-\stemUp c,,4 \stemDown <ef' g bf d>2 \\\
+\stemDown g''2 g4 \\\ % Piano 1
+\stemUp c,,4 \stemDown <ef' g bf d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -357,8 +357,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''4 a f8([ ef] \\\
-\stemUp f,,4 \stemDown <a' c ef g>2 \\\
+\stemDown g''4 a f8([ ef] \\\ % Piano 1
+\stemUp f,,4 \stemDown <a' c ef g>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -383,8 +383,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown f'2.( \\\
-\clef "bass" \stemUp bf,4 \stemDown <f' a d>2 \\\
+\stemDown f'2.( \\\ % Piano 1
+\clef "bass" \stemUp bf,4 \stemDown <f' a d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -409,8 +409,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4.\rest \stemUp a8( \stemDown d[ f)] \\\
-\stemUp f,,4 \stemDown <f' a d>2 \\\
+bf'4.\rest \stemUp a8( \stemDown d[ f)] \\\ % Piano 1
+\stemUp f,,4 \stemDown <f' a d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -435,8 +435,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <bf' d a'>2 g'4 \\\
-\stemUp e,,4 \stemDown <e' g bf d>2 \\\
+\stemDown <bf' d a'>2 g'4 \\\ % Piano 1
+\stemUp e,,4 \stemDown <e' g bf d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -461,8 +461,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <g' bf cs f>4 <g bf cs e> <g f'> \\\
-\stemUp a,4 \stemDown <g' bf cs e>2 \\\
+\stemDown <g' bf cs f>4 <g bf cs e> <g f'> \\\ % Piano 1
+\stemUp a,4 \stemDown <g' bf cs e>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -487,8 +487,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <a' c d g>2\arpeggio f'4 \\\
-\stemDown d,4 <f a d>2 \\\
+\stemDown <a' c d g>2\arpeggio f'4 \\\ % Piano 1
+\stemDown d,4 <f a d>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -513,8 +513,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <f a e'>2 \stemDown d'4 \\\
-\stemUp c,4 \stemDown <f a>2 \\\
+\stemUp <f a e'>2 \stemDown d'4 \\\ % Piano 1
+\stemUp c,4 \stemDown <f a>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -539,8 +539,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d f c'>4\arpeggio \stemDown bf' c \\\
-\stemUp bf,4 \stemDown <f' bf>2 \\\
+\stemUp <d f c'>4\arpeggio \stemDown bf' c \\\ % Piano 1
+\stemUp bf,4 \stemDown <f' bf>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -565,8 +565,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <e g d'>4\arpeggio \stemDown c' \stemUp g \\\
-\clef "bass" \stemUp a,4 \stemDown <e' g>2 \\\
+\stemUp <e g d'>4\arpeggio \stemDown c' \stemUp g \\\ % Piano 1
+\clef "bass" \stemUp a,4 \stemDown <e' g>2 \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
@@ -588,25 +588,25 @@ R2. \\\
 R2. \\\
 \clef "bass" R2. \\\
 \clef "bass" R2. \\\
-\clef "treble" bf'2\rest \stemDown <d' d'>4 \\\
+\clef "treble" bf'2\rest \stemDown <d' d'>4 \\\ % Glockenspiel
 R2. \\\
 R2. \\\
-\stemUp a'2. \\\
-\clef "bass" \stemUp d,,2. \\\
-\clef "treble" bf'2\rest \stemDown <d, d' d' d'>4\arpeggio \\\
+\stemUp a'2. \\\ % Piano 1
+\clef "bass" \stemUp d,,2. \\\ % Piano 2
+\clef "treble" bf'2\rest \stemDown <d, d' d' d'>4\arpeggio \\\ % Harp 1
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-bf'2\rest \stemUp <c, ef>4\<~ \\\
-c2\rest \stemUp <g a>4\<~ \\\
-\clef "bass" s2 \stemDown <d, g>4\<~ \\\
+bf'2\rest \stemUp <c, ef>4\<~ \\\ % Violin
+c2\rest \stemUp <g a>4\<~ \\\ % Viola
+\clef "bass" s2 \stemDown <d, g>4\<~ \\\ % Cello
 \clef "bass" r2 \stemUp <d,, d'>4~ | %22
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
-bf'4\rest \stemDown bf'2 \\\
+bf'4\rest \stemDown bf'2 \\\ % Oboe
 R2. \\\
 R2. \\\
 R2. \\\
@@ -625,14 +625,14 @@ R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-\stemUp <c ef>2 <c d>4~ \\\
-\stemUp <g a>2 <fs a>4~ \\\
-\stemDown <d, g>2 <d fs>4~ \\\
+\stemUp <c ef>2 <c d>4~ \\\ % Violin
+\stemUp <g a>2 <fs a>4~ \\\ % Viola
+\stemDown <d, g>2 <d fs>4~ \\\ % Cello
 \stemUp <d,, d'>2 <d d'>4~ | %23
 
 \key bf \major \time 3/4 \tempo 4=111 R2. \\\
 R2. \\\
-\stemDown a''2 bf4~ \\\
+\stemDown a''2 bf4~ \\\ % Oboe
 R2. \\\
 R2. \\\
 R2. \\\
@@ -651,14 +651,14 @@ R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-\stemUp <c d>2 bf'4\rest \\\
-\stemUp <fs, a>2 c4\rest \\\
-\stemDown <d, fs>2 d4\rest \\\
+\stemUp <c d>2 bf'4\rest \\\ % Violin
+\stemUp <fs, a>2 c4\rest \\\ % Viola
+\stemDown <d, fs>2 d4\rest \\\ % Cello
 \stemUp <d,, d'>2 d'4\rest | %24
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
-\stemDown bf''4 a8([ g] fs[ ef] \\\
+\stemDown bf''4 a8([ g] fs[ ef] \\\ % Oboe
 R2. \\\
 R2. \\\
 R2. \\\
@@ -684,7 +684,7 @@ R2. | %25
 
 \key bf \major \time 3/4 \tempo 4=80 R2. \\\
 R2. \\\
-\stemDown d'2.)~ \bar "||" \\\
+\stemDown d'2.)~ \bar "||" \\\ % Oboe
 R2. \\\
 R2. \\\
 R2. \\\
@@ -710,7 +710,7 @@ R2. | %26
 
 \key bf \major \time 3/4 \clef "treble" \tempo 4=180 R2. \\\
 R2. \\\
-\stemDown d'2.~\<\> \\\
+\stemDown d'2.~\<\> \\\ % Oboe
 R2. \\\
 R2. \\\
 R2. \\\
@@ -722,21 +722,21 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \stemUp g,4 d'2\rest \\\
+\clef "bass" \stemUp g,4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <g d' g>-! <g d' g> \\\
+\clef "treble" bf'4\rest \stemDown <g d' g>-! <g d' g> \\\ % Banjo
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-c4\rest \stemUp g g \\\
-\clef "bass" \stemUp g,4 d'2\rest \\\
+bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\clef "bass" \stemUp g,4 d'2\rest \\\ % Cello
 \clef "bass" \stemUp g,4 d'2\rest | %27
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
-\stemDown d'2. \\\
+\stemDown d'2. \\\ % Oboe
 R2. \\\
 R2. \\\
 R2. \\\
@@ -748,16 +748,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <g d' g>-! <g d' g> \\\
+bf'4\rest \stemDown <g d' g>-! <g d' g> \\\ % Banjo
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-c4\rest \stemUp g g \\\
-\stemUp d,,4 d'2\rest \\\
+bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemUp d,,4 d'2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %28
 
 \key bf \major \time 3/4 R2. \\\
@@ -774,16 +774,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp g,4 d'2\rest \\\
+\stemUp g,4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <g d' g>-! <g d' g>-! \\\
+bf'4\rest \stemDown <g d' g>-! <g d' g>-! \\\ % Banjo
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-c4\rest \stemUp g g \\\
-\stemUp g,4 d'2\rest \\\
+bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemUp g,4 d'2\rest \\\ % Cello
 \stemUp g,4 d'2\rest | %29
 
 \key bf \major \time 3/4 R4 \\\
@@ -800,16 +800,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d g> <bf d fs> \\\
-\stemUp d4( g \stemDown bf \\\
+bf'4\rest \stemDown <a d g> <bf d fs> \\\ % Banjo
+\stemUp d4( g \stemDown bf \\\ % Accordion 1
 R2. \\\
-\stemUp d4\< g \stemDown bf \\\
-bf'4\rest \stemUp <bf, d g> <c d fs> \\\
-c4\rest \stemUp a bf-. \\\
-\stemUp d,,4 d'2\rest \\\
+\stemUp d4\< g \stemDown bf \\\ % Mandolin
+bf'4\rest \stemUp <bf, d g> <c d fs> \\\ % Violin
+c4\rest \stemUp a bf-. \\\ % Viola
+\stemUp d,,4 d'2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %30
 
 \key bf \major \time 3/4 R2. \\\
@@ -826,16 +826,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf d g> <bf d g> \\\
-\stemDown d'2\< d4 \\\
+bf'4\rest \stemDown <bf d g> <bf d g> \\\ % Banjo
+\stemDown d'2\< d4 \\\ % Accordion 1
 R2. \\\
-\stemDown d'2\> d4 \\\
-bf'4\rest \stemUp <d, ef g> <d ef g> \\\
-c4\rest \stemUp bf-. bf-. \\\
-\stemUp c,,4 d'2\rest \\\
+\stemDown d'2\> d4 \\\ % Mandolin
+bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
+c4\rest \stemUp bf-. bf-. \\\ % Viola
+\stemUp c,,4 d'2\rest \\\ % Cello
 s4 d,2\rest | %31
 
 \key bf \major \time 3/4 R4 \\\
@@ -852,16 +852,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf d fs>-! <a d fs>-! \\\
-\stemDown c'4\> bf \stemUp a \\\
+bf'4\rest \stemDown <bf d fs>-! <a d fs>-! \\\ % Banjo
+\stemDown c'4\> bf \stemUp a \\\ % Accordion 1
 R2. \\\
-\stemDown c'4\< bf \stemUp a \\\
-bf'4\rest \stemUp <c, d fs> <c d fs> \\\
-c4\rest \stemUp bf a \\\
-\stemUp d,,4 d'2\rest \\\
+\stemDown c'4\< bf \stemUp a \\\ % Mandolin
+bf'4\rest \stemUp <c, d fs> <c d fs> \\\ % Violin
+c4\rest \stemUp bf a \\\ % Viola
+\stemUp d,,4 d'2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %32
 
 \key bf \major \time 3/4 R2. \\\
@@ -878,16 +878,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp g,4 d'2\rest \\\
+\stemUp g,4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d f>-! <a d f>-! \\\
-\stemDown bf'2.) \\\
+bf'4\rest \stemDown <a d f>-! <a d f>-! \\\ % Banjo
+\stemDown bf'2.) \\\ % Accordion 1
 R2. \\\
-\stemDown bf'2.\> \\\
-bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-c4\rest \stemUp a a \\\
-\stemUp g,4 d'2\rest \\\
+\stemDown bf'2.\> \\\ % Mandolin
+bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp g,4 d'2\rest \\\ % Cello
 \stemUp g,4 d'2\rest | %33
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
@@ -904,16 +904,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \stemUp g,4 d'2\rest \\\
+\clef "bass" \stemUp g,4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <g d' f> <g d' f> \\\
-\stemUp g'4\< \stemDown bf d \\\
+\clef "treble" bf'4\rest \stemDown <g d' f> <g d' f> \\\ % Banjo
+\stemUp g'4\< \stemDown bf d \\\ % Accordion 1
 R2. \\\
-\stemUp g'4\< \stemDown bf d \\\
-bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-c4\rest \stemUp g g \\\
-\clef "bass" \stemUp g,4 d'2\rest \\\
+\stemUp g'4\< \stemDown bf d \\\ % Mandolin
+bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\clef "bass" \stemUp g,4 d'2\rest \\\ % Cello
 \clef "bass" \stemUp g,4 d'2\rest | %34
 
 \key bf \major \time 3/4 R4 \\\
@@ -930,16 +930,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf ef g> <bf ef g> \\\
-\stemDown g''2\> g4 \\\
+bf'4\rest \stemDown <bf ef g> <bf ef g> \\\ % Banjo
+\stemDown g''2\> g4 \\\ % Accordion 1
 R2. \\\
-\stemDown g''2\> g4 \\\
-bf'4\rest \stemUp <d, ef g> <d ef g> \\\
-c4\rest \stemUp bf bf \\\
-\stemUp c,4 d2\rest \\\
+\stemDown g''2\> g4 \\\ % Mandolin
+bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
+c4\rest \stemUp bf bf \\\ % Viola
+\stemUp c,4 d2\rest \\\ % Cello
 c,,2\rest s4 | %35
 
 \key bf \major \time 3/4 R2. \\\
@@ -956,16 +956,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <f,, f'>4 d'2\rest \\\
+\stemUp <f,, f'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a c f>-! <a c g'> \\\
-\stemDown g''4\< f ef \\\
+bf'4\rest \stemDown <a c f>-! <a c g'> \\\ % Banjo
+\stemDown g''4\< f ef \\\ % Accordion 1
 R2. \\\
-\stemDown g''4\< f ef \\\
-bf'4\rest \stemUp <c, ef f> <c ef g> \\\
-c4\rest \stemUp a a \\\
-\stemDown f,4-. d2\rest \\\
+\stemDown g''4\< f ef \\\ % Mandolin
+bf'4\rest \stemUp <c, ef f> <c ef g> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemDown f,4-. d2\rest \\\ % Cello
 \stemUp f,,4 d'2\rest | %36
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
@@ -982,16 +982,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\
+\clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <a d f> <a d f> \\\
-\stemDown f'2.)\> \\\
+\clef "treble" bf'4\rest \stemDown <a d f> <a d f> \\\ % Banjo
+\stemDown f'2.)\> \\\ % Accordion 1
 R2. \\\
-\stemDown f'2.\> \\\
-bf'4\rest \stemUp <d, f> <d f> \\\
-c4\rest \stemUp <a bf> <a bf> \\\
-\clef "bass" \stemUp bf,4 d2\rest \\\
+\stemDown f'2.\> \\\ % Mandolin
+bf'4\rest \stemUp <d, f> <d f> \\\ % Violin
+c4\rest \stemUp <a bf> <a bf> \\\ % Viola
+\clef "bass" \stemUp bf,4 d2\rest \\\ % Cello
 \clef "bass" s4 d,2\rest | %37
 
 \key bf \major \time 3/4 R2. \\\
@@ -1008,16 +1008,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <f,, f'>4 d'2\rest \\\
+\stemUp <f,, f'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d f> <a d f> \\\
-\stemUp a'4( \stemDown d f \\\
+bf'4\rest \stemDown <a d f> <a d f> \\\ % Banjo
+\stemUp a'4( \stemDown d f \\\ % Accordion 1
 R2. \\\
-\stemUp a'4\< \stemDown d f \\\
-bf'4\rest \stemUp <d, f> <d f> \\\
-c4\rest \stemUp a-. a-. \\\
-\stemDown f,4-. d2\rest \\\
+\stemUp a'4\< \stemDown d f \\\ % Mandolin
+bf'4\rest \stemUp <d, f> <d f> \\\ % Violin
+c4\rest \stemUp a-. a-. \\\ % Viola
+\stemDown f,4-. d2\rest \\\ % Cello
 \stemUp f,,4 d'2\rest | %38
 
 \key bf \major \time 3/4 R4 \\\
@@ -1034,16 +1034,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <e,, e'>4 d'2\rest \\\
+\stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf e a> <bf e g> \\\
-\stemDown a''2\< g4 \\\
+bf'4\rest \stemDown <bf e a> <bf e g> \\\ % Banjo
+\stemDown a''2\< g4 \\\ % Accordion 1
 R2. \\\
-\stemDown a''2\> g4 \\\
-bf'4\rest \stemUp <d, e a> <d e g> \\\
-c4\rest \stemUp bf-. bf-. \\\
-\stemDown e,4-. d2\rest \\\
+\stemDown a''2\> g4 \\\ % Mandolin
+bf'4\rest \stemUp <d, e a> <d e g> \\\ % Violin
+c4\rest \stemUp bf-. bf-. \\\ % Viola
+\stemDown e,4-. d2\rest \\\ % Cello
 \stemUp e,,4 d'2\rest | %39
 
 \key bf \major \time 3/4 R4 \\\
@@ -1060,16 +1060,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
+\stemUp a,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <g cs e>-. <g cs f> \\\
-\stemDown f'4 e f \\\
+bf'4\rest \stemDown <g cs e>-. <g cs f> \\\ % Banjo
+\stemDown f'4 e f \\\ % Accordion 1
 R2. \\\
-\stemDown f'4 e f \\\
-bf'4\rest \stemUp <bf, cs e> <bf cs f> \\\
-c4\rest \stemUp g g \\\
-\stemUp a,4 d2\rest \\\
+\stemDown f'4 e f \\\ % Mandolin
+bf'4\rest \stemUp <bf, cs e> <bf cs f> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemUp a,4 d2\rest \\\ % Cello
 \stemUp a,4 d2\rest | %40
 
 \key bf \major \time 3/4 R2. \\\
@@ -1086,16 +1086,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d g> <a d f> \\\
-\stemDown g''2 f4 \\\
+bf'4\rest \stemDown <a d g> <a d f> \\\ % Banjo
+\stemDown g''2 f4 \\\ % Accordion 1
 R2. \\\
-\stemDown g''2\< \\\
-bf'4\rest <c, d g> <c d f> \\\
-c4\rest \stemUp a a \\\
-d,4-. d2\rest \\\
+\stemDown g''2\< \\\ % Mandolin
+bf'4\rest <c, d g> <c d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+d,4-. d2\rest \\\ % Cello
 d,,4 d'2\rest | %41
 
 \key bf \major \time 3/4 R4 \\\
@@ -1112,16 +1112,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <f a e'> <f a d> \\\
-\stemDown e'2\> d4 \\\
+bf'4\rest \stemUp <f a e'> <f a d> \\\ % Banjo
+\stemDown e'2\> d4 \\\ % Accordion 1
 R2. \\\
-\stemDown e'2\> d4 \\\
-bf'4\rest \stemUp <a, c e> <a c d> \\\
-c4\rest \stemUp f, f \\\
-\stemUp c,4 d2\rest \\\
+\stemDown e'2\> d4 \\\ % Mandolin
+bf'4\rest \stemUp <a, c e> <a c d> \\\ % Violin
+c4\rest \stemUp f, f \\\ % Viola
+\stemUp c,4 d2\rest \\\ % Cello
 \stemUp c,,4 d'2\rest | %42
 
 \key bf \major \time 3/4 R2. \\\
@@ -1138,16 +1138,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <bf,, bf'>4 d'2\rest \\\
+\stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d f>-! <a d f> \\\
-\stemDown c'4(\< bf c \\\
+bf'4\rest \stemDown <a d f>-! <a d f> \\\ % Banjo
+\stemDown c'4(\< bf c \\\ % Accordion 1
 R2. \\\
-\stemDown c'4 bf c \\\
-bf'4\rest \stemUp <a, d f> <a d f> \\\
-c4\rest \stemUp f, f \\\
-\stemUp bf,4 d2\rest \\\
+\stemDown c'4 bf c \\\ % Mandolin
+bf'4\rest \stemUp <a, d f> <a d f> \\\ % Violin
+c4\rest \stemUp f, f \\\ % Viola
+\stemUp bf,4 d2\rest \\\ % Cello
 s4 d,2\rest | %43
 
 \key bf \major \time 3/4 R2. \\\
@@ -1164,16 +1164,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <a,, a'>4 d'2\rest \\\
+\stemUp <a,, a'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <g c e> <g c e>-. \\\
-\stemDown d'4\<\> c \stemUp g \\\
+\clef "treble" bf'4\rest \stemDown <g c e> <g c e>-. \\\ % Banjo
+\stemDown d'4\<\> c \stemUp g \\\ % Accordion 1
 R2. \\\
-\stemDown d'4 c \stemUp g \\\
-bf'4\rest \stemUp <c, e> <c e> \\\
-c4\rest \stemUp g g \\\
-\clef "bass" \stemUp a,4 d2\rest \\\
+\stemDown d'4 c \stemUp g \\\ % Mandolin
+bf'4\rest \stemUp <c, e> <c e> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\clef "bass" \stemUp a,4 d2\rest \\\ % Cello
 \clef "bass" R2. | %44
 
 \key bf \major \time 3/4 R2. \\\
@@ -1190,21 +1190,21 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d g> <a d g>-! \\\
-\stemUp a'2.) \\\
+bf'4\rest \stemDown <a d g> <a d g>-! \\\ % Banjo
+\stemUp a'2.) \\\ % Accordion 1
 R2. \\\
-\stemUp a'2.\< \\\
-bf'4\rest \stemUp <c, d g> <c d g> \\\
-c4\rest \stemUp a a \\\
-\stemDown d,4-. d2\rest \\\
+\stemUp a'2.\< \\\ % Mandolin
+bf'4\rest \stemUp <c, d g> <c d g> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemDown d,4-. d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %45
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
-\stemUp <d d'>4( \stemDown <g g'> <bf bf'> \\\
-\stemUp d4( g \stemDown bf \\\
+\stemUp <d d'>4( \stemDown <g g'> <bf bf'> \\\ % Flute
+\stemUp d4( g \stemDown bf \\\ % Oboe
 R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
@@ -1216,25 +1216,23 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <a d g> <a ef' fs> \\\
+\clef "treble" bf'4\rest \stemDown <a d g> <a ef' fs> \\\ % Banjo
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <c, d g> <d ef fs> \\\
-c4\rest \stemUp a a \\\
-\clef "bass" \stemDown d,2. \\\
+bf'4\rest \stemUp <c, d g> <d ef fs> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\clef "bass" \stemDown d,2. \\\ % Cello
 \clef "bass" \stemUp d,,2. | %46
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <d' d'>2) <d d'>4( \\\
-\stemDown d'2) d4( \\\
+\stemDown <d' d'>2) <d d'>4( \\\ % Flute
+\stemDown d'2) d4( \\\ % Oboe
 R2. \\\
-\stemUp c,4 d2\rest \\\
-R2. \\\
-R2. \\\
+\stemUp c,4 d2\rest \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1242,25 +1240,25 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf d g> <bf d g>-! \\\
-bf'4\rest \stemUp g8([ a] bf[ g] \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
 R2. \\\
-bf'4\rest \stemUp g8([ a] bf[ g] \\\
-bf'4\rest \stemUp <d, ef g> <d ef g> \\\
-c4\rest \stemUp bf bf \\\
-\stemUp c,4 d2\rest \\\
+R2. \\\
+bf'4\rest \stemDown <bf d g> <bf d g>-! \\\ % Banjo
+bf'4\rest \stemUp g8([ a] bf[ g] \\\ % Accordion 1
+R2. \\\
+bf'4\rest \stemUp g8([ a] bf[ g] \\\ % Mandolin
+bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
+c4\rest \stemUp bf bf \\\ % Viola
+\stemUp c,4 d2\rest \\\ % Cello
 s4 d,2\rest | %47
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <c' c'>4 <bf bf'> <a a'> \\\
-\stemDown c'4 bf \stemUp a \\\
+\stemDown <c' c'>4 <bf bf'> <a a'> \\\ % Flute
+\stemDown c'4 bf \stemUp a \\\ % Oboe
 R2. \\\
-\stemDown d,4 d2\rest \\\
-R2. \\\
-R2. \\\
+\stemDown d,4 d2\rest \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1268,25 +1266,25 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf d fs>-! <a d fs>-! \\\
-\stemDown c'8\<[ d] ef) bf4.\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
-\stemDown c'8\<[ d] ef) bf4.\rest \\\
-bf'4\rest \stemUp <c, d fs> <c d fs> \\\
-c4\rest \stemUp bf a \\\
-\stemDown d,4 d2\rest \\\
+R2. \\\
+bf'4\rest \stemDown <bf d fs>-! <a d fs>-! \\\ % Banjo
+\stemDown c'8\<[ d] ef) bf4.\rest \\\ % Accordion 1
+R2. \\\
+\stemDown c'8\<[ d] ef) bf4.\rest \\\ % Mandolin
+bf'4\rest \stemUp <c, d fs> <c d fs> \\\ % Violin
+c4\rest \stemUp bf a \\\ % Viola
+\stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %48
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <bf' bf'>2.) \\\
-\stemDown bf'2.) \\\
+\stemDown <bf' bf'>2.) \\\ % Flute
+\stemDown bf'2.) \\\ % Oboe
 R2. \\\
-\stemUp g,4 d'2\rest \\\
-R2. \\\
-R2. \\\
+\stemUp g,4 d'2\rest \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1294,51 +1292,51 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp g,4 d'2\rest \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d f> <a d f> \\\
-bf'4\rest \stemUp g8([ a] bf[ g] \\\
+\stemUp g,4 d'2\rest \\\ % Piano 2
 R2. \\\
-bf'4\rest \stemUp g8[ a] bf[ g] \\\
-bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-c4\rest \stemUp a a \\\
-\stemUp g,4 d'2\rest \\\
+R2. \\\
+bf'4\rest \stemDown <a d f> <a d f> \\\ % Banjo
+bf'4\rest \stemUp g8([ a] bf[ g] \\\ % Accordion 1
+R2. \\\
+bf'4\rest \stemUp g8[ a] bf[ g] \\\ % Mandolin
+bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp g,4 d'2\rest \\\ % Cello
 \stemUp g,4 d'2\rest | %49
 
 \key bf \major \time 3/4 R2. \\\
-\stemUp <g' g'>4( <bf bf'> <d d'> \\\
-\stemUp g'4( bf d) \\\
+\stemUp <g' g'>4( <bf bf'> <d d'> \\\ % Flute
+\stemUp g'4( bf d) \\\ % Oboe
 R2. \\\
-\stemUp f,,4.-> bf-> \\\
-\stemUp <af c ef g>4.-> <af c d f>-> \\\
-R2. \\\
-R2. \\\
+\stemUp f,,4.-> bf-> \\\ % Bassoon
+\stemUp <af c ef g>4.-> <af c d f>-> \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp f,,4. bf \\\
 R2. \\\
 R2. \\\
-\stemDown <f ef' g>4.-> <bf d f>-> \\\
-\stemDown d'2.) \\\
+\stemUp f,,4. bf \\\ % Piano 2
 R2. \\\
-\stemDown d'2.) \\\
-\stemUp <c ef g>4.-> <c d f>-> \\\
-\stemUp <af c>4.-> <af c>-> \\\
-\stemDown f,4.-> \stemUp bf,-> \\\
+R2. \\\
+\stemDown <f ef' g>4.-> <bf d f>-> \\\ % Banjo
+\stemDown d'2.) \\\ % Accordion 1
+R2. \\\
+\stemDown d'2.) \\\ % Mandolin
+\stemUp <c ef g>4.-> <c d f>-> \\\ % Violin
+\stemUp <af c>4.-> <af c>-> \\\ % Viola
+\stemDown f,4.-> \stemUp bf,-> \\\ % Cello
 \stemUp f,,4. bf-> | %50
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <g'' g'>2 <g g'>4 \\\
-\stemUp g''2) g4 \\\
+\stemDown <g'' g'>2 <g g'>4 \\\ % Flute
+\stemUp g''2) g4 \\\ % Oboe
 R2. \\\
-\stemDown ef,4 d2\rest \\\
-R2. \\\
-R2. \\\
+\stemDown ef,4 d2\rest \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1346,25 +1344,25 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <ef,, ef'>4 d'2\rest \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <g d' g>-! <g d' g>-! \\\
-bf'4\rest \stemDown c8([ d] ef[ c] \\\
+\stemUp <ef,, ef'>4 d'2\rest \\\ % Piano 2
 R2. \\\
-bf'4\rest \stemDown c8([ d] ef[ c] \\\
-bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-c4\rest \stemUp g g \\\
-\stemDown ef,4 d2\rest \\\
+R2. \\\
+bf'4\rest \stemDown <g d' g>-! <g d' g>-! \\\ % Banjo
+bf'4\rest \stemDown c8([ d] ef[ c] \\\ % Accordion 1
+R2. \\\
+bf'4\rest \stemDown c8([ d] ef[ c] \\\ % Mandolin
+bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemDown ef,4 d2\rest \\\ % Cello
 \stemUp ef,,4 d'2\rest | %51
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <g'' g'>4( <a a'>) <f f'>8([ <ef ef'>] \\\
-\stemDown g''4( a) f8([ ef] \\\
+\stemDown <g'' g'>4( <a a'>) <f f'>8([ <ef ef'>] \\\ % Flute
+\stemDown g''4( a) f8([ ef] \\\ % Oboe
 R2. \\\
-\stemDown ef,2. \\\
-R2. \\\
-R2. \\\
+\stemDown ef,2. \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1372,23 +1370,25 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <ef,, ef'>4 d'2\rest \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a ef' g> <a ef' g> \\\
-\stemDown g''2. \\\
+\stemUp <ef,, ef'>4 d'2\rest \\\ % Piano 2
 R2. \\\
-\stemDown g''2.) \\\
-bf'4\rest \stemUp <c, ef g> <c ef g> \\\
-c4\rest \stemUp a a \\\
-\stemDown ef,4-. d2\rest \\\
+R2. \\\
+bf'4\rest \stemDown <a ef' g> <a ef' g> \\\ % Banjo
+\stemDown g''2. \\\ % Accordion 1
+R2. \\\
+\stemDown g''2.) \\\ % Mandolin
+bf'4\rest \stemUp <c, ef g> <c ef g> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemDown ef,4-. d2\rest \\\ % Cello
 \stemUp ef,,4 d'2\rest | %52
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
-\stemDown <f' f'>2. \\\
-\stemDown f'2. \\\
+\stemDown <f' f'>2. \\\ % Flute
+\stemDown f'2. \\\ % Oboe
 R2. \\\
-\clef "bass" \stemDown d,4 d2\rest \\\
+\clef "bass" \stemDown d,4 d2\rest \\\ % Bassoon
 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
@@ -1398,23 +1398,23 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \stemUp <d,, d'>4 d'2\rest \\\
+\clef "bass" \stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <a d f>-! <a d f> \\\
-bf'4\rest \stemDown d8[ ef] f[ d] \\\
+\clef "treble" bf'4\rest \stemDown <a d f>-! <a d f> \\\ % Banjo
+bf'4\rest \stemDown d8[ ef] f[ d] \\\ % Accordion 1
 R2. \\\
-bf'4\rest \stemDown d8([ ef] f[ d] \\\
-bf'4\rest \stemUp <c, d f> <c d f> \\\
-c4\rest \stemUp a a \\\
-\clef "bass" \stemDown d,4-. d2\rest \\\
+bf'4\rest \stemDown d8([ ef] f[ d] \\\ % Mandolin
+bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\clef "bass" \stemDown d,4-. d2\rest \\\ % Cello
 \clef "bass" \stemUp d,,4 d'2\rest | %53
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <a' a'>4( <d d'> <f f'> \\\
-\stemUp a'4( \stemDown d f \\\
-\stemUp a4( d f \\\
-\stemUp g,4 d'2\rest \\\
+\stemDown <a' a'>4( <d d'> <f f'> \\\ % Flute
+\stemUp a'4( \stemDown d f \\\ % Oboe
+\stemUp a4( d f \\\ % Clarinet
+\stemUp g,4 d'2\rest \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1424,24 +1424,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp g,4 d'2\rest \\\
+\stemUp g,4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf d f>-! <bf d g> \\\
-\stemUp a'4)\< \stemDown c8([ bf] \stemUp a[ bf] \\\
+bf'4\rest \stemDown <bf d f>-! <bf d g> \\\ % Banjo
+\stemUp a'4)\< \stemDown c8([ bf] \stemUp a[ bf] \\\ % Accordion 1
 R2. \\\
-\stemUp a'4)\> \stemDown c8([ bf] \stemUp a[ bf] \\\
-bf'4\rest \stemUp <c, d f> <d f g> \\\
-c4\rest \stemUp bf bf \\\
-\stemUp g,4 d'2\rest \\\
+\stemUp a'4)\> \stemDown c8([ bf] \stemUp a[ bf] \\\ % Mandolin
+bf'4\rest \stemUp <c, d f> <d f g> \\\ % Violin
+c4\rest \stemUp bf bf \\\ % Viola
+\stemUp g,4 d'2\rest \\\ % Cello
 \stemUp g,4 d'2\rest | %54
 
 \key bf \major \time 3/4 R4 \\\
-\stemUp <a'' a'>2 <g g'>4~ \\\
-\stemDown a''2 g4~ \\\
-\stemDown a'2 g4~ \\\
-\stemUp e,4 d2\rest \\\
-bf'4\rest \stemUp bf,(\mf d \\\
+\stemUp <a'' a'>2 <g g'>4~ \\\ % Flute
+\stemDown a''2 g4~ \\\ % Oboe
+\stemDown a'2 g4~ \\\ % Clarinet
+\stemUp e,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp bf,(\mf d \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1450,24 +1450,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <e,, e'>4 d'2\rest \\\
+\stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf e a> <bf e g>-! \\\
+bf'4\rest \stemDown <bf e a> <bf e g>-! \\\ % Banjo
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <d, e a> <d e g> \\\
-c4\rest \stemUp bf-. bf-. \\\
-\stemDown e,4-. d2\rest \\\
+bf'4\rest \stemUp <d, e a> <d e g> \\\ % Violin
+c4\rest \stemUp bf-. bf-. \\\ % Viola
+\stemDown e,4-. d2\rest \\\ % Cello
 \stemUp e,,4 d'2\rest | %55
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
-\stemDown <g'' g'>4) <f f'>8([ <e e'>] <ds ds'>[ <e e'>] \\\
-\stemDown g''4) f8([ e] ds[ e] \\\
-\stemUp g'4) f8([ e] ds[ e] \\\
-\clef "bass" \stemUp a,4 d2\rest \\\
-\clef "treble" \stemUp cs2.) \\\
+\stemDown <g'' g'>4) <f f'>8([ <e e'>] <ds ds'>[ <e e'>] \\\ % Flute
+\stemDown g''4) f8([ e] ds[ e] \\\ % Oboe
+\stemUp g'4) f8([ e] ds[ e] \\\ % Clarinet
+\clef "bass" \stemUp a,4 d2\rest \\\ % Bassoon
+\clef "treble" \stemUp cs2.) \\\ % Horn in F
 R2. \\\
 \clef "bass" R2. \\\
 \clef "bass" R2. \\\
@@ -1476,24 +1476,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
+\stemUp a,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <g c f> <g c g'> \\\
+\clef "treble" bf'4\rest \stemDown <g c f> <g c g'> \\\ % Banjo
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <bf, cs f> <bf cs g'> \\\
-c4\rest \stemUp g g \\\
-\clef "bass" \stemUp a,4 d2\rest \\\
+bf'4\rest \stemUp <bf, cs f> <bf cs g'> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\clef "bass" \stemUp a,4 d2\rest \\\ % Cello
 \clef "bass" \stemUp a,4 d2\rest | %56
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <g'' g'>2 <f f'>4~ \\\
-\stemDown g''2 f4~ \\\
-\stemUp g'2 f4~ \\\
-\stemDown d,4 d2\rest \\\
-\stemUp c4.( f8 c[ a] \\\
+\stemDown <g'' g'>2 <f f'>4~ \\\ % Flute
+\stemDown g''2 f4~ \\\ % Oboe
+\stemUp g'2 f4~ \\\ % Clarinet
+\stemDown d,4 d2\rest \\\ % Bassoon
+\stemUp c4.( f8 c[ a] \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1502,24 +1502,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a e' g>-! <a d f> \\\
+bf'4\rest \stemDown <a e' g>-! <a d f> \\\ % Banjo
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <c, e g> <c d f> \\\
-c4\rest \stemUp a a \\\
-\stemDown d,4 d2\rest \\\
+bf'4\rest \stemUp <c, e g> <c d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %57
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <f' f'>4) <e e'>8([ <d d'>] <cs cs'>[ <d d'>]) \\\
-\stemDown f'4) e8([ d] cs[ d]) \\\
-\stemUp f4) e8([ d] cs[ d]) \\\
-\stemUp c,4 d2\rest \\\
-\stemUp f,4 g a \\\
+\stemDown <f' f'>4) <e e'>8([ <d d'>] <cs cs'>[ <d d'>]) \\\ % Flute
+\stemDown f'4) e8([ d] cs[ d]) \\\ % Oboe
+\stemUp f4) e8([ d] cs[ d]) \\\ % Clarinet
+\stemUp c,4 d2\rest \\\ % Bassoon
+\stemUp f,4 g a \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1528,24 +1528,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <f c' e> <f c' f> \\\
+bf'4\rest \stemDown <f c' e> <f c' f> \\\ % Banjo
 R2. \\\
 R2. \\\
 c,,2\rest s4 \\\
-bf'4\rest \stemUp <a, c e> <a c f> \\\
-c4\rest \stemUp f, f \\\
-\stemUp c,4 d2\rest \\\
+bf'4\rest \stemUp <a, c e> <a c f> \\\ % Violin
+c4\rest \stemUp f, f \\\ % Viola
+\stemUp c,4 d2\rest \\\ % Cello
 \stemUp c,,4 d'2\rest | %58
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <f' d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>] \\\
-\stemDown d'4( c8[ d] c[ bf] \\\
-\stemUp f4( e8[ f] e[ d] \\\
-\stemUp bf,4 d2\rest \\\
-\stemUp bf2. \\\
+\stemDown <f' d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>] \\\ % Flute
+\stemDown d'4( c8[ d] c[ bf] \\\ % Oboe
+\stemUp f4( e8[ f] e[ d] \\\ % Clarinet
+\stemUp bf,4 d2\rest \\\ % Bassoon
+\stemUp bf2. \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1553,25 +1553,25 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <a, bf d f> <a bf d f> \\\
-\stemUp <bf,, bf'>4 d'2\rest \\\
+bf'4\rest \stemUp <a, bf d f> <a bf d f> \\\ % Piano 1
+\stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d f>-! <a d f> \\\
-\stemUp <f bf d>2\> bf4\rest \\\
+bf'4\rest \stemDown <a d f>-! <a d f> \\\ % Banjo
+\stemUp <f bf d>2\> bf4\rest \\\ % Accordion 1
 R2. \\\
-\stemUp <f bf d>2\> bf4\rest \\\
-bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-c4\rest \stemUp a a \\\
-\stemUp bf,4 d2\rest \\\
+\stemUp <f bf d>2\> bf4\rest \\\ % Mandolin
+bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp bf,4 d2\rest \\\ % Cello
 s4 d,2\rest | %59
 
 \key bf \major \time 3/4 R2. \\\
-<cs' a'>4. \stemDown <d b'>8 <e cs'>4 \\\
-a'4. \stemDown b8 cs4 \\\
-cs4. \stemUp d8 e4 \\\
-\stemUp a,4 d2\rest \\\
-\stemUp a2.) \\\
+<cs' a'>4. \stemDown <d b'>8 <e cs'>4 \\\ % Flute
+a'4. \stemDown b8 cs4 \\\ % Oboe
+cs4. \stemUp d8 e4 \\\ % Clarinet
+\stemUp a,4 d2\rest \\\ % Bassoon
+\stemUp a2.) \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1579,25 +1579,25 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <g, a cs e> <g a cs e> \\\
-\stemUp <a,, a'>4 d'2\rest \\\
+bf'4\rest \stemUp <g, a cs e> <g a cs e> \\\ % Piano 1
+\stemUp <a,, a'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <g cs e> s \\\
-\stemUp <e a cs>2\< bf'4\rest \\\
+bf'4\rest \stemDown <g cs e> s \\\ % Banjo
+\stemUp <e a cs>2\< bf'4\rest \\\ % Accordion 1
 R2. \\\
-\stemUp <e a cs>2\< bf'4\rest \\\
-bf'4\rest \stemUp <a, cs e> <a cs e> \\\
-c4\rest \stemUp g g \\\
-\stemUp a,4 d2\rest \\\
+\stemUp <e a cs>2\< bf'4\rest \\\ % Mandolin
+bf'4\rest \stemUp <a, cs e> <a cs e> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemUp a,4 d2\rest \\\ % Cello
 s4 d,2\rest | %60
 
 \key bf \major \time 3/4 R4 \\\
-\stemDown <fs' d'>2.~ \\\
-\stemDown d'2.~ \\\
-\stemUp fs2.~ \\\
-\stemDown d,4 d2\rest \\\
-bf'4\rest \stemUp <d, fs>( <e g> \\\
+\stemDown <fs' d'>2.~ \\\ % Flute
+\stemDown d'2.~ \\\ % Oboe
+\stemUp fs2.~ \\\ % Clarinet
+\stemDown d,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <d, fs>( <e g> \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1606,24 +1606,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4\mf d'2\rest \\\
+\stemUp <d,, d'>4\mf d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d fs>-! <d fs a> \\\
-bf'4\rest \stemDown d( e \\\
+bf'4\rest \stemDown <a d fs>-! <d fs a> \\\ % Banjo
+bf'4\rest \stemDown d( e \\\ % Accordion 1
 R2. \\\
-bf'4\rest \stemDown d( e) \\\
-bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-c4\rest \stemUp fs, a \\\
-\stemDown d,4 d2\rest \\\
+bf'4\rest \stemDown d( e) \\\ % Mandolin
+bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
+c4\rest \stemUp fs, a \\\ % Viola
+\stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %61
 
 \key bf \major \time 3/4 R4 \\\
-\stemDown <fs' d'>2.~ \\\
-\stemDown d'2.~ \\\
-\stemUp fs2.~ \\\
-\stemUp d,4 d\rest a \\\
-\stemUp <fs a>4 <d fs> <a d>) \\\
+\stemDown <fs' d'>2.~ \\\ % Flute
+\stemDown d'2.~ \\\ % Oboe
+\stemUp fs2.~ \\\ % Clarinet
+\stemUp d,4 d\rest a \\\ % Bassoon
+\stemUp <fs a>4 <d fs> <a d>) \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1632,24 +1632,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <d,, d'>4 d'\rest a \\\
+\stemDown <d,, d'>4 d'\rest a \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d fs> <d fs a> \\\
-\stemDown fs'4\> d \stemUp a) \\\
+bf'4\rest \stemDown <a d fs> <d fs a> \\\ % Banjo
+\stemDown fs'4\> d \stemUp a) \\\ % Accordion 1
 R2. \\\
-\stemDown fs'4\> d \stemUp a) \\\
-bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-c4\rest \stemUp fs, a \\\
-\stemDown d,4 d\rest \stemUp a \\\
+\stemDown fs'4\> d \stemUp a) \\\ % Mandolin
+bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
+c4\rest \stemUp fs, a \\\ % Viola
+\stemDown d,4 d\rest \stemUp a \\\ % Cello
 \stemUp d,,4 d'\rest a | %62
 
 \key bf \major \time 3/4 \clef "treble" R4 \\\
-\stemDown <fs' d'>2.~ \\\
-\stemDown d'2.~ \\\
-\stemUp fs2.~ \\\
-\clef "bass" \stemDown d,4 d2\rest \\\
-\clef "treble" bf'4\rest \stemUp <fs, d'>( <a e'> \\\
+\stemDown <fs' d'>2.~ \\\ % Flute
+\stemDown d'2.~ \\\ % Oboe
+\stemUp fs2.~ \\\ % Clarinet
+\clef "bass" \stemDown d,4 d2\rest \\\ % Bassoon
+\clef "treble" bf'4\rest \stemUp <fs, d'>( <a e'> \\\ % Horn in F
 R2. \\\
 R2. \\\
 \clef "bass" R2. \\\
@@ -1658,24 +1658,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \stemUp <d,, d'>4 d'2\rest \\\
+\clef "bass" \stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemDown <a d fs> <d fs a> \\\
-bf'4\rest \stemUp fs( g \\\
+\clef "treble" bf'4\rest \stemDown <a d fs> <d fs a> \\\ % Banjo
+bf'4\rest \stemUp fs( g \\\ % Accordion 1
 \clef "bass" R4 \\\
-\clef "treble" bf'4\rest \stemUp fs( g \\\
-bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-c4\rest \stemUp fs, a \\\
-\clef "bass" \stemDown d,4-. d2\rest \\\
+\clef "treble" bf'4\rest \stemUp fs( g \\\ % Mandolin
+bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
+c4\rest \stemUp fs, a \\\ % Viola
+\clef "bass" \stemDown d,4-. d2\rest \\\ % Cello
 \clef "bass" \stemUp d,,4 d'2\rest | %63
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <fs' d'>2) r4 \\\
-\stemDown d'2) r4 \\\
-\stemUp fs2) r4 \\\
-\stemDown d,4 d2\rest \\\
-\stemUp <d fs>4\< <a d> <fs a>) \\\
+\stemDown <fs' d'>2) r4 \\\ % Flute
+\stemDown d'2) r4 \\\ % Oboe
+\stemUp fs2) r4 \\\ % Clarinet
+\stemDown d,4 d2\rest \\\ % Bassoon
+\stemUp <d fs>4\< <a d> <fs a>) \\\ % Horn in F
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1683,17 +1683,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'2\rest \stemDown d4 \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+bf'2\rest \stemDown d4 \\\ % Piano 1
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d fs> <d fs a>-! \\\
-\stemUp a'4\<\< fs d) \\\
+bf'4\rest \stemDown <a d fs> <d fs a>-! \\\ % Banjo
+\stemUp a'4\<\< fs d) \\\ % Accordion 1
 R2. \\\
-\stemUp a'4\<\> fs d) \\\
-bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-c4\rest \stemUp fs, a \\\
-\stemDown d,4-. d2\rest \\\
+\stemUp a'4\<\> fs d) \\\ % Mandolin
+bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
+c4\rest \stemUp fs, a \\\ % Viola
+\stemDown d,4-. d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %64
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
@@ -1709,17 +1709,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown ef'2 d4 \\\
-\clef "bass" \stemUp f,,4\mf \stemDown <g' bf ef>-! <g bf ef> \\\
+\stemDown ef'2 d4 \\\ % Piano 1
+\clef "bass" \stemUp f,,4\mf \stemDown <g' bf ef>-! <g bf ef> \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 \clef "treble" R2. \\\
-bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\
-c4\rest \stemUp g g \\\
-\clef "bass" \stemUp f,,4 d'2\rest \\\
+bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\clef "bass" \stemUp f,,4 d'2\rest \\\ % Cello
 \clef "bass" \stemUp f,,4 d'2\rest | %65
 
 \key bf \major \time 3/4 R2. \\\
@@ -1735,17 +1735,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4 bf \stemUp a \\\
-\stemUp f,,4 \stemDown <g' a c ef> <f a c ef> \\\
+\stemDown c'4 bf \stemUp a \\\ % Piano 1
+\stemUp f,,4 \stemDown <g' a c ef> <f a c ef> \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <c, ef g> <c ef f> \\\
-c4\rest \stemUp a a-. \\\
-\stemUp f,,4 d'2\rest \\\
+bf'4\rest \stemUp <c, ef g> <c ef f> \\\ % Violin
+c4\rest \stemUp a a-. \\\ % Viola
+\stemUp f,,4 d'2\rest \\\ % Cello
 \stemUp f,,4 d'2\rest | %66
 
 \key bf \major \time 3/4 R4 \\\
@@ -1761,17 +1761,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown bf'4 c d \\\
-\stemUp bf,4 \stemDown <f' a bf d>-! <f a bf d>-! \\\
+\stemDown bf'4 c d \\\ % Piano 1
+\stemUp bf,4 \stemDown <f' a bf d>-! <f a bf d>-! \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-c4\rest \stemUp a a \\\
-\stemUp bf,4 d2\rest \\\
+bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp bf,4 d2\rest \\\ % Cello
 \stemUp bf,4 d2\rest | %67
 
 \key bf \major \time 3/4 R4 \\\
@@ -1787,17 +1787,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp f4 bf\rest f \\\
-\stemUp bf,4 \stemDown <f' a bf d> <f a bf d> \\\
+\stemUp f4 bf\rest f \\\ % Piano 1
+\stemUp bf,4 \stemDown <f' a bf d> <f a bf d> \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-c4\rest \stemUp a a \\\
-\stemUp bf,4 d2\rest \\\
+bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp bf,4 d2\rest \\\ % Cello
 \stemUp bf,4 d2\rest | %68
 
 \key bf \major \time 3/4 R2. \\\
@@ -1813,17 +1813,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown ef'2 d4 \\\
-\stemUp f,,4 \stemDown <g' bf ef> <g bf ef>-! \\\
+\stemDown ef'2 d4 \\\ % Piano 1
+\stemUp f,,4 \stemDown <g' bf ef> <g bf ef>-! \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\
-c4\rest \stemUp g g \\\
-\stemUp f,,4 d'2\rest \\\
+bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemUp f,,4 d'2\rest \\\ % Cello
 \stemUp f,,4 d'2\rest | %69
 
 \key bf \major \time 3/4 R4 \\\
@@ -1839,17 +1839,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4. bf8 c4 \\\
-\stemUp f,,4 \stemDown <g' a c ef>-! <f a c ef>-! \\\
+\stemDown c'4. bf8 c4 \\\ % Piano 1
+\stemUp f,,4 \stemDown <g' a c ef>-! <f a c ef>-! \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <c, ef g> <c ef f> \\\
-c4\rest \stemUp a a \\\
-\stemUp f,,4 d'2\rest \\\
+bf'4\rest \stemUp <c, ef g> <c ef f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp f,,4 d'2\rest \\\ % Cello
 \stemUp f,,4-. d'2\rest | %70
 
 \key bf \major \time 3/4 R2. \\\
@@ -1865,22 +1865,22 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d'2. \\\
-\stemUp bf,4 \stemDown <f' a bf c d> <f a bf c d> \\\
+\stemDown d'2. \\\ % Piano 1
+\stemUp bf,4 \stemDown <f' a bf c d> <f a bf c d> \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <c, d f> <c d f> \\\
-c4\rest \stemUp a a \\\
-\stemUp bf,4 d2\rest \\\
+bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp bf,4 d2\rest \\\ % Cello
 \stemUp bf,4 d2\rest | %71
 
 \key bf \major \time 3/4 \clef "treble" bf'2\rest \\\
 R2. \\\
-r2 <f' d'>4 \\\
+r2 <f' d'>4 \\\ % Oboe
 R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" R2. \\\
@@ -1892,23 +1892,23 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" bf,4 <f' a bf c d> <f a bf c d> \\\
+\clef "bass" bf,4 <f' a bf c d> <f a bf c d> \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 \clef "treble" R2. \\\
 \clef "bass" R2. \\\
-\clef "treble" bf'2\rest \stemDown d4 \\\
-bf'4\rest \stemUp <c, d f> <c d f> \\\
-c4\rest \stemUp a a \\\
-\clef "bass" \stemUp bf,4 d2\rest \\\
+\clef "treble" bf'2\rest \stemDown d4 \\\ % Mandolin
+bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\clef "bass" \stemUp bf,4 d2\rest \\\ % Cello
 \clef "bass" \stemUp bf,4 d2\rest | %72
 
 \key bf \major \time 3/4 s4. bf'8\rest s bf\rest \\\
 R2. \\\
-\tuplet 3/2 { <f' d'>8([ <g e'> <f d'>] } \stemDown <e cs'>8) bf\rest <f' d'> bf,\rest \\\
-bf'4\rest \stemUp <d, f a>-1 <f a>-1 \\\
-\stemDown d,4 a'-1 d-1 \\\
+\tuplet 3/2 { <f' d'>8([ <g e'> <f d'>] } \stemDown <e cs'>8) bf\rest <f' d'> bf,\rest \\\ % Oboe
+bf'4\rest \stemUp <d, f a>-1 <f a>-1 \\\ % Clarinet
+\stemDown d,4 a'-1 d-1 \\\ % Bassoon
 R4 \\\
 R2. \\\
 R2. \\\
@@ -1918,23 +1918,23 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
 R2. \\\
-\tuplet 3/2 { d'8([ e d] } \stemDown cs4) d \\\
-s4 \stemDown <d f>-. <d f>-. \\ bf'4\rest \stemUp a8(->[ cs)-.] d[ e] \\\
-c4\rest \stemUp f, a \\\
-\stemDown d,4\f d2\rest \\\
+\tuplet 3/2 { d'8([ e d] } \stemDown cs4) d \\\ % Mandolin
+s4 \stemDown <d f>-. <d f>-. \\ bf'4\rest \stemUp a8(->[ cs)-.] d[ e] \\\ % Violin
+c4\rest \stemUp f, a \\\ % Viola
+\stemDown d,4\f d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %73
 
 \key bf \major \time 3/4 s4. bf'8\rest s bf\rest \\\
 R2. \\\
-\stemDown <a'' f'>4( <g e'>8) bf,\rest <f' d'> bf,\rest \\\
-bf'4\rest \stemUp <d, f>-1 <f a>-1 \\\
-\stemDown d,4 a'-1 d-1 \\\
+\stemDown <a'' f'>4( <g e'>8) bf,\rest <f' d'> bf,\rest \\\ % Oboe
+bf'4\rest \stemUp <d, f>-1 <f a>-1 \\\ % Clarinet
+\stemDown d,4 a'-1 d-1 \\\ % Bassoon
 R4 \\\
 R2. \\\
 R2. \\\
@@ -1944,23 +1944,23 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
 R2. \\\
-\stemDown f'4 e d \\\
-ef4\rest \stemDown <d f>-. <d f>-. \\ \stemUp f8(->[ e] f[ g] a[ f] \\\
-c4\rest \stemUp a a \\\
-\stemDown d,4 d2\rest \\\
+\stemDown f'4 e d \\\ % Mandolin
+ef4\rest \stemDown <d f>-. <d f>-. \\ \stemUp f8(->[ e] f[ g] a[ f] \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %74
 
 \key bf \major \time 3/4 R2. \\\
 R4 \\\
-\stemDown <e' cs'>2( <g e'>4 \\\
-bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\
-\stemDown e,4 g a-1 \\\
+\stemDown <e' cs'>2( <g e'>4 \\\ % Oboe
+bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
+\stemDown e,4 g a-1 \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1970,25 +1970,23 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <e,, e'>4 d'2\rest \\\
+\stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
 R2. \\\
-\stemDown cs'2 e4 \\\
-bf'4\rest \stemDown <cs, e>->-. <cs e>-. \\ s4 \stemUp g8(->[ fs] g[ a] \\\
-c4\rest \stemUp <g a> <g a> \\\
-\stemDown e,4 d2\rest \\\
+\stemDown cs'2 e4 \\\ % Mandolin
+bf'4\rest \stemDown <cs, e>->-. <cs e>-. \\ s4 \stemUp g8(->[ fs] g[ a] \\\ % Violin
+c4\rest \stemUp <g a> <g a> \\\ % Viola
+\stemDown e,4 d2\rest \\\ % Cello
 \stemUp e,,4 d'2\rest | %75
 
-\key bf \major \time 3/4 \stemDown c''2 c4 \\\
+\key bf \major \time 3/4 \stemDown c''2 c4 \\\ % Piccolo
 R2. \\\
-\stemDown <cs' a'>2) <cs a'>4( \\\
-bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\
-\stemUp a,4 \stemDown g' a-1 \\\
-R2. \\\
-R2. \\\
+\stemDown <cs' a'>2) <cs a'>4( \\\ % Oboe
+bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
+\stemUp a,4 \stemDown g' a-1 \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1996,24 +1994,26 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
+R2. \\\
+R2. \\\
+\stemUp a,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a'2 a4 \\\
+\stemUp a'2 a4 \\\ % Mandolin
 \key bf \major \stemUp g''8(->[ f)] e[ d] cs[ a] \\
-\stemDown s4 <cs e>-. <cs e>-. \\\
-c4\rest \stemUp <g a> <g a> \\\
-\stemUp a,4 d2\rest \\\
+\stemDown s4 <cs e>-. <cs e>-. \\\ % Violin
+c4\rest \stemUp <g a> <g a> \\\ % Viola
+\stemUp a,4 d2\rest \\\ % Cello
 s4 d,2\rest | %76
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
 R2. \\\
-\stemDown <a'' f'>2) <a f'>4 \\\
-bf'4\rest \stemUp <d, f a>-1 <f a>-1 \\\
-\clef "bass" \stemDown d,4 a'-1 d-1 \\\
+\stemDown <a'' f'>2) <a f'>4 \\\ % Oboe
+bf'4\rest \stemUp <d, f a>-1 <f a>-1 \\\ % Clarinet
+\clef "bass" \stemDown d,4 a'-1 d-1 \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2023,24 +2023,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
-\stemDown f'2 f4 \\\
+\stemDown f'2 f4 \\\ % Mandolin
 s4 \stemUp <a' a'>8(->[ <gs gs'>)-.] <a a'>[ <bf bf'>] \\
-bf'4\rest \stemDown <d, f>-. <d f>-. \\\
-c4\rest \stemUp a a \\\
-\clef "bass" \stemDown d,4 d2\rest \\\
+bf'4\rest \stemDown <d, f>-. <d f>-. \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\clef "bass" \stemDown d,4 d2\rest \\\ % Cello
 \clef "bass" \stemUp d,,4 d'2\rest | %77
 
 \key bf \major \time 3/4 R4 \\\
 R4 \\\
-\stemDown <a'' f'>4( <g e'> <f d'> \\\
-bf'4\rest \stemUp <d, g>-1 <f a>-1 \\\
-\stemDown d,4 a'-1 d-1 \\\
+\stemDown <a'' f'>4( <g e'> <f d'> \\\ % Oboe
+bf'4\rest \stemUp <d, g>-1 <f a>-1 \\\ % Clarinet
+\stemDown d,4 a'-1 d-1 \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2050,24 +2050,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
 R2. \\\
-\stemDown f'4 e d \\\
+\stemDown f'4 e d \\\ % Mandolin
 \key bf \major \stemUp <a' a'>8(->[ <bf bf'>)] <g g'>[ <a a'>] <f f'>[ <g g'>] \\
-\stemDown c4\rest <d g> <d f>-. \\\
-c4\rest \stemUp a a \\\
-\stemDown d,4 d2\rest \\\
+\stemDown c4\rest <d g> <d f>-. \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %78
 
 \key bf \major \time 3/4 R4 \\\
 R4 \\\
-\stemDown <g'' e'>2.~ \\\
-bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\
-\stemUp a,4 \stemDown g' a-1 \\\
+\stemDown <g'' e'>2.~ \\\ % Oboe
+bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
+\stemUp a,4 \stemDown g' a-1 \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2077,24 +2077,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
+\stemUp a,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown e'2.\<\< \\\
+\stemDown e'2.\<\< \\\ % Mandolin
 \stemUp <e e'>8[ <f f'>] <g g'>[ <f f'>] <e e'>[ <d d'>] \\
-g4\rest \stemDown <cs e>-. <cs e>-. \\\
-c4\rest \stemUp <g a> <g a> \\\
-\stemUp a,4 d2\rest \\\
+g4\rest \stemDown <cs e>-. <cs e>-. \\\ % Violin
+c4\rest \stemUp <g a> <g a> \\\ % Viola
+\stemUp a,4 d2\rest \\\ % Cello
 R4 | %79
 
 \key bf \major \time 3/4 R2. \\\
 R4 \\\
-\stemDown <g'' e'>2) bf,4\rest \\\
-bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\
-\stemUp a,4 \stemDown g' a-1 \\\
+\stemDown <g'' e'>2) bf,4\rest \\\ % Oboe
+bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
+\stemUp a,4 \stemDown g' a-1 \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2104,17 +2104,17 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
+\stemUp a,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown ef'2 bf4\rest \\\
+\stemDown ef'2 bf4\rest \\\ % Mandolin
 \stemUp <cs cs'>8[ <a a'>] <b b'>[ <cs cs'>] <e e'>[ <g g'>] \\
-ef,4\rest \stemDown <cs' e>-. <cs e>-. \\\
-c4\rest \stemUp <g a> <g a> \\\
-\stemUp a,4 d2\rest \\\
+ef,4\rest \stemDown <cs' e>-. <cs e>-. \\\ % Violin
+c4\rest \stemUp <g a> <g a> \\\ % Viola
+\stemUp a,4 d2\rest \\\ % Cello
 R4 | %80
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
@@ -2123,25 +2123,25 @@ R2. \\\
 R4 \\\
 \clef "bass" R2. \\\
 \clef "treble" bf'4\rest <a, c d fs>-. <c d fs a>-. \\
-s4 \stemDown <ef ef'>( <d d'> \\\
-\stemUp fs2( fs4 \\\
-\clef "bass" \stemDown d,2 d4\rest \\\
-\clef "bass" \stemUp d,,4\f d'2\rest \\\
+s4 \stemDown <ef ef'>( <d d'> \\\ % Horn in F
+\stemUp fs2( fs4 \\\ % Trumpet
+\clef "bass" \stemDown d,2 d4\rest \\\ % Trombone
+\clef "bass" \stemUp d,,4\f d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
-\clef "treble" bf'4\rest \stemUp fs8[ a] \stemDown c4 \\\
-\clef "bass" \stemDown d,8[ d'] d,2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
+\clef "treble" bf'4\rest \stemUp fs8[ a] \stemDown c4 \\\ % Harp 1
+\clef "bass" \stemDown d,8[ d'] d,2\rest \\\ % Harp 2
 R2. \\\
-\clef "treble" bf'4\rest \stemUp <a, c d fs>-1 <c d fs a>-1 \\\
+\clef "treble" bf'4\rest \stemUp <a, c d fs>-1 <c d fs a>-1 \\\ % Accordion 1
 R2. \\\
 R2. \\\
-\stemDown <d' fs>2.\f \\\
-\stemDown fs2\f~ fs4 \\\
-\clef "bass" d,4\rest \stemDown ef'( d) \\\
+\stemDown <d' fs>2.\f \\\ % Violin
+\stemDown fs2\f~ fs4 \\\ % Viola
+\clef "bass" d,4\rest \stemDown ef'( d) \\\ % Cello
 \clef "bass" \stemUp d,,2. | %81
 
 \key bf \major \time 3/4 R4 \\\
@@ -2150,105 +2150,105 @@ R4 \\\
 R4 \\\
 R4 \\\
 a''4\rest <a,, c d fs>-. <c d fs a>-. \\
-\stemDown <c c'> <bf bf'> <a a'> \\\
-\stemUp fs4 g a \\\
-\stemDown d,2 d4\rest \\\
-\stemUp d,,4\f d'2\rest \\\
+\stemDown <c c'> <bf bf'> <a a'> \\\ % Horn in F
+\stemUp fs4 g a \\\ % Trumpet
+\stemDown d,2 d4\rest \\\ % Trombone
+\stemUp d,,4\f d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <a, c d g>-1 <c d fs a>-1 \\\
+bf'4\rest \stemUp <a, c d g>-1 <c d fs a>-1 \\\ % Accordion 1
 R2. \\\
 R2. \\\
-\stemDown <d' fs>4( <e g> <fs a>) \\\
-\stemDown fs4( g a) \\\
-\stemDown c4( bf a) \\\
+\stemDown <d' fs>4( <e g> <fs a>) \\\ % Violin
+\stemDown fs4( g a) \\\ % Viola
+\stemDown c4( bf a) \\\ % Cello
 \stemUp d,,2. | %82
 
 \key bf \major \time 3/4 bf'4\rest s2 \\\
 R4 \\\
-bf'4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\
-bf'4\rest \tuplet 3/2 { <d f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\
-d,4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\
-\stemDown <g g'>2.~ \\ bf'4\rest \stemUp <bf, d f g>-. <d f g bf>-. \\\
-\stemDown bf'2.~ \\\
-\stemDown g2 d4\rest \\\
-\stemUp g,4 d'2\rest \\\
+bf'4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Oboe
+bf'4\rest \tuplet 3/2 { <d f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Clarinet
+d,4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Bassoon
+\stemDown <g g'>2.~ \\ bf'4\rest \stemUp <bf, d f g>-. <d f g bf>-. \\\ % Horn in F
+\stemDown bf'2.~ \\\ % Trumpet
+\stemDown g2 d4\rest \\\ % Trombone
+\stemUp g,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp g,4 d'2\rest \\\
-bf'4\rest \stemUp d,8[ f] \stemDown bf4 \\\
-\stemUp g,8[ g'] d2\rest \\\
+\stemUp g,4 d'2\rest \\\ % Piano 2
+bf'4\rest \stemUp d,8[ f] \stemDown bf4 \\\ % Harp 1
+\stemUp g,8[ g'] d2\rest \\\ % Harp 2
 R2. \\\
-bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\
+bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\ % Accordion 1
 R2. \\\
 R2. \\\
-\stemDown <g'' bf>2.~ \\\
-\stemDown bf'2.~ \\\
-\stemDown g2. \\\
+\stemDown <g'' bf>2.~ \\\ % Violin
+\stemDown bf'2.~ \\\ % Viola
+\stemDown g2. \\\ % Cello
 \stemUp g,2. | %83
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
-\tuplet 5/4 { <g'' bf>8) bf,\rest } s64. s1024. \tuplet 5/4 { <g' bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\
-\tuplet 5/4 { <g' bf>8) } bf8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef g> } s32. s128 s512. \\\
-\tuplet 5/4 { <g bf>8) } d8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\
+\tuplet 5/4 { <g'' bf>8) bf,\rest } s64. s1024. \tuplet 5/4 { <g' bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\ % Oboe
+\tuplet 5/4 { <g' bf>8) } bf8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef g> } s32. s128 s512. \\\ % Clarinet
+\tuplet 5/4 { <g bf>8) } d8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\ % Bassoon
 \stemDown <g g'>4 <a a'> <bf bf'> \\
-r4 \stemUp <bf d f g>-. <d f g bf>-. \\\
-\stemDown bf'2.) \\\
-\stemDown g2. \\\
-\stemUp g,4 s2 \\\
+r4 \stemUp <bf d f g>-. <d f g bf>-. \\\ % Horn in F
+\stemDown bf'2.) \\\ % Trumpet
+\stemDown g2. \\\ % Trombone
+\stemUp g,4 s2 \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g,2. \\\
+\stemDown g,2. \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\
+bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\ % Accordion 1
 R2. \\\
 R2. \\\
-\stemDown <g'' bf>2. \\\
-\stemDown bf'2. \\\
-\stemDown g4( a bf) \\\
+\stemDown <g'' bf>2. \\\ % Violin
+\stemDown bf'2. \\\ % Viola
+\stemDown g4( a bf) \\\ % Cello
 \stemUp g,2. | %84
 
-\key bf \major \time 3/4 \clef "treble" \stemDown c''8 bf,2\rest bf8\rest \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown c''8 bf,2\rest bf8\rest \\\ % Piccolo
 R2. \\\
-\stemDown <c' e>8) bf2\rest bf8\rest \\\
-\stemUp <c e>8) bf'2\rest bf8\rest \\\
-\clef "bass" \stemDown <c, e>8) d2\rest d8\rest \\\
+\stemDown <c' e>8) bf2\rest bf8\rest \\\ % Oboe
+\stemUp <c e>8) bf'2\rest bf8\rest \\\ % Clarinet
+\clef "bass" \stemDown <c, e>8) d2\rest d8\rest \\\ % Bassoon
 \clef "treble" a''4\rest \stemUp <g,, bf d e> <bf d e g>-. \\
-\stemDown <c c'>2 <c c'>4 \\\
-\stemDown <g' c e>2( <g c e>4 \\\
-\clef "bass" \stemUp c,2 d4\rest \\\
-\clef "bass" \stemUp c,,4 d'2\rest \\\
+\stemDown <c c'>2 <c c'>4 \\\ % Horn in F
+\stemDown <g' c e>2( <g c e>4 \\\ % Trumpet
+\clef "bass" \stemUp c,2 d4\rest \\\ % Trombone
+\clef "bass" \stemUp c,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
-\clef "treble" bf'4\rest \stemUp c,8[ e] \stemDown bf'4 \\\
-\clef "bass" \stemUp g,8[ g'] d2\rest \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
+\clef "treble" bf'4\rest \stemUp c,8[ e] \stemDown bf'4 \\\ % Harp 1
+\clef "bass" \stemUp g,8[ g'] d2\rest \\\ % Harp 2
 R2. \\\
-\clef "treble" bf'4\rest \stemUp <g, bf d e>-1 <bf d e g>-1 \\\
+\clef "treble" bf'4\rest \stemUp <g, bf d e>-1 <bf d e g>-1 \\\ % Accordion 1
 \clef "bass" R2. \\\
 \clef "treble" R2. \\\
-\stemDown <c' e>2. \\\
-\stemDown e2~ e4 \\\
-\clef "bass" \stemDown c2. \\\
+\stemDown <c' e>2. \\\ % Violin
+\stemDown e2~ e4 \\\ % Viola
+\clef "bass" \stemDown c2. \\\ % Cello
 \clef "bass" R2. | %85
 
 \key bf \major \time 3/4 R2. \\\
@@ -2257,359 +2257,359 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown <c c'>4( <d d'> <e e'> \\
-s4 \stemUp <g bf d f>4 <bf d e g>-. \\\
-\stemDown <g' c e>4 <a d f> <bf e g> \\\
-\stemUp c,2 d4\rest \\\
-\stemUp c,,2. \\\
+s4 \stemUp <g bf d f>4 <bf d e g>-. \\\ % Horn in F
+\stemDown <g' c e>4 <a d f> <bf e g> \\\ % Trumpet
+\stemUp c,2 d4\rest \\\ % Trombone
+\stemUp c,,2. \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c,, c'>2. \\\
+\stemUp <c,, c'>2. \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <g, bf d f>-1 <bf d e g>-1 \\\
+bf'4\rest \stemUp <g, bf d f>-1 <bf d e g>-1 \\\ % Accordion 1
 R2. \\\
 R2. \\\
-\stemDown <c' e>4( <d f> <e g>) \\\
-\stemDown e4( f g) \\\
-\stemDown c4( d e) \\\
+\stemDown <c' e>4( <d f> <e g>) \\\ % Violin
+\stemDown e4( f g) \\\ % Viola
+\stemDown c4( d e) \\\ % Cello
 \stemUp c,,2. | %86
 
-\key bf \major \time 3/4 bf'4\rest s2 \\\
+\key bf \major \time 3/4 bf'4\rest \tuplet 3/2 { <e'' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\
 R2. \\\
-bf'4\rest \tuplet 3/2 { <e' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\
-bf'4\rest \tuplet 3/2 { <e g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\
-d,4\rest \tuplet 3/2 { <e' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\
+bf'4\rest \tuplet 3/2 { <e' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\ % Oboe
+bf'4\rest \tuplet 3/2 { <e g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\ % Clarinet
+d,4\rest \tuplet 3/2 { <e' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\ % Bassoon
 a''4\rest \stemUp <a,, c e g>-. <a c e f>-. \\
-\stemDown <c c'>2.) \\\
-\stemDown <c' e a>2.~ \\\
-\stemDown f,2 d4\rest \\\
-\stemUp f,,4 d'2\rest \\\
+\stemDown <c c'>2.) \\\ % Horn in F
+\stemDown <c' e a>2.~ \\\ % Trumpet
+\stemDown f,2 d4\rest \\\ % Trombone
+\stemUp f,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp f,,4 d'2\rest \\\
-bf'4\rest \stemUp a,8[ c] e4 \\\
-\stemUp f,,8[ f'] d2\rest \\\
+\stemUp f,,4 d'2\rest \\\ % Piano 2
+bf'4\rest \stemUp a,8[ c] e4 \\\ % Harp 1
+\stemUp f,,8[ f'] d2\rest \\\ % Harp 2
 R2. \\\
-bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\
+bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\ % Accordion 1
 R2. \\\
 R4 \\\
-\stemDown <e' a>2.~ \\\
-\stemDown a'2.~ \\\
-\stemDown e2. \\\
+\stemDown <e' a>2.~ \\\ % Violin
+\stemDown a'2.~ \\\ % Viola
+\stemDown e2. \\\ % Cello
 \stemUp f,,2. | %87
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown <a''' c>8 r8 \tuplet 3/2 { <a c>8([ <gs b> <g bf>8] } \tuplet 3/2 { <f a>[ <e g> <d f>8] } \\\
 R2. \\\
-\stemDown <a'' c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\
-\stemDown <a' c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\
-\stemDown <a c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\
-\stemDown <c c'>4 g'( f \\\
-\stemDown <c' e a>2.) \\\
-\stemDown f,2 s4 \\\
-\stemUp f,,4 d'2\rest \\\
-R2. \\\
-R2. \\\
+\stemDown <a'' c>8 r8 \tuplet 3/2 { <a c>8([ <gs b> <g bf>8] } \tuplet 3/2 { <f a>[ <e g> <d f>8] } \\\ % Oboe
+\stemDown <a' c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\ % Clarinet
+\stemDown <a c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\ % Bassoon
+\stemDown <c c'>4 g'( f \\\ % Horn in F
+\stemDown <c' e a>2.) \\\ % Trumpet
+\stemDown f,2 s4 \\\ % Trombone
+\stemUp f,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp f,,4 d'2\rest \\\
+R2. \\\
+R2. \\\
+\stemUp f,,4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\
+bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\ % Accordion 1
 R2. \\\
-bf'4\rest \stemDown g' f \\\
-\stemDown <e' a>2. \\\
-\stemDown a'2.\> \\\
-\stemDown c2( a4) \\\
+bf'4\rest \stemDown g' f \\\ % Mandolin
+\stemDown <e' a>2. \\\ % Violin
+\stemDown a'2.\> \\\ % Viola
+\stemDown c2( a4) \\\ % Cello
 \stemUp f,,2. | %88
 
-\key bf \major \time 3/4 \stemUp c''8 bf2\rest bf8\rest \\\
+\key bf \major \time 3/4 \stemUp c''8 bf2\rest bf8\rest \\\ % Piccolo
 R2. \\\
-\stemDown <c' e>8) bf2\rest bf8\rest \\\
-\stemUp <c e>8) bf'\rest <d, f a>4-1 <d f a>-1 \\\
-\stemDown <c, e>8) d\rest b'4-1 b-1 \\\
-\stemUp e4 ds e \\\
-R2. \\\
-R2. \\\
-\stemUp b,4 d2\rest \\\
+\stemDown <c' e>8) bf2\rest bf8\rest \\\ % Oboe
+\stemUp <c e>8) bf'\rest <d, f a>4-1 <d f a>-1 \\\ % Clarinet
+\stemDown <c, e>8) d\rest b'4-1 b-1 \\\ % Bassoon
+\stemUp e4 ds e \\\ % Horn in F
 R2. \\\
 R2. \\\
+\stemUp b,4 d2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp b,4 d2\rest \\\
+R2. \\\
+R2. \\\
+\stemUp b,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <b, d f a>-1 <b d f a>-1 \\\
+bf'4\rest \stemUp <b, d f a>-1 <b d f a>-1 \\\ % Accordion 1
 R2. \\\
-\stemDown e'4 ds e \\\
-bf'4\rest \stemUp <d, f a> <d f a> \\\
-c4\rest \stemUp b-. b \\\
-\stemDown b2.~( \\\
+\stemDown e'4 ds e \\\ % Mandolin
+bf'4\rest \stemUp <d, f a> <d f a> \\\ % Violin
+c4\rest \stemUp b-. b \\\ % Viola
+\stemDown b2.~( \\\ % Cello
 \stemUp b,4 d2\rest | %89
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <b, d f>-1 <b d f>-1 \\\
-\clef "bass" \stemDown e,4 gs-1 gs \\\
-\clef "treble" \stemUp g'4 f e \\\
+bf'4\rest \stemUp <b, d f>-1 <b d f>-1 \\\ % Clarinet
+\clef "bass" \stemDown e,4 gs-1 gs \\\ % Bassoon
+\clef "treble" \stemUp g'4 f e \\\ % Horn in F
 R2. \\\
 \clef "bass" R2. \\\
-\clef "bass" \stemUp e,,4 d'2\rest \\\
+\clef "bass" \stemUp e,,4 d'2\rest \\\ % Tuba
 R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \stemUp <e,, e'>4 d'2\rest \\\
+\clef "bass" \stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "treble" bf'4\rest \stemUp <gs, b d f>-1 <gs b d f>-1 \\\
+\clef "treble" bf'4\rest \stemUp <gs, b d f>-1 <gs b d f>-1 \\\ % Accordion 1
 \clef "bass" R2. \\\
-\clef "treble" \stemDown g''4 f e \\\
-bf'4\rest \stemUp <b, d f> <b d f> \\\
-c4\rest \stemUp gs gs \\\
-\clef "bass" \stemDown b2 gs4) \\\
+\clef "treble" \stemDown g''4 f e \\\ % Mandolin
+bf'4\rest \stemUp <b, d f> <b d f> \\\ % Violin
+c4\rest \stemUp gs gs \\\ % Viola
+\clef "bass" \stemDown b2 gs4) \\\ % Cello
 \clef "bass" \stemUp e,,4 d'2\rest | %90
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <a, cs e>-1-1 <a cs e>-1-1 \\\
-\stemUp a,4 \stemDown g' g \\\
-\stemUp d4 cs d \\\
+bf'4\rest \stemUp <a, cs e>-1-1 <a cs e>-1-1 \\\ % Clarinet
+\stemUp a,4 \stemDown g' g \\\ % Bassoon
+\stemUp d4 cs d \\\ % Horn in F
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemUp a,4 d2\rest \\\
+\stemUp a,4 d2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\
 R2. \\\
-\stemDown d'4 c d \\\
-bf'4\rest \stemUp <a, cs e> <a cs e> \\\
-c4\rest \stemUp g g \\\
-\stemDown a2. \\\
+R2. \\\
+\stemUp a,4 d2\rest \\\ % Piano 2
+R2. \\\
+R2. \\\
+R2. \\\
+bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\ % Accordion 1
+R2. \\\
+\stemDown d'4 c d \\\ % Mandolin
+bf'4\rest \stemUp <a, cs e> <a cs e> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemDown a2. \\\ % Cello
 \stemUp a,4 d2\rest | %91
 
 \key bf \major \time 3/4 R4 \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <a, cs e>-1-1 <a cs e>-1-1 \\\
-\stemUp a,4 \stemDown g' g \\\
-\stemUp e2 <a, a'>4 \\\
+bf'4\rest \stemUp <a, cs e>-1-1 <a cs e>-1-1 \\\ % Clarinet
+\stemUp a,4 \stemDown g' g \\\ % Bassoon
+\stemUp e2 <a, a'>4 \\\ % Horn in F
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
+\stemUp a,4 d2\rest \\\ % Tuba
 R2. \\\
 R4 \\\
 R4 \\\
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
+\stemUp a,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\
+bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\ % Accordion 1
 R2. \\\
-\stemDown e'2 a4 \\\
-bf'4\rest \stemUp <a, cs e> <a cs e> \\\
-c4\rest \stemUp g g \\\
-\stemDown g2( f4) \\\
+\stemDown e'2 a4 \\\ % Mandolin
+bf'4\rest \stemUp <a, cs e> <a cs e> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemDown g2( f4) \\\ % Cello
 \stemUp a,4 d2\rest | %92
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <ef, g c>-1 <ef g bf>-1 \\\
-\stemUp c,4 \stemDown d'-1 d \\\
-\stemUp <c c'>2 <bf bf'>4 \\\
+bf'4\rest \stemUp <ef, g c>-1 <ef g bf>-1 \\\ % Clarinet
+\stemUp c,4 \stemDown d'-1 d \\\ % Bassoon
+\stemUp <c c'>2 <bf bf'>4 \\\ % Horn in F
 R2. \\\
 R2. \\\
-\stemUp c,,4 d'2\rest \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
+\stemUp c,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <d, ef g c>-1 <d ef g bf>-1 \\\
 R2. \\\
-\stemDown c''2 bf4 \\\
-bf'4\rest \stemUp <ef, g c> <ef g bf> \\\
-c4\rest \stemDown d d \\\
-\stemDown ef,4( g d') \\\
+R2. \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
+R2. \\\
+R2. \\\
+R2. \\\
+bf'4\rest \stemUp <d, ef g c>-1 <d ef g bf>-1 \\\ % Accordion 1
+R2. \\\
+\stemDown c''2 bf4 \\\ % Mandolin
+bf'4\rest \stemUp <ef, g c> <ef g bf> \\\ % Violin
+c4\rest \stemDown d d \\\ % Viola
+\stemDown ef,4( g d') \\\ % Cello
 R2. | %93
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <ef, g a>-1-1 <d ef g>-1 \\\
-\stemUp c,4 \stemDown d' bf-1 \\\
-\stemUp <a a'>2 <g g'>4 \\\
+bf'4\rest \stemUp <ef, g a>-1-1 <d ef g>-1 \\\ % Clarinet
+\stemUp c,4 \stemDown d' bf-1 \\\ % Bassoon
+\stemUp <a a'>2 <g g'>4 \\\ % Horn in F
 R2. \\\
 R2. \\\
-\stemUp c,,4 d'2\rest \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\
+\stemUp c,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <d, ef g a>-1 <bf d ef g>-1 \\\
+R2. \\\
+R2. \\\
+\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
+R2. \\\
+R2. \\\
+R2. \\\
+bf'4\rest \stemUp <d, ef g a>-1 <bf d ef g>-1 \\\ % Accordion 1
 c,,2\rest s4 \\\
-\stemDown a''2 g4 \\\
-bf'4\rest \stemUp <ef, g a> <d ef g> \\\
-c4\rest \stemDown d-. bf \\\
-\stemDown c2( bf4) \\\
+\stemDown a''2 g4 \\\ % Mandolin
+bf'4\rest \stemUp <ef, g a> <d ef g> \\\ % Violin
+c4\rest \stemDown d-. bf \\\ % Viola
+\stemDown c2( bf4) \\\ % Cello
 \stemUp c,,4 d'2\rest | %94
 
 \key bf \major \time 3/4 \tempo 4=185 bf'4\rest s2 \\\
 bf'4\rest s2 \\\
-bf'4\rest \tuplet 3/2 { <a' c>8([ <bf d> <a c>] } \stemDown <g bf>4) \\\
-bf'4\rest \stemDown <a' c>-_ <g bf> \\\
-\stemDown d,4 <f a>-_ <g bf> \\\
-\stemUp <fs, fs'>8[ <a a'>] <d, d'>2~ \\\
-bf4\rest \stemUp <a' c>-_ <g bf> \\\
+bf'4\rest \tuplet 3/2 { <a' c>8([ <bf d> <a c>] } \stemDown <g bf>4) \\\ % Oboe
+bf'4\rest \stemDown <a' c>-_ <g bf> \\\ % Clarinet
+\stemDown d,4 <f a>-_ <g bf> \\\ % Bassoon
+\stemUp <fs, fs'>8[ <a a'>] <d, d'>2~ \\\ % Horn in F
+bf4\rest \stemUp <a' c>-_ <g bf> \\\ % Trumpet
 \stemDown d,2-> \\
-\stemUp s4 <fs, a>- <g bf> \\\
-\stemUp d,,4 d'2\rest \\\
-\stemUp d,,2.\f \\\
+\stemUp s4 <fs, a>- <g bf> \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
+\stemUp d,,2.\f \\\ % Timpani
 R4 \\\
 R4 \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>2 d'4\rest \\\
+\stemUp <d,, d'>2 d'4\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\
-d,4\rest \stemDown <f a> <g bf> \\\
-\stemDown f'8[ a] d,2( \\\
-bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\
-c4\rest \stemDown <a a'> <bf g'> \\\
+bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\ % Accordion 1
+d,4\rest \stemDown <f a> <g bf> \\\ % Accordion 2
+\stemDown f'8[ a] d,2( \\\ % Mandolin
+bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\ % Violin
+c4\rest \stemDown <a a'> <bf g'> \\\ % Viola
 \stemUp a4~ a-_ bf-. \\
-\stemDown s4 fs,-_ g-. \\\
+\stemDown s4 fs,-_ g-. \\\ % Cello
 \stemUp d,,2 d'4\rest | %95
 
 \key bf \major \time 3/4 \tempo 4=180 bf'4\rest s2 \\\
 R2. \\\
-bf'4\rest \tuplet 3/2 { <g' bf>8[ <a c>( <g bf>] } \stemDown <f a>4) \\\
-bf'4\rest \stemDown <g' bf> <fs a> \\\
-\stemDown d,4 <g bf> <a c> \\\
-\stemUp <d, d'>2.~ \\\
-bf'4\rest \stemUp <g bf>-_ <fs a> \\\
+bf'4\rest \tuplet 3/2 { <g' bf>8[ <a c>( <g bf>] } \stemDown <f a>4) \\\ % Oboe
+bf'4\rest \stemDown <g' bf> <fs a> \\\ % Clarinet
+\stemDown d,4 <g bf> <a c> \\\ % Bassoon
+\stemUp <d, d'>2.~ \\\ % Horn in F
+bf'4\rest \stemUp <g bf>-_ <fs a> \\\ % Trumpet
 \stemDown d,2-> \\
-\stemUp s4 <g bf> <a c> \\\
-\stemUp d,,4 d'2\rest \\\
-\stemUp d,,2. \\\
+\stemUp s4 <g bf> <a c> \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
+\stemUp d,,2. \\\ % Timpani
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>2 d'4\rest \\\
+\stemUp <d,, d'>2 d'4\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <g bf>-_ <fs a> \\\
-d,4\rest \stemDown <g bf> <a c> \\\
-\stemDown d'2. \\\
-bf'4\rest \stemUp <g bf>-_ <fs a> \\\
-c4\rest \stemDown <bf g'> <c fs> \\\
-d,4\rest \stemDown <g bf> <a c> \\\
+bf'4\rest \stemUp <g bf>-_ <fs a> \\\ % Accordion 1
+d,4\rest \stemDown <g bf> <a c> \\\ % Accordion 2
+\stemDown d'2. \\\ % Mandolin
+bf'4\rest \stemUp <g bf>-_ <fs a> \\\ % Violin
+c4\rest \stemDown <bf g'> <c fs> \\\ % Viola
+d,4\rest \stemDown <g bf> <a c> \\\ % Cello
 \stemUp d,,2 d'4\rest | %96
 
 \key bf \major \time 3/4 \clef "treble" bf'4\rest s2 \\\
 R4 \\\
-bf'4\rest \tuplet 3/2 { <ef g>8([ <fs a> <ef g>] } \stemDown <d fs>4) \\\
-bf'4\rest \stemDown <ef g> <d fs> \\\
-\clef "bass" \stemDown d,4 <a' cs> <bf d> \\\
-\clef "treble" \stemUp <d, d'>2.~ \\\
-bf'4\rest \stemUp <ef, g> <d fs> \\\
+bf'4\rest \tuplet 3/2 { <ef g>8([ <fs a> <ef g>] } \stemDown <d fs>4) \\\ % Oboe
+bf'4\rest \stemDown <ef g> <d fs> \\\ % Clarinet
+\clef "bass" \stemDown d,4 <a' cs> <bf d> \\\ % Bassoon
+\clef "treble" \stemUp <d, d'>2.~ \\\ % Horn in F
+bf'4\rest \stemUp <ef, g> <d fs> \\\ % Trumpet
 \clef "bass" bf4\rest \stemUp <a cs> <bf d> \\
-\stemDown d,2-> g,4\rest \\\
-\clef "bass" \stemUp d,,4 d'2\rest \\\
-\stemUp d,,2. \\\
+\stemDown d,2-> g,4\rest \\\ % Trombone
+\clef "bass" \stemUp d,,4 d'2\rest \\\ % Tuba
+\stemUp d,,2. \\\ % Timpani
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>2 d'4\rest \\\
+\stemUp <d,, d'>2 d'4\rest \\\ % Piano 2
 \clef "treble" R4 \\\
 R2. \\\
 R4 \\\
-bf'4\rest \stemUp <ef, g> <d fs> \\\
-\clef "bass" d,4\rest \stemDown <a' cs> bf \\\
-\clef "treble" \stemDown d'2.) \\\
-bf'4\rest \stemUp g fs \\\
-c4\rest \stemDown ef-_ d \\\
-\clef "bass" d,4\rest \stemDown <a' cs> <bf d> \\\
+bf'4\rest \stemUp <ef, g> <d fs> \\\ % Accordion 1
+\clef "bass" d,4\rest \stemDown <a' cs> bf \\\ % Accordion 2
+\clef "treble" \stemDown d'2.) \\\ % Mandolin
+bf'4\rest \stemUp g fs \\\ % Violin
+c4\rest \stemDown ef-_ d \\\ % Viola
+\clef "bass" d,4\rest \stemDown <a' cs> <bf d> \\\ % Cello
 \clef "bass" \stemUp d,,2 d'4\rest | %97
 
 \key bf \major \time 3/4 bf'4\rest s2 \bar "||" \\\
 R2. \\\
-bf'4\rest \tuplet 3/2 { ef8(\<[ fs ef] } \stemDown d4)-. \bar "||" \\\
-bf'4\rest \stemDown <c ef>-_ <a d>-. \bar "||" \\\
-\stemDown d,4 <g a> <f bf>-! \bar "||" \\\
-\stemUp <d, d'>2. \bar "||" \\\
-bf'4\rest \stemUp <c, ef> <a d> \bar "||" \\\
+bf'4\rest \tuplet 3/2 { ef8(\<[ fs ef] } \stemDown d4)-. \bar "||" \\\ % Oboe
+bf'4\rest \stemDown <c ef>-_ <a d>-. \bar "||" \\\ % Clarinet
+\stemDown d,4 <g a> <f bf>-! \bar "||" \\\ % Bassoon
+\stemUp <d, d'>2. \bar "||" \\\ % Horn in F
+bf'4\rest \stemUp <c, ef> <a d> \bar "||" \\\ % Trumpet
 bf4\rest \stemUp <g a> <fs bf> \bar "||" \\
-\stemDown d,2-> g,4\rest \bar "||" \\\
-\stemUp d,,4 d'2\rest \bar "||" \\\
-\stemUp d,,2.\< \bar "||" \\\
+\stemDown d,2-> g,4\rest \bar "||" \\\ % Trombone
+\stemUp d,,4 d'2\rest \bar "||" \\\ % Tuba
+\stemUp d,,2.\< \bar "||" \\\ % Timpani
 R2. \\\
-c4\rest \stemUp c2 \bar "||" \\\
+c4\rest \stemUp c2 \bar "||" \\\ % Snare Drum
 R2. \\\
 R2. \\\
-\stemUp <d,, d'>2 d'4\rest \bar "||" \\\
+\stemUp <d,, d'>2 d'4\rest \bar "||" \\\ % Piano 2
 R2. \bar "||" \\\
-\xNote d,2\< \xNote g'4:32\! \bar "||" \\\
+\xNote d,2\< \xNote g'4:32\! \bar "||" \\\ % Harp 2
 R2. \bar "||" \\\
-bf'4\rest \stemUp <c, ef> <bf d> \bar "||" \\\
-d,4\rest \stemDown <g a> <fs a>-! \bar "||" \\\
+bf'4\rest \stemUp <c, ef> <bf d> \bar "||" \\\ % Accordion 1
+d,4\rest \stemDown <g a> <fs a>-! \bar "||" \\\ % Accordion 2
 R4 \bar "||" \\\
-\stemUp d4( g \stemDown bf) \bar "||" \\\
-\stemUp d,4( g bf) \bar "||" \\\
-\stemDown d,4( g bf) \bar "||" \\\
+\stemUp d4( g \stemDown bf) \bar "||" \\\ % Violin
+\stemUp d,4( g bf) \bar "||" \\\ % Viola
+\stemDown d,4( g bf) \bar "||" \\\ % Cello
 \stemUp d,,2. \bar "||" | %98
 
 \key bf \major \time 3/4 \clef "treble" \tempo 4=176 bf'4\rest s2 \\\
 R2. \\\
-bf'4\rest \stemDown <g' bf>8([ <f a>] <g bf>[ <a c>] \\\
-bf'4\rest \stemUp <g bf>8([ <fs a>] <g bf>[ <a c>] \\\
+bf'4\rest \stemDown <g' bf>8([ <f a>] <g bf>[ <a c>] \\\ % Oboe
+bf'4\rest \stemUp <g bf>8([ <fs a>] <g bf>[ <a c>] \\\ % Clarinet
 \clef "bass" \stemDown c,4 g2\rest \\
-a4\rest \stemUp <g bf>8([ <f a>] <g bf>[ <a c>] \\\
-\clef "treble" bf'4\rest \stemUp <bf, d ef g>-1 <bf d ef g>-1 \\\
-bf'4\rest \stemUp <d, ef g>-1 <d ef g>-1 \\\
-\clef "bass" \stemUp c,4\mp \stemDown <g' bf>-1 <g bf>-1 \\\
-\clef "bass" \stemUp c,,4\f d'2\rest \\\
-\stemUp c,,2.->\f \\\
+a4\rest \stemUp <g bf>8([ <f a>] <g bf>[ <a c>] \\\ % Bassoon
+\clef "treble" bf'4\rest \stemUp <bf, d ef g>-1 <bf d ef g>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, ef g>-1 <d ef g>-1 \\\ % Trumpet
+\clef "bass" \stemUp c,4\mp \stemDown <g' bf>-1 <g bf>-1 \\\ % Trombone
+\clef "bass" \stemUp c,,4\f d'2\rest \\\ % Tuba
+\stemUp c,,2.->\f \\\ % Timpani
 \clef "treble" R2. \\\
-\stemUp c4 c c \\\
-\stemUp c2. \\\
+\stemUp c4 c c \\\ % Snare Drum
+\stemUp c2. \\\ % Cymbal
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2618,24 +2618,24 @@ R2. \\\
 R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
-\clef "treble" \stemDown d'2\f~ d4 \\\
-\stemDown d2\f~ d4 \\\
-\clef "bass" \stemDown d2\f~ d4 \\\
+\clef "treble" \stemDown d'2\f~ d4 \\\ % Violin
+\stemDown d2\f~ d4 \\\ % Viola
+\clef "bass" \stemDown d2\f~ d4 \\\ % Cello
 \clef "bass" R2. | %99
 
 \key bf \major \time 3/4 s8 bf'2\rest bf8\rest \\\
 R2. \\\
-\stemDown <f' a>8) bf,2\rest bf8\rest \\\
-\stemUp <fs a>8) bf2\rest bf8\rest \\\
+\stemDown <f' a>8) bf,2\rest bf8\rest \\\ % Oboe
+\stemUp <fs a>8) bf2\rest bf8\rest \\\ % Clarinet
 \stemDown d,4 s2 \\
-\stemUp <f, a>8 g,2\rest a'8\rest \\\
-bf'4\rest \stemUp <bf, c d fs>4 s \\\
-bf'4\rest \stemUp <c, d fs> <c d fs> \\\
-\stemDown d,4\mp \stemUp <f bf> <f a> \\\
-\stemUp d,,4 s2 \\\
+\stemUp <f, a>8 g,2\rest a'8\rest \\\ % Bassoon
+bf'4\rest \stemUp <bf, c d fs>4 s \\\ % Horn in F
+bf'4\rest \stemUp <c, d fs> <c d fs> \\\ % Trumpet
+\stemDown d,4\mp \stemUp <f bf> <f a> \\\ % Trombone
+\stemUp d,,4 s2 \\\ % Tuba
 R2. \\\
 R2. \\\
-s8 \stemUp c4 c s8 \\\
+s8 \stemUp c4 c s8 \\\ % Snare Drum
 c4\rest s2 \\\
 R2. \\\
 R2. \\\
@@ -2645,24 +2645,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4( bf \stemUp a) \\\
-\stemDown c4( \stemUp bf a) \\\
-\stemDown c4( bf a) \\\
+\stemDown c'4( bf \stemUp a) \\\ % Violin
+\stemDown c4( \stemUp bf a) \\\ % Viola
+\stemDown c4( bf a) \\\ % Cello
 \stemUp d,,2. | %100
 
-\key bf \major \time 3/4 bf'4\rest \stemDown bf'8[ \stemUp a \stemDown bf[ c] \\\
+\key bf \major \time 3/4 bf'4\rest \stemDown bf'8[ \stemUp a \stemDown bf[ c] \\\ % Piccolo
 R2. \\\
-bf'4\rest \stemDown <bf g'>8([ <a f'>] <bf g'>[ <c a'>] \\\
-bf'4\rest \stemUp <bf, g'>8([ <a f'>] <bf g'>[ <c a'>] \\\
+bf'4\rest \stemDown <bf g'>8([ <a f'>] <bf g'>[ <c a'>] \\\ % Oboe
+bf'4\rest \stemUp <bf, g'>8([ <a f'>] <bf g'>[ <c a'>] \\\ % Clarinet
 \stemDown g,4 c,2\rest \\
-a4\rest \stemUp <bf, g'>8([ <a f'>] <bf g'>[ <c a'>] \\\
-bf'4\rest \stemUp <a, bf d f>-1 <a bf d f>-1 \\\
-bf'4\rest \stemUp <bf, d f>-1 <bf d f>-1 \\\
-\stemUp g,4 \stemDown <g' a>-1 <g a>-1 \\\
-\stemUp g,4 d'2\rest \\\
+a4\rest \stemUp <bf, g'>8([ <a f'>] <bf g'>[ <c a'>] \\\ % Bassoon
+bf'4\rest \stemUp <a, bf d f>-1 <a bf d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <bf, d f>-1 <bf d f>-1 \\\ % Trumpet
+\stemUp g,4 \stemDown <g' a>-1 <g a>-1 \\\ % Trombone
+\stemUp g,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R4 \\\
 R2. \\\
 R2. \\\
@@ -2672,24 +2672,24 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown bf'2. \\\
-\stemUp bf2. \\\
-\stemDown bf2. \\\
+\stemDown bf'2. \\\ % Violin
+\stemUp bf2. \\\ % Viola
+\stemDown bf2. \\\ % Cello
 \stemUp g,2. | %101
 
-\key bf \major \time 3/4 \stemDown bf''8 bf,2\rest bf8\rest \\\
+\key bf \major \time 3/4 \stemDown bf''8 bf,2\rest bf8\rest \\\ % Piccolo
 R2. \\\
-\stemDown <bf' g'>8) bf2\rest bf8\rest \\\
-\stemUp <bf g'>8) bf'2\rest bf8\rest \\\
+\stemDown <bf' g'>8) bf2\rest bf8\rest \\\ % Oboe
+\stemUp <bf g'>8) bf'2\rest bf8\rest \\\ % Clarinet
 \stemDown g,4 \tuplet 4/3 { g2\rest } a'8\rest \\
-\stemUp <bf, g'>8 a'2\rest s8 \\\
-bf'4\rest \stemUp <g, bf d f>-1 <g bf d f>-1 \\\
-bf'4\rest \stemUp <bf, d f>-1 <bf d f>-1-1 \\\
-\stemUp g,4 \stemDown g'-1 <a bf> \\\
-\stemUp g,4 d'2\rest \\\
+\stemUp <bf, g'>8 a'2\rest s8 \\\ % Bassoon
+bf'4\rest \stemUp <g, bf d f>-1 <g bf d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <bf, d f>-1 <bf d f>-1-1 \\\ % Trumpet
+\stemUp g,4 \stemDown g'-1 <a bf> \\\ % Trombone
+\stemUp g,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R4 \\\
 R2. \\\
 R2. \\\
@@ -2699,51 +2699,51 @@ R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
-\stemUp g'4( \stemDown bf d) \\\
-\stemUp g4( bf \stemDown d) \\\
-\stemDown g4( bf d) \\\
+\stemUp g'4( \stemDown bf d) \\\ % Violin
+\stemUp g4( bf \stemDown d) \\\ % Viola
+\stemDown g4( bf d) \\\ % Cello
 \stemUp g,2. | %102
 
 \key bf \major \time 3/4 bf'4\rest s2 \\\
 R2. \\\
-bf'4\rest \stemDown <c' ef>8([ <b d>] <c ef>[ <d f>] \\\
-bf'4\rest \stemDown <c ef>8([ <b d>] <c ef>[ <d f>] \\\
+bf'4\rest \stemDown <c' ef>8([ <b d>] <c ef>[ <d f>] \\\ % Oboe
+bf'4\rest \stemDown <c ef>8([ <b d>] <c ef>[ <d f>] \\\ % Clarinet
 a4\rest \stemUp <c ef>8([ <b d>] <c ef>[ <d f>] \\
-\stemDown c,4 g2\rest \\\
-bf'4\rest \stemUp <bf, d ef g>-1 <bf d ef g>-1 \\\
-bf'4\rest \stemUp <d, ef g>-1 <d ef g>-1 \\\
-\stemUp c,4 \stemDown <ef bf'>-1 <ef bf'>-1 \\\
-\stemUp c,,4 d'2\rest \\\
+\stemDown c,4 g2\rest \\\ % Bassoon
+bf'4\rest \stemUp <bf, d ef g>-1 <bf d ef g>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, ef g>-1 <d ef g>-1 \\\ % Trumpet
+\stemUp c,4 \stemDown <ef bf'>-1 <ef bf'>-1 \\\ % Trombone
+\stemUp c,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''2~ g4 \\\
-\stemDown g'2~ g4 \\\
-\stemDown g'2~ g4 \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemDown g''2~ g4 \\\ % Violin
+\stemDown g'2~ g4 \\\ % Viola
+\stemDown g'2~ g4 \\\ % Cello
 \stemUp d,,2. | %103
 
 \key c \major \time 3/4 b'4\rest s2 \\\
 R4 \\\
-\stemDown <c'' ef>8) bf,2\rest bf8\rest \\\
-\stemDown <c' ef>8) bf2\rest bf8\rest \\\
+\stemDown <c'' ef>8) bf,2\rest bf8\rest \\\ % Oboe
+\stemDown <c' ef>8) bf2\rest bf8\rest \\\ % Clarinet
 \stemUp <c ef>8) \tuplet 8/5 { a2\rest } s4 s16 \\
-\stemDown f,4 s2 \\\
-s4 s16. \stemUp <a c ef f>4-1 s8 s32 \\\
-s4 s16. \stemUp <c ef f>4-1 s8 s32 \\\
-s4. s16 \tuplet 8/5 { <f, a>4-1 <f a>-1 } \\\
-\stemUp f,,4 s2 \\\
-\stemDown f,4 s2 \\\
+\stemDown f,4 s2 \\\ % Bassoon
+s4 s16. \stemUp <a c ef f>4-1 s8 s32 \\\ % Horn in F
+s4 s16. \stemUp <c ef f>4-1 s8 s32 \\\ % Trumpet
+s4. s16 \tuplet 8/5 { <f, a>4-1 <f a>-1 } \\\ % Trombone
+\stemUp f,,4 s2 \\\ % Tuba
+\stemDown f,4 s2 \\\ % Timpani
 bf'4\rest s2 \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 bf'4\rest s2 \\\
 R2. \\\
 R2. \\\
@@ -2753,52 +2753,52 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''4( f ef) \\\
-\stemDown g'4( f ef) \\\
-\stemDown g'4( f ef) \\\
+\stemDown g''4( f ef) \\\ % Violin
+\stemDown g'4( f ef) \\\ % Viola
+\stemDown g'4( f ef) \\\ % Cello
 \stemUp f,,2. | %104
 
 \key bf \major \time 3/4 bf'4\rest s2 \\\
 R2. \\\
-bf'4\rest \stemDown <bf' d>8([ <a c>] <bf d>[ <c ef>)] \\\
-bf'4\rest \stemDown <bf d>8([ <a c>] <bf d>[ <c ef>)] \\\
+bf'4\rest \stemDown <bf' d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Oboe
+bf'4\rest \stemDown <bf d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Clarinet
 a4\rest \stemUp <bf d>8([ <a c>] <bf d>[ <c ef>)] \\
-\stemDown bf,4 g2\rest \\\
-bf'4\rest \stemUp <a, d f>-1 <a d f>-1 \\\
-bf'4\rest \stemUp <d, f>-1 <d f>-1 \\\
-\stemUp bf,4 \stemDown <f' a>-1 <f a>-1 \\\
-\stemUp bf,,4 d'2\rest \\\
+\stemDown bf,4 g2\rest \\\ % Bassoon
+bf'4\rest \stemUp <a, d f>-1 <a d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, f>-1 <d f>-1 \\\ % Trumpet
+\stemUp bf,4 \stemDown <f' a>-1 <f a>-1 \\\ % Trombone
+\stemUp bf,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown f'2. \\\
-\stemDown f2. \\\
-\stemDown f2. \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemDown f'2. \\\ % Violin
+\stemDown f2. \\\ % Viola
+\stemDown f2. \\\ % Cello
 R2. | %105
 
 \key bf \major \time 3/4 \clef "treble" s2 s8 bf'\rest \\\
 R4 \\\
-\stemDown <d'' f>8[ <bf d>] <a c>[ <g bf>] <f a> bf,\rest \\\
-\stemDown <d' f>8[ <bf d>-.] \stemUp <a c>-.[ <g bf>] <f a> bf\rest \\\
+\stemDown <d'' f>8[ <bf d>] <a c>[ <g bf>] <f a> bf,\rest \\\ % Oboe
+\stemDown <d' f>8[ <bf d>-.] \stemUp <a c>-.[ <g bf>] <f a> bf\rest \\\ % Clarinet
 \clef "bass" \stemUp <d f>8[ <bf d>] <a c>-.[ <g bf>-!] <f a>-. a\rest \\
-\stemDown f,4 g,2\rest \\\
-\clef "treble" bf'4\rest \stemUp <a, d f>-1 <a d f>-1 \\\
-bf'4\rest \stemUp <d, f>-1 <d f>-1 \\\
-\clef "bass" \stemDown f,4 <f a> <f a>-1 \\\
-\clef "bass" \stemUp f,,4 d'2\rest \\\
+\stemDown f,4 g,2\rest \\\ % Bassoon
+\clef "treble" bf'4\rest \stemUp <a, d f>-1 <a d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, f>-1 <d f>-1 \\\ % Trumpet
+\clef "bass" \stemDown f,4 <f a> <f a>-1 \\\ % Trombone
+\clef "bass" \stemUp f,,4 d'2\rest \\\ % Tuba
 R4 \\
 R4 \\\
 \clef "treble" R4 \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2808,23 +2808,23 @@ R4 \\\
 R4 \\\
 \clef "bass" R4 \\\
 \clef "treble" R4 \\\
-\stemUp a'4( \stemDown d f \\\
-\stemUp a4( \stemDown d f) \\\
-\clef "bass" \stemDown a4( d f \\\
+\stemUp a'4( \stemDown d f \\\ % Violin
+\stemUp a4( \stemDown d f) \\\ % Viola
+\clef "bass" \stemDown a4( d f \\\ % Cello
 \clef "bass" \stemUp f,,2. | %106
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \stemDown e,4 d2\rest \\\
-\clef "treble" bf'4\rest \stemUp <bf, d e a>-1 <bf d e g>-1 \\\
-bf'4\rest \stemUp <d, e a>-1-1 <d e g>-1 \\\
-\clef "bass" \stemDown e,4 <a bf>-1 <g bf> \\\
-\clef "bass" \stemUp e,,4 d'2\rest \\\
+\clef "bass" \stemDown e,4 d2\rest \\\ % Bassoon
+\clef "treble" bf'4\rest \stemUp <bf, d e a>-1 <bf d e g>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, e a>-1-1 <d e g>-1 \\\ % Trumpet
+\clef "bass" \stemDown e,4 <a bf>-1 <g bf> \\\ % Trombone
+\clef "bass" \stemUp e,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2834,75 +2834,75 @@ R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
-\stemDown a''2( g4) \\\
-\stemDown a'2( g4) \\\
-\clef "bass" \stemDown a'2( g4) \\\
+\stemDown a''2( g4) \\\ % Violin
+\stemDown a'2( g4) \\\ % Viola
+\clef "bass" \stemDown a'2( g4) \\\ % Cello
 \clef "bass" \stemUp e,,2. | %107
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\
-bf'4\rest \stemUp <g, bf cs e>-1 <g bf cs f>-1 \\\
-bf'4\rest \stemUp <bf, cs e>-1-1 <bf cs f>-1 \\\
-\stemUp a,4 \stemDown <e' g>-1 <f g> \\\
-\stemUp a,,4 d'2\rest \\\
+\stemUp a,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <g, bf cs e>-1 <g bf cs f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <bf, cs e>-1-1 <bf cs f>-1 \\\ % Trumpet
+\stemUp a,4 \stemDown <e' g>-1 <f g> \\\ % Trombone
+\stemUp a,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown f'4( e f) \\\
-\stemDown f4( e f) \\\
-\stemDown f4( e f) \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemDown f'4( e f) \\\ % Violin
+\stemDown f4( e f) \\\ % Viola
+\stemDown f4( e f) \\\ % Cello
 R2. | %108
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d,4 d2\rest \\\
-bf'4\rest \stemUp <a, c d g>-1 <a c d f>-1 \\\
-bf'4\rest \stemUp <c, d g>-1-1 <c d f>-1 \\\
-\stemDown d,4 <g a> <f a> \\\
-\stemUp d,,4 d'2\rest \\\
+\stemDown d,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <a, c d g>-1 <a c d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <c, d g>-1-1 <c d f>-1 \\\ % Trumpet
+\stemDown d,4 <g a> <f a> \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''2( f4) \\\
-\stemDown g'2( f4) \\\
-\stemDown g'2( f4) \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemDown g''2( f4) \\\ % Violin
+\stemDown g'2( f4) \\\ % Viola
+\stemDown g'2( f4) \\\ % Cello
 \stemUp d,,2. | %109
 
 \key bf \major \time 3/4 bf'4\rest s2 \\\
 bf'4\rest s2 \\\
-bf'4\rest \stemUp <f' a>8[ <e g>] <d f>[ <a'>] \\\
-bf'4\rest \stemDown <f a>8[ <e g>] <d f>[ <a'>] \\\
-\stemUp c,4 \stemUp <f a>8[ <e g>] <d f>[ <a'>-.] \\\
-bf'4\rest \stemUp <f, a c e>-1 <f a c d>-1 \\\
-bf'4\rest \stemUp <a, c e>-1 <a c d>-1 \\\
-\stemUp c,4 \stemDown <e f>-1 <d f>-1 \\\
-\stemUp c,,4 d'2\rest \\\
+bf'4\rest \stemUp <f' a>8[ <e g>] <d f>[ <a'>] \\\ % Oboe
+bf'4\rest \stemDown <f a>8[ <e g>] <d f>[ <a'>] \\\ % Clarinet
+\stemUp c,4 \stemUp <f a>8[ <e g>] <d f>[ <a'>-.] \\\ % Bassoon
+bf'4\rest \stemUp <f, a c e>-1 <f a c d>-1 \\\ % Horn in F
+bf'4\rest \stemUp <a, c e>-1 <a c d>-1 \\\ % Trumpet
+\stemUp c,4 \stemDown <e f>-1 <d f>-1 \\\ % Trombone
+\stemUp c,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2912,587 +2912,587 @@ R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
-\stemDown e'2( d4) \\\
-\stemDown e2( d4) \\\
-\stemDown e2( d4) \\\
+\stemDown e'2( d4) \\\ % Violin
+\stemDown e2( d4) \\\ % Viola
+\stemDown e2( d4) \\\ % Cello
 \stemUp d,,4. s | %110
 
 \key bf \major \time 3/4 bf'4\rest s2 \\\
 bf'4\rest s2 \\\
-bf'4\rest \stemUp <g' bf>8[ <f a>] <e g>[ <bf'>] \\\
-bf'4\rest \stemDown <g bf>8[ <f a>] <e g>[ <bf'>-.] \\\
-\stemUp bf,4 <g' bf>8[ <f a>] <e g>[ <g bf>-.] \\\
-bf'4\rest \stemUp <f, a d f>-1 <f a d f>-1 \\\
-bf'4\rest \stemUp <a, d f>-1 <a d f>-1 \\\
-\stemUp bf,4 \stemDown f'-1 f-1 \\\
-\stemUp bf,,4 d'2\rest \\\
+bf'4\rest \stemUp <g' bf>8[ <f a>] <e g>[ <bf'>] \\\ % Oboe
+bf'4\rest \stemDown <g bf>8[ <f a>] <e g>[ <bf'>-.] \\\ % Clarinet
+\stemUp bf,4 <g' bf>8[ <f a>] <e g>[ <g bf>-.] \\\ % Bassoon
+bf'4\rest \stemUp <f, a d f>-1 <f a d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <a, d f>-1 <a d f>-1 \\\ % Trumpet
+\stemUp bf,4 \stemDown f'-1 f-1 \\\ % Trombone
+\stemUp bf,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4( bf c) \\\
-\stemDown c4( \stemUp bf \stemDown c) \\\
-\stemDown c4( bf c) \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemDown c'4( bf c) \\\ % Violin
+\stemDown c4( \stemUp bf \stemDown c) \\\ % Viola
+\stemDown c4( bf c) \\\ % Cello
 R2. | %111
 
 \key bf \major \time 3/4 bf'4\rest s2 \\\
 bf'4\rest s2 \\\
-bf'4\rest \stemUp <a' c>8[ <g bf>] <e g>[ <c'>] \\\
-bf'4\rest \stemDown <a c>8[ <g bf>] <e g>[ <c'>-.] \\\
-\stemUp a,4 <a' c>8[ <g bf>] <e g>[ <g c>-.] \\\
-bf'4\rest \stemUp <g, c e>-1 <g c e>-1 \\\
-bf'4\rest \stemUp <c, e>-1 <c e>-1 \\\
-\stemUp a,4 \stemDown <e' g>-1 <e g> \\\
-\stemUp a,,4 d'2\rest \\\
+bf'4\rest \stemUp <a' c>8[ <g bf>] <e g>[ <c'>] \\\ % Oboe
+bf'4\rest \stemDown <a c>8[ <g bf>] <e g>[ <c'>-.] \\\ % Clarinet
+\stemUp a,4 <a' c>8[ <g bf>] <e g>[ <g c>-.] \\\ % Bassoon
+bf'4\rest \stemUp <g, c e>-1 <g c e>-1 \\\ % Horn in F
+bf'4\rest \stemUp <c, e>-1 <c e>-1 \\\ % Trumpet
+\stemUp a,4 \stemDown <e' g>-1 <e g> \\\ % Trombone
+\stemUp a,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d'4( c \stemUp g) \\\
-\stemDown d4( c \stemUp g) \\\
-\stemDown d4( c g) \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemDown d'4( c \stemUp g) \\\ % Violin
+\stemDown d4( c \stemUp g) \\\ % Viola
+\stemDown d4( c g) \\\ % Cello
 R2. | %112
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
-\stemDown <a'' d>8([ <c ef>)] <a d>[ <a c>] <g bf>[ <d a'>-!] \\\
-\stemDown <a' d>8([ <c ef>)] <a d>-.[ <a c>-.] \stemUp <g bf>[ <d a'>] \\\
-\stemDown d,4 \\ \stemUp <a' d>8[ <c ef>] <a d>[ <a c>] <g bf>[ <d a'>] \\\
-bf'4\rest \stemUp <a, c d g>-1 <a c d g>-1 \\\
-bf'4\rest \stemUp <c, d g>-1-1 <c d g>-1 \\\
-\stemDown d,4 <d a'> <d a'> \\\
-\stemUp d,,4 d'2\rest \\\
+\stemDown <a'' d>8([ <c ef>)] <a d>[ <a c>] <g bf>[ <d a'>-!] \\\ % Oboe
+\stemDown <a' d>8([ <c ef>)] <a d>-.[ <a c>-.] \stemUp <g bf>[ <d a'>] \\\ % Clarinet
+\stemDown d,4 \\ \stemUp <a' d>8[ <c ef>] <a d>[ <a c>] <g bf>[ <d a'>] \\\ % Bassoon
+bf'4\rest \stemUp <a, c d g>-1 <a c d g>-1 \\\ % Horn in F
+bf'4\rest \stemUp <c, d g>-1-1 <c d g>-1 \\\ % Trumpet
+\stemDown d,4 <d a'> <d a'> \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a'2. \\\
-\stemUp a2. \\\
-\stemDown a2. \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemUp a'2. \\\ % Violin
+\stemUp a2. \\\ % Viola
+\stemDown a2. \\\ % Cello
 \stemUp d,,2. | %113
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
 R2. \\\
-\stemDown <ef' g>8[ <c>] <bf d>4-. bf\rest \\\
-\stemUp <ef g>8[ <c>] <bf d>4 bf'\rest \\\
+\stemDown <ef' g>8[ <c>] <bf d>4-. bf\rest \\\ % Oboe
+\stemUp <ef g>8[ <c>] <bf d>4 bf'\rest \\\ % Clarinet
 \clef "bass" \stemUp <ef, g>8[ <c ef>] <bf d>4-. a'\rest \\
-\stemDown d,4 c,2\rest \\\
-\clef "treble" bf'4\rest \stemUp <a, c d g>-1 <a d ef fs>-1 \\\
-bf'4\rest \stemUp <c, d g>-1 <d ef fs>-1 \\\
-\clef "bass" \stemDown d,4 <d g a>-1 <d f a>-1 \\\
-\clef "bass" \stemUp d,,4 d'2\rest \\\
+\stemDown d,4 c,2\rest \\\ % Bassoon
+\clef "treble" bf'4\rest \stemUp <a, c d g>-1 <a d ef fs>-1 \\\ % Horn in F
+bf'4\rest \stemUp <c, d g>-1 <d ef fs>-1 \\\ % Trumpet
+\clef "bass" \stemDown d,4 <d g a>-1 <d f a>-1 \\\ % Trombone
+\clef "bass" \stemUp d,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-\stemUp c4 c c8[ c] \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\stemUp c4 c c8[ c] \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "treble" \stemUp d4( g \stemDown bf \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\clef "treble" \stemUp d4( g \stemDown bf \\\ % Accordion 1
 \clef "bass" R2. \\\
-\clef "treble" \stemUp d4\< g \stemDown bf \\\
+\clef "treble" \stemUp d4\< g \stemDown bf \\\ % Mandolin
 R2. \\\
-\stemUp d,4( g bf) \\\
-\clef "bass" \stemDown d,4( g bf) \\\
+\stemUp d,4( g bf) \\\ % Viola
+\clef "bass" \stemDown d,4( g bf) \\\ % Cello
 \clef "bass" \stemUp d,,2. | %114
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <g' bf>8([ <f a>] <g bf>[ <a c>] \\\
-bf'4\rest \stemUp <g bf>8([ <fs a>] <g bf>[ <a c>] \\\
-\stemDown c,4 \stemUp <g' bf>8([ <fs a>] <g bf>[ <a c>] \\\
+bf'4\rest \stemDown <g' bf>8([ <f a>] <g bf>[ <a c>] \\\ % Oboe
+bf'4\rest \stemUp <g bf>8([ <fs a>] <g bf>[ <a c>] \\\ % Clarinet
+\stemDown c,4 \stemUp <g' bf>8([ <fs a>] <g bf>[ <a c>] \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp c,,2.->\f \\\
-\stemUp c,,2.->\f \\\
+\stemUp c,,2.->\f \\\ % Tuba
+\stemUp c,,2.->\f \\\ % Timpani
 R2. \\\
-\stemUp c4 c c \\\
-R2. \\\
-R2. \\\
+\stemUp c4 c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <bf d g>-! <bf d g> \\\
-\stemDown d'2\< d4 \\\
 R2. \\\
-\stemDown d'2\> d4 \\\
-bf'4\rest \stemUp <d, ef g> <d ef g> \\\
-c4\rest \stemUp bf bf \\\
-\stemUp c,4 d2\rest \\\
+R2. \\\
+bf'4\rest \stemDown <bf d g>-! <bf d g> \\\ % Banjo
+\stemDown d'2\< d4 \\\ % Accordion 1
+R2. \\\
+\stemDown d'2\> d4 \\\ % Mandolin
+bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
+c4\rest \stemUp bf bf \\\ % Viola
+\stemUp c,4 d2\rest \\\ % Cello
 c,,2\rest s4 | %115
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
-\stemDown <fs' a>8)-. bf,2\rest bf8\rest \\\
-\stemUp <fs a>8) bf2\rest bf8\rest \\\
+\stemDown <fs' a>8)-. bf,2\rest bf8\rest \\\ % Oboe
+\stemUp <fs a>8) bf2\rest bf8\rest \\\ % Clarinet
 \stemDown <d, fs a>4 s2 \\
-bf'4\rest s2 \\\
+bf'4\rest s2 \\\ % Bassoon
 s8 bf'2\rest bf8\rest \\\
 R2. \\\
 R2. \\\
 b'4\rest s2 \\\
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-s4. s16 \tuplet 8/5 { <bf' d fs>4-! <a d fs> } \\\
-\stemDown c'4\< bf \stemUp a \\\
+s4. s16 \tuplet 8/5 { <bf' d fs>4-! <a d fs> } \\\ % Banjo
+\stemDown c'4\< bf \stemUp a \\\ % Accordion 1
 R2. \\\
-\stemDown c'4\< bf \stemUp a \\\
-bf'4\rest \stemUp <c, d fs> <c d fs> \\\
-c4\rest \stemUp bf a \\\
-\stemDown d,4 d2\rest \\\
+\stemDown c'4\< bf \stemUp a \\\ % Mandolin
+bf'4\rest \stemUp <c, d fs> <c d fs> \\\ % Violin
+c4\rest \stemUp bf a \\\ % Viola
+\stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %116
 
-\key bf \major \time 3/4 bf'4\rest \stemDown bf'8[ a] bf8[ c] \\\
+\key bf \major \time 3/4 bf'4\rest \stemDown bf'8[ a] bf8[ c] \\\ % Piccolo
 R2. \\\
-bf'4\rest \stemDown <bf g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\
-bf'4\rest \stemUp <bf, g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\
+bf'4\rest \stemDown <bf g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\ % Oboe
+bf'4\rest \stemUp <bf, g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\ % Clarinet
 \stemDown g,4 c,2\rest \\
-a4\rest \stemUp <bf, g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\
+a4\rest \stemUp <bf, g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <a d f>-1 <a d f>-1 \\\
-\stemDown bf'2.)\< \\\
+bf'4\rest \stemUp <a d f>-1 <a d f>-1 \\\ % Banjo
+\stemDown bf'2.)\< \\\ % Accordion 1
 R2. \\\
-\stemUp bf'2. \\\
-bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-c4\rest \stemUp a a \\\
-\stemUp g,4 d'2\rest \\\
+\stemUp bf'2. \\\ % Mandolin
+bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemUp g,4 d'2\rest \\\ % Cello
 \stemUp g,4 d'2\rest | %117
 
-\key bf \major \time 3/4 s8 \stemDown bf''4.-> s4 \\\
+\key bf \major \time 3/4 s8 \stemDown bf''4.-> s4 \\\ % Piccolo
 R2. \\\
-s8 \stemDown <bf' g'>) bf2\rest \\\
-s8 \stemUp <bf g'>) bf'2\rest \\\
-\stemUp <bf, g'>8) \stemDown f'4. \stemUp bf,4 \\\
-s8 \stemUp <af c ef g>4.-> <af c d f>4-> \\\
-s8 \stemUp <c ef g>4.-> <c d f>4-> \\\
-s8 \stemDown <g af>4.-> <f af>4-1 \\\
-s8 \stemUp f,,4.-> bf4-> \\\
-R2. \\\
-R2. \\\
-s8 \stemUp c4.-> c4-> \\\
+s8 \stemDown <bf' g'>) bf2\rest \\\ % Oboe
+s8 \stemUp <bf g'>) bf'2\rest \\\ % Clarinet
+\stemUp <bf, g'>8) \stemDown f'4. \stemUp bf,4 \\\ % Bassoon
+s8 \stemUp <af c ef g>4.-> <af c d f>4-> \\\ % Horn in F
+s8 \stemUp <c ef g>4.-> <c d f>4-> \\\ % Trumpet
+s8 \stemDown <g af>4.-> <f af>4-1 \\\ % Trombone
+s8 \stemUp f,,4.-> bf4-> \\\ % Tuba
 R2. \\\
 R2. \\\
+s8 \stemUp c4.-> c4-> \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-s8 \stemUp <f ef' g>4.-> <bf d f>4-> \\\
-\stemUp g'4\< \stemDown bf d \\\
 R2. \\\
-\stemUp g'4\< \stemDown bf d \\\
-s8 \stemUp <c ef g>4.-> <c d f>4-> \\\
-\stemUp af4.-> af-> \\\
-\stemDown f,4.-> \stemUp bf,-> \\\
+R2. \\\
+s8 \stemUp <f ef' g>4.-> <bf d f>4-> \\\ % Banjo
+\stemUp g'4\< \stemDown bf d \\\ % Accordion 1
+R2. \\\
+\stemUp g'4\< \stemDown bf d \\\ % Mandolin
+s8 \stemUp <c ef g>4.-> <c d f>4-> \\\ % Violin
+\stemUp af4.-> af-> \\\ % Viola
+\stemDown f,4.-> \stemUp bf,-> \\\ % Cello
 \stemUp f,,4. bf-> | %118
-bf'4\rest \stemDown c'8[ b] c[ s8 \\\
+bf'4\rest \stemDown c'8[ b] c[ s8 \\\ % Piccolo
 R2. \\\
-bf'4\rest \stemDown <c ef>8([ <b d>] <c ef>[ s \\\
-bf'4\rest \stemUp <c, ef>8([ <b d>] <c ef>[ <d f>] \\\
+bf'4\rest \stemDown <c ef>8([ <b d>] <c ef>[ s \\\ % Oboe
+bf'4\rest \stemUp <c, ef>8([ <b d>] <c ef>[ <d f>] \\\ % Clarinet
 \stemDown ef,4 s2 \\
-\stemUp c4\rest <c ef>8([ <b d>] <c ef>[ <d f>] \\\
+\stemUp c4\rest <c ef>8([ <b d>] <c ef>[ <d f>] \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-s8 \stemUp <g' d' g>-! <g d' g>-! \\\
-\stemDown g''2\< g4 \\\
+s8 \stemUp <g' d' g>-! <g d' g>-! \\\ % Banjo
+\stemDown g''2\< g4 \\\ % Accordion 1
 R2. \\\
-\stemDown g''2\> g4 \\\
-bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-c4\rest \stemUp g g \\\
-\stemDown ef,4 d2\rest \\\
+\stemDown g''2\> g4 \\\ % Mandolin
+bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
+c4\rest \stemUp g g \\\ % Viola
+\stemDown ef,4 d2\rest \\\ % Cello
 \stemUp ef,,4 d'2\rest | %119
-c''8 bf2\rest bf8\rest \\\
+c''8 bf2\rest bf8\rest \\\ % Piccolo
 R2. \\\
-\stemDown <c' ef>8) bf2\rest bf8\rest \\\
-\stemUp <c ef>8) bf'2\rest bf8\rest \\\
+\stemDown <c' ef>8) bf2\rest bf8\rest \\\ % Oboe
+\stemUp <c ef>8) bf'2\rest bf8\rest \\\ % Clarinet
 \stemDown ef,4 \tuplet 4/3 { g,2\rest } a'8\rest \\
-<c ef>8) a2\rest s8 \\\
+<c ef>8) a2\rest s8 \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-r4. \stemUp <a' ef' g>8-! <a ef' g>8-! r8 \\\
-\stemDown g''4\> a f8([ ef] \\\
+r4. \stemUp <a' ef' g>8-! <a ef' g>8-! r8 \\\ % Banjo
+\stemDown g''4\> a f8([ ef] \\\ % Accordion 1
 R2. \\\
-\stemDown g''4\< a f8[ ef] \\\
-bf'4\rest \stemUp <c, ef g> <c ef g> \\\
-c4\rest \stemUp a a \\\
-\stemDown ef,4 d2\rest \\\
+\stemDown g''4\< a f8[ ef] \\\ % Mandolin
+bf'4\rest \stemUp <c, ef g> <c ef g> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\stemDown ef,4 d2\rest \\\ % Cello
 \stemUp ef,,4 d'2\rest | %120
 
 \key bf \major \time 3/4 \clef "treble" bf'4\rest s2 \\\
 R4 \\\
-bf'4\rest \stemDown <bf' d>8([ <a c>] <bf d>[ <c ef>)] \\\
-bf'4\rest \stemDown <bf d>8[ <a c>] <bf d>[ <c ef>)] \\\
+bf'4\rest \stemDown <bf' d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Oboe
+bf'4\rest \stemDown <bf d>8[ <a c>] <bf d>[ <c ef>)] \\\ % Clarinet
 \clef "bass" bf4\rest \stemUp <bf d>8([ <a c>] <bf d>[ <c ef>] \\
-\stemDown d,4 g,2\rest \\\
+\stemDown d,4 g,2\rest \\\ % Bassoon
 R2. \\\
 R2. \\\
 R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
 \clef "treble" R4 \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemDown <a d f>-! <a d f>-! \\\
-\stemDown f'2.)\< \\\
+bf'4\rest \stemDown <a d f>-! <a d f>-! \\\ % Banjo
+\stemDown f'2.)\< \\\ % Accordion 1
 R2. \\\
-\stemDown f'2\< bf,4\rest \\\
-bf'4\rest \stemUp <c, d f> <c d f> \\\
-c4\rest \stemUp a a \\\
-\clef "bass" \stemDown d,4-. d2\rest \\\
+\stemDown f'2\< bf,4\rest \\\ % Mandolin
+bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
+c4\rest \stemUp a a \\\ % Viola
+\clef "bass" \stemDown d,4-. d2\rest \\\ % Cello
 \clef "bass" \stemUp d,,4 d'2\rest | %121
 
 \key bf \major \time 3/4 \clef "treble" s2 s8 bf'\rest \\\
 R2. \\\
-\stemDown <d'' f>8\mp[ <bf d>] <a c>[ <g bf>] <f a> bf,\rest \\\
-\stemDown <d' f>8-![ <bf d>-.] \stemUp <a c>-.[ <g bf>-.] <f a> bf\rest \\\
+\stemDown <d'' f>8\mp[ <bf d>] <a c>[ <g bf>] <f a> bf,\rest \\\ % Oboe
+\stemDown <d' f>8-![ <bf d>-.] \stemUp <a c>-.[ <g bf>-.] <f a> bf\rest \\\ % Clarinet
 \clef "bass" \stemUp <d f>8[ <bf d>] <a c>-.[ <g bf>-.] <f a> a\rest \\
-\stemDown g,4 g2\rest \\\
-\clef "treble" bf'4\rest \stemUp <bf, c d f>-1 <bf d f g>-1 \\\
-bf'4\rest \stemUp <c, d f>-1-1 <d f g>-1 \\\
-\clef "bass" \stemUp g,4 \stemDown <f' bf> <g bf>-1 \\\
-\clef "bass" \stemUp g,,4 d''2\rest \\\
+\stemDown g,4 g2\rest \\\ % Bassoon
+\clef "treble" bf'4\rest \stemUp <bf, c d f>-1 <bf d f g>-1 \\\ % Horn in F
+bf'4\rest \stemUp <c, d f>-1-1 <d f g>-1 \\\ % Trumpet
+\clef "bass" \stemUp g,4 \stemDown <f' bf> <g bf>-1 \\\ % Trombone
+\clef "bass" \stemUp g,,4 d''2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
-\stemUp g,4 d'2\rest \\\
+\stemUp g,4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "treble" \stemUp a'4( \stemDown d f \\\
+\clef "treble" \stemUp a'4( \stemDown d f \\\ % Accordion 1
 \clef "bass" R2. \\\
-\clef "treble" \stemUp a'4 \stemDown d f \\\
-\stemDown <d' f a>4( <f a d> <a d f>) \\\
-\stemDown <f a>4(\mp <a d> <d f>) \\\
-\clef "bass" \stemDown a4( d f) \\\
+\clef "treble" \stemUp a'4 \stemDown d f \\\ % Mandolin
+\stemDown <d' f a>4( <f a d> <a d f>) \\\ % Violin
+\stemDown <f a>4(\mp <a d> <d f>) \\\ % Viola
+\clef "bass" \stemDown a4( d f) \\\ % Cello
 \clef "bass" R2. | %122
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-\stemDown e,4 d2\rest \\\
-bf'4\rest \stemUp <bf, d e a>-1 <bf d e g>-1 \\\
-bf'4\rest \stemUp <d, e a>-1 <d e g>-1 \\\
-\stemDown e,4 <a bf>-1 <g bf>-1 \\\
-\stemUp e,,4 d'2\rest \\\
+\stemDown e,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <bf, d e a>-1 <bf d e g>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, e a>-1 <d e g>-1 \\\ % Trumpet
+\stemDown e,4 <a bf>-1 <g bf>-1 \\\ % Trombone
+\stemUp e,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
-\stemDown <e, e,>4 d2\rest \\\
+\stemDown <e, e,>4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown a''2 g4)~ \\\
+\stemDown a''2 g4)~ \\\ % Accordion 1
 R2. \\\
-\stemDown a''2 g4~ \\\
-\stemDown <bf'' f' a>2( <bf e g>4~ \\\
-\stemDown <f' a>2( <e g>4~ \\\
-\stemDown a'2( g4~ \\\
+\stemDown a''2 g4~ \\\ % Mandolin
+\stemDown <bf'' f' a>2( <bf e g>4~ \\\ % Violin
+\stemDown <f' a>2( <e g>4~ \\\ % Viola
+\stemDown a'2( g4~ \\\ % Cello
 \stemUp e,,2. | %123
 
 \key bf \major \time 3/4 R4 \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown a,4 d2\rest \\\
-bf'4\rest \stemUp <g, bf cs f>-1 <g bf cs g'>-1 \\\
-bf'4\rest \stemUp <bf, cs f>-1 <bf cs g'>-1 \\\
-\stemUp a,4 \stemDown <e' g>-1 <f g>-1 \\\
-\stemUp a,,4 d'2\rest \\\
+\stemDown a,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <g, bf cs f>-1 <g bf cs g'>-1 \\\ % Horn in F
+bf'4\rest \stemUp <bf, cs f>-1 <bf cs g'>-1 \\\ % Trumpet
+\stemUp a,4 \stemDown <e' g>-1 <f g>-1 \\\ % Trombone
+\stemUp a,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
-\stemDown a,4 d2\rest \\\
+\stemDown a,4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''4 f8([ e] ds[ e] \\\
+\stemDown g''4 f8([ e] ds[ e] \\\ % Accordion 1
 R2. \\\
-\stemDown g''4 f8[ e] d[ e] \\\
-\stemDown <bf'' e g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\
-\stemDown <e' g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\
-\stemDown g'4) f8([ e] ds[ e)] \\\
+\stemDown g''4 f8[ e] d[ e] \\\ % Mandolin
+\stemDown <bf'' e g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\ % Violin
+\stemDown <e' g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\ % Viola
+\stemDown g'4) f8([ e] ds[ e)] \\\ % Cello
 R2. | %124
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d,4 d2\rest \\\
-bf'4\rest \stemUp <a, c d g>-1 <a c d f>-1 \\\
-bf'4\rest \stemUp <c, d g>-1 <c d f>-1 \\\
-\stemDown d,4 <g a>-1 <f a>-1 \\\
-\stemUp d,,4 d'2\rest \\\
+\stemDown d,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <a, c d g>-1 <a c d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <c, d g>-1 <c d f>-1 \\\ % Trumpet
+\stemDown d,4 <g a>-1 <f a>-1 \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
-\stemDown <d, d,>4 d2\rest \\\
+\stemDown <d, d,>4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''2 f4)~ \\\
+\stemDown g''2 f4)~ \\\ % Accordion 1
 R2. \\\
-\stemDown g''2 f4~ \\\
-\stemDown <a'' e' g>2( <a d f>4~ \\\
-\stemDown <e' g>2( <d f>4~ \\\
-\stemDown g'2( f4~ \\\
+\stemDown g''2 f4~ \\\ % Mandolin
+\stemDown <a'' e' g>2( <a d f>4~ \\\ % Violin
+\stemDown <e' g>2( <d f>4~ \\\ % Viola
+\stemDown g'2( f4~ \\\ % Cello
 \stemUp d,,2. | %125
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-\stemDown c,4 d2\rest \\\
-bf'4\rest \stemUp <f, a c e>-1 <f a c f>-1 \\\
-bf'4\rest \stemUp <a, c e>-1 <a c f>-1 \\\
-\stemUp c,4 \stemDown <e f>-1 f-1 \\\
-\stemUp c,,4 d'2\rest \\\
+\stemDown c,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <f, a c e>-1 <f a c f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <a, c e>-1 <a c f>-1 \\\ % Trumpet
+\stemUp c,4 \stemDown <e f>-1 f-1 \\\ % Trombone
+\stemUp c,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
-\stemDown <c, c,>4 d2\rest \\\
+\stemDown <c, c,>4 d2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown f'4 e8([ d] cs[ d)] \\\
+\stemDown f'4 e8([ d] cs[ d)] \\\ % Accordion 1
 R2. \\\
-\stemDown f'4 e8[ d] cs[ d] \\\
-\stemDown <a'' d f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\
-\stemDown <d' f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\
-\stemDown f4) e8([ d] cs[ d)] \\\
+\stemDown f'4 e8[ d] cs[ d] \\\ % Mandolin
+\stemDown <a'' d f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\ % Violin
+\stemDown <d' f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\ % Viola
+\stemDown f4) e8([ d] cs[ d)] \\\ % Cello
 \stemUp c,,2. | %126
 
 \key bf \major \time 3/4 \clef "treble" bf'4\rest s2 \\\
-bf'4\rest \stemDown a'8(\f[ g] a[ bf] \\\
-bf'4\rest \stemDown <a f'>8(\f[ <g e'>] <a f'>[ <bf g'>] \\\
-bf'4\rest \stemUp <a, f'>8([ <g e'>] <a f'>[ <bf g'>] \\\
-\clef "bass" \stemUp bf,4 d2\rest \\\
-\clef "treble" bf'4\rest \stemUp <a, bf d f>-1 <a bf d f>-1 \\\
-bf'4\rest \stemUp <bf, d f>-1 <bf d f>-1 \\\
-\clef "bass" \stemUp bf,4\< \stemDown a'-1 a-1 \\\
-\clef "bass" \stemUp bf,,4 d'2\rest \\\
+bf'4\rest \stemDown a'8(\f[ g] a[ bf] \\\ % Flute
+bf'4\rest \stemDown <a f'>8(\f[ <g e'>] <a f'>[ <bf g'>] \\\ % Oboe
+bf'4\rest \stemUp <a, f'>8([ <g e'>] <a f'>[ <bf g'>] \\\ % Clarinet
+\clef "bass" \stemUp bf,4 d2\rest \\\ % Bassoon
+\clef "treble" bf'4\rest \stemUp <a, bf d f>-1 <a bf d f>-1 \\\ % Horn in F
+bf'4\rest \stemUp <bf, d f>-1 <bf d f>-1 \\\ % Trumpet
+\clef "bass" \stemUp bf,4\< \stemDown a'-1 a-1 \\\ % Trombone
+\clef "bass" \stemUp bf,,4 d'2\rest \\\ % Tuba
 R2. \\\
 \clef "treble" R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
-\clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\
+\clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "treble" \stemDown d'4( c8[ d] c[ bf] \\\
+\clef "treble" \stemDown d'4( c8[ d] c[ bf] \\\ % Accordion 1
 \clef "bass" R2. \\\
-\clef "treble" \stemDown d'4 c8[ d] c[ bf] \\\
-\stemDown <f' d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\
-\stemDown <f d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\
-\clef "bass" \stemDown d4( c8[ d] c[ bf)] \\\
+\clef "treble" \stemDown d'4 c8[ d] c[ bf] \\\ % Mandolin
+\stemDown <f' d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\ % Violin
+\stemDown <f d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\ % Viola
+\clef "bass" \stemDown d4( c8[ d] c[ bf)] \\\ % Cello
 \clef "bass" R2. | %127
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown g''8) bf,\rest g'([ f] g[ a)] \\\
-\stemDown <g' e'>8)-. bf\rest <g e'>([ <f d'>] <g e'>[ <a f'>)] \\\
-\stemUp <g e'>8) bf'\rest <g, e'>[ <f d'>(] <g e'>[ <a f'>)] \\\
-\stemUp a,4 d2\rest \\\
-bf'4\rest \stemUp <g, a cs e>-1 <g a cs e> \\\
-bf'4\rest \stemUp <a, cs e>-1 <a cs e> \\\
-\stemUp a,4 \stemDown g'-1 g-_ \\\
-\stemUp a,,4 d'2\rest \\\
-d,2\rest \stemUp a4\mf \\\
+\stemDown g''8) bf,\rest g'([ f] g[ a)] \\\ % Flute
+\stemDown <g' e'>8)-. bf\rest <g e'>([ <f d'>] <g e'>[ <a f'>)] \\\ % Oboe
+\stemUp <g e'>8) bf'\rest <g, e'>[ <f d'>(] <g e'>[ <a f'>)] \\\ % Clarinet
+\stemUp a,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <g, a cs e>-1 <g a cs e> \\\ % Horn in F
+bf'4\rest \stemUp <a, cs e>-1 <a cs e> \\\ % Trumpet
+\stemUp a,4 \stemDown g'-1 g-_ \\\ % Trombone
+\stemUp a,,4 d'2\rest \\\ % Tuba
+d,2\rest \stemUp a4\mf \\\ % Timpani
 R2. \\\
-c4\rest \stemUp c c8[ c] \\\
+c4\rest \stemUp c c8[ c] \\\ % Snare Drum
 R2. \\\
 R4 \\\
-\stemUp <a,, a'>4 d'2\rest \\\
+\stemUp <a,, a'>4 d'2\rest \\\ % Piano 2
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a'4. \stemDown b8 cs4 \\\
+\stemUp a'4. \stemDown b8 cs4 \\\ % Accordion 1
 R2. \\\
-\stemUp a'4. \stemDown b8 cs4 \\\
-\stemDown <cs' a'>4.( <d b'>8 <e cs'>4) \\\
-\stemDown <cs a'>4.( <d b'>8 <e cs'>4) \\\
-\stemDown a4.( b8 cs4) \\\
+\stemUp a'4. \stemDown b8 cs4 \\\ % Mandolin
+\stemDown <cs' a'>4.( <d b'>8 <e cs'>4) \\\ % Violin
+\stemDown <cs a'>4.( <d b'>8 <e cs'>4) \\\ % Viola
+\stemDown a4.( b8 cs4) \\\ % Cello
 R2. | %128
 
-\key bf \major \time 3/4 bf'4\rest s4. s32 s128 s512 \tuplet 3/2 { c'8] } \\\
+\key bf \major \time 3/4 bf'4\rest s4. s32 s128 s512 \tuplet 3/2 { c'8] } \\\ % Piccolo
 R2. \\\
-bf'4\rest \tuplet 3/2 { a'8([ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
-bf'4\rest \tuplet 3/2 { a'8([ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
-\stemDown d,4 d2\rest \\\
-bf'4\rest \stemUp <fs, a d fs>-1 <a d fs a>-1 \\\
-bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\
-\stemDown d,4 a' a-1 \\\
-\stemUp d,,4 d'2\rest \\\
-\stemUp d,,2.->\f \\\
+bf'4\rest \tuplet 3/2 { a'8([ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Oboe
+bf'4\rest \tuplet 3/2 { a'8([ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Clarinet
+\stemDown d,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <fs, a d fs>-1 <a d fs a>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\ % Trumpet
+\stemDown d,4 a' a-1 \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
+\stemUp d,,2.->\f \\\ % Timpani
 R2. \\\
-\stemUp c4 c c \\\
-\stemUp b'4 b2\rest \\\
+\stemUp c4 c c \\\ % Snare Drum
+\stemUp b'4 b2\rest \\\ % Cymbal
 R4 \\\
-\stemUp <d,, d'>4 d'2\rest \\\
-bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
+bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\ % Harp 1
 R2. \\\
 R2. \\\
-\stemDown d'2.)~ \\\
+\stemDown d'2.)~ \\\ % Accordion 1
 R2. \\\
-\stemDown d'2.~ \\\
-\stemDown <fs' d'>2.~ \\\
-\stemDown <fs d'>2.~ \\\
-\stemDown d2.~ \\\
+\stemDown d'2.~ \\\ % Mandolin
+\stemDown <fs' d'>2.~ \\\ % Violin
+\stemDown <fs d'>2.~ \\\ % Viola
+\stemDown d2.~ \\\ % Cello
 \stemUp d,,2. | %129
 
 \key bf \major \time 3/4 R2. \\\
-\tuplet 3/2 { d''8([ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
-\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
-\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
-\stemDown d,4 d\rest \stemUp a \\\
-bf'4\rest \stemUp <fs, a d fs>-1 <a d fs a>-1 \\\
-bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\
-\stemDown d,4 a' a \\\
-\stemUp d,,4 d'\rest a, \\\
-\stemDown d,,4 s2 \\\
+\tuplet 3/2 { d''8([ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Flute
+\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Oboe
+\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Clarinet
+\stemDown d,4 d\rest \stemUp a \\\ % Bassoon
+bf'4\rest \stemUp <fs, a d fs>-1 <a d fs a>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\ % Trumpet
+\stemDown d,4 a' a \\\ % Trombone
+\stemUp d,,4 d'\rest a, \\\ % Tuba
+\stemDown d,,4 s2 \\\ % Timpani
 R2. \\\
-s4 \stemUp c8[ c] c4 \\\
+s4 \stemUp c8[ c] c4 \\\ % Snare Drum
 R2. \\\
 R4 \\\
-\stemUp <d,, d'>4 d'\rest a \\\
-bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\
+\stemUp <d,, d'>4 d'\rest a \\\ % Piano 2
+bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\ % Harp 1
 R2. \\\
 R2. \\\
-\stemDown d'2.~ \\\
+\stemDown d'2.~ \\\ % Accordion 1
 R2. \\\
-\stemDown d'2.~ \\\
-\stemDown <fs' d'>2.~ \\\
-\stemDown <fs d'>2.~ \\\
-\stemDown d2.~ \\\
+\stemDown d'2.~ \\\ % Mandolin
+\stemDown <fs' d'>2.~ \\\ % Violin
+\stemDown <fs d'>2.~ \\\ % Viola
+\stemDown d2.~ \\\ % Cello
 \stemUp d,,2 | %130
-\tuplet 3/2 { d''8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
-\stemDown d'4)-. bf2\rest \\\
+\tuplet 3/2 { d''8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Piccolo
+\stemDown d'4)-. bf2\rest \\\ % Flute
 d4) c2\rest \\
-\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
+\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Oboe
 d4) \\
-\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
-\stemDown d,4 d2\rest \\\
-bf'4\rest \stemUp <fs, a d f>-1 <a d f a>-1 \\\
-bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\
-\stemDown d,4 a'-1 a-1 \\\
-\stemUp d,,4 d'2\rest \\\
-\stemUp d,,2.-> \\\
+\tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Clarinet
+\stemDown d,4 d2\rest \\\ % Bassoon
+bf'4\rest \stemUp <fs, a d f>-1 <a d f a>-1 \\\ % Horn in F
+bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\ % Trumpet
+\stemDown d,4 a'-1 a-1 \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
+\stemUp d,,2.-> \\\ % Timpani
 R2. \\\
-\stemUp c4 c c \\\
-\stemUp c4 c2\rest \\\
+\stemUp c4 c c \\\ % Snare Drum
+\stemUp c4 c2\rest \\\ % Cymbal
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\
-bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\
+\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
+bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\ % Harp 1
 R2. \\\
 R2. \\\
-\stemDown d'2. \\\
+\stemDown d'2. \\\ % Accordion 1
 R4 \\\
-\stemDown d'2. \\\
-\stemDown <fs' d'>2.~ \\\
-\stemDown <fs d'>2.~ \\\
-\stemDown d2.~ \\\
+\stemDown d'2. \\\ % Mandolin
+\stemDown <fs' d'>2.~ \\\ % Violin
+\stemDown <fs d'>2.~ \\\ % Viola
+\stemDown d2.~ \\\ % Cello
 \stemUp d,,2. | %131
 
 \key bf \major \time 3/4 s4 bf'\rest bf\rest \bar "||" \\\
 R2. \\\
-d4) bf'\rest bf\rest \bar "||" \\\
-d4) bf'\rest bf\rest \bar "||" \\\
-\stemDown d,4\> d\rest \stemUp a \bar "||" \\\
-bf'4\rest \stemUp <fs, a d fs>-1 <a d fs a>-1 \bar "||" \\\
-bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \bar "||" \\\
-\stemDown d,4 a'4 a,4 \bar "||" \\\
-d,,4\> d'\rest a, \bar "||" \\\
-d,,2\>-> a'4 \bar "||" \\\
+d4) bf'\rest bf\rest \bar "||" \\\ % Oboe
+d4) bf'\rest bf\rest \bar "||" \\\ % Clarinet
+\stemDown d,4\> d\rest \stemUp a \bar "||" \\\ % Bassoon
+bf'4\rest \stemUp <fs, a d fs>-1 <a d fs a>-1 \bar "||" \\\ % Horn in F
+bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \bar "||" \\\ % Trumpet
+\stemDown d,4 a'4 a,4 \bar "||" \\\ % Trombone
+d,,4\> d'\rest a, \bar "||" \\\ % Tuba
+d,,2\>-> a'4 \bar "||" \\\ % Timpani
 R2. \bar "||" \\\
-c4\rest \stemUp c8[ c] c4 \bar "||" \\\
+c4\rest \stemUp c8[ c] c4 \bar "||" \\\ % Snare Drum
 R2. \bar "||" \\\
 R2. \bar "||" \\\
-<d,, d'>4 d'\rest d\rest \bar "||" \\\
-bf'\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \bar "||" \\\
+<d,, d'>4 d'\rest d\rest \bar "||" \\\ % Piano 2
+bf'\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \bar "||" \\\ % Harp 1
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <fs' d'>4 <e e'>8([ <d d'>] <cs cs'>[ <d d'>)] \bar "||" \\\
-\stemDown <fs d'>4 e'8(\mp[ d] cs[ d)] \bar "||" \\\
-\stemDown d4 e8([ d] cs[ d)] \bar "||" \\\
+\stemDown <fs' d'>4 <e e'>8([ <d d'>] <cs cs'>[ <d d'>)] \bar "||" \\\ % Violin
+\stemDown <fs d'>4 e'8(\mp[ d] cs[ d)] \bar "||" \\\ % Viola
+\stemDown d4 e8([ d] cs[ d)] \bar "||" \\\ % Cello
 \stemUp d,,2 s4 \bar "||" | %132
 
 \key c \major \time 3/4 \clef "treble" \tempo 4=80 R2. \\\
@@ -3516,9 +3516,9 @@ R2. \\\
 \clef "treble" R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
-\clef "treble" \stemUp ef4\ff af \stemDown cf~ \\\
-\stemDown ef4\ff af cf~ \\\
-\clef "bass" \stemDown ef,4\ff af cf~ \\\
+\clef "treble" \stemUp ef4\ff af \stemDown cf~ \\\ % Violin
+\stemDown ef4\ff af cf~ \\\ % Viola
+\clef "bass" \stemDown ef,4\ff af cf~ \\\ % Cello
 \clef "bass" R2. | %133
 
 \key c \major \time 3/4 \tempo 4=180 R2. \\\
@@ -3530,7 +3530,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp e,,2.~\> \\\
+\stemUp e,,2.~\> \\\ % Timpani
 R2. \\\
 R2. \\\
 R2. \\\
@@ -3542,9 +3542,9 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown cf'2. \\\
-\stemDown cf'2. \\\
-\stemDown cf2. \\\
+\stemDown cf'2. \\\ % Violin
+\stemDown cf'2. \\\ % Viola
+\stemDown cf2. \\\ % Cello
 \stemUp e,,2.~ | %134
 
 \key c \major \time 3/4 R2. \\\
@@ -3556,493 +3556,493 @@ R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-\stemUp e,,2.\< \\\
+\stemUp e,,2.\< \\\ % Timpani
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d,2 s4 \\\
+\stemDown d,2 s4 \\\ % Harp 2
 R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
-\stemUp e4\mf a \stemDown c \\\
-\stemUp e,4\mf a \stemDown c \\\
-\stemDown e,4\mf a c \\\
+\stemUp e4\mf a \stemDown c \\\ % Violin
+\stemUp e,4\mf a \stemDown c \\\ % Viola
+\stemDown e,4\mf a c \\\ % Cello
 \stemUp e,,2. | %135
 
 \key c \major \time 3/4 b'4\rest s2 \\\
 R2. \\\
-b'4\rest \stemDown <a' c>8([ <gs b>] <a c>[ <b d>] \\\
-b'4\rest \stemUp <a c>8([ <gs b>] \stemDown <a c>[ <b d>] \\\
-\stemDown d,4\mf d2\rest \\\
-b'4\rest \stemUp <c, e f a>-1 <c e f a>-1 \\\
-b'4\rest \stemUp <e, f a>-1 <e f a>-1 \\\
-\stemDown d,4 <a' c>-1 <a c>-1 \\\
-\stemUp d,,4\f d'2\rest \\\
-\stemUp d,,4->\ff d'2\rest \\\
+b'4\rest \stemDown <a' c>8([ <gs b>] <a c>[ <b d>] \\\ % Oboe
+b'4\rest \stemUp <a c>8([ <gs b>] \stemDown <a c>[ <b d>] \\\ % Clarinet
+\stemDown d,4\mf d2\rest \\\ % Bassoon
+b'4\rest \stemUp <c, e f a>-1 <c e f a>-1 \\\ % Horn in F
+b'4\rest \stemUp <e, f a>-1 <e f a>-1 \\\ % Trumpet
+\stemDown d,4 <a' c>-1 <a c>-1 \\\ % Trombone
+\stemUp d,,4\f d'2\rest \\\ % Tuba
+\stemUp d,,4->\ff d'2\rest \\\ % Timpani
 R2. \\\
-\stemUp c4\mf c c \\\
-\stemUp c2. \\\
-R2. \\\
-R2. \\\
+\stemUp c4\mf c c \\\ % Snare Drum
+\stemUp c2. \\\ % Cymbal
 R2. \\\
 R2. \\\
 R2. \\\
-b'4\rest \stemUp <a c>8[ <g b>] \stemDown <a c>[ <b d>] \\\
 R2. \\\
 R2. \\\
-\stemDown e'2\f~ e4 \\\
-\stemDown e2\f~ e4 \\\
-\stemDown e2\f~ e4 \\\
+b'4\rest \stemUp <a c>8[ <g b>] \stemDown <a c>[ <b d>] \\\ % Accordion 1
+R2. \\\
+R2. \\\
+\stemDown e'2\f~ e4 \\\ % Violin
+\stemDown e2\f~ e4 \\\ % Viola
+\stemDown e2\f~ e4 \\\ % Cello
 \stemUp d,,2. | %136
 
 \key c \major \time 3/4 s8 b'2\rest b8\rest \\\
 R2. \\\
-\stemDown <gs'' b>8) b,2\rest b8\rest \\\
-\stemUp <gs' b>8) b2\rest b8\rest \\\
-\stemDown e,4 d2\rest \\\
-b'4\rest \stemUp <c, d e gs>-1 <b d e gs>-1 \\\
-b'4\rest \stemUp <d, e gs>-1 <d e gs>-1 \\\
-\stemDown e,4 <gs c> <gs b>-1 \\\
-\stemUp e,,4 d'2\rest \\\
+\stemDown <gs'' b>8) b,2\rest b8\rest \\\ % Oboe
+\stemUp <gs' b>8) b2\rest b8\rest \\\ % Clarinet
+\stemDown e,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <c, d e gs>-1 <b d e gs>-1 \\\ % Horn in F
+b'4\rest \stemUp <d, e gs>-1 <d e gs>-1 \\\ % Trumpet
+\stemDown e,4 <gs c> <gs b>-1 \\\ % Trombone
+\stemUp e,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <gs' b>8 b2\rest b8\rest \\\
 R2. \\\
 R2. \\\
-\stemDown d'4( c b) \\\
-\stemDown d4( c \stemUp b) \\\
-\stemDown d4( c b) \\\
+R2. \\\
+\stemUp <gs' b>8 b2\rest b8\rest \\\ % Accordion 1
+R2. \\\
+R2. \\\
+\stemDown d'4( c b) \\\ % Violin
+\stemDown d4( c \stemUp b) \\\ % Viola
+\stemDown d4( c b) \\\ % Cello
 \stemUp e,,2. | %137
 
-\key c \major \time 3/4 b'4\rest \stemDown c'8[ b] c[ s \\\
+\key c \major \time 3/4 b'4\rest \stemDown c'8[ b] c[ s \\\ % Piccolo
 R2. \\\
-b'4\rest \stemDown <c a'>8([ <b g'>] <c a'>[ <d b'>] \\\
-b'4\rest \stemUp <c, a'>8([ <b g'>] <c a'>[ <d b'>] \\\
-\stemUp a,4 d2\rest \\\
-b'4\rest \stemUp <b, c e g>-1 s \\\
-b'4\rest \stemUp <c, e g>-1 <c e g>-1 \\\
-\stemUp a,4 \stemDown <g' b> <g b>-1 \\\
-\stemUp a,4 d2\rest \\\
-R2. \\\
-R2. \\\
-c4\rest \stemUp c c \\\
+b'4\rest \stemDown <c a'>8([ <b g'>] <c a'>[ <d b'>] \\\ % Oboe
+b'4\rest \stemUp <c, a'>8([ <b g'>] <c a'>[ <d b'>] \\\ % Clarinet
+\stemUp a,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <b, c e g>-1 s \\\ % Horn in F
+b'4\rest \stemUp <c, e g>-1 <c e g>-1 \\\ % Trumpet
+\stemUp a,4 \stemDown <g' b> <g b>-1 \\\ % Trombone
+\stemUp a,4 d2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-b'4\rest \stemUp <c, a'>8([ <b gs'>] <c a'>[ <d b'>] \\\
 R2. \\\
 R2. \\\
-\stemDown c'2. \\\
-\stemDown c2. \\\
-\stemDown c2. \\\
+b'4\rest \stemUp <c, a'>8([ <b gs'>] <c a'>[ <d b'>] \\\ % Accordion 1
+R2. \\\
+R2. \\\
+\stemDown c'2. \\\ % Violin
+\stemDown c2. \\\ % Viola
+\stemDown c2. \\\ % Cello
 \stemUp a,2. | %138
 
-\key c \major \time 3/4 s4. \stemDown c''8 s4 \\\
+\key c \major \time 3/4 s4. \stemDown c''8 s4 \\\ % Piccolo
 R2. \\\
-s4. \stemDown <c' a'>8) s4 \\\
-s4. \stemUp <c a'>8) s4 \\\
-s4. \stemDown g-> \\\
-s4. \stemUp <bf d f a>-> \\\
-s4. \stemUp <d f a>-> \\\
-\stemUp <a bf>4.-> \stemDown g \\\
-s4. \stemUp g,-> \\\
-s4. \stemUp g, \\\
+s4. \stemDown <c' a'>8) s4 \\\ % Oboe
+s4. \stemUp <c a'>8) s4 \\\ % Clarinet
+s4. \stemDown g-> \\\ % Bassoon
+s4. \stemUp <bf d f a>-> \\\ % Horn in F
+s4. \stemUp <d f a>-> \\\ % Trumpet
+\stemUp <a bf>4.-> \stemDown g \\\ % Trombone
+s4. \stemUp g,-> \\\ % Tuba
+s4. \stemUp g, \\\ % Timpani
 R2. \\\
-s4. \stemUp c-> \\\
-R2. \\\
-R2. \\\
+s4. \stemUp c-> \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <c a'>8) b'2\rest b8\rest \\\
 R2. \\\
 R2. \\\
-\stemUp a'4( \stemDown c e) \\\
-\stemUp a4( \stemDown c e) \\\
-\stemDown a4( c e) \\\
+\stemUp <c a'>8) b'2\rest b8\rest \\\ % Accordion 1
+R2. \\\
+R2. \\\
+\stemUp a'4( \stemDown c e) \\\ % Violin
+\stemUp a4( \stemDown c e) \\\ % Viola
+\stemDown a4( c e) \\\ % Cello
 \stemUp g,4.-> c-> | %139
 
 \key c \major \time 3/4 \clef "treble" b'4\rest s2 \\\
 R2. \\\
-b'4\rest \stemDown <d' f>8([ <cs e>] <d f>[ <e g>] \\\
-b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\\
-\clef "bass" \stemDown f,4 d2\rest \\\
-\clef "treble" b'4\rest \stemUp <a, c e a>-1 <a c e a>-1 \\\
-b'4\rest \stemUp <c, e a>-1 <c e a>-1-1 \\\
-\clef "bass" \stemDown f,4 a a \\\
-\clef "bass" \stemUp f,,4 d'2\rest \\\
+b'4\rest \stemDown <d' f>8([ <cs e>] <d f>[ <e g>] \\\ % Oboe
+b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\\ % Clarinet
+\clef "bass" \stemDown f,4 d2\rest \\\ % Bassoon
+\clef "treble" b'4\rest \stemUp <a, c e a>-1 <a c e a>-1 \\\ % Horn in F
+b'4\rest \stemUp <c, e a>-1 <c e a>-1-1 \\\ % Trumpet
+\clef "bass" \stemDown f,4 a a \\\ % Trombone
+\clef "bass" \stemUp f,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R4 \\\
 R4 \\\
 R2. \\\
 R2. \\\
 R2. \\\
-b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\\
+b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\\ % Accordion 1
 R2. \\\
 \clef "treble" R4 \\\
-\stemDown a''2~ a4 \\\
-\stemDown a'2~ a4 \\\
-\clef "bass" \stemDown a'2~ a4 \\\
+\stemDown a''2~ a4 \\\ % Violin
+\stemDown a'2~ a4 \\\ % Viola
+\clef "bass" \stemDown a'2~ a4 \\\ % Cello
 \clef "bass" \stemUp f,,2. | %140
 
 \key c \major \time 3/4 \clef "treble" s8 b'2\rest b8\rest \\\
 R2. \\\
-\stemDown <d'' f>8 b,2\rest b8\rest \\\
-\stemDown <d' f>8 b2\rest b8\rest \\\
-\clef "bass" \stemDown f,4 d2\rest \\\
-\clef "treble" b'4\rest \stemUp <b, d f a>-1 <b d f a>-1 \\\
-b'4\rest \stemUp <d, f a>-1 <d f a>-1 \\\
-\clef "bass" \stemDown f,4 <a b>-1 <a b>-1 \\\
-\clef "bass" \stemUp f,,4 d'2\rest \\\
+\stemDown <d'' f>8 b,2\rest b8\rest \\\ % Oboe
+\stemDown <d' f>8 b2\rest b8\rest \\\ % Clarinet
+\clef "bass" \stemDown f,4 d2\rest \\\ % Bassoon
+\clef "treble" b'4\rest \stemUp <b, d f a>-1 <b d f a>-1 \\\ % Horn in F
+b'4\rest \stemUp <d, f a>-1 <d f a>-1 \\\ % Trumpet
+\clef "bass" \stemDown f,4 <a b>-1 <a b>-1 \\\ % Trombone
+\clef "bass" \stemUp f,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "treble" \stemDown <d' f>8-1 b2\rest b8\rest \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\clef "treble" \stemDown <d' f>8-1 b2\rest b8\rest \\\ % Accordion 1
 \clef "bass" R2. \\\
 R2. \\\
-\clef "treble" \stemDown a''4( b g8[ f)] \\\
-\stemDown a'4( b g8[ f)] \\\
-\clef "bass" \stemDown a'4( b g8[ f)] \\\
+\clef "treble" \stemDown a''4( b g8[ f)] \\\ % Violin
+\stemDown a'4( b g8[ f)] \\\ % Viola
+\clef "bass" \stemDown a'4( b g8[ f)] \\\ % Cello
 \clef "bass" \stemUp f,,2. | %141
 
 \key c \major \time 3/4 b'4\rest s2 \\\
 R2. \\\
-b'4\rest \stemDown <c' e>8([ <b d>] <c e>[ <d f>)] \\\
-b'4\rest \stemDown <c e>8([ <b d>] <c e>[ <d f>)] \\\
-\stemDown e,4 d2\rest \\\
-b'4\rest \stemUp <b, d e g>-1 <b d e g>-1 \\\
-b'4\rest \stemUp <d, e g>-1 <d e g>-1 \\\
-\stemDown e,4 <g b>-1 <g b>-1 \\\
-\stemUp e,,4 d'2\rest \\\
+b'4\rest \stemDown <c' e>8([ <b d>] <c e>[ <d f>)] \\\ % Oboe
+b'4\rest \stemDown <c e>8([ <b d>] <c e>[ <d f>)] \\\ % Clarinet
+\stemDown e,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <b, d e g>-1 <b d e g>-1 \\\ % Horn in F
+b'4\rest \stemUp <d, e g>-1 <d e g>-1 \\\ % Trumpet
+\stemDown e,4 <g b>-1 <g b>-1 \\\ % Trombone
+\stemUp e,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''2. \\\
-\stemDown g'2. \\\
-\stemDown g'2. \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\stemDown g''2. \\\ % Violin
+\stemDown g'2. \\\ % Viola
+\stemDown g'2. \\\ % Cello
 \stemUp e,,2. | %142
 
 \key c \major \time 3/4 s2 s8 b'\rest \\\
 R4 \\\
-\stemDown <e'' g>8[ <c e>] <b d>-![ <a c>] <g b> b,\rest \\\
-\stemDown <e' g>8[ <c e>] <b d>-.[ <a c>-.] \stemUp <g b>-. b\rest \\\
-\stemUp a,4 d2\rest \\\
-b'4\rest \stemUp <c, d e g>-1 <c e g a>-1 \\\
-b'4\rest \stemUp <d, e g>-1-1 <e g a>-1 \\\
-\stemUp a,4 \stemDown <g' c> <a c>-1 \\\
-\stemUp a,,4 d'2\rest \\\
+\stemDown <e'' g>8[ <c e>] <b d>-![ <a c>] <g b> b,\rest \\\ % Oboe
+\stemDown <e' g>8[ <c e>] <b d>-.[ <a c>-.] \stemUp <g b>-. b\rest \\\ % Clarinet
+\stemUp a,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <c, d e g>-1 <c e g a>-1 \\\ % Horn in F
+b'4\rest \stemUp <d, e g>-1-1 <e g a>-1 \\\ % Trumpet
+\stemUp a,4 \stemDown <g' c> <a c>-1 \\\ % Trombone
+\stemUp a,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown b'4( e g \\\
 R2. \\\
-\stemDown b'4 e g \\\
-\stemDown <e' g b>4( <g b e> <b e g>) \\\
-\stemDown <g' b>4( <b e> <e g>) \\\
-\stemDown b4( e g) \\\
+R2. \\\
+R2. \\\
+\stemDown b'4( e g \\\ % Accordion 1
+R2. \\\
+\stemDown b'4 e g \\\ % Mandolin
+\stemDown <e' g b>4( <g b e> <b e g>) \\\ % Violin
+\stemDown <g' b>4( <b e> <e g>) \\\ % Viola
+\stemDown b4( e g) \\\ % Cello
 a,,2. | %143
 
 \key c \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown fs,4 d2\rest \\\
-b'4\rest \stemUp <c, e fs b>-1 <c e fs a>-1 \\\
-b'4\rest \stemUp <e, fs b>-1 <e fs a>-1 \\\
-\stemDown f,4 <b c>-1 <a c>-1 \\\
-\stemUp fs,,4 d'2\rest \\\
+\stemDown fs,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <c, e fs b>-1 <c e fs a>-1 \\\ % Horn in F
+b'4\rest \stemUp <e, fs b>-1 <e fs a>-1 \\\ % Trumpet
+\stemDown f,4 <b c>-1 <a c>-1 \\\ % Trombone
+\stemUp fs,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown b''2 a4)~ \\\
 R2. \\\
-\stemDown b''2 a4~ \\\
-\stemDown <c'' g' b>2( <c fs a>4~ \\\
-\stemDown <g'' b>2( <fs a>4~ \\\
-\stemDown b'2( a4~ \\\
+R2. \\\
+R2. \\\
+\stemDown b''2 a4)~ \\\ % Accordion 1
+R2. \\\
+\stemDown b''2 a4~ \\\ % Mandolin
+\stemDown <c'' g' b>2( <c fs a>4~ \\\ % Violin
+\stemDown <g'' b>2( <fs a>4~ \\\ % Viola
+\stemDown b'2( a4~ \\\ % Cello
 \stemUp fs,,2. | %144
 
 \key c \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp b,4 d2\rest \\\
-b'4\rest \stemUp <a, c ds g>-1 <a c ds a'>-1 \\\
-b'4\rest \stemUp <c, ds g>-1 <c ds a'>-1 \\\
-\stemUp b,4 \stemDown <g' a>-1 a-1 \\\
-\stemUp b,,4 d'2\rest \\\
+\stemUp b,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <a, c ds g>-1 <a c ds a'>-1 \\\ % Horn in F
+b'4\rest \stemUp <c, ds g>-1 <c ds a'>-1 \\\ % Trumpet
+\stemUp b,4 \stemDown <g' a>-1 a-1 \\\ % Trombone
+\stemUp b,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown a''4 g8([ fs] es[ fs] \\\
 R2. \\\
-\stemDown a''4 g8[ f] es[ f] \\\
-\stemDown <c'' fs a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\
-\stemDown <fs' a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\
-\stemDown a'4) g8([ fs] es[ fs)] \\\
+R2. \\\
+R2. \\\
+\stemDown a''4 g8([ fs] es[ fs] \\\ % Accordion 1
+R2. \\\
+\stemDown a''4 g8[ f] es[ f] \\\ % Mandolin
+\stemDown <c'' fs a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\ % Violin
+\stemDown <fs' a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\ % Viola
+\stemDown a'4) g8([ fs] es[ fs)] \\\ % Cello
 \stemUp b,,2. | %145
 
 \key c \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-\stemDown e,4 d2\rest \\\
-b'4\rest \stemUp <b, d e a>-1 <b d e g>-1 \\\
-b'4\rest \stemUp <d, e a>-1 <d e g>-1 \\\
-\stemDown e,4 <a b>-1 <g b> \\\
-\stemUp e,,4 d'2\rest \\\
+\stemDown e,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <b, d e a>-1 <b d e g>-1 \\\ % Horn in F
+b'4\rest \stemUp <d, e a>-1 <d e g>-1 \\\ % Trumpet
+\stemDown e,4 <a b>-1 <g b> \\\ % Trombone
+\stemUp e,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown a''2 g4)~ \\\
 R2. \\\
-\stemDown a''2 g4~ \\\
-\stemDown <b'' fs' a>2( <b e g>4~ \\\
-\stemDown <fs' a>2( <e g>4~ \\\
-\stemDown a'2( g4~ \\\
+R2. \\\
+R2. \\\
+\stemDown a''2 g4)~ \\\ % Accordion 1
+R2. \\\
+\stemDown a''2 g4~ \\\ % Mandolin
+\stemDown <b'' fs' a>2( <b e g>4~ \\\ % Violin
+\stemDown <fs' a>2( <e g>4~ \\\ % Viola
+\stemDown a'2( g4~ \\\ % Cello
 \stemUp e,,2. | %146
 
 \key c \major \time 3/4 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d,4 d2\rest \\\
-b'4\rest \stemUp <g, b d fs>-1 <g b d g>-1 \\\
-b'4\rest \stemUp <b, d fs>-1 <b d g>-1 \\\
-\stemDown d,4 <fs g> g \\\
-\stemUp d,,4 d'2\rest \\\
+\stemDown d,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <g, b d fs>-1 <g b d g>-1 \\\ % Horn in F
+b'4\rest \stemUp <b, d fs>-1 <b d g>-1 \\\ % Trumpet
+\stemDown d,4 <fs g> g \\\ % Trombone
+\stemUp d,,4 d'2\rest \\\ % Tuba
 R2. \\\
 R2. \\\
-c4\rest \stemUp c c \\\
-R2. \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''4 fs8([ e] ds[ e] \\\
 R2. \\\
-\stemDown g''4 fs8[ e] d[ e] \\\
-\stemDown <b'' e g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\
-\stemDown <e' g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\
-\stemDown g'4) fs8([ e] ds[ e)] \\\
+R2. \\\
+R2. \\\
+\stemDown g''4 fs8([ e] ds[ e] \\\ % Accordion 1
+R2. \\\
+\stemDown g''4 fs8[ e] d[ e] \\\ % Mandolin
+\stemDown <b'' e g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\ % Violin
+\stemDown <e' g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\ % Viola
+\stemDown g'4) fs8([ e] ds[ e)] \\\ % Cello
 \stemUp d,,2. | %147
 
 \key c \major \time 3/4 \clef "treble" b'4\rest s2 \\\
-b'4\rest \stemDown b'8(\f[ a] b[ c] \\\
-b'4\rest \stemDown <b g'>8(\f[ <a fs'>] <b g'>[ <c a'>] \\\
-b'4\rest \stemUp <b, g'>8([ <a fs'>] <b g'>[ <c a'>] \\\
-\clef "bass" \stemUp c,4 d2\rest \\\
-\clef "treble" b'4\rest \stemUp <b, c e g>-1 <b c e g>-1 \\\
-b'4\rest \stemUp <c, e g>-1-1 <c e g>-1-1 \\\
-\clef "bass" \stemUp c,4 \stemDown <g' b> <g b> \\\
-\clef "bass" \stemUp c,,4 d'2\rest \\\
+b'4\rest \stemDown b'8(\f[ a] b[ c] \\\ % Flute
+b'4\rest \stemDown <b g'>8(\f[ <a fs'>] <b g'>[ <c a'>] \\\ % Oboe
+b'4\rest \stemUp <b, g'>8([ <a fs'>] <b g'>[ <c a'>] \\\ % Clarinet
+\clef "bass" \stemUp c,4 d2\rest \\\ % Bassoon
+\clef "treble" b'4\rest \stemUp <b, c e g>-1 <b c e g>-1 \\\ % Horn in F
+b'4\rest \stemUp <c, e g>-1-1 <c e g>-1-1 \\\ % Trumpet
+\clef "bass" \stemUp c,4 \stemDown <g' b> <g b> \\\ % Trombone
+\clef "bass" \stemUp c,,4 d'2\rest \\\ % Tuba
 R2. \\\
 \clef "treble" R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
 R2. \\\
 \clef "treble" R2. \\\
-\stemDown e'4( d8[ e] d[ c] \\\
+\stemDown e'4( d8[ e] d[ c] \\\ % Accordion 1
 \clef "bass" R2. \\\
-\clef "treble" \stemDown e'4 d8[ e] d[ c] \\\
-\stemDown <g'' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\
-\stemDown <g' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\
-\clef "bass" \stemDown e4( d8[ e] d[ c)] \\\
+\clef "treble" \stemDown e'4 d8[ e] d[ c] \\\ % Mandolin
+\stemDown <g'' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\ % Violin
+\stemDown <g' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\ % Viola
+\clef "bass" \stemDown e4( d8[ e] d[ c)] \\\ % Cello
 \clef "bass" \stemUp d,,2. | %148
 
 \key c \major \time 3/4 s8 b'\rest b2\rest \\\
-\stemDown a''8) b,\rest a'([ g] a[ b)] \\\
-\stemDown <a' fs'>8) b\rest <a fs'>([ <g e'>] <a fs'>[ <b g'>)] \\\
-\stemUp <a fs'>8) b'\rest <a, fs'>[ <g e'>(] <a fs'>[ <b g'>)] \\\
-\stemUp b,4 d2\rest \\\
-b'4\rest \stemUp <a, b ds fs>-1 <a b ds fs>-1 \\\
-b'4\rest \stemUp <b, ds fs>-1-1 <b ds fs>-1 \\\
-\stemUp b,4 \stemDown <fs' a> <fs a> \\\
-\stemUp b,,4 d'2\rest \\\
-d,2\rest \stemUp b4 \\\
+\stemDown a''8) b,\rest a'([ g] a[ b)] \\\ % Flute
+\stemDown <a' fs'>8) b\rest <a fs'>([ <g e'>] <a fs'>[ <b g'>)] \\\ % Oboe
+\stemUp <a fs'>8) b'\rest <a, fs'>[ <g e'>(] <a fs'>[ <b g'>)] \\\ % Clarinet
+\stemUp b,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <a, b ds fs>-1 <a b ds fs>-1 \\\ % Horn in F
+b'4\rest \stemUp <b, ds fs>-1-1 <b ds fs>-1 \\\ % Trumpet
+\stemUp b,4 \stemDown <fs' a> <fs a> \\\ % Trombone
+\stemUp b,,4 d'2\rest \\\ % Tuba
+d,2\rest \stemUp b4 \\\ % Timpani
 R4 \\\
-c4\rest \stemUp c c8[ c] \\\
+c4\rest \stemUp c c8[ c] \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown b'4. cs8 ds4 \\\
+\stemDown b'4. cs8 ds4 \\\ % Accordion 1
 R2. \\\
-\stemDown b'4. cs8 ds4 \\\
-\stemDown <ds' b'>4.( <e cs'>8 <fs ds'>4) \\\
-\stemDown <ds b'>4.( <e cs'>8 <fs ds'>4) \\\
-\stemDown b4.( cs8 ds4) \\\
+\stemDown b'4. cs8 ds4 \\\ % Mandolin
+\stemDown <ds' b'>4.( <e cs'>8 <fs ds'>4) \\\ % Violin
+\stemDown <ds b'>4.( <e cs'>8 <fs ds'>4) \\\ % Viola
+\stemDown b4.( cs8 ds4) \\\ % Cello
 R2. | %149
 
 \key c \major \time 3/4 b'4\rest s2 \\\
 R2. \\\
-b'4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e d] } \\\
-b'4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e d] } \\\
-\stemDown e,4 d2\rest \\\
-b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \\\
-b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\
-\stemDown e,4 <e b'>-1 <e b'>-1 \\\
-\stemUp e,,4 d'2\rest \\\
-\stemUp e,,2.->\f \\\
+b'4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e d] } \\\ % Oboe
+b'4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e d] } \\\ % Clarinet
+\stemDown e,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \\\ % Horn in F
+b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\ % Trumpet
+\stemDown e,4 <e b'>-1 <e b'>-1 \\\ % Trombone
+\stemUp e,,4 d'2\rest \\\ % Tuba
+\stemUp e,,2.->\f \\\ % Timpani
 R4 \\\
-\stemUp c4 c c \\\
-\stemUp c4 c2\rest \\\
+\stemUp c4 c c \\\ % Snare Drum
+\stemUp c4 c2\rest \\\ % Cymbal
 R2. \\\
 R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
 R2. \\\
 R4 \\\
-\stemDown e'2.)~ \\\
+\stemDown e'2.)~ \\\ % Accordion 1
 R2. \\\
-\stemDown e'2.~ \\\
-\stemDown <gs'' e'>2.~ \\\
-\stemDown <gs' e'>2.~ \\\
-\stemDown e2.~ \\\
+\stemDown e'2.~ \\\ % Mandolin
+\stemDown <gs'' e'>2.~ \\\ % Violin
+\stemDown <gs' e'>2.~ \\\ % Viola
+\stemDown e2.~ \\\ % Cello
 \stemUp e,,2. | %150
 
 R2. \\\
-\tuplet 3/2 { e''8[ d c] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e d] } \\\
+\tuplet 3/2 { e''8[ d c] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e d] } \\\ % Flute
 \tuplet 3/2 { e'8[ d c] } \tuplet 3/2 { b8[ a g] } \tuplet 3/2 { fs8[ e ds] } \\
-\stemDown e'4-. s2 \\\
+\stemDown e'4-. s2 \\\ % Oboe
 \tuplet 3/2 { e'8[ d c] } \tuplet 3/2 { b8[ a g] } \tuplet 3/2 { fs8[ e ds] } \\
-\stemDown e'4-. s2 \\\
-\stemDown e,4 d\rest \stemUp b \\\
-b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \\\
-b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\
-\stemUp e,4 <e b'>-! <e b' b,>-! \\\
-\stemUp e,,4 d'\rest b, \\\
-\stemUp e,,2-> s4 \\\
+\stemDown e'4-. s2 \\\ % Clarinet
+\stemDown e,4 d\rest \stemUp b \\\ % Bassoon
+b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \\\ % Horn in F
+b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\ % Trumpet
+\stemUp e,4 <e b'>-! <e b' b,>-! \\\ % Trombone
+\stemUp e,,4 d'\rest b, \\\ % Tuba
+\stemUp e,,2-> s4 \\\ % Timpani
 R2. \\\
-c4\rest \stemUp c c \\\
-\stemUp e,4 <e c>-! <e c>-! \\\
+c4\rest \stemUp c c \\\ % Snare Drum
+\stemUp e,4 <e c>-! <e c>-! \\\ % Cymbal
 R2. \\\
 R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
 R4 \\\
 R4 \\\
-\stemDown e'2.~ \\\
+\stemDown e'2.~ \\\ % Accordion 1
 R2. \\\
-\stemDown e'2.~ \\\
-\stemDown <gs'' e'>2.~ \\\
-\stemDown <gs' e'>2.~ \\\
-\stemDown e2.~ \\\
+\stemDown e'2.~ \\\ % Mandolin
+\stemDown <gs'' e'>2.~ \\\ % Violin
+\stemDown <gs' e'>2.~ \\\ % Viola
+\stemDown e2.~ \\\ % Cello
 \stemUp e,,2 | %151
 
 \key c \major \time 3/4 R4 \\\
-\stemDown e'4) b2\rest \\\
+\stemDown e'4) b2\rest \\\ % Flute
 \stemDown e4)-. c2\rest \\
-\tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a\! gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+\tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a\! gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Oboe
 \stemDown e4)-. c2\rest \\
-\tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a\! gs] } \tuplet 3/2 { fs8[ e ds] } \\\
-\stemDown e,4 d2\rest \\\
-b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \\\
-b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\
-\stemDown e,4 <e b'>-1 <e b'>-1 \\\
-\stemUp e,,4 d'2\rest \\\
-\stemUp e,,2.-> \\\
+\tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a\! gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Clarinet
+\stemDown e,4 d2\rest \\\ % Bassoon
+b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \\\ % Horn in F
+b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\ % Trumpet
+\stemDown e,4 <e b'>-1 <e b'>-1 \\\ % Trombone
+\stemUp e,,4 d'2\rest \\\ % Tuba
+\stemUp e,,2.-> \\\ % Timpani
 R2. \\\
-\stemUp c4 c s \\\
-\stemUp c4 c2\rest \\\
-R2. \\\
-R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
+\stemUp c4 c s \\\ % Snare Drum
+\stemUp c4 c2\rest \\\ % Cymbal
 R2. \\\
 R2. \\\
-\stemDown e'2. \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
+R2. \\\
+R2. \\\
+\stemDown e'2. \\\ % Accordion 1
 R4 \\\
-\stemDown e'2. \\\
-\stemDown <gs'' e'>2.~ \\\
-\stemDown <gs' e'>2.~ \\\
-\stemDown e2.~ \\\
+\stemDown e'2. \\\ % Mandolin
+\stemDown <gs'' e'>2.~ \\\ % Violin
+\stemDown <gs' e'>2.~ \\\ % Viola
+\stemDown e2.~ \\\ % Cello
 \stemUp e,,2. | %152
 
 \key c \major \time 3/4 \tempo 4=140 R2. \\\
 R2. \\\
-\stemUp e4) b'2\rest \bar "||" \\\
-\stemUp e4) b'2\rest \bar "||" \\\
-\stemDown e,4 d\rest \stemUp b \bar "||" \\\
-b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \bar "||" \\\
-b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \bar "||" \\\
-\stemUp e,4 <e b'>-! <e b' b,>-! \bar "||" \\\
-\stemUp e,,4 d'\rest b, \bar "||" \\\
-\stemUp e,,2-> b'4 \bar "||" \\\
+\stemUp e4) b'2\rest \bar "||" \\\ % Oboe
+\stemUp e4) b'2\rest \bar "||" \\\ % Clarinet
+\stemDown e,4 d\rest \stemUp b \bar "||" \\\ % Bassoon
+b'4\rest \stemUp <gs, b e gs>-1 <b e gs b>-1 \bar "||" \\\ % Horn in F
+b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \bar "||" \\\ % Trumpet
+\stemUp e,4 <e b'>-! <e b' b,>-! \bar "||" \\\ % Trombone
+\stemUp e,,4 d'\rest b, \bar "||" \\\ % Tuba
+\stemUp e,,2-> b'4 \bar "||" \\\ % Timpani
 R2. \bar "||" \\\
-s4 \stemUp c c \bar "||" \\\
+s4 \stemUp c c \bar "||" \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\
+b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <gs'' e'>4 <fs fs'>8(\mp[ <e e'>] <ds ds'>[ <e e'>)] \bar "||" \\\
-\stemDown <gs' e'>4 fs'8(\mp[ e] ds[ e)] \bar "||" \\\
-\stemDown e4 fs8([ e] ds[ e)] \bar "||" \\\
+\stemDown <gs'' e'>4 <fs fs'>8(\mp[ <e e'>] <ds ds'>[ <e e'>)] \bar "||" \\\ % Violin
+\stemDown <gs' e'>4 fs'8(\mp[ e] ds[ e)] \bar "||" \\\ % Viola
+\stemDown e4 fs8([ e] ds[ e)] \bar "||" \\\ % Cello
 \stemUp e,,2 s4 \bar "||" | %153
 
 \key c \major \time 3/4 \clef "treble" \tempo 4=110 R2. \\\
@@ -4066,10 +4066,10 @@ R2. \\\
 R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
-\clef "treble" \stemDown <e' a c e>4.( <d g b d>8) <c e a c>4 \\\
+\clef "treble" \stemDown <e' a c e>4.( <d g b d>8) <c e a c>4 \\\ % Violin
 \stemUp <e a>4.( <d g>8) c4\rest \\
-\stemDown c'4( b) <c, e a> \\\
-\clef "bass" \stemUp a,4.( \stemDown e'8) b'([ c)] \\\
+\stemDown c'4( b) <c, e a> \\\ % Viola
+\clef "bass" \stemUp a,4.( \stemDown e'8) b'([ c)] \\\ % Cello
 \clef "bass" \stemUp a,2. | %154
 
 \key c \major \time 3/4 R2. \\\
@@ -4093,9 +4093,9 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <b' ds fs b>4.( <cs e a cs>8) <ds fs b ds>4~ \\\
-\stemDown <b ds fs>4.( <cs e g>8) <ds fs a>4~ \\\
-\stemDown a4( b) a~ \\\
+\stemDown <b' ds fs b>4.( <cs e a cs>8) <ds fs b ds>4~ \\\ % Violin
+\stemDown <b ds fs>4.( <cs e g>8) <ds fs a>4~ \\\ % Viola
+\stemDown a4( b) a~ \\\ % Cello
 \stemUp b,2.~ | %155
 
 \key c \major \time 3/4 \tempo 4=170 R2. \\\
@@ -4111,7 +4111,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <b' fs' ds'>2.\arpeggio \\\
+\stemDown <b' fs' ds'>2.\arpeggio \\\ % Piano 1
 R2. \\\
 R2. \\\
 R2. \\\
@@ -4119,9 +4119,9 @@ R2. \\\
 R4 \\\
 R4 \\\
 R2. \\\
-\stemDown <ds' fs b ds>2.~ \\\
-\stemDown <ds fs a>2.~ \\\
-\stemDown a2.~ \\\
+\stemDown <ds' fs b ds>2.~ \\\ % Violin
+\stemDown <ds fs a>2.~ \\\ % Viola
+\stemDown a2.~ \\\ % Cello
 \stemUp b,2.~ | %156
 
 \key c \major \time 3/4 R2. \\\
@@ -4129,10 +4129,10 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-b'4\rest \stemUp <b, ds fs b>2->\f \\\
-b'4\rest \stemUp <b, ds fs b>2\f \\\
-d,4\rest \stemDown b'2\f \\\
-d,4\rest \stemUp b2-> \\\
+b'4\rest \stemUp <b, ds fs b>2->\f \\\ % Horn in F
+b'4\rest \stemUp <b, ds fs b>2\f \\\ % Trumpet
+d,4\rest \stemDown b'2\f \\\ % Trombone
+d,4\rest \stemUp b2-> \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
@@ -4145,52 +4145,52 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <ds' fs b ds>2. \\\
-\stemDown <ds fs a>2. \\\
-\stemDown a2. \\\
+\stemDown <ds' fs b ds>2. \\\ % Violin
+\stemDown <ds fs a>2. \\\ % Viola
+\stemDown a2. \\\ % Cello
 \stemUp b,2. | %157
 
-\key c \major \time 3/4 \tempo 4=177 b'4\rest \stemUp b'8 s4. \\\
+\key c \major \time 3/4 \tempo 4=177 b'4\rest \stemUp b'8 s4. \\\ % Piccolo
 R2. \\\
-r4 \tuplet 3/2 { b''8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
-r4 \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
-r4 \tuplet 3/2 { b8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
-b'4\rest \stemUp <e,, gs b e>-1 <b e gs b>-1 \\\
-b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\
-\stemDown e,4-1 d\rest b'-1 \\\
-\stemUp e,,4-1 d'\rest b \\\
-\stemUp e,,2 b'4 \\\
+r4 \tuplet 3/2 { b''8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Oboe
+r4 \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Clarinet
+r4 \tuplet 3/2 { b8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Bassoon
+b'4\rest \stemUp <e,, gs b e>-1 <b e gs b>-1 \\\ % Horn in F
+b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\ % Trumpet
+\stemDown e,4-1 d\rest b'-1 \\\ % Trombone
+\stemUp e,,4-1 d'\rest b \\\ % Tuba
+\stemUp e,,2 b'4 \\\ % Timpani
 R2. \\\
-c4\rest \stemUp c c \\\
-\stemUp c4 c2\rest \\\
-R2. \\\
-R2. \\\
+c4\rest \stemUp c c \\\ % Snare Drum
+\stemUp c4 c2\rest \\\ % Cymbal
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <e' e'>2.~ \\\
-\stemDown e'2.~ \\\
-\stemDown e2.~ \\\
+R2. \\\
+R2. \\\
+\stemDown <e' e'>2.~ \\\ % Violin
+\stemDown e'2.~ \\\ % Viola
+\stemDown e2.~ \\\ % Cello
 \stemDown e,2.~ | %158
 
 \key c \major \time 3/4 R2. \\\
-\stemDown \tuplet 3/2 { e''8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+\stemDown \tuplet 3/2 { e''8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Flute
 \stemUp e'4)-. s2 \\
-\stemDown \tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+\stemDown \tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Oboe
 \stemUp e4)-. s2 \\
-\stemDown \tuplet 3/2 { e'8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+\stemDown \tuplet 3/2 { e'8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Clarinet
 \stemUp e,4)-. s2 \\
-\stemDown \tuplet 3/2 { e8[ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
-b'4\rest \stemUp <e,, gs b e>-1 <b e gs b>-1 \\\
-b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\
-\stemDown e,4-1 d\rest b'-1 \\\
-\stemUp e,,4-1 d'\rest b \\\
-\stemUp e,,2 b'4 \\\
+\stemDown \tuplet 3/2 { e8[ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Bassoon
+b'4\rest \stemUp <e,, gs b e>-1 <b e gs b>-1 \\\ % Horn in F
+b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\ % Trumpet
+\stemDown e,4-1 d\rest b'-1 \\\ % Trombone
+\stemUp e,,4-1 d'\rest b \\\ % Tuba
+\stemUp e,,2 b'4 \\\ % Timpani
 R2. \\\
-c4\rest \stemUp c c \\\
+c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
 R2. \\\
 R2. \\\
@@ -4200,107 +4200,107 @@ R2. \\\
 R4 \\\
 R4 \\\
 R2. \\\
-\stemDown <e' e'>2. \\\
-\stemDown e'2. \\\
-\stemDown e2. \\\
+\stemDown <e' e'>2. \\\ % Violin
+\stemDown e'2. \\\ % Viola
+\stemDown e2. \\\ % Cello
 \stemDown e,2. | %159
 
-\key c \major \time 3/4 \stemDown e4-! s2 \\\
-\stemDown e'4) b\rest fs'-1 \\\
-\stemUp e4 b'\rest fs \\\
+\key c \major \time 3/4 \stemDown e4-! s2 \\\ % Piccolo
+\stemDown e'4) b\rest fs'-1 \\\ % Flute
+\stemUp e4 b'\rest fs \\\ % Oboe
 \stemDown e4-! r4 fs-! \\
-\stemUp e'4)-! r4 fs-! \\\
-\stemDown e,4-1 d\rest fs-1 \\\
-\stemUp <e, gs b e>4-1\ff b''\rest <fs, a c fs>-1 \\\
-\stemUp <e gs b e>4-1 b'2\rest \\\
-\stemDown e,4-1\ff d\rest e-1 \\\
-\stemUp e,,4-1 d'\rest e,-1 \\\
-\stemUp e,,4\ff d'\rest e, \\\
+\stemUp e'4)-! r4 fs-! \\\ % Clarinet
+\stemDown e,4-1 d\rest fs-1 \\\ % Bassoon
+\stemUp <e, gs b e>4-1\ff b''\rest <fs, a c fs>-1 \\\ % Horn in F
+\stemUp <e gs b e>4-1 b'2\rest \\\ % Trumpet
+\stemDown e,4-1\ff d\rest e-1 \\\ % Trombone
+\stemUp e,,4-1 d'\rest e,-1 \\\ % Tuba
+\stemUp e,,4\ff d'\rest e, \\\ % Timpani
 R2. \\\
-\stemUp c4 c\rest c \\\
-\stemUp c4 c2\rest \\\
-R2. \\\
-R2. \\\
-b'4\rest \stemDown b'8[ b'] b,,4\rest \\\
-\stemDown b8[ b'] d,,2\rest \\\
+\stemUp c4 c\rest c \\\ % Snare Drum
+\stemUp c4 c2\rest \\\ % Cymbal
 R2. \\\
 R2. \\\
+b'4\rest \stemDown b'8[ b'] b,,4\rest \\\ % Harp 1
+\stemDown b8[ b'] d,,2\rest \\\ % Harp 2
 R2. \\\
 R2. \\\
-\stemUp e8\<-1\ff[ ds-1] e-1[ gs] \stemDown a[ c] \\\
-\stemUp e,8\<-1\ff[ ds-1] e-1[ gs-1] a-![ c\!-!] \\\
-\stemUp e,,8\<-1[ ds-1] e-1[ gs-1] a-1[ c\!] \\\
+R2. \\\
+R2. \\\
+\stemUp e8\<-1\ff[ ds-1] e-1[ gs] \stemDown a[ c] \\\ % Violin
+\stemUp e,8\<-1\ff[ ds-1] e-1[ gs-1] a-![ c\!-!] \\\ % Viola
+\stemUp e,,8\<-1[ ds-1] e-1[ gs-1] a-1[ c\!] \\\ % Cello
 R2. | %160
 
 \key c \major \time 3/4 R2. \\
 \clef "treble" s2. \\\
-\stemDown e'4-1 b\rest fs'-1 \\\
-\stemUp e4-1 b'\rest fs-1 \\\
+\stemDown e'4-1 b\rest fs'-1 \\\ % Flute
+\stemUp e4-1 b'\rest fs-1 \\\ % Oboe
 \stemUp e'4-1-! b\rest \stemDown fs-! \\
-\stemDown e4-! s \stemUp fs'-1-! \\\
-\clef "bass" \stemDown e,4-1 d\rest fs-1 \\\
-\clef "treble" \stemUp <e, gs b e>4-1 b''\rest <fs, a c fs>-1 \\\
-b'4\rest \stemDown <b, b' b'>2 \\\
-\clef "bass" \stemDown e,4 d\rest e-1 \\\
-\clef "bass" \stemUp e,,4-1 d'\rest e,-1 \\\
-\stemUp e,,4 d'\rest e, \\\
+\stemDown e4-! s \stemUp fs'-1-! \\\ % Clarinet
+\clef "bass" \stemDown e,4-1 d\rest fs-1 \\\ % Bassoon
+\clef "treble" \stemUp <e, gs b e>4-1 b''\rest <fs, a c fs>-1 \\\ % Horn in F
+b'4\rest \stemDown <b, b' b'>2 \\\ % Trumpet
+\clef "bass" \stemDown e,4 d\rest e-1 \\\ % Trombone
+\clef "bass" \stemUp e,,4-1 d'\rest e,-1 \\\ % Tuba
+\stemUp e,,4 d'\rest e, \\\ % Timpani
 \clef "treble" R2. \\\
-\stemUp c4 c\rest c \\\
-\stemUp c4 c2\rest \\\
+\stemUp c4 c\rest c \\\ % Snare Drum
+\stemUp c4 c2\rest \\\ % Cymbal
 R2. \\\
 \clef "bass" R2. \\\
-b'4\rest \stemDown b'8[ b'] b,,4\rest \\\
-\stemDown b8[ b'] d,,2\rest \\\
+b'4\rest \stemDown b'8[ b'] b,,4\rest \\\ % Harp 1
+\stemDown b8[ b'] d,,2\rest \\\ % Harp 2
 \clef "treble" R2. \\\
 R4 \\\
 \clef "bass" R2. \\\
 \clef "treble" R2. \\\
-\stemUp b'8-![ as-!] \stemDown b-![ ds-!] e-1[ fs-1] \\\
-\stemUp b8-![ as] \stemDown b-1[ ds-1] e-1-![ fs] \\\
-\clef "bass" \stemUp b,8[ as-1] b-![ ds-!] \stemDown e-1[ fs-!] \\\
+\stemUp b'8-![ as-!] \stemDown b-![ ds-!] e-1[ fs-1] \\\ % Violin
+\stemUp b8-![ as] \stemDown b-1[ ds-1] e-1-![ fs] \\\ % Viola
+\clef "bass" \stemUp b,8[ as-1] b-![ ds-!] \stemDown e-1[ fs-!] \\\ % Cello
 \clef "bass" R2. | %161
-\stemDown e''4-! r4 ds4-! \\\
-\stemDown e'4 r4 ds4 \\\
-\stemUp e4-1 b\rest ds4 \\\
+\stemDown e''4-! r4 ds4-! \\\ % Piccolo
+\stemDown e'4 r4 ds4 \\\ % Flute
+\stemUp e4-1 b\rest ds4 \\\ % Oboe
 b'2\rest \stemUp ds4-1-! \\
-\stemUp e'4-1-! s2 \\\
-\stemDown e,4-1 d\rest ds4 \\\
-\stemUp <e, gs b e>4-1 b\rest <ds fs a ds>4-1 \\\
-r4 \tuplet 3/2 { <b b' b'>8 <b b' b'> <b b' b'> } \tuplet 3/2 { <b b' b'>8 <b b' b'> <b b' b'> } \\\
-\stemDown e,4-1 d\rest b'4 \\\
-\stemUp e,,4-1 d'\rest b'4 \\\
-\stemUp e,,4 d'\rest b'4 \\\
+\stemUp e'4-1-! s2 \\\ % Clarinet
+\stemDown e,4-1 d\rest ds4 \\\ % Bassoon
+\stemUp <e, gs b e>4-1 b\rest <ds fs a ds>4-1 \\\ % Horn in F
+r4 \tuplet 3/2 { <b b' b'>8 <b b' b'> <b b' b'> } \tuplet 3/2 { <b b' b'>8 <b b' b'> <b b' b'> } \\\ % Trumpet
+\stemDown e,4-1 d\rest b'4 \\\ % Trombone
+\stemUp e,,4-1 d'\rest b'4 \\\ % Tuba
+\stemUp e,,4 d'\rest b'4 \\\ % Timpani
 R2. \\\
-\stemUp c4 \tuplet 3/2 { c8 c c } \tuplet 3/2 { c8 c c } \\\
-\stemUp c4 c\rest c4 \\\
+\stemUp c4 \tuplet 3/2 { c8 c c } \tuplet 3/2 { c8 c c } \\\ % Snare Drum
+\stemUp c4 c\rest c4 \\\ % Cymbal
 R4 \\\
 R2. \\\
-r4 \stemDown b''8[ b'] b,,4\rest \\\
-\stemDown b8[ b'] d,,2\rest \\\
+r4 \stemDown b''8[ b'] b,,4\rest \\\ % Harp 1
+\stemDown b8[ b'] d,,2\rest \\\ % Harp 2
 R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
-\stemDown gs''8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\
-\stemDown gs'8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\
-\stemDown gs8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\
+\stemDown gs''8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\ % Violin
+\stemDown gs'8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\ % Viola
+\stemDown gs8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\ % Cello
 R2. | %162
 
 \key c \major \time 3/4 \tempo 4=150 s2. \\
 s4 b'2\rest \\\
-\stemDown e'4-1 b2\rest \\\
-\stemUp e4-1 b'2\rest \\\
+\stemDown e'4-1 b2\rest \\\ % Flute
+\stemUp e4-1 b'2\rest \\\ % Oboe
 \stemUp e'4-1-! b2\rest \\
-\stemDown e4-! s2 \\\
-\stemDown e,4-1 d2\rest \\\
-\stemUp <e, gs b e>4-1 b''2\rest \\\
-\tuplet 3/2 { <b b' b'>4 } b'2\rest \tuplet 3/2 { b8\rest } \\\
-\stemDown e,4-1 d2\rest \\\
-\stemUp e,,4-1 d'2\rest \\\
-\stemUp e,,4 d'2\rest \\\
+\stemDown e4-! s2 \\\ % Clarinet
+\stemDown e,4-1 d2\rest \\\ % Bassoon
+\stemUp <e, gs b e>4-1 b''2\rest \\\ % Horn in F
+\tuplet 3/2 { <b b' b'>4 } b'2\rest \tuplet 3/2 { b8\rest } \\\ % Trumpet
+\stemDown e,4-1 d2\rest \\\ % Trombone
+\stemUp e,,4-1 d'2\rest \\\ % Tuba
+\stemUp e,,4 d'2\rest \\\ % Timpani
 R2. \\\
-\stemUp c2. \\\
-\stemUp c2. \\\
+\stemUp c2. \\\ % Snare Drum
+\stemUp c2. \\\ % Cymbal
 R4 \\\
 R2. \\\
 R2. \\\
@@ -4309,9 +4309,9 @@ R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
-\tuplet 3/2 { e''8\ff[ <ds gs cs>\mf <b e a> } \tuplet 3/2 { <cs fs b>8 <as ds gs> <b e a>] } \tuplet 3/2 { <gs cs fs>8[ <as ds gs> <fs b e>] } \\\
-\tuplet 3/2 { e'8\ff[ <es as>\mf <cs fs> } \tuplet 3/2 { <ds gs>8 <c f> <cs fs>] } \tuplet 3/2 { <as ds>8[ <bs es> <gs cs>] } \\\
-\stemDown e8-1 d,2\rest d8\rest \\\
+\tuplet 3/2 { e''8\ff[ <ds gs cs>\mf <b e a> } \tuplet 3/2 { <cs fs b>8 <as ds gs> <b e a>] } \tuplet 3/2 { <gs cs fs>8[ <as ds gs> <fs b e>] } \\\ % Violin
+\tuplet 3/2 { e'8\ff[ <es as>\mf <cs fs> } \tuplet 3/2 { <ds gs>8 <c f> <cs fs>] } \tuplet 3/2 { <as ds>8[ <bs es> <gs cs>] } \\\ % Viola
+\stemDown e8-1 d,2\rest d8\rest \\\ % Cello
 R2. | %163
 
 \key c \major \time 3/4 \clef "treble" \tempo 4=140 R4 \\\
@@ -4326,7 +4326,7 @@ R2. \\\
 R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
-\stemUp c2.\< \\\
+\stemUp c2.\< \\\ % Cymbal
 R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" R2. \\\
@@ -4335,9 +4335,9 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <gs'' cs fs>16[ <e a d> <fs b e> <d g c>] <e a d>[ <cs fs b> <d g c> <b e a>] <cs fs b>[ <a d g> <b e a>\! <g cs fs>\ff] \\\
-\stemDown <as' ds>16[ <fs b> <gs cs> <e a>] <fs b>[ <ds gs> <e a> <cs fs>] <ds gs>[ <b e> <cs fs>\! <as ds>\ff] \\\
-\clef "bass" d,16\rest \stemDown b''\<\ff[ a g] fs[ e d c] b[ g a\! f\ff] \\\
+\stemDown <gs'' cs fs>16[ <e a d> <fs b e> <d g c>] <e a d>[ <cs fs b> <d g c> <b e a>] <cs fs b>[ <a d g> <b e a>\! <g cs fs>\ff] \\\ % Violin
+\stemDown <as' ds>16[ <fs b> <gs cs> <e a>] <fs b>[ <ds gs> <e a> <cs fs>] <ds gs>[ <b e> <cs fs>\! <as ds>\ff] \\\ % Viola
+\clef "bass" d,16\rest \stemDown b''\<\ff[ a g] fs[ e d c] b[ g a\! f\ff] \\\ % Cello
 \clef "bass" d,16\rest \stemDown b'[ a g] f[ e d cs] \stemUp b[ g a fs] | %164
 
 \key c \major \time 3/4 \tempo 4=180 R4\fermata \\\
@@ -4355,15 +4355,15 @@ R2.\fermata \\\
 R2.\fermata \\\
 R2.\fermata \\\
 R2.\fermata \\\
-\stemDown <cs' fs b>2.\fermata\arpeggio \\\
-\stemDown <e,, b' e b' e>2.\fermata\arpeggio \\\
+\stemDown <cs' fs b>2.\fermata\arpeggio \\\ % Harp 1
+\stemDown <e,, b' e b' e>2.\fermata\arpeggio \\\ % Harp 2
 R4\fermata \\\
 R2.\fermata \\\
 R2.\fermata \\\
 R2.\fermata \\\
-\stemDown <b' cs e b'>2.\fermata \\\
-\stemDown <cs e fs>2.\fermata\< \\\
-\stemDown <e, gs b>2.\fermata \\\
+\stemDown <b' cs e b'>2.\fermata \\\ % Violin
+\stemDown <cs e fs>2.\fermata\< \\\ % Viola
+\stemDown <e, gs b>2.\fermata \\\ % Cello
 \stemUp <e,, b'>2.\fermata | %165
 
 \key c \major \time 3/4 R2.\fermata \bar "|." \\\
