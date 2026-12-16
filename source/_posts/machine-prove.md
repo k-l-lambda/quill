@@ -1,15 +1,17 @@
 ---
 title: 命题即类型：柯里–霍华德同构与机器证明
-subtitle: 为什么类型检查器能检查数学证明
 tags:
   - math
   - logic
   - type_theory
   - lean
   - curry_howard
+subtitle: 为什么类型检查器能检查数学证明
 categories:
   - 数学
+date: 2026-12-16 16:18:24
 ---
+
 
 
 先看一段编译不过的 TypeScript。
