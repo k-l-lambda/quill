@@ -798,7 +798,7 @@ bf'4\rest <fs, a d fs> <a d fs a> \\\
 d,,4 d'\rest a, | %130
 
 <fs' d'>2.~ \\\
-bf'4\rest <fs, a d f> <a d f a> \\\
+bf'4\rest <fs, a d fs> <a d fs a> \\\
 d,,4 d'2\rest | %131
 
 <fs' d'>4 \chords "D" _\markup "属延长" <e e'>8[ <d d'>] <cs cs'>[ <d d'>] \\\
