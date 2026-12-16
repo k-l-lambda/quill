@@ -80,3 +80,20 @@ navbar:
 # Footer text. The theme ships a 2017 placeholder.
 site_footer:
   copyright: '[Copyright © since 2026](/)'
+
+# Share / SEO images. The theme defaults both to its own Volantis favicon
+# (unpkg.com/volantis-static/.../android-chrome-192x192.png), which WeChat and
+# other link-card crawlers pick up as the share icon. Point them at our PNG
+# logo. Use absolute URLs: open_graph resolves relative paths against the page
+# URL (not config.url), and structured_data emits the value verbatim.
+open_graph:
+  image: https://k-l-lambda.github.io/quill/images/logo-quill-512.png
+  twitter_card: summary
+
+structured_data:
+  enable: true
+  data:
+    logo:
+      path: https://k-l-lambda.github.io/quill/images/logo-quill-512.png
+      width: 512
+      height: 512

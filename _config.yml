@@ -151,6 +151,8 @@ import:
     - '<link rel="stylesheet" href="/css/texmath.css">'
     - '<link rel="stylesheet" href="/css/custom.css">'
     - '<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">'
+    - '<link rel="icon" type="image/png" sizes="512x512" href="/images/logo-quill-512.png">'
+    - '<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">'
     - '<script type="module" src="/js/cover-webgpu.js"></script>'
     # Lilylet / MIDI player runtime. These paths are deliberately NOT under
     # this site's root: they are published by the main site (klblog, served at
