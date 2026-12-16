@@ -1093,10 +1093,10 @@ bf'4\rest \stemDown <a d g> <a d f> \\\
 \stemDown g''2 f4 \\\
 R2. \\\
 \stemDown g''2\< \\\
-\tuplet 3/2 { bf'4\rest <c, d g> <c d f> } \\\
+bf'4\rest <c, d g> <c d f> \\\
 c4\rest \stemUp a a \\\
-\tuplet 3/2 { d,4-. d2\rest } \\\
-\tuplet 3/2 { d,,4 d'2\rest } | %41
+d,4-. d2\rest \\\
+d,,4 d'2\rest | %41
 
 \key bf \major \time 3/4 R4 \\\
 R2. \\\
@@ -1567,9 +1567,9 @@ c4\rest \stemUp a a \\\
 s4 d,2\rest | %59
 
 \key bf \major \time 3/4 R2. \\\
-\tuplet 3/2 { <cs' a'>4. } \stemDown <d b'>8 <e cs'>4 s8 \\\
-\tuplet 3/2 { a'4. } \stemDown b8 cs4 s8 \\\
-\tuplet 3/2 { cs4. } \stemUp d8 e4 s8 \\\
+<cs' a'>4. \stemDown <d b'>8 <e cs'>4 \\\
+a'4. \stemDown b8 cs4 \\\
+cs4. \stemUp d8 e4 \\\
 \stemUp a,4 d2\rest \\\
 \stemUp a2.) \\\
 R2. \\\
@@ -1880,7 +1880,7 @@ c4\rest \stemUp a a \\\
 
 \key bf \major \time 3/4 \clef "treble" bf'2\rest \\\
 R2. \\\
-\tuplet 3/2 { bf'2\rest <f' d'>4 } \\\
+r2 <f' d'>4 \\\
 R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" R2. \\\
@@ -1892,7 +1892,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\clef "bass" \tuplet 3/2 { bf,4 <f' a bf c d> <f a bf c d> } \\\
+\clef "bass" bf,4 <f' a bf c d> <f a bf c d> \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -4056,7 +4056,7 @@ R2. \\\
 R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
-\tuplet 4/3 { c'1 } \\\
+R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -4307,7 +4307,7 @@ R2. \\\
 R2. \\\
 R4 \\\
 R2. \\\
-s16 s64 s256 s1024 \tuplet 3/2 { <f, a>4 } \stemDown <b, e g>4 s \\\
+R2. \\\
 \tuplet 3/2 { e''8\ff[ <ds gs cs>\mf <b e a> } \tuplet 3/2 { <cs fs b>8 <as ds gs> <b e a>] } \tuplet 3/2 { <gs cs fs>8[ <as ds gs> <fs b e>] } \\\
 \tuplet 3/2 { e'8\ff[ <es as>\mf <cs fs> } \tuplet 3/2 { <ds gs>8 <c f> <cs fs>] } \tuplet 3/2 { <as ds>8[ <bs es> <gs cs>] } \\\
 \stemDown e8-1 d,2\rest d8\rest \\\
