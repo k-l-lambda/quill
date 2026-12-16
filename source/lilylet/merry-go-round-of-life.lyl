@@ -3774,7 +3774,7 @@ R2. \\\
 \stemDown <e' g b>4( <g b e> <b e g>) \\\
 \stemDown <a c>4( <c f> <f a>) \\\
 \stemDown b4( e g) \\\
-R2. | %143
+a,,2. | %143
 
 \key c \major \time 3/4 R2. \\\
 R2. \\\
@@ -4332,54 +4332,54 @@ R2. \\\
 \clef "bass" d,16\rest \stemDown b''\<\ff[ a g] fs[ e d c] b[ g a\! f\ff] \\\
 \clef "bass" d,16\rest \stemDown b'[ a g] f[ e d cs] \stemUp b[ g a fs] | %164
 
-\key c \major \time 3/4 \tempo 4=180 R4 \\\
-R4 \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R4 \\\
-R4 \\\
-R4 \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\key c \major \time 3/4 \tempo 4=180 R4\fermata \\\
+R4\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R4\fermata \\\
+R4\fermata \\\
+R4\fermata \\\
+R4\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
 \stemDown <cs' fs b>2.\fermata\arpeggio \\\
 \stemDown <e,, b' e b' e>2.\fermata\arpeggio \\\
-R4 \\\
-R2. \\\
-R2. \\\
-R2. \\\
+R4\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R2.\fermata \\\
 \stemDown <b' cs e b'>2.\fermata \\\
-\stemDown <bs' d es>2.\< \\\
+\stemDown <bs' d es>2.\fermata\< \\\
 \stemDown <e, gs b>2.\fermata \\\
-\stemUp <e,, b'>2. | %165
+\stemUp <e,, b'>2.\fermata | %165
 
-\key c \major \time 3/4 R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \\\
-R2. \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." \\\
-R2. \bar "|." | %166
+\key c \major \time 3/4 R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \\\
+R2.\fermata \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." \\\
+R2.\fermata \bar "|." | %166
