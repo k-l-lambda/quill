@@ -653,7 +653,7 @@ R2. \\\
 R4 \\\
 \stemUp <c d>2 bf'4\rest \\\
 \stemUp <e g>2 b'4\rest \\\
-\stemDown <d, f>2 d4\rest \\\
+\stemDown <d, fs>2 d4\rest \\\
 \stemUp <d,, d'>2 d'4\rest | %24
 
 \key bf \major \time 3/4 R2. \\\
@@ -4141,7 +4141,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <d' f b d>2. \\\
+\stemDown <d' fs b d>2. \\\
 \stemDown <e, g b>2. \\\
 \stemDown a2.) \\\
 \stemUp b,2. | %157
