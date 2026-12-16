@@ -1875,7 +1875,7 @@ c4\rest \stemUp a a \\\ % Viola
 \stemUp bf,4 d2\rest \\\ % Cello
 \stemUp bf,4 d2\rest | %71
 
-\key bf \major \time 3/4 \clef "treble" bf'2\rest \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown r2 <f'' d'>4-.\mp \\\ % Piccolo
 R2. \\\
 r2 <f' d'>4 \\\ % Oboe
 R2. \\\
@@ -1901,7 +1901,7 @@ c4\rest \stemUp a a \\\ % Viola
 \clef "bass" \stemUp bf,4 d2\rest \\\ % Cello
 \clef "bass" \stemUp bf,4 d2\rest | %72
 
-\key bf \major \time 3/4 s4. bf'8\rest s bf\rest \\\
+\key bf \major \time 3/4 \stemDown \tuplet 3/2 { <f'' d'>8([ <g e'> <f d'>] } <e cs'>8)-. r8 <f d'>8-. r8 \\\ % Piccolo
 R2. \\\
 \tuplet 3/2 { <f' d'>8([ <g e'> <f d'>] } \stemDown <e cs'>8) bf\rest <f' d'> bf,\rest \\\ % Oboe
 bf'4\rest \stemUp <d, f a>-1 <f a>-1 \\\ % Clarinet
@@ -1927,7 +1927,7 @@ c4\rest \stemUp f, a \\\ % Viola
 \stemDown d,4\f d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %73
 
-\key bf \major \time 3/4 s4. bf'8\rest s bf\rest \\\
+\key bf \major \time 3/4 \stemDown <a''' f'>4( <g e'>8)-. r8 <f d'>8-. r8 \\\ % Piccolo
 R2. \\\
 \stemDown <a'' f'>4( <g e'>8) bf,\rest <f' d'> bf,\rest \\\ % Oboe
 bf'4\rest \stemUp <d, f>-1 <f a>-1 \\\ % Clarinet
@@ -1953,7 +1953,7 @@ c4\rest \stemUp a a \\\ % Viola
 \stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %74
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown <e'' cs'>2( <g e'>4 \\\ % Piccolo
 R4 \\\
 \stemDown <e' cs'>2( <g e'>4 \\\ % Oboe
 bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
@@ -1979,7 +1979,7 @@ c4\rest \stemUp <g a> <g a> \\\ % Viola
 \stemDown e,4 d2\rest \\\ % Cello
 \stemUp e,,4 d'2\rest | %75
 
-\key bf \major \time 3/4 \stemDown c''2 c4 \\\ % Piccolo
+\key bf \major \time 3/4 \stemDown <cs'' a'>2) <cs a'>4( \\\ % Piccolo
 R2. \\\
 \stemDown <cs' a'>2) <cs a'>4( \\\ % Oboe
 bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
@@ -2006,7 +2006,7 @@ c4\rest \stemUp <g a> <g a> \\\ % Viola
 \stemUp a,4 d2\rest \\\ % Cello
 s4 d,2\rest | %76
 
-\key bf \major \time 3/4 \clef "treble" R2. \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown <a''' f'>2) <a f'>4 \\\ % Piccolo
 R2. \\\
 \stemDown <a'' f'>2) <a f'>4 \\\ % Oboe
 bf'4\rest \stemUp <d, f a>-1 <f a>-1 \\\ % Clarinet
@@ -2033,7 +2033,7 @@ c4\rest \stemUp a a \\\ % Viola
 \clef "bass" \stemDown d,4 d2\rest \\\ % Cello
 \clef "bass" \stemUp d,,4 d'2\rest | %77
 
-\key bf \major \time 3/4 R4 \\\
+\key bf \major \time 3/4 \stemDown <a''' f'>4( <g e'> <f d'> \\\ % Piccolo
 R4 \\\
 \stemDown <a'' f'>4( <g e'> <f d'> \\\ % Oboe
 bf'4\rest \stemUp <d, g>-1 <f a>-1 \\\ % Clarinet
@@ -2060,7 +2060,7 @@ c4\rest \stemUp a a \\\ % Viola
 \stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %78
 
-\key bf \major \time 3/4 R4 \\\
+\key bf \major \time 3/4 \stemDown <g''' e'>2.~ \\\ % Piccolo
 R4 \\\
 \stemDown <g'' e'>2.~ \\\ % Oboe
 bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
@@ -2087,7 +2087,7 @@ c4\rest \stemUp <g a> <g a> \\\ % Viola
 \stemUp a,4 d2\rest \\\ % Cello
 R4 | %79
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown <g''' e'>2) r4 \\\ % Piccolo
 R4 \\\
 \stemDown <g'' e'>2) bf,4\rest \\\ % Oboe
 bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\ % Clarinet
@@ -2275,7 +2275,7 @@ R2. \\\
 \stemDown c4( d e) \\\ % Cello
 \stemUp c,,2. | %86
 
-\key bf \major \time 3/4 bf'4\rest \tuplet 3/2 { <e'' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\
+\key bf \major \time 3/4 \stemDown r4 \tuplet 3/2 { <e''' g>8([ <ef gf> <d f>] } <cs e>16[ <c ef> <b d> <bf df>] \\\ % Piccolo
 R2. \\\
 bf'4\rest \tuplet 3/2 { <e' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\ % Oboe
 bf'4\rest \tuplet 3/2 { <e g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\ % Clarinet
@@ -2302,7 +2302,7 @@ R4 \\\
 \stemDown e2. \\\ % Cello
 \stemUp f,,2. | %87
 
-\key bf \major \time 3/4 \stemDown <a''' c>8 r8 \tuplet 3/2 { <a c>8([ <gs b> <g bf>8] } \tuplet 3/2 { <f a>[ <e g> <d f>8] } \\\
+\key bf \major \time 3/4 \stemDown <a''' c>8)-. r8 \tuplet 3/2 { <a c>8([ <gs b> <g bf>] } \tuplet 3/2 { <f a>8[ <e g> <d f>] } \\\ % Piccolo
 R2. \\\
 \stemDown <a'' c>8 r8 \tuplet 3/2 { <a c>8([ <gs b> <g bf>8] } \tuplet 3/2 { <f a>[ <e g> <d f>8] } \\\ % Oboe
 \stemDown <a' c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\ % Clarinet
@@ -2328,7 +2328,7 @@ bf'4\rest \stemDown g' f \\\ % Mandolin
 \stemDown c2( a4) \\\ % Cello
 \stemUp f,,2. | %88
 
-\key bf \major \time 3/4 \stemUp c''8 bf2\rest bf8\rest \\\ % Piccolo
+\key bf \major \time 3/4 \stemDown <c'' e>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 \stemDown <c' e>8) bf2\rest bf8\rest \\\ % Oboe
 \stemUp <c e>8) bf'\rest <d, f a>4-1 <d f a>-1 \\\ % Clarinet
@@ -2484,7 +2484,7 @@ c4\rest \stemDown d-. bf \\\ % Viola
 \stemDown c2( bf4) \\\ % Cello
 \stemUp c,,4 d'2\rest | %94
 
-\key bf \major \time 3/4 \tempo 4=185 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \tempo 4=185 \stemDown r4 \tuplet 3/2 { <a''' c>8([ <bf d> <a c>] } <g bf>4)-. \\\ % Piccolo
 bf'4\rest s2 \\\
 bf'4\rest \tuplet 3/2 { <a' c>8([ <bf d> <a c>] } \stemDown <g bf>4) \\\ % Oboe
 bf'4\rest \stemDown <a' c>-_ <g bf> \\\ % Clarinet
@@ -2512,7 +2512,7 @@ c4\rest \stemDown <a a'> <bf g'> \\\ % Viola
 \stemDown s4 fs,-_ g-. \\\ % Cello
 \stemUp d,,2 d'4\rest | %95
 
-\key bf \major \time 3/4 \tempo 4=180 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \tempo 4=180 \stemDown r4 \tuplet 3/2 { <g''' bf>8([ <a c> <g bf>] } <fs a>4)-. \\\ % Piccolo
 R2. \\\
 bf'4\rest \tuplet 3/2 { <g' bf>8[ <a c>( <g bf>] } \stemDown <f a>4) \\\ % Oboe
 bf'4\rest \stemDown <g' bf> <fs a> \\\ % Clarinet
@@ -2539,7 +2539,7 @@ c4\rest \stemDown <bf g'> <c fs> \\\ % Viola
 d,4\rest \stemDown <g bf> <a c> \\\ % Cello
 \stemUp d,,2 d'4\rest | %96
 
-\key bf \major \time 3/4 \clef "treble" bf'4\rest s2 \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown r4 \tuplet 3/2 { <ef'' g>8([ <fs a> <ef g>] } <d fs>4)-. \\\ % Piccolo
 R4 \\\
 bf'4\rest \tuplet 3/2 { <ef g>8([ <fs a> <ef g>] } \stemDown <d fs>4) \\\ % Oboe
 bf'4\rest \stemDown <ef g> <d fs> \\\ % Clarinet
@@ -2566,7 +2566,7 @@ c4\rest \stemDown ef-_ d \\\ % Viola
 \clef "bass" d,4\rest \stemDown <a' cs> <bf d> \\\ % Cello
 \clef "bass" \stemUp d,,2 d'4\rest | %97
 
-\key bf \major \time 3/4 bf'4\rest s2 \bar "||" \\\
+\key bf \major \time 3/4 \stemDown r4 \tuplet 3/2 { ef''8([ fs ef] } d4)-. \bar "||" \\\ % Piccolo
 R2. \\\
 bf'4\rest \tuplet 3/2 { ef8(\<[ fs ef] } \stemDown d4)-. \bar "||" \\\ % Oboe
 bf'4\rest \stemDown <c ef>-_ <a d>-. \bar "||" \\\ % Clarinet
@@ -2593,7 +2593,7 @@ R4 \bar "||" \\\
 \stemDown d,4( g bf) \bar "||" \\\ % Cello
 \stemUp d,,2. \bar "||" | %98
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=176 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \clef "treble" \tempo 4=176 \stemDown r4\mp <g''' bf>8([ <fs a>] <g bf>[ <a c>] \\\ % Piccolo
 R2. \\\
 bf'4\rest \stemDown <g' bf>8([ <f a>] <g bf>[ <a c>] \\\ % Oboe
 bf'4\rest \stemUp <g bf>8([ <fs a>] <g bf>[ <a c>] \\\ % Clarinet
@@ -2620,7 +2620,7 @@ R2. \\\
 \clef "bass" \stemDown d2\f~ d4 \\\ % Cello
 \clef "bass" R2. | %99
 
-\key bf \major \time 3/4 s8 bf'2\rest bf8\rest \\\
+\key bf \major \time 3/4 \stemDown <fs'' a>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 \stemDown <f' a>8) bf,2\rest bf8\rest \\\ % Oboe
 \stemUp <fs a>8) bf2\rest bf8\rest \\\ % Clarinet
@@ -2647,7 +2647,7 @@ R2. \\\
 \stemDown c4( bf a) \\\ % Cello
 \stemUp d,,2. | %100
 
-\key bf \major \time 3/4 bf'4\rest \stemDown bf'8[ \stemUp a \stemDown bf[ c] \\\ % Piccolo
+\key bf \major \time 3/4 \stemDown r4 <bf'' g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\ % Piccolo
 R2. \\\
 bf'4\rest \stemDown <bf g'>8([ <a f'>] <bf g'>[ <c a'>] \\\ % Oboe
 bf'4\rest \stemUp <bf, g'>8([ <a f'>] <bf g'>[ <c a'>] \\\ % Clarinet
@@ -2674,7 +2674,7 @@ R2. \\\
 \stemDown bf2. \\\ % Cello
 \stemUp g,2. | %101
 
-\key bf \major \time 3/4 \stemDown bf''8 bf,2\rest bf8\rest \\\ % Piccolo
+\key bf \major \time 3/4 \stemDown <bf'' g'>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 \stemDown <bf' g'>8) bf2\rest bf8\rest \\\ % Oboe
 \stemUp <bf g'>8) bf'2\rest bf8\rest \\\ % Clarinet
@@ -2701,7 +2701,7 @@ R2. \\\
 \stemDown g4( bf d) \\\ % Cello
 \stemUp g,2. | %102
 
-\key bf \major \time 3/4 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \stemDown r4 <c''' ef>8([ <b d>] <c ef>[ <d f>] \\\ % Piccolo
 R2. \\\
 bf'4\rest \stemDown <c' ef>8([ <b d>] <c ef>[ <d f>] \\\ % Oboe
 bf'4\rest \stemDown <c ef>8([ <b d>] <c ef>[ <d f>] \\\ % Clarinet
@@ -2728,7 +2728,7 @@ R2. \\\
 \stemDown g'2~ g4 \\\ % Cello
 \stemUp d,,2. | %103
 
-\key bf \major \time 3/4 b'4\rest s2 \\\
+\key bf \major \time 3/4 \stemDown <c''' ef>8)-. r2 r8 \\\ % Piccolo
 R4 \\\
 \stemDown <c'' ef>8) bf,2\rest bf8\rest \\\ % Oboe
 \stemDown <c' ef>8) bf2\rest bf8\rest \\\ % Clarinet
@@ -2755,7 +2755,7 @@ R2. \\\
 \stemDown g'4( f ef) \\\ % Cello
 \stemUp f,,2. | %104
 
-\key bf \major \time 3/4 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \stemDown r4 <bf''' d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Piccolo
 R2. \\\
 bf'4\rest \stemDown <bf' d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Oboe
 bf'4\rest \stemDown <bf d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Clarinet
@@ -2782,7 +2782,7 @@ R2. \\\
 \stemDown f2. \\\ % Cello
 R2. | %105
 
-\key bf \major \time 3/4 \clef "treble" s2 s8 bf'\rest \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown <d''' f>8-.[ <bf d>-.] <a c>-.[ <g bf>-.] <f a>-. r8 \\\ % Piccolo
 R4 \\\
 \stemDown <d'' f>8[ <bf d>] <a c>[ <g bf>] <f a> bf,\rest \\\ % Oboe
 \stemDown <d' f>8[ <bf d>-.] \stemUp <a c>-.[ <g bf>] <f a> bf\rest \\\ % Clarinet
@@ -2888,7 +2888,7 @@ R2. \\\
 \stemDown g'2( f4) \\\ % Cello
 \stemUp d,,2. | %109
 
-\key bf \major \time 3/4 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \stemDown r4 <f'' a>8[ <e g>] <d f>([ <f a>)-.] \\\ % Piccolo
 bf'4\rest s2 \\\
 bf'4\rest \stemUp <f' a>8[ <e g>] <d f>[ <a'>] \\\ % Oboe
 bf'4\rest \stemDown <f a>8[ <e g>] <d f>[ <a'>] \\\ % Clarinet
@@ -2914,7 +2914,7 @@ R2. \\\
 \stemDown e2( d4) \\\ % Cello
 \stemUp d,,4. s | %110
 
-\key bf \major \time 3/4 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \stemDown r4 <g''' bf>8[ <f a>] <e g>([ <g bf>)-.] \\\ % Piccolo
 bf'4\rest s2 \\\
 bf'4\rest \stemUp <g' bf>8[ <f a>] <e g>[ <bf'>] \\\ % Oboe
 bf'4\rest \stemDown <g bf>8[ <f a>] <e g>[ <bf'>-.] \\\ % Clarinet
@@ -2940,7 +2940,7 @@ R2. \\\
 \stemDown c4( bf c) \\\ % Cello
 R2. | %111
 
-\key bf \major \time 3/4 bf'4\rest s2 \\\
+\key bf \major \time 3/4 \stemDown r4 <a''' c>8[ <g bf>] <e g>([ <g c>)-.] \\\ % Piccolo
 bf'4\rest s2 \\\
 bf'4\rest \stemUp <a' c>8[ <g bf>] <e g>[ <c'>] \\\ % Oboe
 bf'4\rest \stemDown <a c>8[ <g bf>] <e g>[ <c'>-.] \\\ % Clarinet
@@ -2966,7 +2966,7 @@ R2. \\\
 \stemDown d4( c g) \\\ % Cello
 R2. | %112
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown <a''' d>8([ <c ef>)-.] <a d>-.[ <a c>-.] <g bf>-.[ <d a'>-.] \\\ % Piccolo
 R2. \\\
 \stemDown <a'' d>8([ <c ef>)] <a d>[ <a c>] <g bf>[ <d a'>-!] \\\ % Oboe
 \stemDown <a' d>8([ <c ef>)] <a d>-.[ <a c>-.] \stemUp <g bf>[ <d a'>] \\\ % Clarinet
@@ -2992,7 +2992,7 @@ R2. \\\
 \stemDown a2. \\\ % Cello
 \stemUp d,,2. | %113
 
-\key bf \major \time 3/4 \clef "treble" R2. \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown <ef'' g>8([ <c ef>] <d g>4)-. fs-. \\\ % Piccolo
 R2. \\\
 \stemDown <ef' g>8[ <c>] <bf d>4-. bf\rest \\\ % Oboe
 \stemUp <ef g>8[ <c>] <bf d>4 bf'\rest \\\ % Clarinet
@@ -3019,7 +3019,7 @@ R2. \\\
 \clef "bass" \stemDown d,4( g bf) \\\ % Cello
 \clef "bass" \stemUp d,,2. | %114
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown r4\pp <g''' bf>8([ <fs a>] <g bf>[ <a c>] \\\ % Piccolo
 R2. \\\
 bf'4\rest \stemDown <g' bf>8([ <f a>] <g bf>[ <a c>] \\\ % Oboe
 bf'4\rest \stemUp <g bf>8([ <fs a>] <g bf>[ <a c>] \\\ % Clarinet
@@ -3045,7 +3045,7 @@ c4\rest \stemUp bf bf \\\ % Viola
 \stemUp c,4 d2\rest \\\ % Cello
 c,,2\rest s4 | %115
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown <fs'' a>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 \stemDown <fs' a>8)-. bf,2\rest bf8\rest \\\ % Oboe
 \stemUp <fs a>8) bf2\rest bf8\rest \\\ % Clarinet
@@ -3072,7 +3072,7 @@ c4\rest \stemUp bf a \\\ % Viola
 \stemDown d,4 d2\rest \\\ % Cello
 \stemUp d,,4 d'2\rest | %116
 
-\key bf \major \time 3/4 bf'4\rest \stemDown bf'8[ a] bf8[ c] \\\ % Piccolo
+\key bf \major \time 3/4 \stemDown r4 <bf'' g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\ % Piccolo
 R2. \\\
 bf'4\rest \stemDown <bf g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\ % Oboe
 bf'4\rest \stemUp <bf, g'>8([ <a fs'>] <bf g'>[ <c a'>] \\\ % Clarinet
@@ -3099,7 +3099,7 @@ c4\rest \stemUp a a \\\ % Viola
 \stemUp g,4 d'2\rest \\\ % Cello
 \stemUp g,4 d'2\rest | %117
 
-\key bf \major \time 3/4 s8 \stemDown bf''4.-> s4 \\\ % Piccolo
+\key bf \major \time 3/4 \stemDown <bf'' g'>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 s8 \stemDown <bf' g'>) bf2\rest \\\ % Oboe
 s8 \stemUp <bf g'>) bf'2\rest \\\ % Clarinet
@@ -3124,7 +3124,7 @@ s8 \stemUp <c ef g>4.-> <c d f>4-> \\\ % Violin
 \stemUp af4.-> af-> \\\ % Viola
 \stemDown f,4.-> \stemUp bf,-> \\\ % Cello
 \stemUp f,,4. bf-> | %118
-bf'4\rest \stemDown c'8[ b] c[ s8 \\\ % Piccolo
+\stemDown r4 <c'' ef>8([ <b d>] <c ef>[ <d f>] \\\ % Piccolo
 R2. \\\
 bf'4\rest \stemDown <c ef>8([ <b d>] <c ef>[ s \\\ % Oboe
 bf'4\rest \stemUp <c, ef>8([ <b d>] <c ef>[ <d f>] \\\ % Clarinet
@@ -3150,7 +3150,7 @@ bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
 \stemDown ef,4 d2\rest \\\ % Cello
 \stemUp ef,,4 d'2\rest | %119
-c''8 bf2\rest bf8\rest \\\ % Piccolo
+\stemDown <c'' ef>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 \stemDown <c' ef>8) bf2\rest bf8\rest \\\ % Oboe
 \stemUp <c ef>8) bf'2\rest bf8\rest \\\ % Clarinet
@@ -3177,7 +3177,7 @@ c4\rest \stemUp a a \\\ % Viola
 \stemDown ef,4 d2\rest \\\ % Cello
 \stemUp ef,,4 d'2\rest | %120
 
-\key bf \major \time 3/4 \clef "treble" bf'4\rest s2 \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown r4\< <bf''' d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Piccolo
 R4 \\\
 bf'4\rest \stemDown <bf' d>8([ <a c>] <bf d>[ <c ef>)] \\\ % Oboe
 bf'4\rest \stemDown <bf d>8[ <a c>] <bf d>[ <c ef>)] \\\ % Clarinet
@@ -3204,7 +3204,7 @@ c4\rest \stemUp a a \\\ % Viola
 \clef "bass" \stemDown d,4-. d2\rest \\\ % Cello
 \clef "bass" \stemUp d,,4 d'2\rest | %121
 
-\key bf \major \time 3/4 \clef "treble" s2 s8 bf'\rest \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown <d''' f>8\!\mp-.[ <bf d>-.] <a c>-.[ <g bf>-.] <f a>-. r8 \\\ % Piccolo
 R2. \\\
 \stemDown <d'' f>8\mp[ <bf d>] <a c>[ <g bf>] <f a> bf,\rest \\\ % Oboe
 \stemDown <d' f>8-![ <bf d>-.] \stemUp <a c>-.[ <g bf>-.] <f a> bf\rest \\\ % Clarinet
@@ -3335,7 +3335,7 @@ R2. \\\
 \stemDown f4) e8([ d] cs[ d)] \\\ % Cello
 \stemUp c,,2. | %126
 
-\key bf \major \time 3/4 \clef "treble" bf'4\rest s2 \\\
+\key bf \major \time 3/4 \clef "treble" \stemDown r4 f''8(\f[ e] f[ g] \\\ % Piccolo
 bf'4\rest \stemDown a'8(\f[ g] a[ bf] \\\ % Flute
 bf'4\rest \stemDown <a f'>8(\f[ <g e'>] <a f'>[ <bf g'>] \\\ % Oboe
 bf'4\rest \stemUp <a, f'>8([ <g e'>] <a f'>[ <bf g'>] \\\ % Clarinet
@@ -3361,7 +3361,7 @@ R2. \\\
 \clef "bass" \stemDown d4( c8[ d] c[ bf)] \\\ % Cello
 \clef "bass" R2. | %127
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown e''8)-. r8 e8([ d] e[ f)] \\\ % Piccolo
 \stemDown g''8) bf,\rest g'([ f] g[ a)] \\\ % Flute
 \stemDown <g' e'>8)-. bf\rest <g e'>([ <f d'>] <g e'>[ <a f'>)] \\\ % Oboe
 \stemUp <g e'>8) bf'\rest <g, e'>[ <f d'>(] <g e'>[ <a f'>)] \\\ % Clarinet
@@ -3387,7 +3387,7 @@ R2. \\\
 \stemDown a4.( b8 cs4) \\\ % Cello
 R2. | %128
 
-\key bf \major \time 3/4 bf'4\rest s4. s32 s128 s512 \tuplet 3/2 { c'8] } \\\ % Piccolo
+\key bf \major \time 3/4 \stemDown r4 \tuplet 3/2 { a'''8([ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Piccolo
 R2. \\\
 bf'4\rest \tuplet 3/2 { a'8([ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Oboe
 bf'4\rest \tuplet 3/2 { a'8([ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Clarinet
@@ -3413,7 +3413,7 @@ R2. \\\
 \stemDown d2.~ \\\ % Cello
 \stemUp d,,2. | %129
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown d''4)-. r2 \\\ % Piccolo
 \tuplet 3/2 { d''8([ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Flute
 \tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Oboe
 \tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Clarinet
@@ -3438,7 +3438,7 @@ R2. \\\
 \stemDown <fs d'>2.~ \\\ % Viola
 \stemDown d2.~ \\\ % Cello
 \stemUp d,,2 | %130
-\tuplet 3/2 { d''8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Piccolo
+\stemDown \tuplet 3/2 { d'''8([ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Piccolo
 \stemDown d'4)-. bf2\rest \\\ % Flute
 d4) c2\rest \\
 \tuplet 3/2 { d'8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\ % Oboe
@@ -3466,7 +3466,7 @@ R2. \\\
 \stemDown d2.~ \\\ % Cello
 \stemUp d,,2. | %131
 
-\key bf \major \time 3/4 s4 bf'\rest bf\rest \bar "||" \\\
+\key bf \major \time 3/4 \stemDown d''4)-. r4 r4 \bar "||" \\\ % Piccolo
 R2. \\\
 d4) bf'\rest bf\rest \bar "||" \\\ % Oboe
 d4) bf'\rest bf\rest \bar "||" \\\ % Clarinet
@@ -3570,7 +3570,7 @@ R2. \\\
 \stemDown e,4\mf a c \\\ % Cello
 \stemUp e,,2. | %135
 
-\key c \major \time 3/4 b'4\rest s2 \\\
+\key c \major \time 3/4 \stemDown r4\mp <a''' c>8([ <gs b>] <a c>[ <b d>] \\\ % Piccolo
 R2. \\\
 b'4\rest \stemDown <a' c>8([ <gs b>] <a c>[ <b d>] \\\ % Oboe
 b'4\rest \stemUp <a c>8([ <gs b>] \stemDown <a c>[ <b d>] \\\ % Clarinet
@@ -3596,7 +3596,7 @@ R2. \\\
 \stemDown e2\f~ e4 \\\ % Cello
 \stemUp d,,2. | %136
 
-\key c \major \time 3/4 s8 b'2\rest b8\rest \\\
+\key c \major \time 3/4 \stemDown <gs''' b>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 \stemDown <gs'' b>8) b,2\rest b8\rest \\\ % Oboe
 \stemUp <gs' b>8) b2\rest b8\rest \\\ % Clarinet
@@ -3622,7 +3622,7 @@ R2. \\\
 \stemDown d4( c b) \\\ % Cello
 \stemUp e,,2. | %137
 
-\key c \major \time 3/4 b'4\rest \stemDown c'8[ b] c[ s \\\ % Piccolo
+\key c \major \time 3/4 \stemDown r4 <c'' a'>8([ <b gs'>] <c a'>[ <d b'>] \\\ % Piccolo
 R2. \\\
 b'4\rest \stemDown <c a'>8([ <b g'>] <c a'>[ <d b'>] \\\ % Oboe
 b'4\rest \stemUp <c, a'>8([ <b g'>] <c a'>[ <d b'>] \\\ % Clarinet
@@ -3648,7 +3648,7 @@ R2. \\\
 \stemDown c2. \\\ % Cello
 \stemUp a,2. | %138
 
-\key c \major \time 3/4 s4. \stemDown c''8 s4 \\\ % Piccolo
+\key c \major \time 3/4 \stemDown <c'' a'>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 s4. \stemDown <c' a'>8) s4 \\\ % Oboe
 s4. \stemUp <c a'>8) s4 \\\ % Clarinet
@@ -3674,7 +3674,7 @@ R2. \\\
 \stemDown a4( c e) \\\ % Cello
 \stemUp g,4.-> c-> | %139
 
-\key c \major \time 3/4 \clef "treble" b'4\rest s2 \\\
+\key c \major \time 3/4 \clef "treble" \stemDown r4 <d''' f>8([ <cs e>] <d f>[ <e g>] \\\ % Piccolo
 R2. \\\
 b'4\rest \stemDown <d' f>8([ <cs e>] <d f>[ <e g>] \\\ % Oboe
 b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\\ % Clarinet
@@ -3700,7 +3700,7 @@ R2. \\\
 \clef "bass" \stemDown a'2~ a4 \\\ % Cello
 \clef "bass" \stemUp f,,2. | %140
 
-\key c \major \time 3/4 \clef "treble" s8 b'2\rest b8\rest \\\
+\key c \major \time 3/4 \clef "treble" \stemDown <d''' f>8)-. r2 r8 \\\ % Piccolo
 R2. \\\
 \stemDown <d'' f>8 b,2\rest b8\rest \\\ % Oboe
 \stemDown <d' f>8 b2\rest b8\rest \\\ % Clarinet
@@ -3726,7 +3726,7 @@ R2. \\\
 \clef "bass" \stemDown a'4( b g8[ f)] \\\ % Cello
 \clef "bass" \stemUp f,,2. | %141
 
-\key c \major \time 3/4 b'4\rest s2 \\\
+\key c \major \time 3/4 \stemDown r4 <c''' e>8([ <b d>] <c e>[ <d f>)] \\\ % Piccolo
 R2. \\\
 b'4\rest \stemDown <c' e>8([ <b d>] <c e>[ <d f>)] \\\ % Oboe
 b'4\rest \stemDown <c e>8([ <b d>] <c e>[ <d f>)] \\\ % Clarinet
@@ -3752,7 +3752,7 @@ R2. \\\
 \stemDown g'2. \\\ % Cello
 \stemUp e,,2. | %142
 
-\key c \major \time 3/4 s2 s8 b'\rest \\\
+\key c \major \time 3/4 \stemDown <e''' g>8-.[ <c e>-.] <b d>-.[ <a c>-.] <g b>-. r8 \\\ % Piccolo
 R4 \\\
 \stemDown <e'' g>8[ <c e>] <b d>-![ <a c>] <g b> b,\rest \\\ % Oboe
 \stemDown <e' g>8[ <c e>] <b d>-.[ <a c>-.] \stemUp <g b>-. b\rest \\\ % Clarinet
@@ -3882,7 +3882,7 @@ R2. \\\
 \stemDown g'4) fs8([ e] ds[ e)] \\\ % Cello
 \stemUp d,,2. | %147
 
-\key c \major \time 3/4 \clef "treble" b'4\rest s2 \\\
+\key c \major \time 3/4 \clef "treble" \stemDown r4 g'''8(\f[ fs] g[ a] \\\ % Piccolo
 b'4\rest \stemDown b'8(\f[ a] b[ c] \\\ % Flute
 b'4\rest \stemDown <b g'>8(\f[ <a fs'>] <b g'>[ <c a'>] \\\ % Oboe
 b'4\rest \stemUp <b, g'>8([ <a fs'>] <b g'>[ <c a'>] \\\ % Clarinet
@@ -3908,7 +3908,7 @@ R2. \\\
 \clef "bass" \stemDown e4( d8[ e] d[ c)] \\\ % Cello
 \clef "bass" \stemUp d,,2. | %148
 
-\key c \major \time 3/4 s8 b'\rest b2\rest \\\
+\key c \major \time 3/4 \stemDown fs''8)-. r8 fs8([ e] fs[ g)] \\\ % Piccolo
 \stemDown a''8) b,\rest a'([ g] a[ b)] \\\ % Flute
 \stemDown <a' fs'>8) b\rest <a fs'>([ <g e'>] <a fs'>[ <b g'>)] \\\ % Oboe
 \stemUp <a fs'>8) b'\rest <a, fs'>[ <g e'>(] <a fs'>[ <b g'>)] \\\ % Clarinet
@@ -3934,7 +3934,7 @@ R2. \\\
 \stemDown b4.( cs8 ds4) \\\ % Cello
 R2. | %149
 
-\key c \major \time 3/4 b'4\rest s2 \\\
+\key c \major \time 3/4 \stemDown r4 \tuplet 3/2 { b'''8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Piccolo
 R2. \\\
 b'4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e d] } \\\ % Oboe
 b'4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e d] } \\\ % Clarinet
@@ -3960,7 +3960,7 @@ R4 \\\
 \stemDown e2.~ \\\ % Cello
 \stemUp e,,2. | %150
 
-R2. \\\
+\stemDown e''4)-. r2 \\\ % Piccolo
 \tuplet 3/2 { e''8[ d c] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e d] } \\\ % Flute
 \tuplet 3/2 { e'8[ d c] } \tuplet 3/2 { b8[ a g] } \tuplet 3/2 { fs8[ e ds] } \\
 \stemDown e'4-. s2 \\\ % Oboe
@@ -3988,7 +3988,7 @@ R4 \\\
 \stemDown e2.~ \\\ % Cello
 \stemUp e,,2 | %151
 
-\key c \major \time 3/4 R4 \\\
+\key c \major \time 3/4 \stemDown \tuplet 3/2 { e'''8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Piccolo
 \stemDown e'4) b2\rest \\\ % Flute
 \stemDown e4)-. c2\rest \\
 \tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a\! gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Oboe
@@ -4016,7 +4016,7 @@ R2. \\\
 \stemDown e2.~ \\\ % Cello
 \stemUp e,,2. | %152
 
-\key c \major \time 3/4 \tempo 4=140 R2. \\\
+\key c \major \time 3/4 \tempo 4=140 \stemDown e''4)-. r2 \\\ % Piccolo
 R2. \\\
 \stemUp e4) b'2\rest \bar "||" \\\ % Oboe
 \stemUp e4) b'2\rest \bar "||" \\\ % Clarinet
@@ -4147,7 +4147,7 @@ R2. \\\
 \stemDown a2. \\\ % Cello
 \stemUp b,2. | %157
 
-\key c \major \time 3/4 \tempo 4=177 b'4\rest \stemUp b'8 s4. \\\ % Piccolo
+\key c \major \time 3/4 \tempo 4=177 \stemDown r4 \tuplet 3/2 { b'''8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Piccolo
 R2. \\\
 r4 \tuplet 3/2 { b''8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Oboe
 r4 \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Clarinet
@@ -4173,7 +4173,7 @@ R2. \\\
 \stemDown e2.~ \\\ % Cello
 \stemDown e,2.~ | %158
 
-\key c \major \time 3/4 R2. \\\
+\key c \major \time 3/4 \stemDown e''4)-. r2 \\\ % Piccolo
 \stemDown \tuplet 3/2 { e''8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Flute
 \stemUp e'4)-. s2 \\
 \stemDown \tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\ % Oboe
@@ -4202,7 +4202,7 @@ R2. \\\
 \stemDown e2. \\\ % Cello
 \stemDown e,2. | %159
 
-\key c \major \time 3/4 \stemDown e4-! s2 \\\ % Piccolo
+\key c \major \time 3/4 \stemDown e''4-! r4 fs4-! \\\ % Piccolo
 \stemDown e'4) b\rest fs'-1 \\\ % Flute
 \stemUp e4 b'\rest fs \\\ % Oboe
 \stemDown e4-! r4 fs-! \\
@@ -4229,8 +4229,7 @@ R2. \\\
 \stemUp e,,8\<-1[ ds-1] e-1[ gs-1] a-1[ c\!] \\\ % Cello
 R2. | %160
 
-\key c \major \time 3/4 R2. \\
-\clef "treble" s2. \\\
+\key c \major \time 3/4 \clef "treble" \stemDown e''4-! r4 fs4-! \\\ % Piccolo
 \stemDown e'4-1 b\rest fs'-1 \\\ % Flute
 \stemUp e4-1 b'\rest fs-1 \\\ % Oboe
 \stemUp e'4-1-! b\rest \stemDown fs-! \\
@@ -4283,8 +4282,7 @@ R2. \\\
 \stemDown gs8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\ % Cello
 R2. | %162
 
-\key c \major \time 3/4 \tempo 4=150 s2. \\
-s4 b'2\rest \\\
+\key c \major \time 3/4 \tempo 4=150 \stemDown e''4-! r2 \\\ % Piccolo
 \stemDown e'4-1 b2\rest \\\ % Flute
 \stemUp e4-1 b'2\rest \\\ % Oboe
 \stemUp e'4-1-! b2\rest \\
