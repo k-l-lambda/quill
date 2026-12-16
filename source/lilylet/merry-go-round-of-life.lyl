@@ -52,7 +52,7 @@
 \key bf \major \clef "bass" R2. \\\
 \key bf \major R2. \\\
 \key bf \major R2. \\\
-\key bf \major R2. \\\
+\clef "alto" \key bf \major R2. \\\
 \key bf \major R2. \\\
 \clef "bass" \key bf \major R2. | %1
 
@@ -121,8 +121,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a'16([ g-> fs8~] fs2 \\\
-\stemUp fs16(->[ ef d8~] d2 \\\
+\stemUp a'16([ g-> fs8~] fs2) \\\
+\stemUp fs16(->[ ef d8~] d2) \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -175,7 +175,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 s2. \\\
-\stemUp <a d f>2. \bar "||" \\
+\stemUp <a d fs>2. \bar "||" \\
 \stemDown d,,2. \bar "||" \\\
 R2. \\\
 R2. \\\
@@ -600,9 +600,9 @@ R2. \\\
 R2. \\\
 R4 \\\
 bf'2\rest \stemUp <c, ef>4\<~ \\\
-b'2\rest \stemUp <f g>4\<~ \\\
+c2\rest \stemUp <g a>4\<~ \\\
 \clef "bass" s2 \stemDown <d, g>4\<~ \\\
-\clef "bass" R2. | %22
+\clef "bass" r2 \stemUp <d,, d'>4~ | %22
 
 \key bf \major \time 3/4 R2. \\\
 R2. \\\
@@ -626,9 +626,9 @@ R2. \\\
 R2. \\\
 R4 \\\
 \stemUp <c ef>2 <c d>4~ \\\
-\stemUp <f g>2 <es g>4~ \\\
-\stemDown <d, g>2 <d fs>4(~ \\\
-\stemUp <d,, d'>2) <d d'>4 | %23
+\stemUp <g a>2 <fs a>4~ \\\
+\stemDown <d, g>2 <d fs>4~ \\\
+\stemUp <d,, d'>2 <d d'>4~ | %23
 
 \key bf \major \time 3/4 \tempo 4=111 R2. \\\
 R2. \\\
@@ -652,7 +652,7 @@ R2. \\\
 R2. \\\
 R4 \\\
 \stemUp <c d>2 bf'4\rest \\\
-\stemUp <e g>2 b'4\rest \\\
+\stemUp <fs, a>2 c4\rest \\\
 \stemDown <d, fs>2 d4\rest \\\
 \stemUp <d,, d'>2 d'4\rest | %24
 
@@ -684,7 +684,7 @@ R2. | %25
 
 \key bf \major \time 3/4 \tempo 4=80 R2. \\\
 R2. \\\
-\stemDown d'2.) \bar "||" \\\
+\stemDown d'2.)~ \bar "||" \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -710,7 +710,7 @@ R2. | %26
 
 \key bf \major \time 3/4 \clef "treble" \tempo 4=180 R2. \\\
 R2. \\\
-\stemDown d'2.)\<\> \\\
+\stemDown d'2.~\<\> \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -730,7 +730,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \clef "bass" \stemUp g,4 d'2\rest \\\
 \clef "bass" \stemUp g,4 d'2\rest | %27
 
@@ -756,7 +756,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \stemUp d,,4 d'2\rest \\\
 \stemUp d,,4 d'2\rest | %28
 
@@ -782,7 +782,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \stemUp g,4 d'2\rest \\\
 \stemUp g,4 d'2\rest | %29
 
@@ -808,7 +808,7 @@ bf'4\rest \stemDown <a d g> <bf d fs> \\\
 R2. \\\
 \stemUp d4\< g \stemDown bf \\\
 bf'4\rest \stemUp <bf, d g> <c d fs> \\\
-b'4\rest \stemUp g af-. \\\
+c4\rest \stemUp a bf-. \\\
 \stemUp d,,4 d'2\rest \\\
 \stemUp d,,4 d'2\rest | %30
 
@@ -834,7 +834,7 @@ bf'4\rest \stemDown <bf d g> <bf d g> \\\
 R2. \\\
 \stemDown d'2\> d4 \\\
 bf'4\rest \stemUp <d, ef g> <d ef g> \\\
-b'4\rest \stemUp af-. af-. \\\
+c4\rest \stemUp bf-. bf-. \\\
 \stemUp c,,4 d'2\rest \\\
 s4 d,2\rest | %31
 
@@ -860,7 +860,7 @@ bf'4\rest \stemDown <bf d fs>-! <a d fs>-! \\\
 R2. \\\
 \stemDown c'4\< bf \stemUp a \\\
 bf'4\rest \stemUp <c, d fs> <c d fs> \\\
-b'4\rest \stemUp af g \\\
+c4\rest \stemUp bf a \\\
 \stemUp d,,4 d'2\rest \\\
 \stemUp d,,4 d'2\rest | %32
 
@@ -886,7 +886,7 @@ bf'4\rest \stemDown <a d f>-! <a d f>-! \\\
 R2. \\\
 \stemDown bf'2.\> \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemUp g,4 d'2\rest \\\
 \stemUp g,4 d'2\rest | %33
 
@@ -912,7 +912,7 @@ R2. \\\
 R2. \\\
 \stemUp g'4\< \stemDown bf d \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \clef "bass" \stemUp g,4 d'2\rest \\\
 \clef "bass" \stemUp g,4 d'2\rest | %34
 
@@ -938,7 +938,7 @@ bf'4\rest \stemDown <bf ef g> <bf ef g> \\\
 R2. \\\
 \stemDown g''2\> g4 \\\
 bf'4\rest \stemUp <d, ef g> <d ef g> \\\
-b'4\rest \stemUp af af \\\
+c4\rest \stemUp bf bf \\\
 \stemUp c,4 d2\rest \\\
 c,,2\rest s4 | %35
 
@@ -964,7 +964,7 @@ bf'4\rest \stemDown <a c f>-! <a c g'> \\\
 R2. \\\
 \stemDown g''4\< f ef \\\
 bf'4\rest \stemUp <c, ef f> <c ef g> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemDown f,4-. d2\rest \\\
 \stemUp f,,4 d'2\rest | %36
 
@@ -990,7 +990,7 @@ R2. \\\
 R2. \\\
 \stemDown f'2.\> \\\
 bf'4\rest \stemUp <d, f> <d f> \\\
-b'4\rest \stemUp <g af> <g af> \\\
+c4\rest \stemUp <a bf> <a bf> \\\
 \clef "bass" \stemUp bf,4 d2\rest \\\
 \clef "bass" s4 d,2\rest | %37
 
@@ -1016,7 +1016,7 @@ bf'4\rest \stemDown <a d f> <a d f> \\\
 R2. \\\
 \stemUp a'4\< \stemDown d f \\\
 bf'4\rest \stemUp <d, f> <d f> \\\
-b'4\rest \stemUp g-. g-. \\\
+c4\rest \stemUp a-. a-. \\\
 \stemDown f,4-. d2\rest \\\
 \stemUp f,,4 d'2\rest | %38
 
@@ -1042,7 +1042,7 @@ bf'4\rest \stemDown <bf e a> <bf e g> \\\
 R2. \\\
 \stemDown a''2\> g4 \\\
 bf'4\rest \stemUp <d, e a> <d e g> \\\
-b'4\rest \stemUp af-. af-. \\\
+c4\rest \stemUp bf-. bf-. \\\
 \stemDown e,4-. d2\rest \\\
 \stemUp e,,4 d'2\rest | %39
 
@@ -1068,7 +1068,7 @@ bf'4\rest \stemDown <g cs e>-. <g cs f> \\\
 R2. \\\
 \stemDown f'4 e f \\\
 bf'4\rest \stemUp <bf, cs e> <bf cs f> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \stemUp a,4 d2\rest \\\
 \stemUp a,4 d2\rest | %40
 
@@ -1094,7 +1094,7 @@ bf'4\rest \stemDown <a d g> <a d f> \\\
 R2. \\\
 \stemDown g''2\< \\\
 \tuplet 3/2 { bf'4\rest <c, d g> <c d f> } \\\
-\tuplet 3/2 { b'4\rest g g } \\\
+c4\rest \stemUp a a \\\
 \tuplet 3/2 { d,4-. d2\rest } \\\
 \tuplet 3/2 { d,,4 d'2\rest } | %41
 
@@ -1120,7 +1120,7 @@ bf'4\rest \stemUp <f a e'> <f a d> \\\
 R2. \\\
 \stemDown e'2\> d4 \\\
 bf'4\rest \stemUp <a, c e> <a c d> \\\
-b'4\rest \stemUp e, e \\\
+c4\rest \stemUp f, f \\\
 \stemUp c,4 d2\rest \\\
 \stemUp c,,4 d'2\rest | %42
 
@@ -1146,7 +1146,7 @@ bf'4\rest \stemDown <a d f>-! <a d f> \\\
 R2. \\\
 \stemDown c'4 bf c \\\
 bf'4\rest \stemUp <a, d f> <a d f> \\\
-b'4\rest \stemUp e, e \\\
+c4\rest \stemUp f, f \\\
 \stemUp bf,4 d2\rest \\\
 s4 d,2\rest | %43
 
@@ -1172,7 +1172,7 @@ R2. \\\
 R2. \\\
 \stemDown d'4 c \stemUp g \\\
 bf'4\rest \stemUp <c, e> <c e> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \clef "bass" \stemUp a,4 d2\rest \\\
 \clef "bass" R2. | %44
 
@@ -1198,7 +1198,7 @@ bf'4\rest \stemDown <a d g> <a d g>-! \\\
 R2. \\\
 \stemUp a'2.\< \\\
 bf'4\rest \stemUp <c, d g> <c d g> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemDown d,4-. d2\rest \\\
 \stemUp d,,4 d'2\rest | %45
 
@@ -1224,7 +1224,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, d g> <d ef fs> \\\
-\clef "alto" c4\rest \stemUp a a \\\
+c4\rest \stemUp a a \\\
 \clef "bass" \stemDown d,2. \\\
 \clef "bass" \stemUp d,,2. | %46
 
@@ -1386,7 +1386,7 @@ c4\rest \stemUp a a \\\
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
 \stemDown <f' f'>2. \\\
-\stemDown f'2.( \\\
+\stemDown f'2. \\\
 R2. \\\
 \clef "bass" \stemDown d,4 d2\rest \\\
 \clef "treble" R2. \\\
@@ -1406,14 +1406,14 @@ bf'4\rest \stemDown d8[ ef] f[ d] \\\
 R2. \\\
 bf'4\rest \stemDown d8([ ef] f[ d] \\\
 bf'4\rest \stemUp <c, d f> <c d f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \clef "bass" \stemDown d,4-. d2\rest \\\
 \clef "bass" \stemUp d,,4 d'2\rest | %53
 
 \key bf \major \time 3/4 R2. \\\
 \stemDown <a' a'>4( <d d'> <f f'> \\\
 \stemUp a'4( \stemDown d f \\\
-\stemUp a4 d f \\\
+\stemUp a4( d f \\\
 \stemUp g,4 d'2\rest \\\
 R2. \\\
 R2. \\\
@@ -1432,14 +1432,14 @@ bf'4\rest \stemDown <bf d f>-! <bf d g> \\\
 R2. \\\
 \stemUp a'4)\> \stemDown c8([ bf] \stemUp a[ bf] \\\
 bf'4\rest \stemUp <c, d f> <d f g> \\\
-b'4\rest \stemUp af af \\\
+c4\rest \stemUp bf bf \\\
 \stemUp g,4 d'2\rest \\\
 \stemUp g,4 d'2\rest | %54
 
 \key bf \major \time 3/4 R4 \\\
-\stemUp <a'' a'>2 <g g'>4( \\\
-\stemDown a''2 g4( \\\
-\stemDown a'2 g4 \\\
+\stemUp <a'' a'>2 <g g'>4~ \\\
+\stemDown a''2 g4~ \\\
+\stemDown a'2 g4~ \\\
 \stemUp e,4 d2\rest \\\
 bf'4\rest \stemUp bf,(\mf d \\\
 R2. \\\
@@ -1458,14 +1458,14 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <d, e a> <d e g> \\\
-b'4\rest \stemUp af-. af-. \\\
+c4\rest \stemUp bf-. bf-. \\\
 \stemDown e,4-. d2\rest \\\
 \stemUp e,,4 d'2\rest | %55
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
 \stemDown <g'' g'>4) <f f'>8([ <e e'>] <ds ds'>[ <e e'>] \\\
 \stemDown g''4) f8([ e] ds[ e] \\\
-\stemUp g'4)) f8([ e] ds[ e] \\\
+\stemUp g'4) f8([ e] ds[ e] \\\
 \clef "bass" \stemUp a,4 d2\rest \\\
 \clef "treble" \stemUp cs2.) \\\
 R2. \\\
@@ -1484,7 +1484,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, cs f> <bf cs g'> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \clef "bass" \stemUp a,4 d2\rest \\\
 \clef "bass" \stemUp a,4 d2\rest | %56
 
@@ -1493,7 +1493,7 @@ b'4\rest \stemUp f f \\\
 \stemDown g''2 f4~ \\\
 \stemUp g'2 f4~ \\\
 \stemDown d,4 d2\rest \\\
-\stemUp c4.(( f8 c[ a] \\\
+\stemUp c4.( f8 c[ a] \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1510,14 +1510,14 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, e g> <c d f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemDown d,4 d2\rest \\\
 \stemUp d,,4 d'2\rest | %57
 
 \key bf \major \time 3/4 R2. \\\
-bf'4\rest \stemDown <e e'>8([ <d d'>] <cs cs'>[ <d d'>]) \\\
-bf'4\rest \stemDown e8([ d] cs[ d]) \\\
-bf'4\rest \stemUp e,8([ d] cs[ d]) \\\
+\stemDown <f' f'>4) <e e'>8([ <d d'>] <cs cs'>[ <d d'>]) \\\
+\stemDown f'4) e8([ d] cs[ d]) \\\
+\stemUp f4) e8([ d] cs[ d]) \\\
 \stemUp c,4 d2\rest \\\
 \stemUp f,4 g a \\\
 R2. \\\
@@ -1536,13 +1536,13 @@ R2. \\\
 R2. \\\
 c,,2\rest s4 \\\
 bf'4\rest \stemUp <a, c e> <a c f> \\\
-b'4\rest \stemUp e, e \\\
+c4\rest \stemUp f, f \\\
 \stemUp c,4 d2\rest \\\
 \stemUp c,,4 d'2\rest | %58
 
 \key bf \major \time 3/4 R2. \\\
 \stemDown <f' d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>] \\\
-\stemDown d'4 c8[ d] c[ bf] \\\
+\stemDown d'4( c8[ d] c[ bf] \\\
 \stemUp f4( e8[ f] e[ d] \\\
 \stemUp bf,4 d2\rest \\\
 \stemUp bf2. \\\
@@ -1562,7 +1562,7 @@ bf'4\rest \stemDown <a d f>-! <a d f> \\\
 R2. \\\
 \stemUp <f bf d>2\> bf4\rest \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemUp bf,4 d2\rest \\\
 s4 d,2\rest | %59
 
@@ -1571,7 +1571,7 @@ s4 d,2\rest | %59
 \tuplet 3/2 { a'4. } \stemDown b8 cs4 s8 \\\
 \tuplet 3/2 { cs4. } \stemUp d8 e4 s8 \\\
 \stemUp a,4 d2\rest \\\
-\stemUp a2. \\\
+\stemUp a2.) \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -1588,14 +1588,14 @@ bf'4\rest \stemDown <g cs e> s \\\
 R2. \\\
 \stemUp <e a cs>2\< bf'4\rest \\\
 bf'4\rest \stemUp <a, cs e> <a cs e> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \stemUp a,4 d2\rest \\\
 s4 d,2\rest | %60
 
 \key bf \major \time 3/4 R4 \\\
-\stemDown <fs' d'>2.(( \\\
-\stemDown d'2. \\\
-\stemUp fs2.( \\\
+\stemDown <fs' d'>2.~ \\\
+\stemDown d'2.~ \\\
+\stemUp fs2.~ \\\
 \stemDown d,4 d2\rest \\\
 bf'4\rest \stemUp <d, fs>( <e g> \\\
 R2. \\\
@@ -1614,14 +1614,14 @@ bf'4\rest \stemDown d( e \\\
 R2. \\\
 bf'4\rest \stemDown d( e) \\\
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-b'4\rest \stemUp es, g \\\
+c4\rest \stemUp fs, a \\\
 \stemDown d,4 d2\rest \\\
 \stemUp d,,4 d'2\rest | %61
 
 \key bf \major \time 3/4 R4 \\\
-\stemDown <f' d'>2.(( \\\
-\stemDown d'2. \\\
-\stemUp f2) s4 \\\
+\stemDown <fs' d'>2.~ \\\
+\stemDown d'2.~ \\\
+\stemUp fs2.~ \\\
 \stemUp d,4 d\rest a \\\
 \stemUp <fs a>4 <d fs> <a d>) \\\
 R2. \\\
@@ -1640,14 +1640,14 @@ bf'4\rest \stemDown <a d fs> <d fs a> \\\
 R2. \\\
 \stemDown fs'4\> d \stemUp a) \\\
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-b'4\rest \stemUp es, g \\\
+c4\rest \stemUp fs, a \\\
 \stemDown d,4 d\rest \stemUp a \\\
 \stemUp d,,4 d'\rest a | %62
 
 \key bf \major \time 3/4 \clef "treble" R4 \\\
-\stemDown <f' d'>2.)) \\\
-\stemDown d'2.) \\\
-\stemUp f2. \\\
+\stemDown <fs' d'>2.~ \\\
+\stemDown d'2.~ \\\
+\stemUp fs2.~ \\\
 \clef "bass" \stemDown d,4 d2\rest \\\
 \clef "treble" bf'4\rest \stemUp <fs, d'>( <a e'> \\\
 R2. \\\
@@ -1666,14 +1666,14 @@ bf'4\rest \stemUp fs( g \\\
 \clef "bass" R4 \\\
 \clef "treble" bf'4\rest \stemUp fs( g \\\
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-b'4\rest \stemUp es, g \\\
+c4\rest \stemUp fs, a \\\
 \clef "bass" \stemDown d,4-. d2\rest \\\
 \clef "bass" \stemUp d,,4 d'2\rest | %63
 
 \key bf \major \time 3/4 R2. \\\
-\stemDown <f' d'>2) bf,4\rest \\\
-\stemDown d'2) bf4\rest \\\
-\stemUp f2) bf4\rest \\\
+\stemDown <fs' d'>2) r4 \\\
+\stemDown d'2) r4 \\\
+\stemUp fs2) r4 \\\
 \stemDown d,4 d2\rest \\\
 \stemUp <d fs>4\< <a d> <fs a>) \\\
 R2. \\\
@@ -1692,7 +1692,7 @@ bf'4\rest \stemDown <a d fs> <d fs a>-! \\\
 R2. \\\
 \stemUp a'4\<\> fs d) \\\
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\
-b'4\rest \stemUp es, g \\\
+c4\rest \stemUp fs, a \\\
 \stemDown d,4-. d2\rest \\\
 \stemUp d,,4 d'2\rest | %64
 
@@ -1718,7 +1718,7 @@ R2. \\\
 R2. \\\
 \clef "treble" R2. \\\
 bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \clef "bass" \stemUp f,,4 d'2\rest \\\
 \clef "bass" \stemUp f,,4 d'2\rest | %65
 
@@ -1744,7 +1744,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, ef g> <c ef f> \\\
-b'4\rest \stemUp g g-. \\\
+c4\rest \stemUp a a-. \\\
 \stemUp f,,4 d'2\rest \\\
 \stemUp f,,4 d'2\rest | %66
 
@@ -1770,7 +1770,7 @@ R2. \\\
 R2. \\\
 R4 \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemUp bf,4 d2\rest \\\
 \stemUp bf,4 d2\rest | %67
 
@@ -1796,7 +1796,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemUp bf,4 d2\rest \\\
 \stemUp bf,4 d2\rest | %68
 
@@ -1822,7 +1822,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\
-b'4\rest \stemUp f f \\\
+c4\rest \stemUp g g \\\
 \stemUp f,,4 d'2\rest \\\
 \stemUp f,,4 d'2\rest | %69
 
@@ -1848,7 +1848,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, ef g> <c ef f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemUp f,,4 d'2\rest \\\
 \stemUp f,,4-. d'2\rest | %70
 
@@ -1874,7 +1874,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, d f> <c d f> \\\
-b'4\rest \stemUp g g \\\
+c4\rest \stemUp a a \\\
 \stemUp bf,4 d2\rest \\\
 \stemUp bf,4 d2\rest | %71
 
@@ -1900,7 +1900,7 @@ R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" bf'2\rest \stemDown d4 \\\
 bf'4\rest \stemUp <c, d f> <c d f> \\\
-d,4\rest \stemUp b b \\\
+c4\rest \stemUp a a \\\
 \clef "bass" \stemUp bf,4 d2\rest \\\
 \clef "bass" \stemUp bf,4 d2\rest | %72
 
@@ -1926,7 +1926,7 @@ R4 \\\
 R2. \\\
 \tuplet 3/2 { d'8([ e d] } \stemDown cs4) d \\\
 s4 \stemDown <d f>-. <d f>-. \\ bf'4\rest \stemUp a8(->[ cs)-.] d[ e] \\\
-d,4\rest \stemUp g, b \\\
+c4\rest \stemUp f, a \\\
 \stemDown d,4\f d2\rest \\\
 \stemUp d,,4 d'2\rest | %73
 
@@ -1952,7 +1952,7 @@ R4 \\\
 R2. \\\
 \stemDown f'4 e d \\\
 ef4\rest \stemDown <d f>-. <d f>-. \\ \stemUp f8(->[ e] f[ g] a[ f] \\\
-d,4\rest \stemUp b b \\\
+c4\rest \stemUp a a \\\
 \stemDown d,4 d2\rest \\\
 \stemUp d,,4 d'2\rest | %74
 
@@ -1978,7 +1978,7 @@ R4 \\\
 R2. \\\
 \stemDown cs'2 e4 \\\
 bf'4\rest \stemDown <cs, e>->-. <cs e>-. \\ s4 \stemUp g8(->[ fs] g[ a] \\\
-d,4\rest \stemUp <a b> <a b> \\\
+c4\rest \stemUp <g a> <g a> \\\
 \stemDown e,4 d2\rest \\\
 \stemUp e,,4 d'2\rest | %75
 
@@ -2003,9 +2003,9 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemUp a'2 a4 \\\
-\key bf \major \stemUp g''8(->[ f] e[ d] cs[ a] \\
+\key bf \major \stemUp g''8(->[ f)] e[ d] cs[ a] \\
 \stemDown s4 <cs e>-. <cs e>-. \\\
-d,4\rest \stemUp <a b> <a b> \\\
+c4\rest \stemUp <g a> <g a> \\\
 \stemUp a,4 d2\rest \\\
 s4 d,2\rest | %76
 
@@ -2030,9 +2030,9 @@ R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
 \stemDown f'2 f4 \\\
-s4 \stemUp <a' a'>8((->[ <gs gs'>-.] <a a'>[ <bf bf'>] \\
+s4 \stemUp <a' a'>8(->[ <gs gs'>)-.] <a a'>[ <bf bf'>] \\
 bf'4\rest \stemDown <d, f>-. <d f>-. \\\
-d,4\rest \stemUp b b \\\
+c4\rest \stemUp a a \\\
 \clef "bass" \stemDown d,4 d2\rest \\\
 \clef "bass" \stemUp d,,4 d'2\rest | %77
 
@@ -2057,15 +2057,15 @@ R2. \\\
 R4 \\\
 R2. \\\
 \stemDown f'4 e d \\\
-\key bf \major \stemUp <a' a'>8((->[ <bf bf'>)] <g g'>[ <a a'>] <f f'>[ <g g'>] \\
+\key bf \major \stemUp <a' a'>8(->[ <bf bf'>)] <g g'>[ <a a'>] <f f'>[ <g g'>] \\
 \stemDown c4\rest <d g> <d f>-. \\\
-d,4\rest \stemUp b b \\\
+c4\rest \stemUp a a \\\
 \stemDown d,4 d2\rest \\\
 \stemUp d,,4 d'2\rest | %78
 
 \key bf \major \time 3/4 R4 \\\
 R4 \\\
-\stemDown <g'' e'>2. \\\
+\stemDown <g'' e'>2.~ \\\
 bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\
 \stemUp a,4 \stemDown g' a-1 \\\
 R2. \\\
@@ -2086,13 +2086,13 @@ R2. \\\
 \stemDown e'2.\<\< \\\
 \stemUp <e e'>8[ <f f'>] <g g'>[ <f f'>] <e e'>[ <d d'>] \\
 g4\rest \stemDown <cs e>-. <cs e>-. \\\
-d,4\rest \stemUp <a b> <a b> \\\
+c4\rest \stemUp <g a> <g a> \\\
 \stemUp a,4 d2\rest \\\
 R4 | %79
 
 \key bf \major \time 3/4 R2. \\\
 R4 \\\
-\stemDown <g'' ef'>2) bf,4\rest \\\
+\stemDown <g'' e'>2) bf,4\rest \\\
 bf'4\rest \stemUp <a, cs e>-1-1 <cs e a>-1 \\\
 \stemUp a,4 \stemDown g' a-1 \\\
 R2. \\\
@@ -2113,7 +2113,7 @@ R2. \\\
 \stemDown ef'2 bf4\rest \\\
 \stemUp <cs cs'>8[ <a a'>] <b b'>[ <cs cs'>] <e e'>[ <g g'>] \\
 ef,4\rest \stemDown <cs' e>-. <cs e>-. \\\
-d,4\rest \stemUp <a b> <a b> \\\
+c4\rest \stemUp <g a> <g a> \\\
 \stemUp a,4 d2\rest \\\
 R4 | %80
 
@@ -2140,7 +2140,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown <d' fs>2.\f \\\
-\stemDown gs2.\f \\\
+\stemDown fs2\f~ fs4 \\\
 \clef "bass" d,4\rest \stemDown ef'( d) \\\
 \clef "bass" \stemUp d,,2. | %81
 
@@ -2167,7 +2167,7 @@ bf'4\rest \stemUp <a, c d g>-1 <c d fs a>-1 \\\
 R2. \\\
 R2. \\\
 \stemDown <d' fs>4( <e g> <fs a>) \\\
-\stemDown gs4( a b) \\\
+\stemDown fs4( g a) \\\
 \stemDown c4( bf a) \\\
 \stemUp d,,2. | %82
 
@@ -2176,8 +2176,8 @@ R4 \\\
 bf'4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\
 bf'4\rest \tuplet 3/2 { <d f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\
 d,4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\
-\stemUp <g g'>2. \\ bf'4\rest \stemUp <bf, d f g>-. <d f g bf>-. \\\
-\stemDown bf'2.( \\\
+\stemDown <g g'>2.~ \\ bf'4\rest \stemUp <bf, d f g>-. <d f g bf>-. \\\
+\stemDown bf'2.~ \\\
 \stemDown g2 d4\rest \\\
 \stemUp g,4 d'2\rest \\\
 R2. \\\
@@ -2193,7 +2193,7 @@ bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\
 R2. \\\
 R2. \\\
 \stemDown <g'' bf>2.~ \\\
-\stemDown cf2.~ \\\
+\stemDown bf'2.~ \\\
 \stemDown g2. \\\
 \stemUp g,2. | %83
 
@@ -2202,8 +2202,9 @@ R2. \\\
 \tuplet 5/4 { <g'' bf>8) bf,\rest } s64. s1024. \tuplet 5/4 { <g' bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\
 \tuplet 5/4 { <g' bf>8) } bf8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef g> } s32. s128 s512. \\\
 \tuplet 5/4 { <g bf>8) } d8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\
-\tuplet 4/3 { <g g'>4 <a a'> <bf d f g>-. <d f g bf>-. } \\\
-R4 \\\
+\stemDown <g g'>4 <a a'> <bf bf'> \\
+r4 \stemUp <bf d f g>-. <d f g bf>-. \\\
+\stemDown bf'2.) \\\
 \stemDown g2. \\\
 \stemUp g,4 s2 \\\
 R2. \\\
@@ -2218,8 +2219,8 @@ R2. \\\
 bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\
 R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
+\stemDown <g'' bf>2. \\\
+\stemDown bf'2. \\\
 \stemDown g4( a bf) \\\
 \stemUp g,2. | %84
 
@@ -2246,7 +2247,7 @@ R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" R2. \\\
 \stemDown <c' e>2. \\\
-\stemDown f,2. \\\
+\stemDown e2~ e4 \\\
 \clef "bass" \stemDown c2. \\\
 \clef "bass" R2. | %85
 
@@ -2272,7 +2273,7 @@ bf'4\rest \stemUp <g, bf d f>-1 <bf d e g>-1 \\\
 R2. \\\
 R2. \\\
 \stemDown <c' e>4( <d f> <e g>) \\\
-\stemDown f,4( g a) \\\
+\stemDown e4( f g) \\\
 \stemDown c4( d e) \\\
 \stemUp c,,2. | %86
 
@@ -2283,7 +2284,7 @@ bf'4\rest \tuplet 3/2 { <e g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b 
 d,4\rest \tuplet 3/2 { <e' g>8([ <ef gf> <d f>] } \stemDown <cs e>16[ <c ef> <b d> <bf df>] \\\
 a''4\rest \stemUp <a,, c e g>-. <a c e f>-. \\
 \stemDown <c c'>2.) \\\
-\stemDown <c' e a>2. \\\
+\stemDown <c' e a>2.~ \\\
 \stemDown f,2 d4\rest \\\
 \stemUp f,,4 d'2\rest \\\
 R2. \\\
@@ -2298,8 +2299,8 @@ R2. \\\
 bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\
 R2. \\\
 R4 \\\
-\stemDown <e' a>2. \\\
-\stemDown b2.( \\\
+\stemDown <e' a>2.~ \\\
+\stemDown a'2.~ \\\
 \stemDown e2. \\\
 \stemUp f,,2. | %87
 
@@ -2309,7 +2310,7 @@ R2. \\\
 \stemDown <a' c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\
 \stemDown <a c>4 \tuplet 3/2 { <a c>8([ <gs b> } \tuplet 3/2 { <g bf>8] <f a>[ <e g> } \tuplet 3/2 { <d f>8] } \\\
 \stemDown <c c'>4 g'( f \\\
-\stemDown <c' ef a>2.) \\\
+\stemDown <c' e a>2.) \\\
 \stemDown f,2 s4 \\\
 \stemUp f,,4 d'2\rest \\\
 R2. \\\
@@ -2324,8 +2325,8 @@ R2. \\\
 bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\
 R2. \\\
 bf'4\rest \stemDown g' f \\\
-\stemDown <ef' a>2. \\\
-\stemDown b2.\> \\\
+\stemDown <e' a>2. \\\
+\stemDown a'2.\> \\\
 \stemDown c2( a4) \\\
 \stemUp f,,2. | %88
 
@@ -2351,8 +2352,8 @@ bf'4\rest \stemUp <b, d f a>-1 <b d f a>-1 \\\
 R2. \\\
 \stemDown e'4 ds e \\\
 bf'4\rest \stemUp <d, f a> <d f a> \\\
-d,4\rest \stemUp c-. c \\\
-\stemDown b2.( \\\
+c4\rest \stemUp b-. b \\\
+\stemDown b2.~( \\\
 \stemUp b,4 d2\rest | %89
 
 \key bf \major \time 3/4 \clef "treble" R2. \\\
@@ -2377,8 +2378,8 @@ R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" \stemDown g''4 f e \\\
 bf'4\rest \stemUp <b, d f> <b d f> \\\
-d,4\rest \stemUp as as \\\
-\clef "bass" \stemDown bf2) gs4) \\\
+c4\rest \stemUp gs gs \\\
+\clef "bass" \stemDown b2 gs4) \\\
 \clef "bass" \stemUp e,,4 d'2\rest | %90
 
 \key bf \major \time 3/4 R2. \\\
@@ -2403,7 +2404,7 @@ bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\
 R2. \\\
 \stemDown d'4 c d \\\
 bf'4\rest \stemUp <a, cs e> <a cs e> \\\
-d,4\rest \stemUp a a \\\
+c4\rest \stemUp g g \\\
 \stemDown a2. \\\
 \stemUp a,4 d2\rest | %91
 
@@ -2429,7 +2430,7 @@ bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\
 R2. \\\
 \stemDown e'2 a4 \\\
 bf'4\rest \stemUp <a, cs e> <a cs e> \\\
-d,4\rest \stemUp a a \\\
+c4\rest \stemUp g g \\\
 \stemDown g2( f4) \\\
 \stemUp a,4 d2\rest | %92
 
@@ -2455,7 +2456,7 @@ bf'4\rest \stemUp <d, ef g c>-1 <d ef g bf>-1 \\\
 R2. \\\
 \stemDown c''2 bf4 \\\
 bf'4\rest \stemUp <ef, g c> <ef g bf> \\\
-d,4\rest \stemDown e e \\\
+c4\rest \stemDown d d \\\
 \stemDown ef,4( g d') \\\
 R2. | %93
 
@@ -2481,7 +2482,7 @@ bf'4\rest \stemUp <d, ef g a>-1 <bf d ef g>-1 \\\
 c,,2\rest s4 \\\
 \stemDown a''2 g4 \\\
 bf'4\rest \stemUp <ef, g a> <d ef g> \\\
-d,4\rest \stemDown e-. \stemUp cf \\\
+c4\rest \stemDown d-. bf \\\
 \stemDown c2( bf4) \\\
 \stemUp c,,4 d'2\rest | %94
 
@@ -2490,7 +2491,7 @@ bf'4\rest s2 \\\
 bf'4\rest \tuplet 3/2 { <a' c>8([ <bf d> <a c>] } \stemDown <g bf>4) \\\
 bf'4\rest \stemDown <a' c>-_ <g bf> \\\
 \stemDown d,4 <f a>-_ <g bf> \\\
-\stemUp <fs, fs'>8[ <a a'>] <d, d'>2 \\\
+\stemUp <fs, fs'>8[ <a a'>] <d, d'>2~ \\\
 bf4\rest \stemUp <a' c>-_ <g bf> \\\
 \stemDown d,2-> \\
 \stemUp s4 <fs, a>- <g bf> \\\
@@ -2508,8 +2509,9 @@ bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\
 d,4\rest \stemDown <f a> <g bf> \\\
 \stemDown f'8[ a] d,2( \\\
 bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\
-d,4\rest \stemDown <b b'> <cf a'> \\\
-\stemDown a4 f4 <g bf> \\\
+c4\rest \stemDown <a a'> <bf g'> \\\
+\stemUp a4~ a-_ bf-. \\
+\stemDown s4 fs,-_ g-. \\\
 \stemUp d,,2 d'4\rest | %95
 
 \key bf \major \time 3/4 \tempo 4=180 bf'4\rest s2 \\\
@@ -2517,7 +2519,7 @@ R2. \\\
 bf'4\rest \tuplet 3/2 { <g' bf>8[ <a c>( <g bf>] } \stemDown <f a>4) \\\
 bf'4\rest \stemDown <g' bf> <fs a> \\\
 \stemDown d,4 <g bf> <a c> \\\
-R2. \\\
+\stemUp <d, d'>2.~ \\\
 bf'4\rest \stemUp <g bf>-_ <fs a> \\\
 \stemDown d,2-> \\
 \stemUp s4 <g bf> <a c> \\\
@@ -2535,7 +2537,7 @@ bf'4\rest \stemUp <g bf>-_ <fs a> \\\
 d,4\rest \stemDown <g bf> <a c> \\\
 \stemDown d'2. \\\
 bf'4\rest \stemUp <g bf>-_ <fs a> \\\
-d,4\rest \stemDown <cf a'> <d gs> \\\
+c4\rest \stemDown <bf g'> <c fs> \\\
 d,4\rest \stemDown <g bf> <a c> \\\
 \stemUp d,,2 d'4\rest | %96
 
@@ -2544,7 +2546,7 @@ R4 \\\
 bf'4\rest \tuplet 3/2 { <ef g>8([ <fs a> <ef g>] } \stemDown <d fs>4) \\\
 bf'4\rest \stemDown <ef g> <d fs> \\\
 \clef "bass" \stemDown d,4 <a' cs> <bf d> \\\
-\clef "treble" \stemUp <d, d'>2. \\\
+\clef "treble" \stemUp <d, d'>2.~ \\\
 bf'4\rest \stemUp <ef, g> <d fs> \\\
 \clef "bass" bf4\rest \stemUp <a cs> <bf d> \\
 \stemDown d,2-> g,4\rest \\\
@@ -2562,7 +2564,7 @@ bf'4\rest \stemUp <ef, g> <d fs> \\\
 \clef "bass" d,4\rest \stemDown <a' cs> bf \\\
 \clef "treble" \stemDown d'2.) \\\
 bf'4\rest \stemUp g fs \\\
-d,4\rest \stemDown ff-_ e \\\
+c4\rest \stemDown ef-_ d \\\
 \clef "bass" d,4\rest \stemDown <a' cs> <bf d> \\\
 \clef "bass" \stemUp d,,2 d'4\rest | %97
 
@@ -2589,7 +2591,7 @@ bf'4\rest \stemUp <c, ef> <bf d> \bar "||" \\\
 d,4\rest \stemDown <g a> <fs a>-! \bar "||" \\\
 R4 \bar "||" \\\
 \stemUp d4( g \stemDown bf) \bar "||" \\\
-\stemUp e,,4( a cf) \bar "||" \\\
+\stemUp d,4( g bf) \bar "||" \\\
 \stemDown d,4( g bf) \bar "||" \\\
 \stemUp d,,2. \bar "||" | %98
 
@@ -2616,7 +2618,7 @@ R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
 \clef "treble" \stemDown d'2\f~ d4 \\\
-\stemDown e,2\f~ e4 \\\
+\stemDown d2\f~ d4 \\\
 \clef "bass" \stemDown d2\f~ d4 \\\
 \clef "bass" R2. | %99
 
@@ -2643,7 +2645,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown c'4( bf \stemUp a) \\\
-\stemDown d,4( \stemUp cf b) \\\
+\stemDown c4( \stemUp bf a) \\\
 \stemDown c4( bf a) \\\
 \stemUp d,,2. | %100
 
@@ -2670,7 +2672,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown bf'2. \\\
-\stemUp cf,2. \\\
+\stemUp bf2. \\\
 \stemDown bf2. \\\
 \stemUp g,2. | %101
 
@@ -2697,7 +2699,7 @@ R4 \\\
 R2. \\\
 R2. \\\
 \stemUp g'4( \stemDown bf d) \\\
-\stemUp a,4( cf \stemDown e) \\\
+\stemUp g4( bf \stemDown d) \\\
 \stemDown g4( bf d) \\\
 \stemUp g,2. | %102
 
@@ -2724,7 +2726,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown g''2~ g4 \\\
-\stemDown a2~ a4 \\\
+\stemDown g'2~ g4 \\\
 \stemDown g'2~ g4 \\\
 \stemUp d,,2. | %103
 
@@ -2732,7 +2734,7 @@ R2. \\\
 R4 \\\
 \stemDown <c'' ef>8) bf,2\rest bf8\rest \\\
 \stemDown <c' ef>8) bf2\rest bf8\rest \\\
-\stemUp <c ef>8)) \tuplet 8/5 { a2\rest } s4 s16 \\
+\stemUp <c ef>8) \tuplet 8/5 { a2\rest } s4 s16 \\
 \stemDown f,4 s2 \\\
 s4 s16. \stemUp <a c ef f>4-1 s8 s32 \\\
 s4 s16. \stemUp <c ef f>4-1 s8 s32 \\\
@@ -2751,7 +2753,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown g''4( f ef) \\\
-\stemDown a4( g ff) \\\
+\stemDown g'4( f ef) \\\
 \stemDown g'4( f ef) \\\
 \stemUp f,,2. | %104
 
@@ -2778,7 +2780,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown f'2. \\\
-\stemDown g2. \\\
+\stemDown f2. \\\
 \stemDown f2. \\\
 R2. | %105
 
@@ -2806,7 +2808,7 @@ R4 \\\
 \clef "bass" R4 \\\
 \clef "treble" R4 \\\
 \stemUp a'4( \stemDown d f \\\
-\stemUp b,4( \stemDown e g) \\\
+\stemUp a4( \stemDown d f) \\\
 \clef "bass" \stemDown a4( d f \\\
 \clef "bass" \stemUp f,,2. | %106
 
@@ -2832,7 +2834,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown a''2( g4) \\\
-\stemDown b2( a4) \\\
+\stemDown a'2( g4) \\\
 \clef "bass" \stemDown a'2( g4) \\\
 \clef "bass" \stemUp e,,2. | %107
 
@@ -2858,7 +2860,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown f'4( e f) \\\
-\stemDown g4( f g) \\\
+\stemDown f4( e f) \\\
 \stemDown f4( e f) \\\
 R2. | %108
 
@@ -2884,7 +2886,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown g''2( f4) \\\
-\stemDown a2( g4) \\\
+\stemDown g'2( f4) \\\
 \stemDown g'2( f4) \\\
 \stemUp d,,2. | %109
 
@@ -2910,7 +2912,7 @@ R4 \\\
 R2. \\\
 R2. \\\
 \stemDown e'2( d4) \\\
-\stemDown f,2( e4) \\\
+\stemDown e2( d4) \\\
 \stemDown e2( d4) \\\
 \stemUp d,,4. s | %110
 
@@ -2936,7 +2938,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown c'4( bf c) \\\
-\stemDown d,4( \stemUp cf \stemDown d) \\\
+\stemDown c4( \stemUp bf \stemDown c) \\\
 \stemDown c4( bf c) \\\
 R2. | %111
 
@@ -2962,7 +2964,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown d'4( c \stemUp g) \\\
-\stemDown e,4( d \stemUp a) \\\
+\stemDown d4( c \stemUp g) \\\
 \stemDown d4( c g) \\\
 R2. | %112
 
@@ -2988,7 +2990,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemUp a'2. \\\
-\stemUp b,2. \\\
+\stemUp a2. \\\
 \stemDown a2. \\\
 \stemUp d,,2. | %113
 
@@ -3015,7 +3017,7 @@ R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" \stemUp d4\< g \stemDown bf \\\
 R2. \\\
-\stemUp e,,4( a cf) \\\
+\stemUp d,4( g bf) \\\
 \clef "bass" \stemDown d,4( g bf) \\\
 \clef "bass" \stemUp d,,2. | %114
 
@@ -3041,7 +3043,7 @@ bf'4\rest \stemDown <bf d g>-! <bf d g> \\\
 R2. \\\
 \stemDown d'2\> d4 \\\
 bf'4\rest \stemUp <d, ef g> <d ef g> \\\
-d,4\rest \stemUp cf cf \\\
+c4\rest \stemUp bf bf \\\
 \stemUp c,4 d2\rest \\\
 c,,2\rest s4 | %115
 
@@ -3068,7 +3070,7 @@ s4. s16 \tuplet 8/5 { <bf' d fs>4-! <a d fs> } \\\
 R2. \\\
 \stemDown c'4\< bf \stemUp a \\\
 bf'4\rest \stemUp <c, d fs> <c d fs> \\\
-d,4\rest \stemUp cf b \\\
+c4\rest \stemUp bf a \\\
 \stemDown d,4 d2\rest \\\
 \stemUp d,,4 d'2\rest | %116
 
@@ -3095,7 +3097,7 @@ bf'4\rest \stemUp <a d f>-1 <a d f>-1 \\\
 R2. \\\
 \stemUp bf'2. \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\
-d,4\rest \stemUp b b \\\
+c4\rest \stemUp a a \\\
 \stemUp g,4 d'2\rest \\\
 \stemUp g,4 d'2\rest | %117
 
@@ -3121,7 +3123,7 @@ s8 \stemUp <f ef' g>4.-> <bf d f>4-> \\\
 R2. \\\
 \stemUp g'4\< \stemDown bf d \\\
 s8 \stemUp <c ef g>4.-> <c d f>4-> \\\
-\stemUp bf,4.-> bf-> \\\
+\stemUp af4.-> af-> \\\
 \stemDown f,4.-> \stemUp bf,-> \\\
 \stemUp f,,4. bf-> | %118
 bf'4\rest \stemDown c'8[ b] c[ s8 \\\
@@ -3147,7 +3149,7 @@ s8 \stemUp <g' d' g>-! <g d' g>-! \\\
 R2. \\\
 \stemDown g''2\> g4 \\\
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\
-d,4\rest \stemUp a a \\\
+c4\rest \stemUp g g \\\
 \stemDown ef,4 d2\rest \\\
 \stemUp ef,,4 d'2\rest | %119
 c''8 bf2\rest bf8\rest \\\
@@ -3173,7 +3175,7 @@ r4. \stemUp <a' ef' g>8-! <a ef' g>8-! r8 \\\
 R2. \\\
 \stemDown g''4\< a f8[ ef] \\\
 bf'4\rest \stemUp <c, ef g> <c ef g> \\\
-d,4\rest \stemUp b b \\\
+c4\rest \stemUp a a \\\
 \stemDown ef,4 d2\rest \\\
 \stemUp ef,,4 d'2\rest | %120
 
@@ -3200,7 +3202,7 @@ bf'4\rest \stemDown <a d f>-! <a d f>-! \\\
 R2. \\\
 \stemDown f'2\< bf,4\rest \\\
 bf'4\rest \stemUp <c, d f> <c d f> \\\
-d,4\rest \stemUp b b \\\
+c4\rest \stemUp a a \\\
 \clef "bass" \stemDown d,4-. d2\rest \\\
 \clef "bass" \stemUp d,,4 d'2\rest | %121
 
@@ -3227,7 +3229,7 @@ R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" \stemUp a'4 \stemDown d f \\\
 \stemDown <d' f a>4( <f a d> <a d f>) \\\
-\stemDown <g b>4(\mp <b e> <e g>) \\\
+\stemDown <f a>4(\mp <a d> <d f>) \\\
 \clef "bass" \stemDown a4( d f) \\\
 \clef "bass" R2. | %122
 
@@ -3251,9 +3253,9 @@ R2. \\\
 R2. \\\
 \stemDown a''2 g4)~ \\\
 R2. \\\
-\stemDown a''2 g4( \\\
-\stemDown <bf'' f' a>2( <bf e g>4(~ \\\
-\stemDown <g' b>2( <f a>4~ \\\
+\stemDown a''2 g4~ \\\
+\stemDown <bf'' f' a>2( <bf e g>4~ \\\
+\stemDown <f' a>2( <e g>4~ \\\
 \stemDown a'2( g4~ \\\
 \stemUp e,,2. | %123
 
@@ -3278,9 +3280,9 @@ R2. \\\
 \stemDown g''4 f8([ e] ds[ e] \\\
 R2. \\\
 \stemDown g''4 f8[ e] d[ e] \\\
-\stemDown <bf'' ef g>4 <d f>8([ <c e>] <bf ds>[ <c e>)] \\\
-\stemDown <ff a>4 <e g>8([ <d f>] <cf es>[ <d f>)] \\\
-\stemDown g'4 f8([ e] d[ e)] \\\
+\stemDown <bf'' e g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\
+\stemDown <e' g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\
+\stemDown g'4) f8([ e] ds[ e)] \\\
 R2. | %124
 
 \key bf \major \time 3/4 R2. \\\
@@ -3303,9 +3305,9 @@ R2. \\\
 R2. \\\
 \stemDown g''2 f4)~ \\\
 R2. \\\
-\stemDown g''2 f4( \\\
+\stemDown g''2 f4~ \\\
 \stemDown <a'' e' g>2( <a d f>4~ \\\
-\stemDown <f a>2( <e g>4~ \\\
+\stemDown <e' g>2( <d f>4~ \\\
 \stemDown g'2( f4~ \\\
 \stemUp d,,2. | %125
 
@@ -3330,9 +3332,9 @@ R2. \\\
 \stemDown f'4 e8([ d] cs[ d)] \\\
 R2. \\\
 \stemDown f'4 e8[ d] cs[ d] \\\
-\stemDown <a'' d f>4 <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\
-\stemDown <e g>4 <d f>8([ <cf e>] <b ds>[ <a e'>)] \\\
-\stemDown f4 e8([ d] cs[ d)] \\\
+\stemDown <a'' d f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\
+\stemDown <d' f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\
+\stemDown f4) e8([ d] cs[ d)] \\\
 \stemUp c,,2. | %126
 
 \key bf \major \time 3/4 \clef "treble" bf'4\rest s2 \\\
@@ -3357,7 +3359,7 @@ R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" \stemDown d'4 c8[ d] c[ bf] \\\
 \stemDown <f' d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\
-\stemDown <g e'>4( <f d'>8[ <g e'>] <f d'>[ <e cf'>)] \\\
+\stemDown <f d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\
 \clef "bass" \stemDown d4( c8[ d] c[ bf)] \\\
 \clef "bass" R2. | %127
 
@@ -3382,8 +3384,8 @@ R2. \\\
 \stemUp a'4. \stemDown b8 cs4 \\\
 R2. \\\
 \stemUp a'4. \stemDown b8 cs4 \\\
-\stemDown <c' a'>4.( <d b'>8 <e cs'>4) \\\
-\stemDown <d, b'>4.( <e c'>8 <f ds'>4) \\\
+\stemDown <cs' a'>4.( <d b'>8 <e cs'>4) \\\
+\stemDown <cs a'>4.( <d b'>8 <e cs'>4) \\\
 \stemDown a4.( b8 cs4) \\\
 R2. | %128
 
@@ -3405,12 +3407,12 @@ R4 \\\
 bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\
 R2. \\\
 R2. \\\
-\stemDown d'2. \\\
+\stemDown d'2.)~ \\\
 R2. \\\
-\stemDown d'2. \\\
-\stemDown <f' d'>2.(( \\\
-\stemDown <gs e'>2.(( \\\
-\stemDown d2.( \\\
+\stemDown d'2.~ \\\
+\stemDown <fs' d'>2.~ \\\
+\stemDown <fs d'>2.~ \\\
+\stemDown d2.~ \\\
 \stemUp d,,2. | %129
 
 \key bf \major \time 3/4 R2. \\\
@@ -3431,12 +3433,12 @@ R4 \\\
 bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\
 R2. \\\
 R2. \\\
-\tuplet 3/2 { d'2. } \\\
+\stemDown d'2.~ \\\
 R2. \\\
-\tuplet 3/2 { d'2. } \\\
-\tuplet 3/2 { <f' d'>2.( } \\\
-\tuplet 3/2 { <g e'>2. } \\\
-\tuplet 3/2 { d2. } \\\
+\stemDown d'2.~ \\\
+\stemDown <fs' d'>2.~ \\\
+\stemDown <fs d'>2.~ \\\
+\stemDown d2.~ \\\
 \stemUp d,,2 | %130
 \tuplet 3/2 { d''8[ cs b] } \tuplet 3/2 { a8[ g fs] } \tuplet 3/2 { e8[ d cs] } \\\
 \stemDown d'4)-. bf2\rest \\\
@@ -3461,9 +3463,9 @@ R2. \\\
 \stemDown d'2. \\\
 R4 \\\
 \stemDown d'2. \\\
-\stemDown <f' d'>2. \\\
-\stemDown <g e'>2. \\\
-\stemDown d2. \\\
+\stemDown <fs' d'>2.~ \\\
+\stemDown <fs d'>2.~ \\\
+\stemDown d2.~ \\\
 \stemUp d,,2. | %131
 
 \key bf \major \time 3/4 s4 bf'\rest bf\rest \bar "||" \\\
@@ -3487,8 +3489,8 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <f' d'>4 <e e'>8([ <d d'>] <cs cs'>[ <d d'>)] \bar "||" \\\
-\stemDown <g e'>4 f'8(\mp[ e] ds[ e)] \bar "||" \\\
+\stemDown <fs' d'>4 <e e'>8([ <d d'>] <cs cs'>[ <d d'>)] \bar "||" \\\
+\stemDown <fs d'>4 e'8(\mp[ d] cs[ d)] \bar "||" \\\
 \stemDown d4 e8([ d] cs[ d)] \bar "||" \\\
 \stemUp d,,2 s4 \bar "||" | %132
 
@@ -3513,9 +3515,9 @@ R2. \\\
 \clef "treble" R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
-\clef "treble" \stemUp ef4\ff af \stemDown cf( \\\
-\stemDown ff,4\ff bf df( \\\
-\clef "bass" \stemDown ef,4\ff af cf( \\\
+\clef "treble" \stemUp ef4\ff af \stemDown cf~ \\\
+\stemDown ef4\ff af cf~ \\\
+\clef "bass" \stemDown ef,4\ff af cf~ \\\
 \clef "bass" R2. | %133
 
 \key c \major \time 3/4 \tempo 4=180 R2. \\\
@@ -3527,7 +3529,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp e,,2(\> \\\
+\stemUp e,,2.~\> \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -3539,10 +3541,10 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\tuplet 3/2 { c'2.) } \\\
-\tuplet 3/2 { d2.) } \\\
-\tuplet 3/2 { c2.) } \\\
-\stemUp e,,2~ | %134
+\stemDown cf'2. \\\
+\stemDown cf'2. \\\
+\stemDown cf2. \\\
+\stemUp e,,2.~ | %134
 
 \key c \major \time 3/4 R2. \\\
 R2. \\\
@@ -3553,7 +3555,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 R4 \\\
-\stemUp e,,2.)\< \\\
+\stemUp e,,2.\< \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -3566,7 +3568,7 @@ R4 \\\
 R2. \\\
 R2. \\\
 \stemUp e4\mf a \stemDown c \\\
-\stemUp f,,4\mf b \stemDown d \\\
+\stemUp e,4\mf a \stemDown c \\\
 \stemDown e,4\mf a c \\\
 \stemUp e,,2. | %135
 
@@ -3592,7 +3594,7 @@ b'4\rest \stemUp <a c>8[ <g b>] \stemDown <a c>[ <b d>] \\\
 R2. \\\
 R2. \\\
 \stemDown e'2\f~ e4 \\\
-\stemDown f,2\f~ f4 \\\
+\stemDown e2\f~ e4 \\\
 \stemDown e2\f~ e4 \\\
 \stemUp d,,2. | %136
 
@@ -3618,7 +3620,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown d'4( c b) \\\
-\stemDown e,4( d \stemUp c) \\\
+\stemDown d4( c \stemUp b) \\\
 \stemDown d4( c b) \\\
 \stemUp e,,2. | %137
 
@@ -3644,7 +3646,7 @@ b'4\rest \stemUp <c, a'>8([ <b gs'>] <c a'>[ <d b'>] \\\
 R2. \\\
 R2. \\\
 \stemDown c'2. \\\
-\stemDown d,2. \\\
+\stemDown c2. \\\
 \stemDown c2. \\\
 \stemUp a,2. | %138
 
@@ -3670,7 +3672,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemUp a'4( \stemDown c e) \\\
-\stemUp b,4( \stemDown d f) \\\
+\stemUp a4( \stemDown c e) \\\
 \stemDown a4( c e) \\\
 \stemUp g,4.-> c-> | %139
 
@@ -3696,7 +3698,7 @@ b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\\
 R2. \\\
 \clef "treble" R4 \\\
 \stemDown a''2~ a4 \\\
-\stemDown b2~ b4 \\\
+\stemDown a'2~ a4 \\\
 \clef "bass" \stemDown a'2~ a4 \\\
 \clef "bass" \stemUp f,,2. | %140
 
@@ -3722,7 +3724,7 @@ R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
 \clef "treble" \stemDown a''4( b g8[ f)] \\\
-\stemDown b4( c a8[ g)] \\\
+\stemDown a'4( b g8[ f)] \\\
 \clef "bass" \stemDown a'4( b g8[ f)] \\\
 \clef "bass" \stemUp f,,2. | %141
 
@@ -3748,7 +3750,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown g''2. \\\
-\stemDown a2. \\\
+\stemDown g'2. \\\
 \stemDown g'2. \\\
 \stemUp e,,2. | %142
 
@@ -3774,7 +3776,7 @@ R2. \\\
 R2. \\\
 \stemDown b'4 e g \\\
 \stemDown <e' g b>4( <g b e> <b e g>) \\\
-\stemDown <a c>4( <c f> <f a>) \\\
+\stemDown <g' b>4( <b e> <e g>) \\\
 \stemDown b4( e g) \\\
 a,,2. | %143
 
@@ -3796,11 +3798,11 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown b''2 a4~ \\\
+\stemDown b''2 a4)~ \\\
 R2. \\\
 \stemDown b''2 a4~ \\\
 \stemDown <c'' g' b>2( <c fs a>4~ \\\
-\stemDown <a' c>2( <gs b>4~ \\\
+\stemDown <g'' b>2( <fs a>4~ \\\
 \stemDown b'2( a4~ \\\
 \stemUp fs,,2. | %144
 
@@ -3825,9 +3827,9 @@ R2. \\\
 \stemDown a''4 g8([ fs] es[ fs] \\\
 R2. \\\
 \stemDown a''4 g8[ f] es[ f] \\\
-\stemDown <c'' f a>4 <e g>8([ <d fs>] <css es>[ <d fs>)] \\\
-\stemDown <g' b>4 <f a>8([ <e g>] <dss fs>[ <e g>)] \\\
-\stemDown a'4 g8([ fs] es[ fs)] \\\
+\stemDown <c'' fs a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\
+\stemDown <fs' a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\
+\stemDown a'4) g8([ fs] es[ fs)] \\\
 \stemUp b,,2. | %145
 
 \key c \major \time 3/4 R2. \\\
@@ -3852,7 +3854,7 @@ R2. \\\
 R2. \\\
 \stemDown a''2 g4~ \\\
 \stemDown <b'' fs' a>2( <b e g>4~ \\\
-\stemDown <gs' b>2( <f a>4~ \\\
+\stemDown <fs' a>2( <e g>4~ \\\
 \stemDown a'2( g4~ \\\
 \stemUp e,,2. | %146
 
@@ -3877,9 +3879,9 @@ R2. \\\
 \stemDown g''4 fs8([ e] ds[ e] \\\
 R2. \\\
 \stemDown g''4 fs8[ e] d[ e] \\\
-\stemDown <b'' e g>4 <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\
-\stemDown <f a>4 <e gs>8([ <d f>] <c es>[ <b f'>)] \\\
-\stemDown g'4 f8([ e] ds[ e)] \\\
+\stemDown <b'' e g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\
+\stemDown <e' g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\
+\stemDown g'4) fs8([ e] ds[ e)] \\\
 \stemUp d,,2. | %147
 
 \key c \major \time 3/4 \clef "treble" b'4\rest s2 \\\
@@ -3904,7 +3906,7 @@ R2. \\\
 \clef "bass" R2. \\\
 \clef "treble" \stemDown e'4 d8[ e] d[ c] \\\
 \stemDown <g'' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\
-\stemDown <a f'>4( <gs e'>8[ <a f'>] <gs e'>[ <f d'>)] \\\
+\stemDown <g' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\
 \clef "bass" \stemDown e4( d8[ e] d[ c)] \\\
 \clef "bass" \stemUp d,,2. | %148
 
@@ -3929,9 +3931,9 @@ R2. \\\
 \stemDown b'4. cs8 ds4 \\\
 R2. \\\
 \stemDown b'4. cs8 ds4 \\\
-\stemDown <d' b'>4.( <e cs'>8 <fs ds'>4) \\\
-\stemDown <es, c'>4.( <f ds'>8 <gs es'>4) \\\
-\stemDown b4.( c8 ds4) \\\
+\stemDown <ds' b'>4.( <e cs'>8 <fs ds'>4) \\\
+\stemDown <ds b'>4.( <e cs'>8 <fs ds'>4) \\\
+\stemDown b4.( cs8 ds4) \\\
 R2. | %149
 
 \key c \major \time 3/4 b'4\rest s2 \\\
@@ -3952,12 +3954,12 @@ s4 \stemDown <f,,, b e>\arpeggio <f c' e>\arpeggio \\\
 b'4\rest \stemUp <e' b'>\arpeggio <e b'>\arpeggio \\\
 R2. \\\
 R4 \\\
-\stemDown e'2.() \\\
+\stemDown e'2.)~ \\\
 R2. \\\
-\stemDown e'2. \\\
-\stemDown <gs'' e'>2.(( \\\
-\stemDown <a f'>2.(( \\\
-\stemDown e2.( \\\
+\stemDown e'2.~ \\\
+\stemDown <gs'' e'>2.~ \\\
+\stemDown <gs' e'>2.~ \\\
+\stemDown e2.~ \\\
 \stemUp e,,2. | %150
 R2. \\\
 \tuplet 3/2 { e''8[ d c] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e d] } \\\
@@ -3979,12 +3981,12 @@ s4 \stemDown <f,,, b e>\arpeggio <e b' e>\arpeggio \\\
 b'4\rest \stemUp <e' b'>\arpeggio <e b'>\arpeggio \\\
 R4 \\\
 R4 \\\
-\tuplet 3/2 { e'2. } \\\
+\stemDown e'2.~ \\\
 R2. \\\
-\tuplet 3/2 { e'2. } \\\
-\tuplet 3/2 { <g'' e'>2. } \\\
-\tuplet 3/2 { <a f'>2.( } \\\
-\tuplet 3/2 { e2. } \\\
+\stemDown e'2.~ \\\
+\stemDown <gs'' e'>2.~ \\\
+\stemDown <gs' e'>2.~ \\\
+\stemDown e2.~ \\\
 \stemUp e,,2 | %151
 
 \key c \major \time 3/4 R4 \\\
@@ -4010,9 +4012,9 @@ R2. \\\
 \stemDown e'2. \\\
 R4 \\\
 \stemDown e'2. \\\
-\stemDown <g'' e'>2. \\\
-\stemDown <a f'>2. \\\
-\stemDown e2. \\\
+\stemDown <gs'' e'>2.~ \\\
+\stemDown <gs' e'>2.~ \\\
+\stemDown e2.~ \\\
 \stemUp e,,2. | %152
 
 \key c \major \time 3/4 \tempo 4=140 R2. \\\
@@ -4036,9 +4038,9 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <g'' e'>4 <fs fs'>8(\mp[ <e e'>] <ds ds'>[ <e e'>)] \bar "||" \\\
-\stemDown <a f'>4 gs'8(\mp[ f] es[ f)] \bar "||" \\\
-\stemDown e4 f8([ e] d[ e)] \bar "||" \\\
+\stemDown <gs'' e'>4 <fs fs'>8(\mp[ <e e'>] <ds ds'>[ <e e'>)] \bar "||" \\\
+\stemDown <gs' e'>4 fs'8(\mp[ e] ds[ e)] \bar "||" \\\
+\stemDown e4 fs8([ e] ds[ e)] \bar "||" \\\
 \stemUp e,,2 s4 \bar "||" | %153
 
 \key c \major \time 3/4 \clef "treble" \tempo 4=110 R2. \\\
@@ -4063,8 +4065,8 @@ R2. \\\
 \clef "bass" R2. \\\
 R2. \\\
 \clef "treble" \stemDown <e' a c e>4.( <d g b d>8) <c e a c>4 \\\
-\stemUp <f, b>4.( <e a>8) f'4\rest \\
-\stemDown d4( c <d, f b> \\\
+\stemUp <e a>4.( <d g>8) c4\rest \\
+\stemDown c'4( b) <c, e a> \\\
 \clef "bass" \stemUp a,4.( \stemDown e'8) b'([ c)] \\\
 \clef "bass" \stemUp a,2. | %154
 
@@ -4089,10 +4091,10 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <b' d fs b>4.( <cs e a cs>8) <d fs b ds>4~ \\\
-\stemDown <c, es gs>4.( <d f a>8) <es gs b>4~ \\\
-\stemDown a4( b) a( \\\
-\stemUp b,2.( | %155
+\stemDown <b' ds fs b>4.( <cs e a cs>8) <ds fs b ds>4~ \\\
+\stemDown <b ds fs>4.( <cs e g>8) <ds fs a>4~ \\\
+\stemDown a4( b) a~ \\\
+\stemUp b,2.~ | %155
 
 \key c \major \time 3/4 \tempo 4=170 R2. \\\
 R2. \\\
@@ -4115,10 +4117,10 @@ R2. \\\
 R4 \\\
 R4 \\\
 R2. \\\
-\stemDown <d' fs b d>2.~ \\\
-\stemDown <e, g b>2.~ \\\
-\stemDown a2. \\\
-R4 | %156
+\stemDown <ds' fs b ds>2.~ \\\
+\stemDown <ds fs a>2.~ \\\
+\stemDown a2.~ \\\
+\stemUp b,2.~ | %156
 
 \key c \major \time 3/4 R2. \\\
 R2. \\\
@@ -4141,16 +4143,16 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <d' fs b d>2. \\\
-\stemDown <e, g b>2. \\\
-\stemDown a2.) \\\
+\stemDown <ds' fs b ds>2. \\\
+\stemDown <ds fs a>2. \\\
+\stemDown a2. \\\
 \stemUp b,2. | %157
 
 \key c \major \time 3/4 \tempo 4=177 b'4\rest \stemUp b'8 s4. \\\
 R2. \\\
-b'4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e d] } \\\
-b'4\rest \tuplet 3/2 { b8[ a( g] } \tuplet 3/2 { fs8[ e ds] } \\\
-d,4\rest \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { f8[ e d] } \\\
+r4 \tuplet 3/2 { b''8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+r4 \tuplet 3/2 { b'8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+r4 \tuplet 3/2 { b8([ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
 b'4\rest \stemUp <e,, gs b e>-1 <b e gs b>-1 \\\
 b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\
 \stemDown e,4-1 d\rest b'-1 \\\
@@ -4167,17 +4169,19 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <e' e'>2.( \\\
-\stemDown f2.( \\\
-\stemDown e2.( \\\
-\stemDown e,2.( | %158
+\stemDown <e' e'>2.~ \\\
+\stemDown e'2.~ \\\
+\stemDown e2.~ \\\
+\stemDown e,2.~ | %158
 
 \key c \major \time 3/4 R2. \\\
-\stemDown e''8([ \tuplet 5/3 { ds8 c] b[ a gs] } \tuplet 5/3 { fs8[ e } \tuplet 5/4 { ds8] } \\\
-\stemDown e'8[ \tuplet 5/3 { ds8 cs] b[ a g] } \tuplet 5/3 { fs8[ e } \tuplet 5/4 { ds8] } \\\
-\stemUp e4) s2 \\
-\stemDown e'8([ \tuplet 5/3 { ds8 c] b[ a g] } \tuplet 5/3 { fs8[ e } \tuplet 5/4 { ds8] } \\\
-\tuplet 3/2 { e8.[ } \tuplet 5/3 { ds8 c] b[ a gs] } \tuplet 5/3 { f8[ e } \tuplet 5/4 { d8] } \\\
+\stemDown \tuplet 3/2 { e''8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+\stemUp e'4)-. s2 \\
+\stemDown \tuplet 3/2 { e'8[ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+\stemUp e4)-. s2 \\
+\stemDown \tuplet 3/2 { e'8([ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
+\stemUp e,4)-. s2 \\
+\stemDown \tuplet 3/2 { e8[ ds cs] } \tuplet 3/2 { b8[ a gs] } \tuplet 3/2 { fs8[ e ds] } \\\
 b'4\rest \stemUp <e,, gs b e>-1 <b e gs b>-1 \\\
 b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\
 \stemDown e,4-1 d\rest b'-1 \\\
@@ -4195,14 +4199,15 @@ R4 \\\
 R4 \\\
 R2. \\\
 \stemDown <e' e'>2. \\\
-\stemDown f2.( \\\
+\stemDown e'2. \\\
 \stemDown e2. \\\
-\stemDown e,2.( | %159
+\stemDown e,2. | %159
 
 \key c \major \time 3/4 \stemDown e4-! s2 \\\
 \stemDown e'4) b\rest fs'-1 \\\
 \stemUp e4 b'\rest fs \\\
-\stemUp e'4-! b\rest \stemDown fs-! \\\
+\stemDown e4-! r4 fs-! \\
+\stemUp e'4)-! r4 fs-! \\\
 \stemDown e,4-1 d\rest fs-1 \\\
 \stemUp <e, gs b e>4-1\ff b''\rest <fs, a c fs>-1 \\\
 \stemUp <e gs b e>4-1 b'2\rest \\\
@@ -4221,7 +4226,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemUp e8\<-1\ff[ ds-1] e-1[ gs] \stemDown a[ c] \\\
-\stemUp f,,8\<\<-1\ff[ es-1] f-1[ as-1] b-![ d\!-!] \\\
+\stemUp e,8\<-1\ff[ ds-1] e-1[ gs-1] a-![ c\!-!] \\\
 \stemUp e,,8\<-1[ ds-1] e-1[ gs-1] a-1[ c\!] \\\
 R2. | %160
 
@@ -4248,8 +4253,8 @@ b'4\rest \stemDown b'8[ b'] b,,4\rest \\\
 R4 \\\
 \clef "bass" R2. \\\
 \clef "treble" R2. \\\
-\stemUp b'8-![ as-!] \stemDown b-![ d-!] e-1[ fs-1] \\\
-\stemUp c,8-![ bs] \stemDown c-1[ es-1] f-1-![ gs] \\\
+\stemUp b'8-![ as-!] \stemDown b-![ ds-!] e-1[ fs-1] \\\
+\stemUp b8-![ as] \stemDown b-1[ ds-1] e-1-![ fs] \\\
 \clef "bass" \stemUp b,8[ as-1] b-![ ds-!] \stemDown e-1[ fs-!] \\\
 \clef "bass" R2. | %161
 \stemDown e''4-! r4 ds4-! \\\
@@ -4275,7 +4280,7 @@ R4 \\\
 R2. \\\
 R2. \\\
 \stemDown gs''8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\
-\stemDown as8-1[ gs-1] as-1[ c-1] d-1[ es-1] \\\
+\stemDown gs'8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\
 \stemDown gs8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\
 R2. | %162
 
@@ -4303,7 +4308,7 @@ R4 \\\
 R2. \\\
 s16 s64 s256 s1024 \tuplet 3/2 { <f, a>4 } \stemDown <b, e g>4 s \\\
 \tuplet 3/2 { e''8\ff[ <ds gs cs>\mf <b e a> } \tuplet 3/2 { <cs fs b>8 <as ds gs> <b e a>] } \tuplet 3/2 { <gs cs fs>8[ <as ds gs> <fs b e>] } \\\
-\tuplet 3/2 { f8\ff[ <fs bs>\mf <ds gs> } \tuplet 3/2 { <es as>8 <d g> <ds gs>] } \tuplet 3/2 { <bs es>8[ <cs fs> <as ds>] } \\\
+\tuplet 3/2 { e'8\ff[ <es as>\mf <cs fs> } \tuplet 3/2 { <ds gs>8 <c f> <cs fs>] } \tuplet 3/2 { <as ds>8[ <bs es> <gs cs>] } \\\
 \stemDown e8-1 d,2\rest d8\rest \\\
 R2. | %163
 
@@ -4329,7 +4334,7 @@ R2. \\\
 R2. \\\
 R2. \\\
 \stemDown <gs'' cs fs>16[ <e a d> <fs b e> <d g c>] <e a d>[ <cs fs b> <d g c> <b e a>] <cs fs b>[ <a d g> <b e a>\! <g cs fs>\ff] \\\
-\stemDown <gs'' cs>16[ <es a> <fs bs> <d g>] <es a>[ <cs fs> <d g> <b es>] <cs fs>[ <a d> <b es>\! <g cs>\ff] \\\
+\stemDown <as' ds>16[ <fs b> <gs cs> <e a>] <fs b>[ <ds gs> <e a> <cs fs>] <ds gs>[ <b e> <cs fs>\! <as ds>\ff] \\\
 \clef "bass" d,16\rest \stemDown b''\<\ff[ a g] fs[ e d c] b[ g a\! f\ff] \\\
 \clef "bass" d,16\rest \stemDown b'[ a g] f[ e d cs] \stemUp b[ g a fs] | %164
 
@@ -4355,7 +4360,7 @@ R2.\fermata \\\
 R2.\fermata \\\
 R2.\fermata \\\
 \stemDown <b' cs e b'>2.\fermata \\\
-\stemDown <bs' d es>2.\fermata\< \\\
+\stemDown <cs e fs>2.\fermata\< \\\
 \stemDown <e, gs b>2.\fermata \\\
 \stemUp <e,, b'>2.\fermata | %165
 
