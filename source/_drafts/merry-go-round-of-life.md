@@ -4,19 +4,75 @@ tags:
   - hisaishi
   - merry-go-round-of-life
   - music-analysis
-subtitle: 久石让《人生的旋转木马》里，主题怎样从 G 小调转到 E 大调
+subtitle: 久石让《人生的旋转木马》评析
 categories:
   - 音乐
   - 音乐分析
 ---
 
+久石让带了三首曲子去见宫崎骏，只弹了两首。
 
-```lyl
-[title "m. 1-3"]
+那是 2004 年 2 月，给《哈尔的移动城堡》挑主题。平时送去一盘小样就行，这一回久石让打算亲自弹。偏巧宫崎骏搬了把椅子，挨着钢琴坐下了。
+
+第一首弹完，宫崎骏微笑着点点头。久石让胆子大了些，临时改了顺序，把原本打算最后才拿出来的那首圆舞曲提到了前面。曲子倒不难，弹到一半，还是紧张得卡了一下。
+
+这回先有反应的是制片人铃木敏夫。宫崎骏听完，问久石让能不能再弹一遍。
+
+后来又弹了好几遍。余下那首，始终没轮到。
+
+这首让宫崎骏一听就想再听一遍的圆舞曲，就是《人生的旋转木马》。[^interview][^book]
+
+<!-- more -->
+
+宫崎骏想让观众也一遍遍听到它。苏菲从十八岁一下变成九十岁，此后换一个场景，脸上的年纪可能又变了。怎么让人一直觉得眼前是同一个苏菲？宫崎骏的主意是，尽可能用同一个主题贯穿全片。久石让却有点犯难。照自己的习惯，配乐跟着场景写。苏菲还是那个苏菲，可在帽子店里做活，和挽着哈尔的胳膊在空中走路，怎么能用同一首音乐？
+
+按久石让在书里的计数，影片的 33 段配乐里，有 18 段用到了这个主题。[^book] 电影上映那年，乐评人前岛秀国还发现一处很巧的呼应：哈尔取回心脏的时候，配乐也回到了电影的开头，甚至退到了钢琴弹出主题**以前**的那几小节序奏。[^eureka]
+
+把电影暂时放在一边，单听这首圆舞曲，也能听见久石让怎样回答这个难题。开头有一小节钢琴左手的伴奏，四小节后又弹了一遍，连音区也没变。第一次听到这个伴奏，旋律往 G 小调走；下一次，听着听着，就走到了降 B 大调。等换成乐队，连同一句旋律里的两个长音，也能在第二遍换掉底下的和弦。听到后来，我倒有点盼着它再来一遍，好听听这次又会落在哪儿。
+
+下面是 Andrew Odom 编配的管弦乐版，共 166 小节，3/4 拍。点击 ▶ 可以听全曲。下文的小节号依这份编曲，和电影里的配乐段落不一一对应。
+
+{% lilylet "lilylet/merry-go-round-of-life.lyl" %}
+
+## 一、曲式：主题回来了几次？
+
+若把听到 D–G–B♭ 这三个音的地方都画个圈，最先圈出来的是第 7、30、46、98 和 114 小节。五次起头，能算五次独立的主题陈述吗？听第 30 和第 46 小节就有些可疑。两者之间没有插进另一个主题；等第 46 小节从头唱起，上一轮的和声还没收住。
+
+《开放音乐理论》（Open Music Theory，以下简写作 OMT）分析曲式时，先把两个问题分开：这段音乐用的是哪一份材料？这份材料在这里起什么作用？[^form] 我把慢速的钢琴独奏看作主题的预陈述，把快板主体听成**带扩充再现的三部布局 A–B–A′**。理由藏在中段以后：回来的并不只是那三个音，连前后两次不一样的句尾也照次序回来了。
+
+| 曲式功能 | 小节 | 内部组织 | 和声去向与段落边界 |
+|---|---|---|---|
+| 引子 | 1–6 | 三度音型下行，随后拉长时值 | 停在 G 小调的属和弦 D |
+| 主题慢奏与连接 | 7–26 | 7–22 先唱一轮；22 末至 26 延展句尾 | 低音停在 D，双簧管把属音带进快板 |
+| A 主段 | 27–64 | 27–29 伴奏先行；30–45 为 a，46–61 为 a′；62–64 延长 | a 悬在 D7sus4；a′ 经 A7 到 D 大三和弦，未回 G 小调 |
+| B 对比中段 | 65–88 | 65–72、73–80、81–88，三个八小节单位 | 先在降 B 大调停稳，再从 D 小调经五度进行推到 F 大调 |
+| 再连接 | 89–98 | 89–94 迂回，95–98 守住属音 | C 小和声引向 D；末小节与再现开头重叠 |
+| A′ 再现 | 98–132 | 98–113 为 a，114–129 为 a′；130–132 延长 | 两个句尾依次回到 D7sus4 和 D 大三和弦 |
+| A′ 的扩充 | 133–153 | 133–134 两小节衔接，135–153 移调重述 a′ 及其延长 | 起句移到 A 小调，目标从 D 移到 E |
+| 尾声 | 154–166 | 154–158 终止，158 起延展主和声，165–166 延长与静默 | Am–B7–E 确立 E 大调，末和弦 E6/9 |
+
+### 一轮有多长
+
+先跟着手风琴，从第 30 小节数到第 45 小节。前四小节，D–G–B♭ 向上翻到 D，回落到 B♭；再四小节，G–B♭–D 翻到 G，回落到 F。两小句都先把音程拉开，再用长音停住。到了第 38 小节，A–D–F 又是相似的起势，这次却迟迟不肯停。旋律拆成一对一对的下行音，低音也从 D 往下走，旋律直到第 45 小节才在 A 上换气。这一轮可以数成 **4 + 4 + 8**。
+
+再数一轮。第 46 小节照原样起头，第 50 小节开始另配和声，到第 61 小节，旋律在 D 上落稳。两轮起句相同，收束一弱一强，很像平行乐段的前后句。区别要听两处低音。第 45 小节的 D 上还有个 G 没有解决，只起到半终止的作用。第 60–61 小节却是低音 A–D、旋律 C♯–D，两个原位和弦，旋律收在局部主音上。就 D 大调听，这是完全正格终止；把耳朵放回 G 小调，它又只走到了属和弦。**局部收得很稳，整个主段在调性上仍然开放。** 因而我用 a、a′ 标出两轮的变奏关系，保留这种问答感，不把它写成一个在 G 小调完满收束的乐段。[^phrase]
+
+### 回来的是整整三十五小节
+
+第 65 小节以后，钢琴另起一条从 E♭ 往下走的旋律。它有自己的起句、反复和落点，足以独立成段。到第 89 小节以后，新的曲调渐渐让位给一串急着找出口的和弦，最后四小节低音守住 D。这才是**再连接**，它的职责是把主题请回来。
+
+再现一到，前面的数字就对上了。第 30 小节加 68 是第 98 小节，第 46 小节加 68 是第 114 小节，连第 61 小节的落点和随后三小节的延长，也一起移到了第 129–132 小节。回来的有 **16 + 16 + 3**。如果把曲子剪在这里，前后两大段几乎对称。偏偏接下来又多唱了一遍，而且只挑了后面那十九小节。标题里说的“高了一个全音”，说的就是这一次。[^ternary]
+
+下面把几处放在一起听。分谱上方是和弦名，下方是局部调性、级数或值得跟的声部。譬如 `Gm: iv` 是 G 小调的四级小和弦，`B♭: ii` 是降 B 大调的二级小和弦。和弦名根据总谱各行归纳，节选有时只留旋律和低音；整个和弦名放在括号里，表示单线旋律勾出的和弦轮廓。
+
+## 二、右手弹的是 G 小调，左手从 C 开始
+
+```lyl.play
+[title "m. 1-6"]
 [staves "{Pf1-Pf2}"]
 [instrument-Pf1-Pf2 "Piano" "Pf."]
 
-\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=115 d'8[ ef] d[ ef] d[ ef] \\
+\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=115 d'8[ _\markup "序奏 · 三度下行" ef] d[ ef] d[ ef] \\
 \staff "2" \key bf \major \time 3/4 \clef "treble" bf'8[ c] bf[ c] bf[ c] | %1
 
 \staff "1" c'8[ d] c[ d] c[ d] \\
@@ -24,41 +80,18 @@ categories:
 
 \staff "1" \tempo 4=100 bf'8[ c] bf[ c] bf[ c] \\
 \staff "2" g'8[ a] g[ a] g[ a] | %3
+
+\staff "1" a'16[ g-> fs8~] fs2 _\markup "导音 F♯" \\
+\staff "2" fs16->[ ef d8~] d2 | %4
+
+\staff "1" \tempo 4=80 s2. \\
+\staff "2" \clef "bass" a8\rest a, d[ fs] <a d fs>4~ \\
+\staff "2" d,,2.~ \chords "D" _\markup "Gm: V" | %5
+
+\staff "1" \tempo 4=98 s2. \\
+\staff "2" <a d fs>2. \\
+\staff "2" d,,2. | %6
 ```
-
-如果在钢琴上弹《人生的旋转木马》，不妨等最后一个和弦的余音散了，再用右手接着弹一遍开头那三个大家都会哼的音：D、G、B♭。
-
-很不合适。
-
-把手往右挪一个全音，弹 E、A、C，就像是要接着往下唱了。翻到总谱的后几页，会发现弦乐已经替我们做过这个试验，而且挪得更小心：先奏出居中的三个音，E♭、A♭、C♭，把末音多拉了一小节，才又往上走了半音。
-
-我最喜欢这首圆舞曲的地方就在这里。要辨认它的主题，一小节就够；要说清这一小节究竟把我们带到哪个调上去，有时得把后面十几小节听完。
-
-<!-- more -->
-
-以下是 Andrew Odom 编配的管弦乐版，共 166 小节，3/4 拍。点击 ▶ 可以听全曲。下文的小节号都依这份谱，分段谱例只抽出当时要听的几行。
-
-{% lilylet "lilylet/merry-go-round-of-life.lyl" %}
-
-## 一、第三首没有弹
-
-久石让带了三首曲子去见宫崎骏。平时送小样，这一次决定自己弹。宫崎骏搬了把椅子坐到钢琴旁边。第一首弹完，宫崎骏点头微笑。久石让临时改了顺序，把本来要放在最后的圆舞曲提到第二首，中间还紧张得弹断了。弹完，宫崎骏请他再弹一遍。结果第三首没有机会弹了。[^interview][^book]
-
-这一趟试奏有个相当具体的难题。苏菲从十八岁一下变成九十岁，随后在不同的场景里，连脸上的年纪都在变。宫崎骏希望观众始终能认出是同一个苏菲，提出尽量用一首主题贯穿全片。久石让在访谈里谈到自己的为难：平常写配乐，跟着走的是场景。如今场景换了，人物的外貌也换了，偏偏有一件东西不能换。按久石让在书里的计数，影片的 33 段配乐中，有 18 段用到了这个主题。[^book]
-
-前岛秀国在电影上映那年写过一篇很有意思的评论。他把圆舞曲的旋转和故事里“取回”的动作联系起来：哈尔拿回心脏的时候，音乐也回到开场，甚至退到了钢琴弹出主题**以前**的那几小节序奏。[^eureka] 电影里这条线索要隔很久才听得出来。单听这份管弦乐编曲，有个方便得多的办法：每逢认出旋律，就转去听低音。
-
-| 小节 | 先听哪一行 | 要辨认的变化 |
-|---|---|---|
-| 1–6 | 钢琴两手 | 高音区的三度往下走，低音 D 出现 |
-| 7–26 | 钢琴，随后是弦乐和双簧管 | 从 G 小调走到降 B 大调、D 小调，停在 D 上 |
-| 27–64 | 手风琴、曼陀林，再听木管 | 两轮主题从同一个地方岔开，第二轮绕到降 E 大调 |
-| 65–98 | 钢琴低音、大提琴和木管 | 降 B 大调、D 小调，接着一串五度进行 |
-| 99–132 | 弦乐与铜管 | 前面的两轮重来，最后四小节留在 D 大三和弦上 |
-| 133–153 | 弦乐，尤其是低音提琴进来的那一拍 | 主题分两次升高半音，经 A 小调走到 E 大调 |
-| 154–166 | 中提琴、大提琴、竖琴 | A 小三和弦最后露一次面，终止在 E6/9 |
-
-## 二、右手弹的是 G 小调，左手从 C 开始
 
 开头三个小节，两手相隔三度，一起摇动。每小节只听第一对音，自下而上是 B♭–D、A–C、G–B♭。再听每小节的第二对音。第 2 小节弹回了第 1 小节的起音，第 3 小节又弹回了第 2 小节的起音。到第 4 小节，下方走 F♯–E♭–D，上方走 A–G–F♯，两只手终于肯停下来。第 5–6 小节低音 D 和上面的 A–D–F♯ 连过小节线。照理说，下面该有个结结实实的 G 小调了。
 
@@ -67,28 +100,28 @@ categories:
 [staves "{Pf1-Pf2}"]
 [instrument-Pf1-Pf2 "Piano" "Pf."]
 
-\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=90 d4\mf g bf \\
+\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=90 d4\mf \chords "(Gm)" _\markup "Gm: i" g bf \\
 \staff "2" \key bf \major \time 3/4 \clef "bass" R2. | %7
 
-\staff "1" d'2 d4 \\
+\staff "1" d'2 \chords "Cm9" _\markup "iv" d4 \\
 \staff "2" c,,4 <ef' g bf d>2 | %8
 
-\staff "1" c'4 bf a \\
+\staff "1" c'4 \chords "Dm7(♭9)" _\markup "v · F♮" bf a \\
 \staff "2" d,,4 <f' a c ef>2 | %9
 
-\staff "1" bf'2. \\
+\staff "1" bf'2. \chords "Gm9" _\markup "i" \\
 \staff "2" g,4 <f' a bf d>2 | %10
 
-\staff "1" bf'4.\rest g8 bf[ d] \\
+\staff "1" bf'4.\rest \chords "Gm" _\markup "i" g8 bf[ d] \\
 \staff "2" g4 <bf d>2 | %11
 
-\staff "1" g''2 g4 \\
+\staff "1" g''2 \chords "Cm9" _\markup "B♭: ii" g4 \\
 \staff "2" c,,4 <ef' g bf d>2 | %12
 
-\staff "1" g''4 a f8[ ef] \\
+\staff "1" g''4 \chords "F9" _\markup "V" a f8[ ef] \\
 \staff "2" f,,4 <a' c ef g>2 | %13
 
-\staff "1" f'2. \\
+\staff "1" f'2. \chords "B♭maj7" _\markup "I" \\
 \staff "2" bf,4 <f' a d>2 | %14
 ```
 
@@ -101,26 +134,29 @@ categories:
 ## 三、D 做了几次主音？
 
 ```lyl.play
-[title "m. 16-21"]
+[title "m. 15-21"]
 [staves "{Pf1-Pf2}"]
 [instrument-Pf1-Pf2 "Piano" "Pf."]
 
-\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=95 <bf' d a'>2 g'4 \\
-\staff "2" \key bf \major \time 3/4 \clef "bass" e,,4 <e' g bf d>2 | %16
+\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=95 bf'4.\rest \chords "Dm/F" _\markup "Dm: i⁶" a8 d[ f] \\
+\staff "2" \key bf \major \time 3/4 \clef "bass" f,,4 <f' a d>2 | %15
 
-\staff "1" <g' bf cs f>4 <g bf cs e> <g f'> \\
+\staff "1" <bf' d a'>2 \chords "Em7♭5" _\markup "iiø7" g'4 \\
+\staff "2" e,,4 <e' g bf d>2 | %16
+
+\staff "1" <g' bf cs f>4 \chords "A7(♭9)" _\markup "V7" <g bf cs e> <g f'> \\
 \staff "2" a,4 <g' bf cs e>2 | %17
 
-\staff "1" <a' c d g>2\arpeggio f'4 \\
+\staff "1" <a' c d g>2\arpeggio \chords "Dm7" _\markup "i" f'4 _\markup "G → F" \\
 \staff "2" d,4 <f a d>2 | %18
 
-\staff "1" <f a e'>2 d'4 \\
+\staff "1" <f a e'>2 \chords "Fmaj7/C" _\markup "低音 C" d'4 \\
 \staff "2" c,4 <f a>2 | %19
 
-\staff "1" <d f c'>4\arpeggio bf' c \\
+\staff "1" <d f c'>4\arpeggio \chords "B♭add9" _\markup "低音 B♭" bf' c \\
 \staff "2" bf,4 <f' bf>2 | %20
 
-\staff "1" <e g d'>4\arpeggio c' g \\
+\staff "1" <e g d'>4\arpeggio \chords "Am7" _\markup "低音 A" c' g \\
 \staff "2" a,4 <e' g>2 | %21
 ```
 
@@ -129,32 +165,79 @@ categories:
 有了这一对 iiø7–V7，D 小调已经呼之欲出。第 18 小节的低音 D 也准时到了，右手却还按着 G。左手第二拍先弹出小三度 F，右手到第三拍才把 G 放到 F 上。这里有一种弹钢琴时很容易觉察的错落：左手已经到了，右手还在犹豫。等到两手都同意是 D 小调了，低音马上又往下走，D–C–B♭–A，每小节一级。
 
 ```lyl.play
-[title "m. 22-24"]
-[staves "Vn,Va,Vc,Cb"]
+[title "m. 22-26"]
+[staves "Ob,Vn,Va,Vc,{Pf1-Pf2}"]
+[instrument-Ob "Oboe" "Ob."]
 [instrument-Vn "Violin" "Vn."]
 [instrument-Va "Viola" "Va."]
 [instrument-Vc "Cello" "Vc."]
-[instrument-Cb "Contrabass" "Cb."]
+[instrument-Pf1-Pf2 "Piano" "Pf."]
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=101 bf'2\rest <c, ef>4~ \\\
+\key bf \major \time 3/4 \clef "treble" \tempo 4=101 R2. \\\
+\key bf \major \time 3/4 \clef "treble" bf'2\rest <c, ef>4~ \chords "D7sus4(♭9)" _\markup "Gm: V" \\\
 \key bf \major \time 3/4 \clef "alto" c2\rest <g a>4~ \\\
 \key bf \major \time 3/4 \clef "bass" s2 <d, g>4~ \\\
-\key bf \major \time 3/4 \clef "bass" r2 <d,, d'>4~ | %22
+\staff "1" \key bf \major \time 3/4 \clef "treble" a'2. \chords "D5" _\markup "空五度" \\
+\staff "2" \key bf \major \time 3/4 \clef "bass" d,,2. | %22
 
-<c ef>2 <c d>4~ \\\
-<g a>2 <fs a>4~ \\\
+bf'4\rest bf'2 \\\
+<c ef>2 <c d>4~ \chords "D7" _\markup "E♭ → D" \\\
+<g a>2 <fs a>4~ _\markup "G → F♯" \\\
 <d, g>2 <d fs>4~ \\\
-<d,, d'>2 <d d'>4~ | %23
+\staff "1" R2. \\
+\staff "2" R2. | %23
 
-\tempo 4=111 <c d>2 bf'4\rest \\\
+\tempo 4=111 a''2 bf4~ \\\
+<c d>2 bf'4\rest \\\
 <fs, a>2 c4\rest \\\
 <d, fs>2 d4\rest \\\
-<d,, d'>2 d'4\rest | %24
+\staff "1" R2. \\
+\staff "2" R2. | %24
+
+bf''4 a8[ g] fs[ ef] \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. | %25
+
+\tempo 4=80 d'2. _\markup "属音 D" \\\
+R2. \\\
+R2. \\\
+R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. | %26
 ```
 
 下一次低音回 D，情形恰好反过来。第 22 小节头两拍钢琴只给 D 和 A，大小调都说得通。第三拍弦乐进来，盯住小提琴双音的上面一个音和中提琴双音的下面一个音：到第 23 小节第三拍，E♭ 降到 D，G 降到 F♯。其余的 C、A 和低音 D 不妨都按住不动。两个半音一落，剩下的就是 D–F♯–A–C。
 
-这样听，前后两个 D 的身份便倒了个个儿。第 18 小节，C♯ 是来找 D 的，D 是临时的主音；第 23 小节，D 自己带上 F♯，成了要去找 G 的属和弦。弦乐把它一直拉到第 24 小节，双簧管接着从高处落到 D。直到第 27 小节低音 G 和弦乐的两个弱拍都进来，才真正可以踩着拍子跳舞。
+这样听，前后两个 D 的身份便倒了个个儿。第 18 小节，C♯ 是来找 D 的，D 是临时的主音；第 23 小节，D 自己带上 F♯，成了要去找 G 的属和弦。弦乐把它一直拉到第 24 小节，双簧管接着从高处落到 D。
+
+```lyl.play
+[title "m. 27-29"]
+[staves "Ob,Vn,Va,Vc"]
+[instrument-Ob "Oboe" "Ob."]
+[instrument-Vn "Violin" "Vn."]
+[instrument-Va "Viola" "Va."]
+[instrument-Vc "Cello" "Vc."]
+
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 d'2.~ \\\
+\key bf \major \time 3/4 \clef "treble" bf'4\rest <bf, d g> <bf d g> \\\
+\key bf \major \time 3/4 \clef "alto" c4\rest g g \\\
+\key bf \major \time 3/4 \clef "bass" g,4 \chords "Gm" _\markup "Gm: i" d'2\rest | %27
+
+d'2. \\\
+bf'4\rest <bf, d g> <bf d g> \\\
+c4\rest g g \\\
+d,,4 \chords "Gm/D" _\markup "i⁶₄" d'2\rest | %28
+
+R4 \\\
+bf'4\rest <bf, d g> <bf d g> \\\
+c4\rest g g \\\
+g,4 \chords "Gm" _\markup "i" d'2\rest | %29
+```
+
+双簧管的 D 穿过双纵线。第 27 小节速度一下加到 ♩=180，低音落到 G，弦乐补上两个弱拍。舞步已经开始，舞曲的旋律却还没进来。这三小节正是 OMT 所说的短前缀（prefix）：把伴奏先摆好，等到手风琴进来，大家已经知道脚该往哪儿落了。[^form]
 
 ## 四、同一个 G，第一次是五音，第二次是三音
 
@@ -166,50 +249,101 @@ categories:
 [instrument-Va "Viola" "Va."]
 [instrument-Vc "Cello" "Vc."]
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=180 d4 g bf \\\
-\key bf \major \time 3/4 \clef "treble" bf'4\rest <bf, d g> <c d fs> \\\
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 d4 \chords "Gm/D" _\markup "a · 起句" g bf \\\
+\key bf \major \time 3/4 \clef "treble" bf'4\rest <bf, d g> <c d fs> _\markup "G → F♯" \\\
 \key bf \major \time 3/4 \clef "alto" c4\rest a bf-. \\\
 \key bf \major \time 3/4 \clef "bass" d,,4 d'2\rest | %30
 
-d'2 d4 \\\
+d'2 \chords "Cm9" _\markup "Gm: iv" d4 \\\
 bf'4\rest <d, ef g> <d ef g> \\\
 c4\rest bf-. bf-. \\\
 c,,4 d'2\rest | %31
 
-c'4 bf a \\\
+c'4 \chords "D7" _\markup "V7 · F♯" bf a \\\
 bf'4\rest <c, d fs> <c d fs> \\\
 c4\rest bf a \\\
 d,,4 d'2\rest | %32
 
-bf'2. \\\
+bf'2. \chords "Gm9" _\markup "i" \\\
 bf'4\rest <bf, d f> <bf d f> \\\
 c4\rest a a \\\
 g,4 d'2\rest | %33
 
-g'4 bf d \\\
+g'4 \chords "Gm7" _\markup "再起" bf d \\\
 bf'4\rest <bf, d f> <bf d f> \\\
 c4\rest g g \\\
 g,4 d'2\rest | %34
 
-g''2 g4 \\\
+g''2 \chords "Cm9" _\markup "B♭: ii" g4 \\\
 bf'4\rest <d, ef g> <d ef g> \\\
 c4\rest bf bf \\\
 c,4 d2\rest | %35
 
-g''4 f ef \\\
+g''4 \chords "F7" _\markup "V7" f ef \\\
 bf'4\rest <c, ef f> <c ef g> \\\
 c4\rest a a \\\
 f,4-. d2\rest | %36
 
-f'2. \\\
+f'2. \chords "B♭maj7" _\markup "I" \\\
 bf'4\rest <d, f> <d f> \\\
 c4\rest <a bf> <a bf> \\\
 bf,4 d2\rest | %37
 ```
 
-第 30 小节，手风琴和曼陀林一起接过钢琴的 D–G–B♭。这回伴奏有了明白的分工：大提琴拉第一拍，小提琴和中提琴补第二、三拍，班卓琴也跟着补这两下。第 32 小节就是前面那个小试验的答案。手风琴还在唱 C–B♭–A，小提琴的双弱拍里却两次都有 F♯，和 C 构成三全音。到第 33 小节，F♯ 回到 F♮，已经是 G 小和弦上的七音了。
+第 30 小节，手风琴和曼陀林一起接过钢琴的 D–G–B♭。这回伴奏有了明白的分工：大提琴拉第一拍，小提琴和中提琴补第二、三拍，班卓琴也跟着补这两下。第 32 小节就是前面那个小试验的答案。手风琴还在唱 C–B♭–A，小提琴的两个弱拍里却两次都有 F♯，和 C 构成三全音。到第 33 小节，F♯ 回到 F♮，已经是 G 小和弦上的七音了。
 
-接下来先记住两个长音：第 35 小节的 G，第 37 小节的 F。下面走的是 **Cm9–F7–B♭maj7**。G 是 C 的五音，F 是 B♭ 的五音。旋律两次都坐在很稳当的地方。
+先记住两个长音：第 35 小节的 G，第 37 小节的 F。下面走的是 **Cm9–F7–B♭maj7**。G 是 C 的五音，F 是 B♭ 的五音。旋律两次都坐在很稳当的地方。
+
+```lyl.play
+[title "m. 38-45"]
+[staves "Ac1,Vn,Va,Pf2"]
+[instrument-Ac1 "Accordion" "Ac."]
+[instrument-Vn "Violin" "Vn."]
+[instrument-Va "Viola" "Va."]
+[instrument-Pf2 "Piano" "Pf."]
+
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 a'4 \chords "Dm/F" _\markup "Dm: i⁶" d f \\\
+\key bf \major \time 3/4 \clef "treble" bf'4\rest <d, f> <d f> \\\
+\key bf \major \time 3/4 \clef "alto" c4\rest a-. a-. \\\
+\key bf \major \time 3/4 \clef "bass" <f,, f'>4 d'2\rest | %38
+
+a''2 \chords "Em7♭5" _\markup "iiø7" g4 \\\
+bf'4\rest <d, e a> <d e g> \\\
+c4\rest bf-. bf-. \\\
+<e,, e'>4 d'2\rest | %39
+
+f'4 \chords "A7(♭9)" _\markup "V7" e f \\\
+bf'4\rest <bf, cs e> <bf cs f> \\\
+c4\rest g g \\\
+a,4 d2\rest | %40
+
+g''2 \chords "Dm7" _\markup "i" f4 \\\
+bf'4\rest <c, d g> <c d f> \\\
+c4\rest a a \\\
+<d,, d'>4 d'2\rest | %41
+
+e'2 \chords "Fmaj7/C" _\markup "低音 C" d4 \\\
+bf'4\rest <a, c e> <a c d> \\\
+c4\rest f, f \\\
+<c,, c'>4 d'2\rest | %42
+
+c'4 \chords "B♭maj9" _\markup "低音 B♭" bf c \\\
+bf'4\rest <a, d f> <a d f> \\\
+c4\rest f, f \\\
+<bf,, bf'>4 d'2\rest | %43
+
+d'4 \chords "Am7" _\markup "低音 A" c g \\\
+bf'4\rest <c, e> <c e> \\\
+c4\rest g g \\\
+<a,, a'>4 d'2\rest | %44
+
+a'2. \chords "D7sus4" _\markup "Gm: V" \\\
+bf'4\rest <c, d g> <c d g> \\\
+c4\rest a a \\\
+<d,, d'>4 d'2\rest | %45
+```
+
+接下来的八小节里，试着只唱手风琴。从第 39 小节起是 A–G、F–E–F、G–F、E–D，到第 43、44 小节，两个小节干脆都用四分音符一路唱过去。第 45 小节终于在 A 上停足三拍。钢琴低音 D，弦乐在后两拍给 C、D、G、A，里面恰好少了一个决定性格的三音。还记得第 23 小节中提琴从 G 下行到 F♯ 吗？这次同样的解决要等下一轮主题已经开口，才在第 46 小节第三拍听见。
 
 ```lyl.play
 [title "m. 46-53"]
@@ -219,50 +353,50 @@ bf,4 d2\rest | %37
 [instrument-Va "Viola" "Va."]
 [instrument-Bn "Bassoon" "Bn."]
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=180 d4 g bf \\\
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 d4 \chords "D7sus4" _\markup "a′ · 起句" g bf \\\
 \key bf \major \time 3/4 \clef "treble" bf'4\rest <c, d g> <d ef fs> \\\
 \key bf \major \time 3/4 \clef "alto" c4\rest a a \\\
 \key bf \major \time 3/4 \clef "bass" R2. | %46
 
-d'2 d4 \\\
+d'2 \chords "Cm9" _\markup "Gm: iv" d4 \\\
 bf'4\rest <d, ef g> <d ef g> \\\
 c4\rest bf bf \\\
 c,4 d2\rest | %47
 
-c'4 bf a \\\
+c'4 \chords "D7" _\markup "V7" bf a \\\
 bf'4\rest <c, d fs> <c d fs> \\\
 c4\rest bf a \\\
 d,4 d2\rest | %48
 
-bf'2. \\\
+bf'2. \chords "Gm9" _\markup "i" \\\
 bf'4\rest <bf, d f> <bf d f> \\\
 c4\rest a a \\\
 g,4 d'2\rest | %49
 
 g'4 bf d \\\
-<c ef g>4.-> <c d f>-> \\\
+<c ef g>4.-> \chords "Fm9" _\markup "E♭: ii" <c d f>-> \chords "B♭9" _\markup "V" \\\
 <af c>4.-> <af c>-> \\\
 f,,4.-> bf-> | %50
 
-g''2 g4 \\\
+g''2 \chords "E♭maj7" _\markup "I" g4 \\\
 bf'4\rest <bf, d g> <bf d g> \\\
 c4\rest g g \\\
 ef,4 d2\rest | %51
 
-g''4 a f8[ ef] \\\
+g''4 \chords "Am7♭5/E♭" _\markup "低音 E♭" a f8[ ef] \\\
 bf'4\rest <c, ef g> <c ef g> \\\
 c4\rest a a \\\
 ef,2. | %52
 
-f'2. \\\
+f'2. \chords "Dm7" _\markup "低音 D" \\\
 bf'4\rest <c, d f> <c d f> \\\
 c4\rest a a \\\
 d,4 d2\rest | %53
 ```
 
-十六小节后，长笛和双簧管唱到同一句。第 50 小节仍是 G、B♭、D 三个四分音符。现在请跟着巴松数六个八分音符：**一**二三、**四**五六。F 和 B♭ 各占三个，第二个重音恰好夹在旋律第二、三拍之间。上面分成三份，下面分成两份，低音趁这半拍的错身，多换了一次和弦。
+第 46 小节，长笛和双簧管从 D–G–B♭ 重新唱起。第一句和手风琴相隔十六小节，几乎一个音不差。到第二句，底下变了。第 50 小节仍是 G、B♭、D 三个四分音符。现在请跟着巴松数六个八分音符：**一**二三、**四**五六。F 和 B♭ 各占三个，第二个重音恰好夹在旋律第二、三拍之间。上面分成三份，下面分成两份，低音趁这半拍的错身，多换了一次和弦。
 
-第一下，F 上面是 A♭–C–E♭–G；第二下，A♭、C 不动，E♭ 和 G 换成 D 和 F，低音已是 B♭。这两下的骨架是 **Fm9–B♭9**。A♭ 一出来，前一轮的终点 B♭maj7 就待不住了：它的大七音 A 降了半音，B♭ 从主和弦的根音变成了属和弦的根音。第 51 小节，低音落到 E♭。
+第一下，F 上面是 A♭–C–E♭–G；第二下，A♭、C 不动，E♭ 和 G 换成 D 和 F，低音已是 B♭。这两下的骨架是 **Fm9–B♭9**。和第 37 小节的 B♭maj7 比，大七音 A 降了半音，B♭ 从降 B 大调的主和弦根音变成了降 E 大调的属和弦根音。第 51 小节，低音落到 E♭。
 
 | 听旋律的长音 | 手风琴这一轮 | 双簧管这一轮 |
 |---|---|---|
@@ -272,44 +406,58 @@ d,4 d2\rest | %53
 我觉得第二个长音更妙。第 52 小节巴松把 E♭ 留了整整三拍，弦乐弱拍上有 A–C–E♭–G。等到第 53 小节，低音 E♭ 向下让半音给 D，A、C 都可以留在原处，旋律从 E♭ 回到 F。这一下没再去降 B 大调。把两段的最后一个 F 单拿出来唱，听不出什么分别；连底下一起弹，第二次连和弦的大小都换了。
 
 ```lyl.play
-[title "m. 55-61"]
-[staves "Ob,Vn,Va,Bn"]
+[title "m. 54-61"]
+[staves "Ob,Cl,Vn,Va,Bn"]
 [instrument-Ob "Oboe" "Ob."]
+[instrument-Cl "Clarinet" "Cl."]
 [instrument-Vn "Violin" "Vn."]
 [instrument-Va "Viola" "Va."]
 [instrument-Bn "Bassoon" "Bn."]
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=180 a''2 g4~ \\\
-\key bf \major \time 3/4 \clef "treble" bf'4\rest <d, e a> <d e g> \\\
-\key bf \major \time 3/4 \clef "alto" c4\rest bf-. bf-. \\\
-\key bf \major \time 3/4 \clef "bass" e,4 d2\rest | %55
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 a'4 \chords "Gm7" _\markup "Gm: i" d f \\\
+\key bf \major \time 3/4 \clef "treble" a4 d f \\\
+\key bf \major \time 3/4 \clef "treble" bf'4\rest <c, d f> <d f g> \\\
+\key bf \major \time 3/4 \clef "alto" c4\rest bf bf \\\
+\key bf \major \time 3/4 \clef "bass" g,4 d'2\rest | %54
 
-g''4 f8[ e] ds[ e] \\\
+a''2 \chords "Em7♭5" _\markup "Dm: iiø7" g4~ \\\
+a'2 g4~ \\\
+bf'4\rest <d, e a> <d e g> \\\
+c4\rest bf-. bf-. \\\
+e,4 d2\rest | %55
+
+g''4 \chords "A7(♭9)" _\markup "V7" f8[ e] ds[ e] \\\
+g'4 f8[ e] ds[ e] \\\
 bf'4\rest <bf, cs f> <bf cs g'> \\\
 c4\rest g g \\\
 a,4 d2\rest | %56
 
-g''2 f4~ \\\
+g''2 \chords "Dm7" _\markup "i" f4~ \\\
+g'2 f4~ \\\
 bf'4\rest <c, e g> <c d f> \\\
 c4\rest a a \\\
 d,4 d2\rest | %57
 
-f'4 e8[ d] cs[ d] \\\
+f'4 \chords "Fmaj7/C" _\markup "低音 C" e8[ d] cs[ d] \\\
+f4 e8[ d] cs[ d] \\\
 bf'4\rest <a, c e> <a c f> \\\
 c4\rest f, f \\\
 c,4 d2\rest | %58
 
-d'4 c8[ d] c[ bf] \\\
+d'4 \chords "B♭maj7" _\markup "低音 B♭" c8[ d] c[ bf] \\\
+f4 e8[ f] e[ d] \\\
 bf'4\rest <bf, d f> <bf d f> \\\
 c4\rest a a \\\
 bf,4 d2\rest | %59
 
-a'4. b8 cs4 \\\
+a'4. \chords "A7" _\markup "D: V7" b8 cs4 \\\
+cs4. d8 e4 \\\
 bf'4\rest <a, cs e> <a cs e> \\\
 c4\rest g g \\\
 a,4 d2\rest | %60
 
-d'2. \\\
+d'2. \chords "D" _\markup "I = Gm: V" \\\
+fs2. \\\
 bf'4\rest <a, d fs> <d fs a> \\\
 c4\rest fs, a \\\
 d,4 d2\rest | %61
@@ -320,26 +468,125 @@ d,4 d2\rest | %61
 ## 五、五度圈走到一半，拐了两个弯
 
 ```lyl.play
-[title "m. 65-68"]
+[title "m. 65-72"]
 [staves "{Pf1-Pf2}"]
 [instrument-Pf1-Pf2 "Piano" "Pf."]
 
-\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=180 ef'2 d4 \\
+\staff "1" \key bf \major \time 3/4 \clef "treble" \tempo 4=180 ef'2 \chords "E♭/F" _\markup "B♭: V 挂留" d4 \\
 \staff "2" \key bf \major \time 3/4 \clef "bass" f,,4\mf <g' bf ef>-! <g bf ef> | %65
 
-\staff "1" c'4 bf a \\
+\staff "1" c'4 \chords "F7" _\markup "V7" bf a \\
 \staff "2" f,,4 <g' a c ef> <f a c ef> | %66
 
-\staff "1" bf'4 c d \\
+\staff "1" bf'4 \chords "B♭maj7" _\markup "I" c d \\
 \staff "2" bf,4 <f' a bf d>-! <f a bf d>-! | %67
 
 \staff "1" f4 bf\rest f \\
 \staff "2" bf,4 <f' a bf d> <f a bf d> | %68
+
+\staff "1" ef'2 \chords "E♭/F" _\markup "再起" d4 \\
+\staff "2" f,,4 <g' bf ef> <g bf ef>-! | %69
+
+\staff "1" c'4. \chords "F7" _\markup "V7" bf8 c4 \\
+\staff "2" f,,4 <g' a c ef>-! <f a c ef>-! | %70
+
+\staff "1" d'2. \chords "B♭maj9" _\markup "I" \\
+\staff "2" bf,4 <f' a bf c d> <f a bf c d> | %71
+
+\staff "1" R2. \\
+\staff "2" bf,4 <f' a bf c d> <f a bf c d> | %72
 ```
 
 等来的是钢琴的 E♭。第 65 小节低音已经换成 F，上面 G–B♭–E♭，单听很像把降 E 大三和弦搁在 F 上；第 66 小节仍是这个低音，旋律 C–B♭–A，左手也露出 A 和 E♭，这才听清是降 B 大调的属功能。第 67 小节的 B♭maj7 把它接住。开头钢琴第一次唱 C–B♭–A，落在 Gm 上；连这三个音，现在也有了第二种去处。
 
-第 73–80 小节像一道出了两遍的题。先是两小节 Dm，两小节 A7，第 77 小节按规矩回 Dm。重来一次，第 79–80 小节又是 A7，第 81 小节低音照旧回 D，小提琴却拉 D–F♯，圆号再补上 C。答案换成了 **D7**。就在该结束的那一拍，下一句的属和弦已经开始了。
+把第 65–68 和第 69–72 小节接起来听，会发现这两句的关系和主段不同。第 67 小节钢琴还在往上唱 B♭–C–D，下一小节跳回低处的 F，停一下，又弹一个 F。第 69 小节从原来的 E♭ 重新唱起，同样的属到主，到第 71 小节却在 D 上拉满三拍，随后只剩左手。伴奏两次都回到降 B 大调，旋律第二次才真正收住。这里更像同一乐句换了个唱法，不能单凭四加四的长度就把它算成一问一答的乐段。
+
+```lyl.play
+[title "m. 73-80"]
+[staves "Ob,Vn,Va,Bn"]
+[instrument-Ob "Oboe" "Ob."]
+[instrument-Vn "Violin" "Vn."]
+[instrument-Va "Viola" "Va."]
+[instrument-Bn "Bassoon" "Bn."]
+
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 \tuplet 3/2 { <f' d'>8[ <g e'> <f d'>] } <e cs'>8 bf\rest <f' d'> bf,\rest \\\
+\key bf \major \time 3/4 \clef "treble" s4 <d f>-. <d f>-. \\ bf'4\rest a8->[ cs-.] d[ e] \\\
+\key bf \major \time 3/4 \clef "alto" c4\rest f, a \\\
+\key bf \major \time 3/4 \clef "bass" d,4 \chords "Dm" _\markup "Dm: i" a' d | %73
+
+<a'' f'>4 <g e'>8 bf,\rest <f' d'> bf,\rest \\\
+ef4\rest <d f>-. <d f>-. \\ f8->[ e] f[ g] a[ f] \\\
+c4\rest a a \\\
+d,4 a' d | %74
+
+<e' cs'>2 \chords "A7/E" _\markup "V⁴₃" <g e'>4 \\\
+bf'4\rest <cs, e>->-. <cs e>-. \\ s4 g8->[ fs] g[ a] \\\
+c4\rest <g a> <g a> \\\
+e,4 g a | %75
+
+<cs' a'>2 \chords "A7" _\markup "V7" <cs a'>4 \\\
+g''8->[ f] e[ d] cs[ a] \\
+s4 <cs e>-. <cs e>-. \\\
+c4\rest <g a> <g a> \\\
+a,4 g' a | %76
+
+<a'' f'>2 \chords "Dm" _\markup "i" <a f'>4 \\\
+s4 <a' a'>8->[ <gs gs'>-.] <a a'>[ <bf bf'>] \\
+bf'4\rest <d, f>-. <d f>-. \\\
+c4\rest a a \\\
+d,4 a' d | %77
+
+<a'' f'>4 <g e'> <f d'> \\\
+<a' a'>8->[ <bf bf'>] <g g'>[ <a a'>] <f f'>[ <g g'>] \\
+c4\rest <d g> <d f>-. \\\
+c4\rest a a \\\
+d,4 a' d | %78
+
+<g'' e'>2.~ \chords "A7" _\markup "V7" \\\
+<e e'>8[ <f f'>] <g g'>[ <f f'>] <e e'>[ <d d'>] \\
+g4\rest <cs e>-. <cs e>-. \\\
+c4\rest <g a> <g a> \\\
+a,4 g' a | %79
+
+<g'' e'>2 bf,4\rest \\\
+<cs cs'>8[ <a a'>] <b b'>[ <cs cs'>] <e e'>[ <g g'>] \\
+ef,4\rest <cs' e>-. <cs e>-. \\\
+c4\rest <g a> <g a> \\\
+a,4 g' a | %80
+```
+
+第 73–80 小节像一道出了两遍的题。先是两小节 Dm，两小节 A7，第 77 小节按规矩回 Dm。重来一次，第 79–80 小节又是 A7，第 81 小节低音照旧回 D，小提琴却拉 D–F♯，圆号在第二拍补上 C。答案换成了 **D7**。就在该结束的那一拍，下一句的属和弦已经开始了。
+
+```lyl.play
+[title "m. 81-88"]
+[staves "Ac1,Pf2"]
+[instrument-Ac1 "Accordion" "Ac."]
+[instrument-Pf2 "Piano" "Pf."]
+
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 bf'4\rest <a, c d fs> <c d fs a> \\\
+\key bf \major \time 3/4 \clef "bass" <d,, d'>4 \chords "D7" _\markup "Gm: V7" d'2\rest | %81
+
+bf'4\rest <a, c d g> <c d fs a> \\\
+<d,, d'>4 d'2\rest | %82
+
+bf'4\rest <bf, d f g> <d f g bf> \\\
+g,4 d'2\rest | %83
+
+bf'4\rest <bf, d f g> <d f g bf> \\\
+g,2. | %84
+
+bf'4\rest <g, bf d e> <bf d e g> \\\
+<c,, c'>4 \chords "C9" _\markup "V" d'2\rest | %85
+
+bf'4\rest <g, bf d f> <bf d e g> \\\
+<c,, c'>2. | %86
+
+bf'4\rest <a, c e g> <a c e f> \\\
+f,,4 \chords "Fmaj7" _\markup "I" d'2\rest | %87
+
+bf'4\rest <a, c e g> <a c e f> \\\
+f,,4 d'2\rest | %88
+```
 
 往后八小节很适合只弹根音，每个音留两小节：**D–G–C–F**。和弦依次是 D7、Gm7、C9、Fmaj7。听到第三个就明白，Gm7 有两份差事：前面的 D7 把它当 G 小调的家，后面的 C9 却把它接过去，当作 F 大调 ii–V–I 的第一步。一个五度接一个五度，走得很从容。总谱上最忙的地方，恰好在这儿。
 
@@ -352,16 +599,16 @@ d,4 d2\rest | %61
 [instrument-Vc "Cello" "Vc."]
 
 \key bf \major \time 3/4 \clef "treble" \tempo 4=180 bf'4\rest\mf \tuplet 3/2 { <d' f>8[ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\
-\key bf \major \time 3/4 \clef "treble" <g'' bf>2.~ \\\
+\key bf \major \time 3/4 \clef "treble" <g'' bf>2.~ \chords "Gm7" _\markup "Gm: i" \chords "Gm7" _\markup "Gm: i = F: ii" \\\
 \key bf \major \time 3/4 \clef "treble" bf'4\rest <bf, d f g> <d f g bf> \\\
 \key bf \major \time 3/4 \clef "bass" g2. | %83
 
-<g'' bf>8-. r8 \tuplet 3/2 { <g bf>8[ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> <d f>] } \\\
+<g'' bf>8-. _\markup "小三度下行" r8 \tuplet 3/2 { <g bf>8[ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> <d f>] } \\\
 <g'' bf>2. \\\
 bf'4\rest <bf, d f g> <d f g bf> \\\
 g4 a bf | %84
 
-<c' e>8-. bf2\rest bf8\rest \\\
+<c' e>8-. \chords "C9" _\markup "F: V" bf2\rest bf8\rest \\\
 <c' e>2. \\\
 bf'4\rest <g, bf d e> <bf d e g> \\\
 c2. | %85
@@ -369,7 +616,7 @@ c2. | %85
 
 第 83 小节，短笛、双簧管、单簧管、巴松隔着八度一起往下跑。谱例只留双簧管这一行。第 84 小节第二、三拍，下面一个音是 G–F♯–F–E–E♭–D，上面一个音是 B♭–A–A♭–G–G♭–F，六副小三度，每次各降半音。如果给这六下各标一个和弦，手风琴和弦乐恐怕第一个不同意：手风琴在两拍上都弹 Gm7，小提琴从上小节起就没松开 G–B♭。
 
-真正换和声的是下一小节的第一拍。大提琴在木管往下冲的时候正往上走，G–A–B♭，接到 C；双簧管最后的 D–F 落到 C–E，两个声部迎面碰在一起。尤其是这个 E♮，把前面一连串临时升降号都撇在身后，清清楚楚给了新和弦一个大三度。
+这串小三度跑完，下一小节的第一拍才换和声。大提琴在木管往下冲的时候正往上走，G–A–B♭，接到 C；双簧管最后的 D–F 落到 C–E，两个声部迎面碰在一起。尤其是这个 E♮，把前面一连串临时升降号都撇在身后，清清楚楚给了新和弦一个大三度。
 
 ```lyl.play
 [title "m. 89-94"]
@@ -378,19 +625,19 @@ c2. | %85
 [instrument-Pf2 "Piano" "Pf."]
 
 \key bf \major \time 3/4 \clef "treble" \tempo 4=180 bf'4\rest <b, d f a> <b d f a> \\\
-\key bf \major \time 3/4 \clef "bass" b,4 d2\rest | %89
+\key bf \major \time 3/4 \clef "bass" b,4 \chords "Bm7♭5" _\markup "Am: iiø7" d2\rest | %89
 
 bf'4\rest <gs, b d f> <gs b d f> \\\
-<e,, e'>4 d'2\rest | %90
+<e,, e'>4 \chords "E7(♭9)" _\markup "V7" d'2\rest | %90
 
 bf'4\rest <g, a cs e> <g a cs e> \\\
-a,4 d2\rest | %91
+a,4 \chords "A7" _\markup "Dm: V7" d2\rest | %91
 
 bf'4\rest <g, a cs e> <g a cs e> \\\
 a,4 d2\rest | %92
 
 bf'4\rest <d, ef g c> <d ef g bf> \\\
-<c,, c'>4 d'2\rest | %93
+<c,, c'>4 \chords "Cm9" _\markup "Gm: iv" d'2\rest | %93
 
 bf'4\rest <d, ef g a> <bf d ef g> \\\
 <c,, c'>4 d'2\rest | %94
@@ -407,74 +654,157 @@ F 大七和弦以后，照五度走，下一个根音该是 B♭。第 89 小节
 ## 六、双纵线以前，主题已经回来了
 
 ```lyl.play
+[title "m. 95-98"]
+[staves "Tp,Ti"]
+[instrument-Tp "Trumpet" "Tp."]
+[instrument-Ti "Timpani" "Ti."]
+
+\key bf \major \time 3/4 \clef "treble" \tempo 4=185 bf4\rest <a' c>-_ <g bf> \\\
+\key bf \major \time 3/4 \clef "bass" d,,2.\f \chords "D7" _\markup "属持续" | %95
+
+\tempo 4=180 bf'4\rest <g bf>-_ <fs a> \\\
+d,,2. | %96
+
+bf'4\rest <ef, g> _\markup "E♭ → D" <d fs> \\\
+d,,2. | %97
+
+bf'4\rest <c, ef> <a d> \\\
+d,,2. _\markup "D 持续" | %98
+```
+
+听听再连接的最后四小节。定音鼓每小节都在 D 上重新敲一下。小号却在换：第 96 小节的 G–B♭ 降到 F♯–A，第 97 小节的 E♭–G 降到 D–F♯。只要这几对音还在往下解决，低音就可以一直等下去。
+
+```lyl.play
 [title "m. 98-101"]
 [staves "Vn,Hn,Tu"]
 [instrument-Vn "Violin" "Vn."]
 [instrument-Hn "Horn" "Hn."]
 [instrument-Tu "Tuba" "Tu."]
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=180 d4 g bf \\\
+\key bf \major \time 3/4 \clef "treble" \tempo 4=180 d4 \chords "D7sus4" _\markup "a · 再现" g bf \\\
 \key bf \major \time 3/4 \clef "treble" <d, d'>2. \\\
 \key bf \major \time 3/4 \clef "bass" d,,4 d'2\rest | %98
 
-\tempo 4=176 d'2\f~ d4 \\\
+\tempo 4=176 d'2\f~ \chords "Cm9" _\markup "Gm: iv" d4 \\\
 bf'4\rest <bf, d ef g> <bf d ef g> \\\
 c,,4\f d'2\rest | %99
 
-c'4 bf a \\\
+c'4 \chords "D7" _\markup "V7" bf a \\\
 bf'4\rest <bf, c d fs>4 s \\\
 d,,4 s2 | %100
 
-bf'2. \\\
+bf'2. \chords "Gm9" _\markup "i" \\\
 bf'4\rest <a, bf d f> <a bf d f> \\\
 g,4 d'2\rest | %101
 ```
 
-第 95–98 小节，定音鼓和低音弦乐反复守着 D，圆号也把 D 连成长音。速度换到每分钟 176 拍的标记写在第 99 小节。若从这里才开始听再现，听到的第一个旋律音就已经是高音 D 了。主题头三个音呢？小提琴、中提琴和大提琴早在双纵线左边，趁大家还在等属和弦解决，整整齐齐地拉完了 D–G–B♭。
-
-这样数，两轮的关系便很整齐。手风琴第 30 小节的起句，对着弦乐的第 98 小节；双簧管第 46 小节的起句，对着第 114 小节手风琴和曼陀林的 D–G–B♭。往后找那两个附点四分音符，果然，第 50 小节巴松的 F–B♭，在第 118 小节可以从低音提琴里找到。两次都把下一小节的 G 托成了降 E 大调的三音。两组相隔 68 小节，连这个小小的节奏机关都保留了。
+这段谱例从刚才的最后一小节起，这回换听弦乐。速度换到每分钟 176 拍的标记写在第 99 小节。若从这里才开始听再现，听到的第一个旋律音就已经是高音 D 了。主题头三个音呢？小提琴、中提琴和大提琴早在双纵线左边，趁大家还在等属和弦解决，整整齐齐地拉完了 D–G–B♭。
 
 ```lyl.play
-[title "m. 122-129"]
+[title "m. 114-117"]
+[staves "Ac1,Vn,Va,Vc"]
+[instrument-Ac1 "Accordion" "Ac."]
+[instrument-Vn "Violin" "Vn."]
+[instrument-Va "Viola" "Va."]
+[instrument-Vc "Cello" "Vc."]
+
+\key bf \major \time 3/4 \clef "treble" \tempo 4=176 d4 \chords "D7sus4" _\markup "a′ · 再现" g bf \\\
+\key bf \major \time 3/4 \clef "treble" R2. \\\
+\key bf \major \time 3/4 \clef "alto" d,4 g bf \\\
+\key bf \major \time 3/4 \clef "bass" d,4 g bf | %114
+
+d'2 \chords "Cm9" _\markup "Gm: iv" d4 \\\
+bf'4\rest <d, ef g> <d ef g> \\\
+c4\rest bf bf \\\
+c,4 d2\rest | %115
+
+c'4 \chords "D7" _\markup "V7" bf a \\\
+bf'4\rest <c, d fs> <c d fs> \\\
+c4\rest bf a \\\
+d,4 d2\rest | %116
+
+bf'2. \chords "Gm9" _\markup "i" \\\
+bf'4\rest <bf, d f> <bf d f> \\\
+c4\rest a a \\\
+g,4 d'2\rest | %117
+```
+
+第 114 小节又是 D–G–B♭。这一回小提琴休息，手风琴、曼陀林、中提琴和大提琴一齐唱。能不能凭这四小节断定，回来的是 a 还是 a′？还不能。第 115–117 小节的 Cm9–D7–Gm9，两轮几乎一样。得再往下听一小节，看低音会不会把三拍分成两半。
+
+```lyl.play
+[title "m. 118-121"]
+[staves "Ac1,Cb"]
+[instrument-Ac1 "Accordion" "Ac."]
+[instrument-Cb "Contrabass" "Cb."]
+
+\key bf \major \time 3/4 \clef "treble" \tempo 4=176 g'4 bf d \\\
+\key bf \major \time 3/4 \clef "bass" f,,4. \chords "Fm9" _\markup "E♭: ii" bf-> \chords "B♭9" _\markup "V" | %118
+
+g''2 \chords "E♭maj7" _\markup "I" g4 \\\
+ef,,4 d'2\rest | %119
+
+g''4 \chords "Am7♭5/E♭" _\markup "低音 E♭" a f8[ ef] \\\
+ef,,4 d'2\rest | %120
+
+f'2. \chords "Dm7" _\markup "低音 D" \\\
+d,,4 d'2\rest | %121
+```
+
+果然，第 50 小节巴松的 F–B♭，现在从低音提琴里听到了。第 119 小节的 G 又成了降 E 大调的三音。正是这个多出来的重音，把第二轮的身份交代清楚了。
+
+```lyl.play
+[title "m. 122-132"]
 [staves "Vn,Hn,Tu"]
 [instrument-Vn "Violin" "Vn."]
 [instrument-Hn "Horn" "Hn."]
 [instrument-Tu "Tuba" "Tu."]
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=176 <d' f a>4 <f a d> <a d f> \\\
+\key bf \major \time 3/4 \clef "treble" \tempo 4=176 <d' f a>4 \chords "Gm7" _\markup "Gm: i" <f a d> <a d f> \\\
 \key bf \major \time 3/4 \clef "treble" bf'4\rest <bf, c d f> <bf d f g> \\\
 \key bf \major \time 3/4 \clef "bass" g,,4 d''2\rest | %122
 
-<bf'' f' a>2 <bf e g>4~ \\\
+<bf'' f' a>2 \chords "Em7♭5" _\markup "Dm: iiø7" <bf e g>4~ \\\
 bf'4\rest <bf, d e a> <bf d e g> \\\
 e,,4 d'2\rest | %123
 
-<bf'' e g>4 <d f>8[ <cs e>] <bs ds>[ <cs e>] \\\
+<bf'' e g>4 \chords "A7(♭9)" _\markup "V7" <d f>8[ <cs e>] <bs ds>[ <cs e>] \\\
 bf'4\rest <g, bf cs f> <g bf cs g'> \\\
 a,,4 d'2\rest | %124
 
-<a'' e' g>2 <a d f>4~ \\\
+<a'' e' g>2 \chords "Dm7" _\markup "i" <a d f>4~ \\\
 bf'4\rest <a, c d g> <a c d f> \\\
 d,,4 d'2\rest | %125
 
-<a'' d f>4 <c e>8[ <bf d>] <a cs>[ <g d'>] \\\
+<a'' d f>4 \chords "Fmaj7/C" _\markup "低音 C" <c e>8[ <bf d>] <a cs>[ <g d'>] \\\
 bf'4\rest <f, a c e> <f a c f> \\\
 c,,4 d'2\rest | %126
 
-<f' d'>4 <e c'>8[ <f d'>] <e c'>[ <d bf'>] \\\
+<f' d'>4 \chords "B♭maj7" _\markup "低音 B♭" <e c'>8[ <f d'>] <e c'>[ <d bf'>] \\\
 bf'4\rest <a, bf d f> <a bf d f> \\\
 bf,,4 d'2\rest | %127
 
-<cs' a'>4. <d b'>8 <e cs'>4 \\\
+<cs' a'>4. \chords "A7" _\markup "D: V7" <d b'>8 <e cs'>4 \\\
 bf'4\rest <g, a cs e> <g a cs e> \\\
 a,,4 d'2\rest | %128
 
-<fs' d'>2. \\\
+<fs' d'>2.~ \chords "D" _\markup "I = Gm: V" \\\
 bf'4\rest <fs, a d fs> <a d fs a> \\\
 d,,4 d'2\rest | %129
+
+<fs' d'>2.~ \\\
+bf'4\rest <fs, a d fs> <a d fs a> \\\
+d,,4 d'\rest a, | %130
+
+<fs' d'>2.~ \\\
+bf'4\rest <fs, a d f> <a d f a> \\\
+d,,4 d'2\rest | %131
+
+<fs' d'>4 \chords "D" _\markup "属延长" <e e'>8[ <d d'>] <cs cs'>[ <d d'>] \\\
+bf'4\rest <fs, a d fs> <a d fs a> \\\
+d,,4 d'\rest a, | %132
 ```
 
-这八小节请先听最下面的大号。第 123 小节起，**E–A–D–C–B♭–A–D**，和第 55 小节起的巴松一样。第 125 小节结尾，圆号有 F♮；第 129 小节，小提琴把 F♯ 和高处的 D 一起拉住。又是先小后大，又在 D 大三和弦上停四小节。上一次，从这里接出去的是第 65 小节钢琴的 E♭。这一次，接出去的居然还是 E♭。
+这段请先听最下面的大号。第 123 小节起，**E–A–D–C–B♭–A–D**，和第 55 小节起的巴松一样。第 125 小节结尾，圆号有 F♮；第 129 小节，小提琴把 F♯ 和高处的 D 一起拉住。又是先小后大，又在 D 大三和弦上停四小节。上一次，从这里接出去的是第 65 小节钢琴的 E♭。这一次，接出去的居然还是 E♭。
 
 ## 七、那个降 C 为什么要拉这么久？
 
@@ -485,31 +815,31 @@ d,,4 d'2\rest | %129
 [instrument-Hn "Horn" "Hn."]
 [instrument-Cb "Contrabass" "Cb."]
 
-\key bf \major \time 3/4 \clef "treble" \tempo 4=176 <fs' d'>4 <e e'>8[ <d d'>] <cs cs'>[ <d d'>] \\\
+\key bf \major \time 3/4 \clef "treble" \tempo 4=176 <fs' d'>4 \chords "D" _\markup "属延长" <e e'>8[ <d d'>] <cs cs'>[ <d d'>] \\\
 \key bf \major \time 3/4 \clef "treble" bf'4\rest <fs, a d fs> <a d fs a> \\\
 \key bf \major \time 3/4 \clef "bass" d,,2 s4 | %132
 
-\key c \major \tempo 4=80 ef4\ff af cf~ \\\
+\key c \major \tempo 4=80 ef4\ff \chords "(A♭m)" _\markup "上移半音" af cf~ \\\
 \key c \major R2. \\\
 \key c \major R2. | %133
 
-\tempo 4=180 cf'2. \\\
+\tempo 4=180 cf'2. \chords "E5" _\markup "C♭ = B" \\\
 R2. \\\
 e,,2.~ | %134
 
-e4\mf a c \\\
+e4\mf \chords "(Am)" _\markup "再升半音" a c \\\
 R2. \\\
 e,,2. | %135
 
-e'2\f~ e4 \\\
+e'2\f~ \chords "Dm9" _\markup "Am: iv" e4 \\\
 b'4\rest <c, e f a> <c e f a> \\\
 d,,2. | %136
 
-d'4 c b \\\
+d'4 \chords "E7" _\markup "V7" c b \\\
 b'4\rest <c, d e gs> <b d e gs> \\\
 e,,2. | %137
 
-c'2. \\\
+c'2. \chords "Am9" _\markup "i" \\\
 b'4\rest <b, c e g> s \\\
 a,2. | %138
 ```
@@ -531,83 +861,76 @@ a,2. | %138
 这次搬家，搬的是前面两轮里的哪一轮？
 
 ```lyl.play
-[title "m. 118-121"]
-[staves "Ac1,Cb"]
-[instrument-Ac1 "Accordion" "Ac."]
-[instrument-Cb "Contrabass" "Cb."]
-
-\key bf \major \time 3/4 \clef "treble" \tempo 4=176 g'4 bf d \\\
-\key bf \major \time 3/4 \clef "bass" f,,4. bf-> | %118
-
-g''2 g4 \\\
-ef,,4 d'2\rest | %119
-
-g''4 a f8[ ef] \\\
-ef,,4 d'2\rest | %120
-
-f'2. \\\
-d,,4 d'2\rest | %121
-```
-
-```lyl.play
 [title "m. 139-142"]
 [staves "Vn,Cb"]
 [instrument-Vn "Violin" "Vn."]
 [instrument-Cb "Contrabass" "Cb."]
 
 \key c \major \time 3/4 \clef "treble" \tempo 4=180 a'4 c e \\\
-\key c \major \time 3/4 \clef "bass" g,4.-> c-> | %139
+\key c \major \time 3/4 \clef "bass" g,4.-> \chords "Gm7" _\markup "F: ii" c-> \chords "C9" _\markup "V" | %139
 
-a''2~ a4 \\\
+a''2~ \chords "Fmaj7" _\markup "I" a4 \\\
 f,,2. | %140
 
-a''4 b g8[ f] \\\
+a''4 \chords "Bm7♭5/F" _\markup "低音 F" b g8[ f] \\\
 f,,2. | %141
 
-g''2. \\\
+g''2. \chords "Em7" _\markup "低音 E" \\\
 e,,2. | %142
 ```
 
 听低音提琴就能认出来。第 118 小节的 F–B♭，各三个八分音符；第 139 小节变成 G–C，仍旧是三加三。上面的手风琴原先唱 G–B♭–D，现在换成小提琴唱 A–C–E，正好三拍对两拍。下一小节长音 G 配低音 E♭，变成了长音 A 配低音 F。连后面那一对小三度也搬过来了：第 121 小节的 D 和 F，对着第 142 小节的 E 和 G。这样一比就清楚了：**第 135–153 小节的主旋律，正是第 114–132 小节这十九小节移高一个全音**。回来的时候，径直挑了那条绕道的路。
 
 ```lyl.play
-[title "m. 143-150"]
+[title "m. 143-153"]
 [staves "Vn,Hn,Tu"]
 [instrument-Vn "Violin" "Vn."]
 [instrument-Hn "Horn" "Hn."]
 [instrument-Tu "Tuba" "Tu."]
 
-\key c \major \time 3/4 \clef "treble" \tempo 4=180 <e' g b>4 <g b e> <b e g> \\\
+\key c \major \time 3/4 \clef "treble" \tempo 4=180 <e' g b>4 \chords "Am7" _\markup "Am: i" <g b e> <b e g> \\\
 \key c \major \time 3/4 \clef "treble" b'4\rest <c, d e g> <c e g a> \\\
 \key c \major \time 3/4 \clef "bass" a,,4 d'2\rest | %143
 
-<c'' g' b>2 <c fs a>4~ \\\
+<c'' g' b>2 \chords "F♯m7♭5" _\markup "Em: iiø7" <c fs a>4~ \\\
 b'4\rest <c, e fs b> <c e fs a> \\\
 fs,,4 d'2\rest | %144
 
-<c'' fs a>4 <e g>8[ <ds fs>] <css es>[ <ds fs>] \\\
+<c'' fs a>4 \chords "B7(♭9)" _\markup "V7" <e g>8[ <ds fs>] <css es>[ <ds fs>] \\\
 b'4\rest <a, c ds g> <a c ds a'> \\\
 b,,4 d'2\rest | %145
 
-<b'' fs' a>2 <b e g>4~ \\\
+<b'' fs' a>2 \chords "Em7" _\markup "i" <b e g>4~ \\\
 b'4\rest <b, d e a> <b d e g> \\\
 e,,4 d'2\rest | %146
 
-<b'' e g>4 <d fs>8[ <c e>] <b ds>[ <a e'>] \\\
+<b'' e g>4 \chords "Gmaj7/D" _\markup "低音 D" <d fs>8[ <c e>] <b ds>[ <a e'>] \\\
 b'4\rest <g, b d fs> <g b d g> \\\
 d,,4 d'2\rest | %147
 
-<g'' e'>4 <fs d'>8[ <g e'>] <fs d'>[ <e c'>] \\\
+<g'' e'>4 \chords "Cmaj7" _\markup "低音 C" <fs d'>8[ <g e'>] <fs d'>[ <e c'>] \\\
 b'4\rest <b, c e g> <b c e g> \\\
 c,,4 d'2\rest | %148
 
-<ds' b'>4. <e cs'>8 <fs ds'>4 \\\
+<ds' b'>4. \chords "B7" _\markup "E: V7" <e cs'>8 <fs ds'>4 \\\
 b'4\rest <a, b ds fs> <a b ds fs> \\\
 b,,4 d'2\rest | %149
 
-<gs'' e'>2. \\\
+<gs'' e'>2.~ \chords "E" _\markup "I = Am: V" \\\
 b'4\rest <gs, b e gs> <b e gs b> \\\
 e,,4 d'2\rest | %150
+
+<gs'' e'>2.~ \\\
+b'4\rest <gs, b e gs> <b e gs b> \\\
+e,,4 d'\rest b, | %151
+
+<gs'' e'>2.~ \\\
+b'4\rest <gs, b e gs> <b e gs b> \\\
+e,,4 d'2\rest | %152
+
+\tempo 4=140 <gs'' e'>4 \chords "E" _\markup "V 或 I？" <fs fs'>8\mp[ <e e'>] <ds ds'>[ <e e'>] \\\
+b'4\rest <gs, b e gs> <b e gs b> \\\
+e,,4 d'\rest b, | %153
 ```
 
 接下来，把第 143 小节和上一节的第 122 小节轮流放。小提琴先把三个和弦往上翻，然后长音、短音、再绕一个小弯。连绕弯用的下邻音也搬了家：第 124 小节的 D♯–E，到第 145 小节成了 E♯–F♯。下面是大号第一拍和几个和声落点的对照：
@@ -619,7 +942,7 @@ e,,4 d'2\rest | %150
 
 表里相隔整整一个全音。这里特意选大号来听，因为第 148 小节大号和巴松给了 C，低音提琴却还拉着 D。再往上，圆号的 B–C–E–G 里也挤着一对二度。主干移得很齐，内外声部却有这些互相擦过的地方。
 
-最要紧的是第 146 和第 150 小节。前者到了 E，第三拍圆号和弦乐都给了 G♮；后者再到 E，小提琴和中提琴把 G♯ 一直留到第 153 小节。到这里，开头的问题有了一半答案：旋律从 G 小调搬到了 A 小调，原先句尾等着回 G 的 D 大三和弦，照样搬高一个全音，当然就成了 E 大三和弦。可它现在是 A 小调的属，还是已经可以自己作主了？
+最要紧的是第 146 和第 150 小节。前者到了 E，第三拍圆号和弦乐都给了 G♮；后者再到 E，小提琴和中提琴把 G♯ 一直留到第 153 小节。旋律从 G 小调搬到了 A 小调，原先句尾等着回 G 的 D 大三和弦，照样搬高一个全音，就成了 E 大三和弦。可它现在是 A 小调的属，还是已经可以自己作主了？
 
 ## 八、还给 A 小调一次机会
 
@@ -633,14 +956,14 @@ e,,4 d'2\rest | %150
 [instrument-Cb "Contrabass" "Cb."]
 
 \key c \major \time 3/4 \clef "treble" \tempo 4=110 R2. \\\
-\key c \major \time 3/4 \clef "treble" <e' a c e>4. <d g b d>8 <c e a c>4 \\\
+\key c \major \time 3/4 \clef "treble" <e' a c e>4. \chords "Am" _\markup "Am: i = E: iv" <d g b d>8 <c e a c>4 \\\
 \key c \major \time 3/4 \clef "alto" <e a>4. <d g>8 c4\rest \\
 \key c \major \time 3/4 \clef "alto" c'4 b <c, e a> \\\
 \key c \major \time 3/4 \clef "bass" a,4. e'8 b'[ c] \\\
 \key c \major \time 3/4 \clef "bass" a,2. | %154
 
 R2. \\\
-<b' ds fs b>4. <cs e a cs>8 <ds fs b ds>4~ \\\
+<b' ds fs b>4. \chords "B7" _\markup "E: V7" <cs e a cs>8 <ds fs b ds>4~ _\markup "属七延长" \\\
 <b ds fs>4. <cs e g>8 <ds fs a>4~ \\\
 a4 b a~ \\\
 b,2.~ | %155
@@ -658,7 +981,7 @@ a2. \\\
 b,2. | %157
 
 \tempo 4=177 b'4\rest <e,, gs b e> <b e gs b> \\\
-<e' e'>2.~ \\\
+<e' e'>2.~ \chords "E" _\markup "I" \\\
 e'2.~ \\\
 e2.~ \\\
 e,2.~ | %158
@@ -686,7 +1009,7 @@ e,2. | %159
 \staff "2" \key c \major \time 3/4 \clef "bass" R2. \\\
 \key c \major \time 3/4 \clef "treble" \tuplet 3/2 { e''8\ff[ <ds gs cs>\mf <b e a> } \tuplet 3/2 { <cs fs b>8 <as ds gs> <b e a>] } \tuplet 3/2 { <gs cs fs>8[ <as ds gs> <fs b e>] } \\\
 \key c \major \time 3/4 \clef "alto" \tuplet 3/2 { e'8\ff[ <es as>\mf <cs fs> } \tuplet 3/2 { <ds gs>8 <c f> <cs fs>] } \tuplet 3/2 { <as ds>8[ <bs es> <gs cs>] } \\\
-\key c \major \time 3/4 \clef "bass" e8 d,2\rest d8\rest | %163
+\key c \major \time 3/4 \clef "bass" e8 _\markup "四度叠置" d,2\rest d8\rest | %163
 
 \staff "1" \tempo 4=140 R2. \\
 \staff "2" R2. \\\
@@ -694,7 +1017,7 @@ e,2. | %159
 <as' ds>16[ <fs b> <gs cs> <e a>] <fs b>[ <ds gs> <e a> <cs fs>] <ds gs>[ <b e> <cs fs> <as ds>\ff] \\\
 d,16\rest b''\ff[ a g] fs[ e d c] b[ g a f\ff] | %164
 
-\staff "1" \tempo 4=180 <cs' fs b>2.\fermata\arpeggio \\
+\staff "1" \tempo 4=180 <cs' fs b>2.\fermata\arpeggio \chords "E6/9" _\markup "E: I" \\
 \staff "2" <e,, b' e b' e>2.\fermata\arpeggio \\\
 <b' cs e b'>2.\fermata \\\
 <cs e fs>2.\fermata \\\
@@ -711,7 +1034,7 @@ R2.\fermata | %166
 
 底下大提琴恰好给了最朴素的 E–G♯–B。把竖琴和弦乐的音合起来，是 E–G♯–B–C♯–F♯，一个添了六音和九音的 E 大三和弦。再下一小节，连全休止也有延长号。
 
-回头看第一小节，钢琴两手忙着把三度往上推，又落回来。到最后，竖琴把刚才奔跑的四度留在了空中。现在可以再试一遍开头那个小实验了：唱 E–A–C，唱到 C，别急着换气，接一个高八度的 E。圆舞曲还转得下去。只是这一回，开头那架钢琴得跟着你搬高一个全音。
+我想起宫崎骏坐在钢琴旁边，请久石让再弹一遍。听这份谱，最有意思的也正是等那“再来一遍”。头一回认出旋律，只要听三个音。后来等着听的，却是第 50 小节里夹在两拍之间的低音，是那个拉过小节线、忽然有了另一层意思的降 C。等到最后一遍，连调都换了，还是一耳朵就认得出是它。
 
 ## 关于谱面
 
@@ -721,6 +1044,9 @@ R2.\fermata | %166
 
 ## 参考资料
 
+[^form]: Brian Jarvis, [Formal Sections in General](https://viva.pressbooks.pub/openmusictheory/chapter/formal-sections-in-general/), *Open Music Theory*, 2nd ed.，特别是核心段、前缀与再连接的区分。
+[^phrase]: John Peterson, [Foundational Concepts for Phrase-Level Forms](https://viva.pressbooks.pub/openmusictheory/chapter/foundational-concepts/) 与 [The Phrase, Archetypes, and Unique Forms](https://viva.pressbooks.pub/openmusictheory/chapter/phrase-archetypes-unique-forms/)，同上。本文的分句及终止判断针对这份编曲。
+[^ternary]: Brian Jarvis, [Ternary Form](https://viva.pressbooks.pub/openmusictheory/chapter/ternary-form/)，同上。这里借用三部曲式的材料布局，不假定再现必须在原调闭合。
 [^interview]: 久石让谈《哈尔的移动城堡》配乐，《哈尔的移动城堡》Roman Album 访谈，[Hibikihajime 转录](https://hibikihajime.com/blog/8479/)。
 [^book]: 久石让《能创造感动吗？》（书名中译），角川，2006 年，[关于用一个主题贯穿影片的章节摘录](https://hibikihajime.com/blog/25526/)。
 [^eureka]: 前岛秀国，论《人生的旋转木马》与电影音乐的回归，《Eureka》2004 年 12 月号，[转载节选](https://hibikihajime.com/blog/15947/)。
