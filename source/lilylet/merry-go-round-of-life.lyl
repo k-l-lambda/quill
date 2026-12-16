@@ -2168,11 +2168,11 @@ R2. \\\
 \stemDown c4( bf a) \\\ % Cello
 \stemUp d,,2. | %82
 
-\key bf \major \time 3/4 bf'4\rest s2 \\\
-R4 \\\
-bf'4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Oboe
-bf'4\rest \tuplet 3/2 { <d f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Clarinet
-d,4\rest \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Bassoon
+\key bf \major \time 3/4 bf'4\rest\f \stemDown \tuplet 3/2 { <d'' f>8([ <cs e> <c ef> } \tuplet 3/2 { <b d>8 <bf df> <a c>] } \\\ % Piccolo
+R2. \\\
+bf'4\rest\mf \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Oboe
+bf'4\rest\mp \tuplet 3/2 { <d f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Clarinet
+d,4\rest\mp \tuplet 3/2 { <d' f>8([ <cs e> <c ef>] } \tuplet 3/2 { <b d>8[ <bf df> <a c>] } \\\ % Bassoon
 \stemDown <g g'>2.~ \\ bf'4\rest \stemUp <bf, d f g>-. <d f g bf>-. \\\ % Horn in F
 \stemDown bf'2.~ \\\ % Trumpet
 \stemDown g2 d4\rest \\\ % Trombone
@@ -2194,16 +2194,16 @@ R2. \\\
 \stemDown g2. \\\ % Cello
 \stemUp g,2. | %83
 
-\key bf \major \time 3/4 R2. \\\
+\key bf \major \time 3/4 \stemDown <g''' bf>8)-. r8 \tuplet 3/2 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> <d f>] } \\\ % Piccolo
 R2. \\\
-\tuplet 5/4 { <g'' bf>8) bf,\rest } s64. s1024. \tuplet 5/4 { <g' bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\ % Oboe
-\tuplet 5/4 { <g' bf>8) } bf8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef g> } s32. s128 s512. \\\ % Clarinet
-\tuplet 5/4 { <g bf>8) } d8\rest \tuplet 5/4 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> } s32. s128 s512. \\\ % Bassoon
+\stemDown <g'' bf>8)-. r8 \tuplet 3/2 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> <d f>] } \\\ % Oboe
+\stemUp <g' bf>8)-. r8 \tuplet 3/2 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> <d f>] } \\\ % Clarinet
+\stemDown <g bf>8)-. r8 \tuplet 3/2 { <g bf>8([ <fs a> <f af>] } \tuplet 3/2 { <e g>8[ <ef gf> <d f>] } \\\ % Bassoon
 \stemDown <g g'>4 <a a'> <bf bf'> \\
 r4 \stemUp <bf d f g>-. <d f g bf>-. \\\ % Horn in F
 \stemDown bf'2.) \\\ % Trumpet
-\stemDown g2. \\\ % Trombone
-\stemUp g,4 s2 \\\ % Tuba
+\stemDown g2 r4 \\\ % Trombone
+\stemUp g,4 r2 \\\ % Tuba
 R2. \\\
 R2. \\\
 R2. \\\
@@ -2221,11 +2221,11 @@ R2. \\\
 \stemDown g4( a bf) \\\ % Cello
 \stemUp g,2. | %84
 
-\key bf \major \time 3/4 \clef "treble" \stemDown c''8 bf,2\rest bf8\rest \\\ % Piccolo
+\key bf \major \time 3/4 \clef "treble" \stemDown <c'' e>8)-. bf,2\rest bf8\rest \\\ % Piccolo
 R2. \\\
-\stemDown <c' e>8) bf2\rest bf8\rest \\\ % Oboe
-\stemUp <c e>8) bf'2\rest bf8\rest \\\ % Clarinet
-\clef "bass" \stemDown <c, e>8) d2\rest d8\rest \\\ % Bassoon
+\stemDown <c' e>8)-. bf2\rest bf8\rest \\\ % Oboe
+\stemUp <c e>8)-. bf'2\rest bf8\rest \\\ % Clarinet
+\clef "bass" \stemDown <c, e>8)-. d2\rest d8\rest \\\ % Bassoon
 \clef "treble" a''4\rest \stemUp <g,, bf d e> <bf d e g>-. \\
 \stemDown <c c'>2 <c c'>4 \\\ % Horn in F
 \stemDown <g' c e>2( <g c e>4 \\\ % Trumpet
@@ -2678,8 +2678,8 @@ R2. \\\
 R2. \\\
 \stemDown <bf' g'>8) bf2\rest bf8\rest \\\ % Oboe
 \stemUp <bf g'>8) bf'2\rest bf8\rest \\\ % Clarinet
-\stemDown g,4 \tuplet 4/3 { g2\rest } a'8\rest \\
-\stemUp <bf, g'>8 a'2\rest s8 \\\ % Bassoon
+\stemDown g,4 r2 \\
+\stemUp <bf, g'>8 s2 s8 \\\ % Bassoon
 bf'4\rest \stemUp <g, bf d f>-1 <g bf d f>-1 \\\ % Horn in F
 bf'4\rest \stemUp <bf, d f>-1 <bf d f>-1-1 \\\ % Trumpet
 \stemUp g,4 \stemDown g'-1 <a bf> \\\ % Trombone
@@ -2728,17 +2728,17 @@ R2. \\\
 \stemDown g'2~ g4 \\\ % Cello
 \stemUp d,,2. | %103
 
-\key c \major \time 3/4 b'4\rest s2 \\\
+\key bf \major \time 3/4 b'4\rest s2 \\\
 R4 \\\
 \stemDown <c'' ef>8) bf,2\rest bf8\rest \\\ % Oboe
 \stemDown <c' ef>8) bf2\rest bf8\rest \\\ % Clarinet
-\stemUp <c ef>8) \tuplet 8/5 { a2\rest } s4 s16 \\
-\stemDown f,4 s2 \\\ % Bassoon
-s4 s16. \stemUp <a c ef f>4-1 s8 s32 \\\ % Horn in F
-s4 s16. \stemUp <c ef f>4-1 s8 s32 \\\ % Trumpet
-s4. s16 \tuplet 8/5 { <f, a>4-1 <f a>-1 } \\\ % Trombone
-\stemUp f,,4 s2 \\\ % Tuba
-\stemDown f,4 s2 \\\ % Timpani
+\stemUp <c ef>8) s8 s2 \\
+\stemDown f,4 r2 \\\ % Bassoon
+r4 \stemUp <a c ef f>4-! <a c ef g>-! \\\ % Horn in F
+r4 \stemUp <c ef f>4-! <c ef g>-! \\\ % Trumpet
+\stemDown f,4 <f a>-! <f a>-! \\\ % Trombone
+\stemUp f,,4 r2 \\\ % Tuba
+R2. \\\
 bf'4\rest s2 \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 bf'4\rest s2 \\\
