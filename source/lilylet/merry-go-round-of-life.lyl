@@ -12,13 +12,10 @@
 [instrument-glockenspiel "Glockenspiel" "Glock."]
 [instrument-snare "Snare Drum" "Sn."]
 [instrument-cymbal "Cymbal" "Cym."]
-[instrument-piano1 "Piano" "Pno."]
-[instrument-piano2 "Piano" "Pno."]
-[instrument-harp1 "Harp" "Hrp."]
-[instrument-harp2 "Harp" "Hrp."]
+[instrument-piano1-piano2 "Piano" "Pno."]
+[instrument-harp1-harp2 "Harp" "Hrp."]
 [instrument-banjo "Banjo" "Bj."]
-[instrument-accordion1 "Accordion" "Acc."]
-[instrument-accordion2 "Accordion" "Acc."]
+[instrument-accordion1-accordion2 "Accordion" "Acc."]
 [instrument-mandolin "Mandolin" "Mdn."]
 [instrument-violin "Violin" "Vln."]
 [instrument-viola "Viola" "Vla."]
@@ -43,13 +40,13 @@
 \key bf \major R2. \\\
 \clef "percussion" \staffLineCount #1 R2. \\\
 \clef "percussion" \staffLineCount #1 R2. \\\
-\clef "treble" \key bf \major \stemDown d'8(\<[ ef] d[ ef] d[ ef)] \\\ % Piano 1
-\clef "treble" \key bf \major \stemDown bf'8(\<[ c] bf[ c] bf[ c)] \\\ % Piano 2
+\staff "1" \clef "treble" \key bf \major \stemDown d'8(\<[ ef] d[ ef] d[ ef)] \\
+\staff "2" \clef "treble" \key bf \major \stemDown bf'8(\<[ c] bf[ c] bf[ c)] \\\ % Piano
+\staff "1" \key bf \major R2. \\
+\staff "2" \key bf \major R2. \\\
 \key bf \major R2. \\\
-\key bf \major R2. \\\
-\key bf \major R2. \\\
-\key bf \major R2. \\\
-\key bf \major \clef "bass" R2. \\\
+\staff "1" \key bf \major R2. \\
+\staff "2" \key bf \major \clef "bass" R2. \\\
 \key bf \major R2. \\\
 \key bf \major R2. \\\
 \clef "alto" \key bf \major R2. \\\
@@ -69,13 +66,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'8([ d] c[ d] c[ d)] \\\ % Piano 1
-\stemUp a'8([ bf] a[ bf] a[ bf)] \\\ % Piano 2
+\staff "1" \stemDown c'8([ d] c[ d] c[ d)] \\
+\staff "2" \stemUp a'8([ bf] a[ bf] a[ bf)] \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -95,13 +92,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown bf'8([ c] bf[ c] bf[ c)] \\\ % Piano 1
-\stemUp g'8([ a] g[ a] g\![ a)] \\\ % Piano 2
+\staff "1" \stemDown bf'8([ c] bf[ c] bf[ c)] \\
+\staff "2" \stemUp g'8([ a] g[ a] g\![ a)] \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -121,13 +118,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp a'16([ g-> fs8~] fs2) \\\ % Piano 1
-\stemUp fs16(->[ ef d8~] d2) \\\ % Piano 2
+\staff "1" \stemUp a'16([ g-> fs8~] fs2) \\
+\staff "2" \stemUp fs16(->[ ef d8~] d2) \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -147,14 +144,14 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-s2. \\\
-\clef "bass" \stemUp a8\rest a,( d[ fs] <a d fs>4)~ \\
-\stemDown d,,2.~ \\\ % Piano 2
+\staff "1" s2. \\
+\staff "2" \clef "bass" \stemUp a8\rest a,( d[ fs] <a d fs>4)~ \\
+\staff "2" \stemDown d,,2.~ \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -174,14 +171,14 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-s2. \\\
-\stemUp <a d fs>2. \bar "||" \\
-\stemDown d,,2. \bar "||" \\\ % Piano 2
+\staff "1" s2. \\
+\staff "2" \stemUp <a d fs>2. \bar "||" \\
+\staff "2" \stemDown d,,2. \bar "||" \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -201,13 +198,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp d4(\mf g \stemDown bf) \\\ % Piano 1
+\staff "1" \stemUp d4(\mf g \stemDown bf) \\
+\staff "2" R2. \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -227,13 +224,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d'2 d4 \\\ % Piano 1
-\stemUp c,,4 \stemDown <ef' g bf d>2 \\\ % Piano 2
+\staff "1" \stemDown d'2 d4 \\
+\staff "2" \stemUp c,,4 \stemDown <ef' g bf d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -253,13 +250,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4 bf \stemUp a \\\ % Piano 1
-\stemUp d,,4 \stemDown <f' a c ef>2 \\\ % Piano 2
+\staff "1" \stemDown c'4 bf \stemUp a \\
+\staff "2" \stemUp d,,4 \stemDown <f' a c ef>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -279,13 +276,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown bf'2. \\\ % Piano 1
-\stemUp g,4 \stemDown <f' a bf d>2 \\\ % Piano 2
+\staff "1" \stemDown bf'2. \\
+\staff "2" \stemUp g,4 \stemDown <f' a bf d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -305,13 +302,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4.\rest \stemUp g8( \stemDown bf[ d)] \\\ % Piano 1
-\stemUp g4 \stemDown <bf d>2 \\\ % Piano 2
+\staff "1" bf'4.\rest \stemUp g8( \stemDown bf[ d)] \\
+\staff "2" \stemUp g4 \stemDown <bf d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -331,13 +328,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''2 g4 \\\ % Piano 1
-\stemUp c,,4 \stemDown <ef' g bf d>2 \\\ % Piano 2
+\staff "1" \stemDown g''2 g4 \\
+\staff "2" \stemUp c,,4 \stemDown <ef' g bf d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -357,13 +354,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown g''4 a f8([ ef] \\\ % Piano 1
-\stemUp f,,4 \stemDown <a' c ef g>2 \\\ % Piano 2
+\staff "1" \stemDown g''4 a f8([ ef] \\
+\staff "2" \stemUp f,,4 \stemDown <a' c ef g>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -383,13 +380,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown f'2.( \\\ % Piano 1
-\clef "bass" \stemUp bf,4 \stemDown <f' a d>2 \\\ % Piano 2
+\staff "1" \stemDown f'2.( \\
+\staff "2" \clef "bass" \stemUp bf,4 \stemDown <f' a d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -409,13 +406,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4.\rest \stemUp a8( \stemDown d[ f)] \\\ % Piano 1
-\stemUp f,,4 \stemDown <f' a d>2 \\\ % Piano 2
+\staff "1" bf'4.\rest \stemUp a8( \stemDown d[ f)] \\
+\staff "2" \stemUp f,,4 \stemDown <f' a d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -435,13 +432,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <bf' d a'>2 g'4 \\\ % Piano 1
-\stemUp e,,4 \stemDown <e' g bf d>2 \\\ % Piano 2
+\staff "1" \stemDown <bf' d a'>2 g'4 \\
+\staff "2" \stemUp e,,4 \stemDown <e' g bf d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -461,13 +458,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <g' bf cs f>4 <g bf cs e> <g f'> \\\ % Piano 1
-\stemUp a,4 \stemDown <g' bf cs e>2 \\\ % Piano 2
+\staff "1" \stemDown <g' bf cs f>4 <g bf cs e> <g f'> \\
+\staff "2" \stemUp a,4 \stemDown <g' bf cs e>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -487,13 +484,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <a' c d g>2\arpeggio f'4 \\\ % Piano 1
-\stemDown d,4 <f a d>2 \\\ % Piano 2
+\staff "1" \stemDown <a' c d g>2\arpeggio f'4 \\
+\staff "2" \stemDown d,4 <f a d>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -513,13 +510,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <f a e'>2 \stemDown d'4 \\\ % Piano 1
-\stemUp c,4 \stemDown <f a>2 \\\ % Piano 2
+\staff "1" \stemUp <f a e'>2 \stemDown d'4 \\
+\staff "2" \stemUp c,4 \stemDown <f a>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -539,13 +536,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <d f c'>4\arpeggio \stemDown bf' c \\\ % Piano 1
-\stemUp bf,4 \stemDown <f' bf>2 \\\ % Piano 2
+\staff "1" \stemUp <d f c'>4\arpeggio \stemDown bf' c \\
+\staff "2" \stemUp bf,4 \stemDown <f' bf>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -565,13 +562,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp <e g d'>4\arpeggio \stemDown c' \stemUp g \\\ % Piano 1
-\clef "bass" \stemUp a,4 \stemDown <e' g>2 \\\ % Piano 2
+\staff "1" \stemUp <e g d'>4\arpeggio \stemDown c' \stemUp g \\
+\staff "2" \clef "bass" \stemUp a,4 \stemDown <e' g>2 \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
@@ -591,13 +588,13 @@ R2. \\\
 \clef "treble" bf'2\rest \stemDown <d' d'>4 \\\ % Glockenspiel
 R2. \\\
 R2. \\\
-\stemUp a'2. \\\ % Piano 1
-\clef "bass" \stemUp d,,2. \\\ % Piano 2
-\clef "treble" bf'2\rest \stemDown <d, d' d' d'>4\arpeggio \\\ % Harp 1
+\staff "1" \stemUp a'2. \\
+\staff "2" \clef "bass" \stemUp d,,2. \\\ % Piano
+\staff "1" \clef "treble" bf'2\rest \stemDown <d, d' d' d'>4\arpeggio \\
+\staff "2" R2. \\\ % Harp
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R4 \\\
 bf'2\rest \stemUp <c, ef>4\<~ \\\ % Violin
 c2\rest \stemUp <g a>4\<~ \\\ % Viola
@@ -617,13 +614,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R4 \\\
 \stemUp <c ef>2 <c d>4~ \\\ % Violin
 \stemUp <g a>2 <fs a>4~ \\\ % Viola
@@ -643,13 +640,13 @@ R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R4 \\\
 \stemUp <c d>2 bf'4\rest \\\ % Violin
 \stemUp <fs, a>2 c4\rest \\\ % Viola
@@ -669,13 +666,13 @@ R2. \\\
 R4 \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
@@ -695,13 +692,13 @@ R2. \bar "||" \\\
 R4 \bar "||" \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R4 \bar "||" \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R4 \bar "||" \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \bar "||" \\\
 R2. \bar "||" \\\
 R2. \\\
@@ -721,13 +718,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\clef "bass" \stemUp g,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <g d' g>-! <g d' g> \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -747,13 +744,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <g d' g>-! <g d' g> \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -773,13 +770,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp g,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <g d' g>-! <g d' g>-! \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -799,13 +796,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d g> <bf d fs> \\\ % Banjo
-\stemUp d4( g \stemDown bf \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp d4( g \stemDown bf \\
+\staff "2" R2. \\\ % Accordion
 \stemUp d4\< g \stemDown bf \\\ % Mandolin
 bf'4\rest \stemUp <bf, d g> <c d fs> \\\ % Violin
 c4\rest \stemUp a bf-. \\\ % Viola
@@ -825,13 +822,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf d g> <bf d g> \\\ % Banjo
-\stemDown d'2\< d4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown d'2\< d4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown d'2\> d4 \\\ % Mandolin
 bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
 c4\rest \stemUp bf-. bf-. \\\ % Viola
@@ -851,13 +848,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf d fs>-! <a d fs>-! \\\ % Banjo
-\stemDown c'4\> bf \stemUp a \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown c'4\> bf \stemUp a \\
+\staff "2" R2. \\\ % Accordion
 \stemDown c'4\< bf \stemUp a \\\ % Mandolin
 bf'4\rest \stemUp <c, d fs> <c d fs> \\\ % Violin
 c4\rest \stemUp bf a \\\ % Viola
@@ -877,13 +874,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp g,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d f>-! <a d f>-! \\\ % Banjo
-\stemDown bf'2.) \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown bf'2.) \\
+\staff "2" R2. \\\ % Accordion
 \stemDown bf'2.\> \\\ % Mandolin
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -903,13 +900,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\clef "bass" \stemUp g,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <g d' f> <g d' f> \\\ % Banjo
-\stemUp g'4\< \stemDown bf d \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp g'4\< \stemDown bf d \\
+\staff "2" R2. \\\ % Accordion
 \stemUp g'4\< \stemDown bf d \\\ % Mandolin
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -929,13 +926,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf ef g> <bf ef g> \\\ % Banjo
-\stemDown g''2\> g4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''2\> g4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''2\> g4 \\\ % Mandolin
 bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
 c4\rest \stemUp bf bf \\\ % Viola
@@ -955,13 +952,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <f,, f'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <f,, f'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a c f>-! <a c g'> \\\ % Banjo
-\stemDown g''4\< f ef \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''4\< f ef \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''4\< f ef \\\ % Mandolin
 bf'4\rest \stemUp <c, ef f> <c ef g> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -981,13 +978,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <a d f> <a d f> \\\ % Banjo
-\stemDown f'2.)\> \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown f'2.)\> \\
+\staff "2" R2. \\\ % Accordion
 \stemDown f'2.\> \\\ % Mandolin
 bf'4\rest \stemUp <d, f> <d f> \\\ % Violin
 c4\rest \stemUp <a bf> <a bf> \\\ % Viola
@@ -1007,13 +1004,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <f,, f'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <f,, f'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d f> <a d f> \\\ % Banjo
-\stemUp a'4( \stemDown d f \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp a'4( \stemDown d f \\
+\staff "2" R2. \\\ % Accordion
 \stemUp a'4\< \stemDown d f \\\ % Mandolin
 bf'4\rest \stemUp <d, f> <d f> \\\ % Violin
 c4\rest \stemUp a-. a-. \\\ % Viola
@@ -1033,13 +1030,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <e,, e'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf e a> <bf e g> \\\ % Banjo
-\stemDown a''2\< g4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown a''2\< g4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown a''2\> g4 \\\ % Mandolin
 bf'4\rest \stemUp <d, e a> <d e g> \\\ % Violin
 c4\rest \stemUp bf-. bf-. \\\ % Viola
@@ -1059,13 +1056,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <g cs e>-. <g cs f> \\\ % Banjo
-\stemDown f'4 e f \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown f'4 e f \\
+\staff "2" R2. \\\ % Accordion
 \stemDown f'4 e f \\\ % Mandolin
 bf'4\rest \stemUp <bf, cs e> <bf cs f> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -1085,13 +1082,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d g> <a d f> \\\ % Banjo
-\stemDown g''2 f4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''2 f4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''2\< \\\ % Mandolin
 bf'4\rest <c, d g> <c d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1111,13 +1108,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemUp <f a e'> <f a d> \\\ % Banjo
-\stemDown e'2\> d4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown e'2\> d4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown e'2\> d4 \\\ % Mandolin
 bf'4\rest \stemUp <a, c e> <a c d> \\\ % Violin
 c4\rest \stemUp f, f \\\ % Viola
@@ -1137,13 +1134,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d f>-! <a d f> \\\ % Banjo
-\stemDown c'4(\< bf c \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown c'4(\< bf c \\
+\staff "2" R2. \\\ % Accordion
 \stemDown c'4 bf c \\\ % Mandolin
 bf'4\rest \stemUp <a, d f> <a d f> \\\ % Violin
 c4\rest \stemUp f, f \\\ % Viola
@@ -1163,13 +1160,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <a,, a'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <a,, a'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <g c e> <g c e>-. \\\ % Banjo
-\stemDown d'4\<\> c \stemUp g \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown d'4\<\> c \stemUp g \\
+\staff "2" R2. \\\ % Accordion
 \stemDown d'4 c \stemUp g \\\ % Mandolin
 bf'4\rest \stemUp <c, e> <c e> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -1189,13 +1186,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d g> <a d g>-! \\\ % Banjo
-\stemUp a'2.) \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp a'2.) \\
+\staff "2" R2. \\\ % Accordion
 \stemUp a'2.\< \\\ % Mandolin
 bf'4\rest \stemUp <c, d g> <c d g> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1215,13 +1212,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <a d g> <a ef' fs> \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, d g> <d ef fs> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1241,13 +1238,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf d g> <bf d g>-! \\\ % Banjo
-bf'4\rest \stemUp g8([ a] bf[ g] \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp g8([ a] bf[ g] \\
+\staff "2" R2. \\\ % Accordion
 bf'4\rest \stemUp g8([ a] bf[ g] \\\ % Mandolin
 bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
 c4\rest \stemUp bf bf \\\ % Viola
@@ -1267,13 +1264,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf d fs>-! <a d fs>-! \\\ % Banjo
-\stemDown c'8\<[ d] ef) bf4.\rest \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown c'8\<[ d] ef) bf4.\rest \\
+\staff "2" R2. \\\ % Accordion
 \stemDown c'8\<[ d] ef) bf4.\rest \\\ % Mandolin
 bf'4\rest \stemUp <c, d fs> <c d fs> \\\ % Violin
 c4\rest \stemUp bf a \\\ % Viola
@@ -1293,13 +1290,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp g,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d f> <a d f> \\\ % Banjo
-bf'4\rest \stemUp g8([ a] bf[ g] \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp g8([ a] bf[ g] \\
+\staff "2" R2. \\\ % Accordion
 bf'4\rest \stemUp g8[ a] bf[ g] \\\ % Mandolin
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1319,13 +1316,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp f,,4. bf \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp f,,4. bf \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \stemDown <f ef' g>4.-> <bf d f>-> \\\ % Banjo
-\stemDown d'2.) \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown d'2.) \\
+\staff "2" R2. \\\ % Accordion
 \stemDown d'2.) \\\ % Mandolin
 \stemUp <c ef g>4.-> <c d f>-> \\\ % Violin
 \stemUp <af c>4.-> <af c>-> \\\ % Viola
@@ -1345,13 +1342,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <ef,, ef'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <ef,, ef'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <g d' g>-! <g d' g>-! \\\ % Banjo
-bf'4\rest \stemDown c8([ d] ef[ c] \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemDown c8([ d] ef[ c] \\
+\staff "2" R2. \\\ % Accordion
 bf'4\rest \stemDown c8([ d] ef[ c] \\\ % Mandolin
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -1371,13 +1368,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <ef,, ef'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <ef,, ef'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a ef' g> <a ef' g> \\\ % Banjo
-\stemDown g''2. \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''2. \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''2.) \\\ % Mandolin
 bf'4\rest \stemUp <c, ef g> <c ef g> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1397,13 +1394,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\clef "bass" \stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <a d f>-! <a d f> \\\ % Banjo
-bf'4\rest \stemDown d8[ ef] f[ d] \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemDown d8[ ef] f[ d] \\
+\staff "2" R2. \\\ % Accordion
 bf'4\rest \stemDown d8([ ef] f[ d] \\\ % Mandolin
 bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1423,13 +1420,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp g,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf d f>-! <bf d g> \\\ % Banjo
-\stemUp a'4)\< \stemDown c8([ bf] \stemUp a[ bf] \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp a'4)\< \stemDown c8([ bf] \stemUp a[ bf] \\
+\staff "2" R2. \\\ % Accordion
 \stemUp a'4)\> \stemDown c8([ bf] \stemUp a[ bf] \\\ % Mandolin
 bf'4\rest \stemUp <c, d f> <d f g> \\\ % Violin
 c4\rest \stemUp bf bf \\\ % Viola
@@ -1449,13 +1446,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <e,, e'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf e a> <bf e g>-! \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <d, e a> <d e g> \\\ % Violin
 c4\rest \stemUp bf-. bf-. \\\ % Viola
@@ -1475,13 +1472,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <g c f> <g c g'> \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, cs f> <bf cs g'> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -1501,13 +1498,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a e' g>-! <a d f> \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, e g> <c d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1527,13 +1524,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <f c' e> <f c' f> \\\ % Banjo
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 c,,2\rest s4 \\\
 bf'4\rest \stemUp <a, c e> <a c f> \\\ % Violin
 c4\rest \stemUp f, f \\\ % Viola
@@ -1553,13 +1550,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <a, bf d f> <a bf d f> \\\ % Piano 1
-\stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" bf'4\rest \stemUp <a, bf d f> <a bf d f> \\
+\staff "2" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d f>-! <a d f> \\\ % Banjo
-\stemUp <f bf d>2\> bf4\rest \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp <f bf d>2\> bf4\rest \\
+\staff "2" R2. \\\ % Accordion
 \stemUp <f bf d>2\> bf4\rest \\\ % Mandolin
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1579,13 +1576,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'4\rest \stemUp <g, a cs e> <g a cs e> \\\ % Piano 1
-\stemUp <a,, a'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" bf'4\rest \stemUp <g, a cs e> <g a cs e> \\
+\staff "2" \stemUp <a,, a'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <g cs e> s \\\ % Banjo
-\stemUp <e a cs>2\< bf'4\rest \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp <e a cs>2\< bf'4\rest \\
+\staff "2" R2. \\\ % Accordion
 \stemUp <e a cs>2\< bf'4\rest \\\ % Mandolin
 bf'4\rest \stemUp <a, cs e> <a cs e> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -1605,13 +1602,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>4\mf d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4\mf d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d fs>-! <d fs a> \\\ % Banjo
-bf'4\rest \stemDown d( e \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemDown d( e \\
+\staff "2" R2. \\\ % Accordion
 bf'4\rest \stemDown d( e) \\\ % Mandolin
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
 c4\rest \stemUp fs, a \\\ % Viola
@@ -1631,13 +1628,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemDown <d,, d'>4 d'\rest a \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemDown <d,, d'>4 d'\rest a \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d fs> <d fs a> \\\ % Banjo
-\stemDown fs'4\> d \stemUp a) \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown fs'4\> d \stemUp a) \\
+\staff "2" R2. \\\ % Accordion
 \stemDown fs'4\> d \stemUp a) \\\ % Mandolin
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
 c4\rest \stemUp fs, a \\\ % Viola
@@ -1657,13 +1654,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\clef "bass" \stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" bf'4\rest \stemDown <a d fs> <d fs a> \\\ % Banjo
-bf'4\rest \stemUp fs( g \\\ % Accordion 1
-\clef "bass" R4 \\\
+\staff "1" bf'4\rest \stemUp fs( g \\
+\staff "2" \clef "bass" R4 \\\ % Accordion
 \clef "treble" bf'4\rest \stemUp fs( g \\\ % Mandolin
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
 c4\rest \stemUp fs, a \\\ % Viola
@@ -1683,13 +1680,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-bf'2\rest \stemDown d4 \\\ % Piano 1
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
+\staff "1" bf'2\rest \stemDown d4 \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d fs> <d fs a>-! \\\ % Banjo
-\stemUp a'4\<\< fs d) \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp a'4\<\< fs d) \\
+\staff "2" R2. \\\ % Accordion
 \stemUp a'4\<\> fs d) \\\ % Mandolin
 bf'4\rest \stemUp <a, d fs> <d fs a> \\\ % Violin
 c4\rest \stemUp fs, a \\\ % Viola
@@ -1709,13 +1706,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown ef'2 d4 \\\ % Piano 1
-\clef "bass" \stemUp f,,4\mf \stemDown <g' bf ef>-! <g bf ef> \\\ % Piano 2
+\staff "1" \stemDown ef'2 d4 \\
+\staff "2" \clef "bass" \stemUp f,,4\mf \stemDown <g' bf ef>-! <g bf ef> \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" R2. \\\
 bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -1735,13 +1732,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4 bf \stemUp a \\\ % Piano 1
-\stemUp f,,4 \stemDown <g' a c ef> <f a c ef> \\\ % Piano 2
+\staff "1" \stemDown c'4 bf \stemUp a \\
+\staff "2" \stemUp f,,4 \stemDown <g' a c ef> <f a c ef> \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, ef g> <c ef f> \\\ % Violin
 c4\rest \stemUp a a-. \\\ % Viola
@@ -1761,13 +1758,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown bf'4 c d \\\ % Piano 1
-\stemUp bf,4 \stemDown <f' a bf d>-! <f a bf d>-! \\\ % Piano 2
+\staff "1" \stemDown bf'4 c d \\
+\staff "2" \stemUp bf,4 \stemDown <f' a bf d>-! <f a bf d>-! \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R4 \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1787,13 +1784,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemUp f4 bf\rest f \\\ % Piano 1
-\stemUp bf,4 \stemDown <f' a bf d> <f a bf d> \\\ % Piano 2
+\staff "1" \stemUp f4 bf\rest f \\
+\staff "2" \stemUp bf,4 \stemDown <f' a bf d> <f a bf d> \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1813,13 +1810,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown ef'2 d4 \\\ % Piano 1
-\stemUp f,,4 \stemDown <g' bf ef> <g bf ef>-! \\\ % Piano 2
+\staff "1" \stemDown ef'2 d4 \\
+\staff "2" \stemUp f,,4 \stemDown <g' bf ef> <g bf ef>-! \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <bf, ef g> <bf ef g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -1839,13 +1836,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown c'4. bf8 c4 \\\ % Piano 1
-\stemUp f,,4 \stemDown <g' a c ef>-! <f a c ef>-! \\\ % Piano 2
+\staff "1" \stemDown c'4. bf8 c4 \\
+\staff "2" \stemUp f,,4 \stemDown <g' a c ef>-! <f a c ef>-! \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, ef g> <c ef f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1865,13 +1862,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown d'2. \\\ % Piano 1
-\stemUp bf,4 \stemDown <f' a bf c d> <f a bf c d> \\\ % Piano 2
+\staff "1" \stemDown d'2. \\
+\staff "2" \stemUp bf,4 \stemDown <f' a bf c d> <f a bf c d> \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1891,13 +1888,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" bf,4 <f' a bf c d> <f a bf c d> \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\clef "bass" bf,4 <f' a bf c d> <f a bf c d> \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" R2. \\\
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" R2. \\
+\staff "2" \clef "bass" R2. \\\
 \clef "treble" bf'2\rest \stemDown d4 \\\ % Mandolin
 bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1917,13 +1914,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 \tuplet 3/2 { d'8([ e d] } \stemDown cs4) d \\\ % Mandolin
 s4 \stemDown <d f>-. <d f>-. \\ bf'4\rest \stemUp a8(->[ cs)-.] d[ e] \\\ % Violin
 c4\rest \stemUp f, a \\\ % Viola
@@ -1943,13 +1940,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 \stemDown f'4 e d \\\ % Mandolin
 ef4\rest \stemDown <d f>-. <d f>-. \\ \stemUp f8(->[ e] f[ g] a[ f] \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -1969,13 +1966,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <e,, e'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 \stemDown cs'2 e4 \\\ % Mandolin
 bf'4\rest \stemDown <cs, e>->-. <cs e>-. \\ s4 \stemUp g8(->[ fs] g[ a] \\\ % Violin
 c4\rest \stemUp <g a> <g a> \\\ % Viola
@@ -1995,13 +1992,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \stemUp a'2 a4 \\\ % Mandolin
 \key bf \major \stemUp g''8(->[ f)] e[ d] cs[ a] \\
 \stemDown s4 <cs e>-. <cs e>-. \\\ % Violin
@@ -2022,13 +2019,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" R2. \\\
-R2. \\\
+\staff "1" \clef "treble" R2. \\
+\staff "2" R2. \\\
 \stemDown f'2 f4 \\\ % Mandolin
 s4 \stemUp <a' a'>8(->[ <gs gs'>)-.] <a a'>[ <bf bf'>] \\
 bf'4\rest \stemDown <d, f>-. <d f>-. \\\ % Violin
@@ -2049,13 +2046,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 \stemDown f'4 e d \\\ % Mandolin
 \key bf \major \stemUp <a' a'>8(->[ <bf bf'>)] <g g'>[ <a a'>] <f f'>[ <g g'>] \\
 \stemDown c4\rest <d g> <d f>-. \\\ % Violin
@@ -2076,13 +2073,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \stemDown e'2.\<\< \\\ % Mandolin
 \stemUp <e e'>8[ <f f'>] <g g'>[ <f f'>] <e e'>[ <d d'>] \\
 g4\rest \stemDown <cs e>-. <cs e>-. \\\ % Violin
@@ -2103,13 +2100,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \stemDown ef'2 bf4\rest \\\ % Mandolin
 \stemUp <cs cs'>8[ <a a'>] <b b'>[ <cs cs'>] <e e'>[ <g g'>] \\
 ef,4\rest \stemDown <cs' e>-. <cs e>-. \\\ % Violin
@@ -2131,13 +2128,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" \clef "treble" bf'4\rest \stemUp fs8[ a] \stemDown c4 \\
+\staff "2" \clef "bass" \stemDown d,8[ d'] d,2\rest \\\ % Harp
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-\clef "treble" bf'4\rest \stemUp fs8[ a] \stemDown c4 \\\ % Harp 1
-\clef "bass" \stemDown d,8[ d'] d,2\rest \\\ % Harp 2
-R2. \\\
-\clef "treble" bf'4\rest \stemUp <a, c d fs>-1 <c d fs a>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" \clef "treble" bf'4\rest \stemUp <a, c d fs>-1 <c d fs a>-1 \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown <d' fs>2.\f \\\ % Violin
 \stemDown fs2\f~ fs4 \\\ % Viola
@@ -2158,13 +2155,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <a, c d g>-1 <c d fs a>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <a, c d g>-1 <c d fs a>-1 \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown <d' fs>4( <e g> <fs a>) \\\ % Violin
 \stemDown fs4( g a) \\\ % Viola
@@ -2184,13 +2181,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" bf'4\rest \stemUp d,8[ f] \stemDown bf4 \\
+\staff "2" \stemUp g,8[ g'] d2\rest \\\ % Harp
 R2. \\\
-\stemUp g,4 d'2\rest \\\ % Piano 2
-bf'4\rest \stemUp d,8[ f] \stemDown bf4 \\\ % Harp 1
-\stemUp g,8[ g'] d2\rest \\\ % Harp 2
-R2. \\\
-bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown <g'' bf>2.~ \\\ % Violin
 \stemDown bf'2.~ \\\ % Viola
@@ -2211,13 +2208,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemDown g,2. \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemDown g,2. \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <bf, d f g>-1 <d f g bf>-1 \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown <g'' bf>2. \\\ % Violin
 \stemDown bf'2. \\\ % Viola
@@ -2238,13 +2235,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" \clef "treble" bf'4\rest \stemUp c,8[ e] \stemDown bf'4 \\
+\staff "2" \clef "bass" \stemUp g,8[ g'] d2\rest \\\ % Harp
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-\clef "treble" bf'4\rest \stemUp c,8[ e] \stemDown bf'4 \\\ % Harp 1
-\clef "bass" \stemUp g,8[ g'] d2\rest \\\ % Harp 2
-R2. \\\
-\clef "treble" bf'4\rest \stemUp <g, bf d e>-1 <bf d e g>-1 \\\ % Accordion 1
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" bf'4\rest \stemUp <g, bf d e>-1 <bf d e g>-1 \\
+\staff "2" \clef "bass" R2. \\\ % Accordion
 \clef "treble" R2. \\\
 \stemDown <c' e>2. \\\ % Violin
 \stemDown e2~ e4 \\\ % Viola
@@ -2265,13 +2262,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>2. \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <c,, c'>2. \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <g, bf d f>-1 <bf d e g>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <g, bf d f>-1 <bf d e g>-1 \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown <c' e>4( <d f> <e g>) \\\ % Violin
 \stemDown e4( f g) \\\ % Viola
@@ -2292,13 +2289,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp f,,4 d'2\rest \\\ % Piano
+\staff "1" bf'4\rest \stemUp a,8[ c] e4 \\
+\staff "2" \stemUp f,,8[ f'] d2\rest \\\ % Harp
 R2. \\\
-\stemUp f,,4 d'2\rest \\\ % Piano 2
-bf'4\rest \stemUp a,8[ c] e4 \\\ % Harp 1
-\stemUp f,,8[ f'] d2\rest \\\ % Harp 2
-R2. \\\
-bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\
+\staff "2" R2. \\\ % Accordion
 R4 \\\
 \stemDown <e' a>2.~ \\\ % Violin
 \stemDown a'2.~ \\\ % Viola
@@ -2318,13 +2315,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp f,,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp f,,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <a, c e g>-1 <a c e f>-1 \\
+\staff "2" R2. \\\ % Accordion
 bf'4\rest \stemDown g' f \\\ % Mandolin
 \stemDown <e' a>2. \\\ % Violin
 \stemDown a'2.\> \\\ % Viola
@@ -2344,13 +2341,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp b,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp b,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <b, d f a>-1 <b d f a>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <b, d f a>-1 <b d f a>-1 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown e'4 ds e \\\ % Mandolin
 bf'4\rest \stemUp <d, f a> <d f a> \\\ % Violin
 c4\rest \stemUp b-. b \\\ % Viola
@@ -2370,13 +2367,13 @@ R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" \stemUp <e,, e'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\clef "bass" \stemUp <e,, e'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" bf'4\rest \stemUp <gs, b d f>-1 <gs b d f>-1 \\\ % Accordion 1
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" bf'4\rest \stemUp <gs, b d f>-1 <gs b d f>-1 \\
+\staff "2" \clef "bass" R2. \\\ % Accordion
 \clef "treble" \stemDown g''4 f e \\\ % Mandolin
 bf'4\rest \stemUp <b, d f> <b d f> \\\ % Violin
 c4\rest \stemUp gs gs \\\ % Viola
@@ -2396,13 +2393,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown d'4 c d \\\ % Mandolin
 bf'4\rest \stemUp <a, cs e> <a cs e> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -2422,13 +2419,13 @@ R2. \\\
 R4 \\\
 R4 \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <g, a cs e>-1 <g a cs e>-1 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown e'2 a4 \\\ % Mandolin
 bf'4\rest \stemUp <a, cs e> <a cs e> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -2448,13 +2445,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <d, ef g c>-1 <d ef g bf>-1 \\\ % Accordion 1
-R2. \\\
+\staff "1" bf'4\rest \stemUp <d, ef g c>-1 <d ef g bf>-1 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown c''2 bf4 \\\ % Mandolin
 bf'4\rest \stemUp <ef, g c> <ef g bf> \\\ % Violin
 c4\rest \stemDown d d \\\ % Viola
@@ -2474,13 +2471,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <c,, c'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <c,, c'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <d, ef g a>-1 <bf d ef g>-1 \\\ % Accordion 1
-c,,2\rest s4 \\\
+\staff "1" bf'4\rest \stemUp <d, ef g a>-1 <bf d ef g>-1 \\
+\staff "2" c,,2\rest s4 \\\ % Accordion
 \stemDown a''2 g4 \\\ % Mandolin
 bf'4\rest \stemUp <ef, g a> <d ef g> \\\ % Violin
 c4\rest \stemDown d-. bf \\\ % Viola
@@ -2501,13 +2498,13 @@ bf4\rest \stemUp <a' c>-_ <g bf> \\\ % Trumpet
 R4 \\\
 R4 \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>2 d'4\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <d,, d'>2 d'4\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\ % Accordion 1
-d,4\rest \stemDown <f a> <g bf> \\\ % Accordion 2
+\staff "1" bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\
+\staff "2" d,4\rest \stemDown <f a> <g bf> \\\ % Accordion
 \stemDown f'8[ a] d,2( \\\ % Mandolin
 bf'4\rest \stemDown <a c>-_ \stemUp <g bf> \\\ % Violin
 c4\rest \stemDown <a a'> <bf g'> \\\ % Viola
@@ -2529,13 +2526,13 @@ bf'4\rest \stemUp <g bf>-_ <fs a> \\\ % Trumpet
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>2 d'4\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp <d,, d'>2 d'4\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-bf'4\rest \stemUp <g bf>-_ <fs a> \\\ % Accordion 1
-d,4\rest \stemDown <g bf> <a c> \\\ % Accordion 2
+\staff "1" bf'4\rest \stemUp <g bf>-_ <fs a> \\
+\staff "2" d,4\rest \stemDown <g bf> <a c> \\\ % Accordion
 \stemDown d'2. \\\ % Mandolin
 bf'4\rest \stemUp <g bf>-_ <fs a> \\\ % Violin
 c4\rest \stemDown <bf g'> <c fs> \\\ % Viola
@@ -2556,13 +2553,13 @@ bf'4\rest \stemUp <ef, g> <d fs> \\\ % Trumpet
 R2. \\\
 R2. \\\
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>2 d'4\rest \\\ % Piano 2
-\clef "treble" R4 \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>2 d'4\rest \\\ % Piano
+\staff "1" \clef "treble" R4 \\
+\staff "2" R2. \\\
 R4 \\\
-bf'4\rest \stemUp <ef, g> <d fs> \\\ % Accordion 1
-\clef "bass" d,4\rest \stemDown <a' cs> bf \\\ % Accordion 2
+\staff "1" bf'4\rest \stemUp <ef, g> <d fs> \\
+\staff "2" \clef "bass" d,4\rest \stemDown <a' cs> bf \\\ % Accordion
 \clef "treble" \stemDown d'2.) \\\ % Mandolin
 bf'4\rest \stemUp g fs \\\ % Violin
 c4\rest \stemDown ef-_ d \\\ % Viola
@@ -2583,13 +2580,13 @@ bf4\rest \stemUp <g a> <fs bf> \bar "||" \\
 R2. \\\
 c4\rest \stemUp c2 \bar "||" \\\ % Snare Drum
 R2. \\\
-R2. \\\
-\stemUp <d,, d'>2 d'4\rest \bar "||" \\\ % Piano 2
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>2 d'4\rest \bar "||" \\\ % Piano
+\staff "1" R2. \bar "||" \\
+\staff "2" \xNote d,2\< \xNote g'4:32\! \bar "||" \\\ % Harp
 R2. \bar "||" \\\
-\xNote d,2\< \xNote g'4:32\! \bar "||" \\\ % Harp 2
-R2. \bar "||" \\\
-bf'4\rest \stemUp <c, ef> <bf d> \bar "||" \\\ % Accordion 1
-d,4\rest \stemDown <g a> <fs a>-! \bar "||" \\\ % Accordion 2
+\staff "1" bf'4\rest \stemUp <c, ef> <bf d> \bar "||" \\
+\staff "2" d,4\rest \stemDown <g a> <fs a>-! \bar "||" \\\ % Accordion
 R4 \bar "||" \\\
 \stemUp d4( g \stemDown bf) \bar "||" \\\ % Violin
 \stemUp d,4( g bf) \bar "||" \\\ % Viola
@@ -2610,13 +2607,13 @@ bf'4\rest \stemUp <d, ef g>-1 <d ef g>-1 \\\ % Trumpet
 \clef "treble" R2. \\\
 \stemUp c4 c c \\\ % Snare Drum
 \stemUp c2. \\\ % Cymbal
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "bass" R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" R2. \\\
 R2. \\\
 \clef "treble" \stemDown d'2\f~ d4 \\\ % Violin
 \stemDown d2\f~ d4 \\\ % Viola
@@ -2637,13 +2634,13 @@ R2. \\\
 R2. \\\
 s8 \stemUp c4 c s8 \\\ % Snare Drum
 c4\rest s2 \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown c'4( bf \stemUp a) \\\ % Violin
 \stemDown c4( \stemUp bf a) \\\ % Viola
@@ -2664,13 +2661,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R4 \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown bf'2. \\\ % Violin
 \stemUp bf2. \\\ % Viola
@@ -2691,13 +2688,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R4 \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 R2. \\\
 \stemUp g'4( \stemDown bf d) \\\ % Violin
 \stemUp g4( bf \stemDown d) \\\ % Viola
@@ -2718,13 +2715,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown g''2~ g4 \\\ % Violin
 \stemDown g'2~ g4 \\\ % Viola
@@ -2745,13 +2742,13 @@ s4. s16 \tuplet 8/5 { <f, a>4-1 <f a>-1 } \\\ % Trombone
 bf'4\rest s2 \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 bf'4\rest s2 \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown g''4( f ef) \\\ % Violin
 \stemDown g'4( f ef) \\\ % Viola
@@ -2772,13 +2769,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown f'2. \\\ % Violin
 \stemDown f2. \\\ % Viola
@@ -2800,13 +2797,13 @@ R4 \\\
 \clef "treble" R4 \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R4 \\\
-R4 \\\
-\clef "bass" R4 \\\
+\staff "1" R4 \\
+\staff "2" \clef "bass" R4 \\\
 \clef "treble" R4 \\\
 \stemUp a'4( \stemDown d f \\\ % Violin
 \stemUp a4( \stemDown d f) \\\ % Viola
@@ -2826,13 +2823,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" R2. \\\
-R2. \\\
+\staff "1" \clef "treble" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown a''2( g4) \\\ % Violin
 \stemDown a'2( g4) \\\ % Viola
@@ -2852,13 +2849,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown f'4( e f) \\\ % Violin
 \stemDown f4( e f) \\\ % Viola
@@ -2878,13 +2875,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown g''2( f4) \\\ % Violin
 \stemDown g'2( f4) \\\ % Viola
@@ -2904,13 +2901,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown e'2( d4) \\\ % Violin
 \stemDown e2( d4) \\\ % Viola
@@ -2930,13 +2927,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown c'4( bf c) \\\ % Violin
 \stemDown c4( \stemUp bf \stemDown c) \\\ % Viola
@@ -2956,13 +2953,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown d'4( c \stemUp g) \\\ % Violin
 \stemDown d4( c \stemUp g) \\\ % Viola
@@ -2982,13 +2979,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemUp a'2. \\\ % Violin
 \stemUp a2. \\\ % Viola
@@ -3009,13 +3006,13 @@ R2. \\\
 R2. \\\
 \stemUp c4 c c8[ c] \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" \stemUp d4( g \stemDown bf \\\ % Accordion 1
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" \stemUp d4( g \stemDown bf \\
+\staff "2" \clef "bass" R2. \\\ % Accordion
 \clef "treble" \stemUp d4\< g \stemDown bf \\\ % Mandolin
 R2. \\\
 \stemUp d,4( g bf) \\\ % Viola
@@ -3035,13 +3032,13 @@ R2. \\\
 R2. \\\
 \stemUp c4 c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <bf d g>-! <bf d g> \\\ % Banjo
-\stemDown d'2\< d4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown d'2\< d4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown d'2\> d4 \\\ % Mandolin
 bf'4\rest \stemUp <d, ef g> <d ef g> \\\ % Violin
 c4\rest \stemUp bf bf \\\ % Viola
@@ -3062,13 +3059,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 s4. s16 \tuplet 8/5 { <bf' d fs>4-! <a d fs> } \\\ % Banjo
-\stemDown c'4\< bf \stemUp a \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown c'4\< bf \stemUp a \\
+\staff "2" R2. \\\ % Accordion
 \stemDown c'4\< bf \stemUp a \\\ % Mandolin
 bf'4\rest \stemUp <c, d fs> <c d fs> \\\ % Violin
 c4\rest \stemUp bf a \\\ % Viola
@@ -3089,13 +3086,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemUp <a d f>-1 <a d f>-1 \\\ % Banjo
-\stemDown bf'2.)\< \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown bf'2.)\< \\
+\staff "2" R2. \\\ % Accordion
 \stemUp bf'2. \\\ % Mandolin
 bf'4\rest \stemUp <bf, d f> <bf d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -3115,13 +3112,13 @@ R2. \\\
 R2. \\\
 s8 \stemUp c4.-> c4-> \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 s8 \stemUp <f ef' g>4.-> <bf d f>4-> \\\ % Banjo
-\stemUp g'4\< \stemDown bf d \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp g'4\< \stemDown bf d \\
+\staff "2" R2. \\\ % Accordion
 \stemUp g'4\< \stemDown bf d \\\ % Mandolin
 s8 \stemUp <c ef g>4.-> <c d f>4-> \\\ % Violin
 \stemUp af4.-> af-> \\\ % Viola
@@ -3141,13 +3138,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 s8 \stemUp <g' d' g>-! <g d' g>-! \\\ % Banjo
-\stemDown g''2\< g4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''2\< g4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''2\> g4 \\\ % Mandolin
 bf'4\rest \stemUp <bf, d g> <bf d g> \\\ % Violin
 c4\rest \stemUp g g \\\ % Viola
@@ -3167,13 +3164,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 r4. \stemUp <a' ef' g>8-! <a ef' g>8-! r8 \\\ % Banjo
-\stemDown g''4\> a f8([ ef] \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''4\> a f8([ ef] \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''4\< a f8[ ef] \\\ % Mandolin
 bf'4\rest \stemUp <c, ef g> <c ef g> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -3194,13 +3191,13 @@ R2. \\\
 \clef "treble" R4 \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 bf'4\rest \stemDown <a d f>-! <a d f>-! \\\ % Banjo
-\stemDown f'2.)\< \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown f'2.)\< \\
+\staff "2" R2. \\\ % Accordion
 \stemDown f'2\< bf,4\rest \\\ % Mandolin
 bf'4\rest \stemUp <c, d f> <c d f> \\\ % Violin
 c4\rest \stemUp a a \\\ % Viola
@@ -3221,13 +3218,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemUp g,4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemUp g,4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" \stemUp a'4( \stemDown d f \\\ % Accordion 1
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" \stemUp a'4( \stemDown d f \\
+\staff "2" \clef "bass" R2. \\\ % Accordion
 \clef "treble" \stemUp a'4 \stemDown d f \\\ % Mandolin
 \stemDown <d' f a>4( <f a d> <a d f>) \\\ % Violin
 \stemDown <f a>4(\mp <a d> <d f>) \\\ % Viola
@@ -3247,13 +3244,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemDown <e, e,>4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemDown <e, e,>4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown a''2 g4)~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown a''2 g4)~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown a''2 g4~ \\\ % Mandolin
 \stemDown <bf'' f' a>2( <bf e g>4~ \\\ % Violin
 \stemDown <f' a>2( <e g>4~ \\\ % Viola
@@ -3273,13 +3270,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemDown a,4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemDown a,4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown g''4 f8([ e] ds[ e] \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''4 f8([ e] ds[ e] \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''4 f8[ e] d[ e] \\\ % Mandolin
 \stemDown <bf'' e g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\ % Violin
 \stemDown <e' g>4) <d f>8([ <cs e>] <bs ds>[ <cs e>)] \\\ % Viola
@@ -3299,13 +3296,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemDown <d, d,>4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemDown <d, d,>4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown g''2 f4)~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''2 f4)~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''2 f4~ \\\ % Mandolin
 \stemDown <a'' e' g>2( <a d f>4~ \\\ % Violin
 \stemDown <e' g>2( <d f>4~ \\\ % Viola
@@ -3325,13 +3322,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemDown <c, c,>4 d2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\stemDown <c, c,>4 d2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown f'4 e8([ d] cs[ d)] \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown f'4 e8([ d] cs[ d)] \\
+\staff "2" R2. \\\ % Accordion
 \stemDown f'4 e8[ d] cs[ d] \\\ % Mandolin
 \stemDown <a'' d f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\ % Violin
 \stemDown <d' f>4) <c e>8([ <bf d>] <a cs>[ <g d'>)] \\\ % Viola
@@ -3351,13 +3348,13 @@ R2. \\\
 \clef "treble" R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-\clef "bass" \stemUp <bf,, bf'>4 d'2\rest \\\ % Piano 2
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" \stemDown d'4( c8[ d] c[ bf] \\\ % Accordion 1
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" \stemDown d'4( c8[ d] c[ bf] \\
+\staff "2" \clef "bass" R2. \\\ % Accordion
 \clef "treble" \stemDown d'4 c8[ d] c[ bf] \\\ % Mandolin
 \stemDown <f' d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\ % Violin
 \stemDown <f d'>4( <e c'>8[ <f d'>] <e c'>[ <d bf'>)] \\\ % Viola
@@ -3377,13 +3374,13 @@ d,2\rest \stemUp a4\mf \\\ % Timpani
 R2. \\\
 c4\rest \stemUp c c8[ c] \\\ % Snare Drum
 R2. \\\
-R4 \\\
-\stemUp <a,, a'>4 d'2\rest \\\ % Piano 2
+\staff "1" R4 \\
+\staff "2" \stemUp <a,, a'>4 d'2\rest \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-\stemUp a'4. \stemDown b8 cs4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp a'4. \stemDown b8 cs4 \\
+\staff "2" R2. \\\ % Accordion
 \stemUp a'4. \stemDown b8 cs4 \\\ % Mandolin
 \stemDown <cs' a'>4.( <d b'>8 <e cs'>4) \\\ % Violin
 \stemDown <cs a'>4.( <d b'>8 <e cs'>4) \\\ % Viola
@@ -3403,13 +3400,13 @@ bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\ % Trumpet
 R2. \\\
 \stemUp c4 c c \\\ % Snare Drum
 \stemUp b'4 b2\rest \\\ % Cymbal
-R4 \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\ % Harp 1
+\staff "1" R4 \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\
+\staff "2" R2. \\\ % Harp
 R2. \\\
-R2. \\\
-\stemDown d'2.)~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown d'2.)~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown d'2.~ \\\ % Mandolin
 \stemDown <fs' d'>2.~ \\\ % Violin
 \stemDown <fs d'>2.~ \\\ % Viola
@@ -3429,13 +3426,13 @@ bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\ % Trumpet
 R2. \\\
 s4 \stemUp c8[ c] c4 \\\ % Snare Drum
 R2. \\\
-R4 \\\
-\stemUp <d,, d'>4 d'\rest a \\\ % Piano 2
-bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\ % Harp 1
+\staff "1" R4 \\
+\staff "2" \stemUp <d,, d'>4 d'\rest a \\\ % Piano
+\staff "1" bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\
+\staff "2" R2. \\\ % Harp
 R2. \\\
-R2. \\\
-\stemDown d'2.~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown d'2.~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown d'2.~ \\\ % Mandolin
 \stemDown <fs' d'>2.~ \\\ % Violin
 \stemDown <fs d'>2.~ \\\ % Viola
@@ -3456,13 +3453,13 @@ bf'4\rest \stemUp <d, fs d'>-1 <d fs d'>-1 \\\ % Trumpet
 R2. \\\
 \stemUp c4 c c \\\ % Snare Drum
 \stemUp c4 c2\rest \\\ % Cymbal
+\staff "1" R2. \\
+\staff "2" \stemUp <d,, d'>4 d'2\rest \\\ % Piano
+\staff "1" bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\
+\staff "2" R2. \\\ % Harp
 R2. \\\
-\stemUp <d,, d'>4 d'2\rest \\\ % Piano 2
-bf'4\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \\\ % Harp 1
-R2. \\\
-R2. \\\
-\stemDown d'2. \\\ % Accordion 1
-R4 \\\
+\staff "1" \stemDown d'2. \\
+\staff "2" R4 \\\ % Accordion
 \stemDown d'2. \\\ % Mandolin
 \stemDown <fs' d'>2.~ \\\ % Violin
 \stemDown <fs d'>2.~ \\\ % Viola
@@ -3482,13 +3479,13 @@ d,,2\>-> a'4 \bar "||" \\\ % Timpani
 R2. \bar "||" \\\
 c4\rest \stemUp c8[ c] c4 \bar "||" \\\ % Snare Drum
 R2. \bar "||" \\\
-R2. \bar "||" \\\
-<d,, d'>4 d'\rest d\rest \bar "||" \\\ % Piano 2
-bf'\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \bar "||" \\\ % Harp 1
+\staff "1" R2. \bar "||" \\
+\staff "2" <d,, d'>4 d'\rest d\rest \bar "||" \\\ % Piano
+\staff "1" bf'\rest \stemDown <d' a' d>\arpeggio <d a' d>\arpeggio \bar "||" \\
+\staff "2" R2. \\\ % Harp
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown <fs' d'>4 <e e'>8([ <d d'>] <cs cs'>[ <d d'>)] \bar "||" \\\ % Violin
 \stemDown <fs d'>4 e'8(\mp[ d] cs[ d)] \bar "||" \\\ % Viola
@@ -3508,13 +3505,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" R2. \\\
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" R2. \\
+\staff "2" \clef "bass" R2. \\\
 R2. \\\
 \clef "treble" \stemUp ef4\ff af \stemDown cf~ \\\ % Violin
 \stemDown ef4\ff af cf~ \\\ % Viola
@@ -3534,13 +3531,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown cf'2. \\\ % Violin
 \stemDown cf'2. \\\ % Viola
@@ -3560,13 +3557,13 @@ R4 \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" \stemDown d,2 s4 \\\ % Harp
 R2. \\\
-R2. \\\
-R2. \\\
-\stemDown d,2 s4 \\\ % Harp 2
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 R2. \\\
 \stemUp e4\mf a \stemDown c \\\ % Violin
 \stemUp e,4\mf a \stemDown c \\\ % Viola
@@ -3586,13 +3583,13 @@ b'4\rest \stemUp <e, f a>-1 <e f a>-1 \\\ % Trumpet
 R2. \\\
 \stemUp c4\mf c c \\\ % Snare Drum
 \stemUp c2. \\\ % Cymbal
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-b'4\rest \stemUp <a c>8[ <g b>] \stemDown <a c>[ <b d>] \\\ % Accordion 1
-R2. \\\
+\staff "1" b'4\rest \stemUp <a c>8[ <g b>] \stemDown <a c>[ <b d>] \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown e'2\f~ e4 \\\ % Violin
 \stemDown e2\f~ e4 \\\ % Viola
@@ -3612,13 +3609,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemUp <gs' b>8 b2\rest b8\rest \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp <gs' b>8 b2\rest b8\rest \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown d'4( c b) \\\ % Violin
 \stemDown d4( c \stemUp b) \\\ % Viola
@@ -3638,13 +3635,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-b'4\rest \stemUp <c, a'>8([ <b gs'>] <c a'>[ <d b'>] \\\ % Accordion 1
-R2. \\\
+\staff "1" b'4\rest \stemUp <c, a'>8([ <b gs'>] <c a'>[ <d b'>] \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemDown c'2. \\\ % Violin
 \stemDown c2. \\\ % Viola
@@ -3664,13 +3661,13 @@ s4. \stemUp g, \\\ % Timpani
 R2. \\\
 s4. \stemUp c-> \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemUp <c a'>8) b'2\rest b8\rest \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemUp <c a'>8) b'2\rest b8\rest \\
+\staff "2" R2. \\\ % Accordion
 R2. \\\
 \stemUp a'4( \stemDown c e) \\\ % Violin
 \stemUp a4( \stemDown c e) \\\ % Viola
@@ -3690,13 +3687,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R4 \\\
-R4 \\\
+\staff "1" R4 \\
+\staff "2" R4 \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\\ % Accordion 1
-R2. \\\
+\staff "1" b'4\rest \stemDown <d f>8([ <cs e>] <d f>[ <e g>] \\
+\staff "2" R2. \\\ % Accordion
 \clef "treble" R4 \\\
 \stemDown a''2~ a4 \\\ % Violin
 \stemDown a'2~ a4 \\\ % Viola
@@ -3716,13 +3713,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "treble" \stemDown <d' f>8-1 b2\rest b8\rest \\\ % Accordion 1
-\clef "bass" R2. \\\
+\staff "1" \clef "treble" \stemDown <d' f>8-1 b2\rest b8\rest \\
+\staff "2" \clef "bass" R2. \\\ % Accordion
 R2. \\\
 \clef "treble" \stemDown a''4( b g8[ f)] \\\ % Violin
 \stemDown a'4( b g8[ f)] \\\ % Viola
@@ -3742,13 +3739,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown g''2. \\\ % Violin
 \stemDown g'2. \\\ % Viola
@@ -3768,13 +3765,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown b'4( e g \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown b'4( e g \\
+\staff "2" R2. \\\ % Accordion
 \stemDown b'4 e g \\\ % Mandolin
 \stemDown <e' g b>4( <g b e> <b e g>) \\\ % Violin
 \stemDown <g' b>4( <b e> <e g>) \\\ % Viola
@@ -3794,13 +3791,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown b''2 a4)~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown b''2 a4)~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown b''2 a4~ \\\ % Mandolin
 \stemDown <c'' g' b>2( <c fs a>4~ \\\ % Violin
 \stemDown <g'' b>2( <fs a>4~ \\\ % Viola
@@ -3820,13 +3817,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown a''4 g8([ fs] es[ fs] \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown a''4 g8([ fs] es[ fs] \\
+\staff "2" R2. \\\ % Accordion
 \stemDown a''4 g8[ f] es[ f] \\\ % Mandolin
 \stemDown <c'' fs a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\ % Violin
 \stemDown <fs' a>4) <e g>8([ <ds fs>] <css es>[ <ds fs>)] \\\ % Viola
@@ -3846,13 +3843,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown a''2 g4)~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown a''2 g4)~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown a''2 g4~ \\\ % Mandolin
 \stemDown <b'' fs' a>2( <b e g>4~ \\\ % Violin
 \stemDown <fs' a>2( <e g>4~ \\\ % Viola
@@ -3872,13 +3869,13 @@ R2. \\\
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown g''4 fs8([ e] ds[ e] \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown g''4 fs8([ e] ds[ e] \\
+\staff "2" R2. \\\ % Accordion
 \stemDown g''4 fs8[ e] d[ e] \\\ % Mandolin
 \stemDown <b'' e g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\ % Violin
 \stemDown <e' g>4) <d fs>8([ <c e>] <b ds>[ <a e'>)] \\\ % Viola
@@ -3898,13 +3895,13 @@ R2. \\\
 \clef "treble" R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
-R2. \\\
-\clef "bass" R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 \clef "treble" R2. \\\
-\stemDown e'4( d8[ e] d[ c] \\\ % Accordion 1
-\clef "bass" R2. \\\
+\staff "1" \stemDown e'4( d8[ e] d[ c] \\
+\staff "2" \clef "bass" R2. \\\ % Accordion
 \clef "treble" \stemDown e'4 d8[ e] d[ c] \\\ % Mandolin
 \stemDown <g'' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\ % Violin
 \stemDown <g' e'>4( <fs d'>8[ <g e'>] <fs d'>[ <e c'>)] \\\ % Viola
@@ -3924,13 +3921,13 @@ d,2\rest \stemUp b4 \\\ % Timpani
 R4 \\\
 c4\rest \stemUp c c8[ c] \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\stemDown b'4. cs8 ds4 \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown b'4. cs8 ds4 \\
+\staff "2" R2. \\\ % Accordion
 \stemDown b'4. cs8 ds4 \\\ % Mandolin
 \stemDown <ds' b'>4.( <e cs'>8 <fs ds'>4) \\\ % Violin
 \stemDown <ds b'>4.( <e cs'>8 <fs ds'>4) \\\ % Viola
@@ -3950,13 +3947,13 @@ b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\ % Trumpet
 R4 \\\
 \stemUp c4 c c \\\ % Snare Drum
 \stemUp c4 c2\rest \\\ % Cymbal
-R2. \\\
-R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\
+\staff "2" R2. \\\ % Harp
 R4 \\\
-\stemDown e'2.)~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown e'2.)~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown e'2.~ \\\ % Mandolin
 \stemDown <gs'' e'>2.~ \\\ % Violin
 \stemDown <gs' e'>2.~ \\\ % Viola
@@ -3978,13 +3975,13 @@ b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\ % Trumpet
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 \stemUp e,4 <e c>-! <e c>-! \\\ % Cymbal
-R2. \\\
-R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\
+\staff "2" R4 \\\ % Harp
 R4 \\\
-R4 \\\
-\stemDown e'2.~ \\\ % Accordion 1
-R2. \\\
+\staff "1" \stemDown e'2.~ \\
+\staff "2" R2. \\\ % Accordion
 \stemDown e'2.~ \\\ % Mandolin
 \stemDown <gs'' e'>2.~ \\\ % Violin
 \stemDown <gs' e'>2.~ \\\ % Viola
@@ -4006,13 +4003,13 @@ b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \\\ % Trumpet
 R2. \\\
 \stemUp c4 c s \\\ % Snare Drum
 \stemUp c4 c2\rest \\\ % Cymbal
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\
+\staff "2" R2. \\\ % Harp
 R2. \\\
-R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
-R2. \\\
-R2. \\\
-\stemDown e'2. \\\ % Accordion 1
-R4 \\\
+\staff "1" \stemDown e'2. \\
+\staff "2" R4 \\\ % Accordion
 \stemDown e'2. \\\ % Mandolin
 \stemDown <gs'' e'>2.~ \\\ % Violin
 \stemDown <gs' e'>2.~ \\\ % Viola
@@ -4032,13 +4029,13 @@ b'4\rest \stemUp <e, gs e'>-1 <e gs e'>-1 \bar "||" \\\ % Trumpet
 R2. \bar "||" \\\
 s4 \stemUp c c \bar "||" \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\
+\staff "2" R2. \\\ % Harp
 R2. \\\
-R2. \\\
-b'4\rest \stemUp <e' b' e>\arpeggio <e b' e>\arpeggio \\\ % Harp 1
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown <gs'' e'>4 <fs fs'>8(\mp[ <e e'>] <ds ds'>[ <e e'>)] \bar "||" \\\ % Violin
 \stemDown <gs' e'>4 fs'8(\mp[ e] ds[ e)] \bar "||" \\\ % Viola
@@ -4058,13 +4055,13 @@ R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-\clef "bass" R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" R2. \\\
 R2. \\\
 \clef "treble" \stemDown <e' a c e>4.( <d g b d>8) <c e a c>4 \\\ % Violin
 \stemUp <e a>4.( <d g>8) c4\rest \\
@@ -4085,13 +4082,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown <b' ds fs b>4.( <cs e a cs>8) <ds fs b ds>4~ \\\ % Violin
 \stemDown <b ds fs>4.( <cs e g>8) <ds fs a>4~ \\\ % Viola
@@ -4111,13 +4108,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
-\stemDown <b' fs' ds'>2.\arpeggio \\\ % Piano 1
+\staff "1" \stemDown <b' fs' ds'>2.\arpeggio \\
+\staff "2" R2. \\\ % Piano
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R4 \\\
+\staff "1" R4 \\
+\staff "2" R4 \\\
 R2. \\\
 \stemDown <ds' fs b ds>2.~ \\\ % Violin
 \stemDown <ds fs a>2.~ \\\ % Viola
@@ -4137,13 +4134,13 @@ R2. \\\
 R2. \\\
 R2. \\\
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown <ds' fs b ds>2. \\\ % Violin
 \stemDown <ds fs a>2. \\\ % Viola
@@ -4163,13 +4160,13 @@ b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\ % Trumpet
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 \stemUp c4 c2\rest \\\ % Cymbal
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown <e' e'>2.~ \\\ % Violin
 \stemDown e'2.~ \\\ % Viola
@@ -4192,13 +4189,13 @@ b'4\rest \stemUp <e, gs b e>-1 <e gs b e>-1 \\\ % Trumpet
 R2. \\\
 c4\rest \stemUp c c \\\ % Snare Drum
 R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R4 \\\
+\staff "1" R4 \\
+\staff "2" R4 \\\
 R2. \\\
 \stemDown <e' e'>2. \\\ % Violin
 \stemDown e'2. \\\ % Viola
@@ -4219,13 +4216,13 @@ R2. \\\
 R2. \\\
 \stemUp c4 c\rest c \\\ % Snare Drum
 \stemUp c4 c2\rest \\\ % Cymbal
+\staff "1" R2. \\
+\staff "2" R2. \\\
+\staff "1" b'4\rest \stemDown b'8[ b'] b,,4\rest \\
+\staff "2" \stemDown b8[ b'] d,,2\rest \\\ % Harp
 R2. \\\
-R2. \\\
-b'4\rest \stemDown b'8[ b'] b,,4\rest \\\ % Harp 1
-\stemDown b8[ b'] d,,2\rest \\\ % Harp 2
-R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemUp e8\<-1\ff[ ds-1] e-1[ gs] \stemDown a[ c] \\\ % Violin
 \stemUp e,8\<-1\ff[ ds-1] e-1[ gs-1] a-![ c\!-!] \\\ % Viola
@@ -4247,13 +4244,13 @@ b'4\rest \stemDown <b, b' b'>2 \\\ % Trumpet
 \clef "treble" R2. \\\
 \stemUp c4 c\rest c \\\ % Snare Drum
 \stemUp c4 c2\rest \\\ % Cymbal
-R2. \\\
-\clef "bass" R2. \\\
-b'4\rest \stemDown b'8[ b'] b,,4\rest \\\ % Harp 1
-\stemDown b8[ b'] d,,2\rest \\\ % Harp 2
+\staff "1" R2. \\
+\staff "2" \clef "bass" R2. \\\
+\staff "1" b'4\rest \stemDown b'8[ b'] b,,4\rest \\
+\staff "2" \stemDown b8[ b'] d,,2\rest \\\ % Harp
 \clef "treble" R2. \\\
-R4 \\\
-\clef "bass" R2. \\\
+\staff "1" R4 \\
+\staff "2" \clef "bass" R2. \\\
 \clef "treble" R2. \\\
 \stemUp b'8-![ as-!] \stemDown b-![ ds-!] e-1[ fs-1] \\\ % Violin
 \stemUp b8-![ as] \stemDown b-1[ ds-1] e-1-![ fs] \\\ % Viola
@@ -4273,13 +4270,13 @@ r4 \tuplet 3/2 { <b b' b'>8 <b b' b'> <b b' b'> } \tuplet 3/2 { <b b' b'>8 <b b'
 R2. \\\
 \stemUp c4 \tuplet 3/2 { c8 c c } \tuplet 3/2 { c8 c c } \\\ % Snare Drum
 \stemUp c4 c\rest c4 \\\ % Cymbal
-R4 \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
+\staff "1" r4 \stemDown b''8[ b'] b,,4\rest \\
+\staff "2" \stemDown b8[ b'] d,,2\rest \\\ % Harp
 R2. \\\
-r4 \stemDown b''8[ b'] b,,4\rest \\\ % Harp 1
-\stemDown b8[ b'] d,,2\rest \\\ % Harp 2
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown gs''8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\ % Violin
 \stemDown gs'8-1[ fs-1] gs-1[ b-1] c-1[ ds-1] \\\ % Viola
@@ -4301,13 +4298,13 @@ s4 b'2\rest \\\
 R2. \\\
 \stemUp c2. \\\ % Snare Drum
 \stemUp c2. \\\ % Cymbal
-R4 \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
-R2. \\\
-R2. \\\
-R2. \\\
-R4 \\\
-R2. \\\
+\staff "1" R4 \\
+\staff "2" R2. \\\
 R2. \\\
 \tuplet 3/2 { e''8\ff[ <ds gs cs>\mf <b e a> } \tuplet 3/2 { <cs fs b>8 <as ds gs> <b e a>] } \tuplet 3/2 { <gs cs fs>8[ <as ds gs> <fs b e>] } \\\ % Violin
 \tuplet 3/2 { e'8\ff[ <es as>\mf <cs fs> } \tuplet 3/2 { <ds gs>8 <c f> <cs fs>] } \tuplet 3/2 { <as ds>8[ <bs es> <gs cs>] } \\\ % Viola
@@ -4327,13 +4324,13 @@ R2. \\\
 \clef "treble" R2. \\\
 R2. \\\
 \stemUp c2.\< \\\ % Cymbal
-R2. \\\
-\clef "bass" R2. \\\
+\staff "1" R2. \\
+\staff "2" \clef "bass" R2. \\\
+\staff "1" \clef "treble" R2. \\
+\staff "2" \clef "bass" R2. \\\
 \clef "treble" R2. \\\
-\clef "bass" R2. \\\
-\clef "treble" R2. \\\
-R2. \\\
-R2. \\\
+\staff "1" R2. \\
+\staff "2" R2. \\\
 R2. \\\
 \stemDown <gs'' cs fs>16[ <e a d> <fs b e> <d g c>] <e a d>[ <cs fs b> <d g c> <b e a>] <cs fs b>[ <a d g> <b e a>\! <g cs fs>\ff] \\\ % Violin
 \stemDown <as' ds>16[ <fs b> <gs cs> <e a>] <fs b>[ <ds gs> <e a> <cs fs>] <ds gs>[ <b e> <cs fs>\! <as ds>\ff] \\\ % Viola
@@ -4353,13 +4350,13 @@ R4\fermata \\\
 R4\fermata \\\
 R2.\fermata \\\
 R2.\fermata \\\
-R2.\fermata \\\
-R2.\fermata \\\
-\stemDown <cs' fs b>2.\fermata\arpeggio \\\ % Harp 1
-\stemDown <e,, b' e b' e>2.\fermata\arpeggio \\\ % Harp 2
+\staff "1" R2.\fermata \\
+\staff "2" R2.\fermata \\\
+\staff "1" \stemDown <cs' fs b>2.\fermata\arpeggio \\
+\staff "2" \stemDown <e,, b' e b' e>2.\fermata\arpeggio \\\ % Harp
 R4\fermata \\\
-R2.\fermata \\\
-R2.\fermata \\\
+\staff "1" R2.\fermata \\
+\staff "2" R2.\fermata \\\
 R2.\fermata \\\
 \stemDown <b' cs e b'>2.\fermata \\\ % Violin
 \stemDown <cs e fs>2.\fermata\< \\\ % Viola
@@ -4379,13 +4376,13 @@ R2.\fermata \bar "|." \\\
 R2.\fermata \bar "|." \\\
 R2.\fermata \bar "|." \\\
 R2.\fermata \bar "|." \\\
+\staff "1" R2.\fermata \bar "|." \\
+\staff "2" R2.\fermata \bar "|." \\\
+\staff "1" R2.\fermata \bar "|." \\
+\staff "2" R2.\fermata \bar "|." \\\
 R2.\fermata \bar "|." \\\
-R2.\fermata \bar "|." \\\
-R2.\fermata \bar "|." \\\
-R2.\fermata \bar "|." \\\
-R2.\fermata \bar "|." \\\
-R2.\fermata \\\
-R2.\fermata \\\
+\staff "1" R2.\fermata \\
+\staff "2" R2.\fermata \\\
 R2.\fermata \bar "|." \\\
 R2.\fermata \bar "|." \\\
 R2.\fermata \bar "|." \\\
