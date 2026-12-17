@@ -34,7 +34,7 @@ function stringToNumber(x: string): number {
 
 读这篇文章不需要学过逻辑或 Lean。需要的是写过带类型的程序：知道函数类型、泛型、联合类型，最好见过 `match`/`switch`。文中 Lean 代码都可以直接粘进 Lean 4，不依赖 Mathlib；不熟悉语法也没关系，每段后面都有一句白话翻译。
 
-本文不做三件事：不证明柯里–霍华德同构的元定理（那需要一整套类型论），不讲范畴论或同伦类型论，也不评价任何具体的 AI 数学成果。它只想把"为什么类型检查器能检查证明"讲到能亲手比划的程度。
+本文不做三件事：不证明柯里–霍华德同构的元定理（那需要一整套类型论），不系统讲范畴论或同伦类型论（只在柯里化一节后附了一小节面向范畴论读者的图，不读不影响主线），也不评价任何具体的 AI 数学成果。它只想把"为什么类型检查器能检查证明"讲到能亲手比划的程度。
 
 ---
 
@@ -203,6 +203,20 @@ example {P Q R : Prop} :
 名字里的柯里，就是柯里化的柯里。这不是巧合。Curry 在 1934 年研究**组合子逻辑**——一种把函数和函数应用本身当作公理对象的体系，比 lambda 演算更早——时，已经注意到自己那套类型规则，和希尔伯特为蕴含写的公理系统逐条对得上。[^history] 1969 年，Howard 在一份未发表的手稿里把对应关系从蕴含推广到了完整的证明系统（合取、析取、量词都算进去），也就是本文前面那张表的内容。同一时期，de Bruijn 为了检查数学证明写了 Automath，Lambek 从范畴论那侧发现**笛卡尔闭范畴**的内部语言恰好就是带积和指数的类型论——两条完全不同的路，走到了同一个地方。后来人们把这条对应叫作 Curry–Howard 同构，有时也把 de Bruijn 和 Lambek 加进名字。
 
 [^history]: Howard 的稿子 *The formulae-as-types notion of construction* 写于 1969 年，1980 年才收进献给 Curry 的文集。Curry 1934 年的文章是 *Functionality in combinatory logic*。Wadler 2015 年的综述 *Propositions as types* 把这几个独立发现讲得很清楚，本文的历史段落主要依据它。
+
+### 给学过范畴论的读者：两张交换图
+
+知道"笛卡尔闭范畴"这个词的话，上面的柯里化可以压缩成两行。类型论与范畴论的对应是：函数类型 $A 	o B$ 是内部 Hom，$A \times B$ 是积，$\mathrm{Hom}(A,B)$ 是外部 Hom；一个笛卡尔闭范畴就是"有有限积，且每个 $B$ 都有指数对象 $C^B$"的范畴。对应到 Lean：`Type` 那一侧是笛卡尔闭范畴（`∧`/`×` 是积，`→` 是指数），`Prop` 那一侧则退化为只有一个态射的偏序结构——Heyting 代数，也是笛卡尔闭的。
+
+![](/images/machine-prove/ch-category.svg)
+
+左图是积的泛性质：对任意 $X$，给一对态射 $f : X \to A$、$g : X \to B$，有唯一的 $\langle f,g\rangle : X \to A \times B$ 使两条投影的三角形都交换。Lean 里的序对构造 `⟨p, q⟩` 和 `h.1` / `h.2` 读的就是这两条投影；`P ∧ Q` 的引入与两个消去规则同理。
+
+右图是指数对象的定义：对每个 $f : A \times B \to C$，存在唯一的 $\bar f : A \to C^B$ 使 $f = \mathrm{ev} \circ (\bar f \times \mathrm{id}_B)$。把 $\bar f$ 叫 `curry f`，方向反过来叫 `uncurry`，就得到
+
+$$\mathrm{Hom}(A \times B, C) \;\cong\; \mathrm{Hom}(A, C^B),$$
+
+这是关于 $A$ 的自然同构。Lean 里的 `curryPair` 是 $\bar f$ 那一侧的项，`uncurryPair` 是逆映射；而 §"柯里化"里那个等价 `(P ∧ Q → R) ↔ (P → Q → R)`，就是这条同构在 `Prop` 里的形状。lambda 抽象对应 curry，函数应用对应 $\mathrm{ev}$；$\beta$ 归约 `(fun x => e) a ↦ e[x:=a]` 恰好是交换图的三角形等式，而 $\eta$ 对应的是 $\overline{\mathrm{ev}} = \mathrm{id}$。用范畴论的话说：**柯里–霍华德同构不是两个系统的巧合，而是同一种闭结构分别在类型、证明、对象与态射里被读了一遍。**
 
 ---
 
