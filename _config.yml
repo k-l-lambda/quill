@@ -9,6 +9,8 @@ description: 'Yet another notebook.'
 keywords:
 author: K.L.
 language: zh-CN
+# Google Analytics (same measurement ID as klblog); Volantis reads google_analytics_key.
+google_analytics_key: G-QKMKPXV7TW
 timezone: 'Asia/Shanghai'
 
 # URL

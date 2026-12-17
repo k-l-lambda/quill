@@ -13,6 +13,10 @@ FP = FontProperties(fname='/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.tt
 INK, BLUE, ORANGE, GREY = '#33363b', '#2f6db5', '#e08a1e', '#8a9198'
 
 fig, (axL, axR) = plt.subplots(1, 2, figsize=(13.2, 4.9))
+# Opaque light background: the blog renders figures over both light and dark
+# page backgrounds, and the dark ink/lines need a light backing to stay legible.
+fig.patch.set_facecolor('#fbfbfc')
+fig.patch.set_edgecolor('none')
 fig.subplots_adjust(left=0.02, right=0.98, top=0.81, bottom=0.11, wspace=0.05)
 
 for ax in (axL, axR):
@@ -78,5 +82,6 @@ axR.text(5.0, 0.25, '$f=\\mathrm{ev}\\circ(\\bar f\\times\\mathrm{id}_B)$',
          ha='center', va='center', fontsize=12, color=GREY, fontproperties=FP)
 
 fig.savefig('/home/camus/work/quill/source/images/machine-prove/ch-category.svg',
-            format='svg', bbox_inches='tight', pad_inches=0.10, transparent=True)
+            format='svg', bbox_inches='tight', pad_inches=0.10, transparent=False,
+            facecolor=fig.get_facecolor())
 print('ok')
