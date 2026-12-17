@@ -180,6 +180,18 @@ def uncurryPair {A B C : Type} (f : A → B → C) : A × B → C :=
 
 `curryPair` 把一个"接受两个参数"的函数变成一个"接受一个参数、返回一个函数"的函数；`uncurryPair` 反过来。它们是互逆的。
 
+在 Haskell 里，这两个函数就叫 `curry` 和 `uncurry`，逐行对照着看会更直观：
+
+```haskell
+curry   :: ((a, b) -> c) -> a -> b -> c
+curry f a b = f (a, b)
+
+uncurry :: (a -> b -> c) -> (a, b) -> c
+uncurry f (a, b) = f a b
+```
+
+`A × B` 就是 Haskell 的 `(a, b)`，`p.1`、`p.2` 是取序对的两个分量，`fun a b =>` 就是 `\a b ->`。`uncurryPair` 也可以写成模式匹配 `fun ⟨a, b⟩ => f a b`，那就和 Haskell 的 `uncurry f (a, b) = f a b` 一模一样了。
+
 现在把 `Type` 换成 `Prop`，把 `×` 换成 `∧`，就得到同一对函数的逻辑版本。`↔` 读作"当且仅当"，它在 Lean 里也是一个类型：要证 `A ↔ B`，就交出一对函数，一个从 `A` 到 `B`，一个从 `B` 到 `A`。
 
 ```lean
