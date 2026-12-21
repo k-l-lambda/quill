@@ -111,9 +111,9 @@ box(0.1, 0.25, 9.7, 1.55,
 
 arrow(2.3, 7.5, 2.3, 6.75, BLUE)
 arrow(7.55, 7.5, 7.55, 6.75, ORANGE)
-arrow(4.55, 3.75, 4.55, 4.3, GREY)
-arrow(7.55, 4.3, 7.55, 5.05, GREY)
-arrow(4.95, 1.85, 4.95, 2.5, GREY)
+arrow(4.55, 5.05, 4.55, 4.3, GREY)
+arrow(7.55, 5.05, 7.55, 4.3, GREY)
+arrow(4.95, 2.5, 4.95, 1.85, GREY)
 
 fig.text(0.50, 0.985, u'拉马努金的 π 机器：模形式负责“为什么”，超几何负责“怎样算”',
          ha='center', va='top', fontsize=13, color=INK, fontproperties=FP)
