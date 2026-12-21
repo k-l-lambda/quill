@@ -50,7 +50,7 @@ arc = FancyArrowPatch(
     arrowstyle='-|>,head_length=9,head_width=5',
     color=GREEN, lw=2.0, zorder=4)
 axL.add_patch(arc)
-axL.text(0.0, 1.38, u'$\\gamma$：绕一圈', fontsize=13.5, color=GREEN,
+axL.text(0.0, 1.38, u'$\\gamma$ 的方向：逆时针', fontsize=13.5, color=GREEN,
          ha='center', va='center', fontproperties=FP)
 
 # dθ 的示意：圆周上的切向箭头（逆时针）
@@ -98,24 +98,24 @@ axR.text(0.5, 0.965, u'配对：$\\int_\\gamma d\\theta$ 测量洞',
 # 第一行：S^1（有洞）
 cy1 = 0.70
 axR.add_patch(Circle((0.13, cy1), 0.095, fill=False, ec=BLUE, lw=2.2))
-# 绿色定向弧
+# 绿色定向弧（逆时针，与左面板一致）
 axR.add_patch(FancyArrowPatch(
-    (0.13 + 0.095 * np.cos(np.deg2rad(125)),
-     cy1 + 0.095 * np.sin(np.deg2rad(125))),
     (0.13 + 0.095 * np.cos(np.deg2rad(55)),
      cy1 + 0.095 * np.sin(np.deg2rad(55))),
-    connectionstyle='arc3,rad=-0.45',
+    (0.13 + 0.095 * np.cos(np.deg2rad(125)),
+     cy1 + 0.095 * np.sin(np.deg2rad(125))),
+    connectionstyle='arc3,rad=0.45',
     arrowstyle='-|>', mutation_scale=7,
     color=GREEN, lw=1.5))
-# 橙色切向箭头
+# 橙色切向箭头（在圆的最右点，沿逆时针切向向上）
 axR.add_patch(FancyArrowPatch(
-    (0.13 + 0.055, cy1), (0.13 + 0.135, cy1),
+    (0.13 + 0.095, cy1 - 0.035), (0.13 + 0.095, cy1 + 0.045),
     arrowstyle='-|>', mutation_scale=8, color=ORANGE, lw=1.4))
 axR.text(0.13, cy1 - 0.155, u'$S^1$（有洞）', fontsize=10.0, color=BLUE,
          ha='center', va='top', fontproperties=FP)
 
 axR.text(0.28, cy1 + 0.055,
-         u'$\\gamma$ 不围出圆盘，不是边界',
+         u'$\\gamma$ 不围出圆盘，不是边缘',
          fontsize=11.0, color=INK, ha='left', va='center',
          fontproperties=FP)
 axR.text(0.28, cy1 - 0.075,
@@ -138,14 +138,14 @@ tt = np.linspace(0, 2 * np.pi, 200)
 axR.plot(0.13 + 0.055 * np.cos(tt), cy2 + 0.055 * np.sin(tt),
          color=GREEN, lw=1.5)
 axR.add_patch(FancyArrowPatch(
-    (0.13 + 0.055 * np.cos(0.25), cy2 + 0.055 * np.sin(0.25)),
     (0.13 + 0.055 * np.cos(0.0), cy2 + 0.055 * np.sin(0.0)),
+    (0.13 + 0.055 * np.cos(0.25), cy2 + 0.055 * np.sin(0.25)),
     arrowstyle='-|>', mutation_scale=7, color=GREEN, lw=1.5))
 axR.text(0.13, cy2 - 0.155, u'$D^2$（无洞）', fontsize=10.0, color=BLUE,
          ha='center', va='top', fontproperties=FP)
 
 axR.text(0.28, cy2 + 0.055,
-         u'$\\gamma$ 围出圆盘，是边界',
+         u'$\\gamma$ 围出圆盘，是边缘',
          fontsize=11.0, color=INK, ha='left', va='center',
          fontproperties=FP)
 axR.text(0.28, cy2 - 0.075,
