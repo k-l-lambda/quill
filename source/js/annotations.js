@@ -444,6 +444,33 @@
     if (pickButton) pickButton.style.display = 'none';
   }
 
+  // Phones and tablets draw their own selection controls (Copy, Select all, …)
+  // right above the selected text, where the pick button would sit on desktop.
+  function coarsePointer() {
+    if (!window.matchMedia) return 'ontouchstart' in window;
+    return window.matchMedia('(pointer: coarse)').matches ||
+      (window.matchMedia('(hover: none)').matches && navigator.maxTouchPoints > 0);
+  }
+
+  function placePick(r) {
+    const w = pickButton.offsetWidth;
+    const h = pickButton.offsetHeight;
+    const vw = document.documentElement.clientWidth || window.innerWidth;
+    let left, top;
+    if (coarsePointer()) {
+      // Below the selection, centred between the drag handles at its ends and
+      // far enough down to clear them, but still inside the visible viewport.
+      left = r.left + (r.width - w) / 2;
+      top = Math.min(r.bottom + 24, window.scrollY + window.innerHeight - h - 8);
+    } else {
+      left = r.right - w / 2;
+      top = r.top - h - 8;
+    }
+    left = Math.max(8, Math.min(left, vw - w - 8));
+    pickButton.style.left = (left + window.scrollX) + 'px';
+    pickButton.style.top = (top + window.scrollY) + 'px';
+  }
+
   function onSelectionEnd() {
     setTimeout(() => {
       if (popover && popover.contains(document.activeElement)) return;
@@ -463,10 +490,8 @@
         });
         document.body.appendChild(pickButton);
       }
-      const r = quote.rect;
       pickButton.style.display = 'block';
-      pickButton.style.left = (r.right + window.scrollX - pickButton.offsetWidth / 2) + 'px';
-      pickButton.style.top = (r.top + window.scrollY - pickButton.offsetHeight - 8) + 'px';
+      placePick(quote.rect);
     }, 0);
   }
 
