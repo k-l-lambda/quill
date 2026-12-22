@@ -42,13 +42,13 @@ def chud(kmax):
     for k in range(kmax):
         s += (-1)**k*factorial(6*k)*(13591409+545140134*k)/(
             factorial(3*k)*factorial(k)**3*mpf(640320)**(3*k+mpf(3)/2))
-        out.append(min(55.0, float(-mp.log10(abs(1/pi - 12*s)))))
+        out.append(min(58.0, float(-mp.log10(abs(1/pi - 12*s)))))
     return out
 
 R = ram(6); C = chud(6)
 for a, b in zip(R, R[1:]):
     assert 7.5 < b - a < 9.0, (a, b)
-assert all(c == 55.0 or c > 13 for c in C[1:3])
+assert all(c == 58.0 or c > 13 for c in C[1:3])
 
 fig = plt.figure(figsize=(13.2, 5.6))
 
@@ -57,12 +57,13 @@ ks = np.arange(len(R))
 ax.plot(ks, R, 'o-', color=BLUE, lw=2.0, ms=6, label=u'拉马努金 $396^{4}$ 公式')
 ax.plot(ks[:4], C[:4], 's--', color=ORANGE, lw=2.0, ms=6, label='Chudnovsky')
 for k, v in zip(ks[:5], R[:5]):
-    ax.annotate(u'%d 位' % round(v), (k, v), textcoords='offset points',
+    lab = u'%.1f' % v if abs(v - round(v)) > 0.05 else u'%d' % round(v)
+    ax.annotate(lab, (k, v), textcoords='offset points',
                 xytext=(4, 6), fontsize=9, color=BLUE, fontproperties=FP)
 ax.set_xlabel(u'$k$（$S_k$ 为从第 $0$ 项加到第 $k$ 项）', fontsize=11, color=INK, fontproperties=FP)
-ax.set_ylabel(u'正确的小数位数 $-\\log_{10}|1/\\pi-\\frac{2\\sqrt{2}}{9801}S_k|$', fontsize=10, color=INK, fontproperties=FP)
+ax.set_ylabel(u'误差的负对数 $-\\log_{10}|1/\\pi-\\frac{2\\sqrt{2}}{9801}S_k|$', fontsize=10, color=INK, fontproperties=FP)
 ax.set_title(u'每多一项，误差乘以 $1/99^{4}$（约 8 位）', fontsize=12, color=INK, fontproperties=FP)
-ax.set_xticks(ks); ax.set_ylim(0, 52)
+ax.set_xticks(ks); ax.set_ylim(0, 60)
 ax.grid(True, color='#e3e7ec', lw=0.8)
 leg = ax.legend(prop=FontProperties(fname=FONT_PATH, size=10), frameon=False, loc='upper left')
 for sp in ['top', 'right']:
