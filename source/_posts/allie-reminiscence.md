@@ -61,22 +61,23 @@ date: 2026-12-10 11:28:16
 [instrument-harp "Harp" "Harp"]
 [instrument-strings "Strings" "Str."]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" \stemUp e,8 ^\markup "Introduction" b'8 g'8 e'8 d8 fs,8 e8 c'8 \chords "Em" \\\
-\key e \minor \numericTimeSignature \time 4/4 \clef "bass" r1 | % 1
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" \stemUp e,8 \chords "Em" ^\markup "Introduction — E-centered linear descent" b'8 g'8 e'8 d8 fs,8 e8 c'8 \\\
+\key e \minor \numericTimeSignature \time 4/4 \clef "treble" r1 | % 1
 
-\stemUp b'8 d,8 c8 a'8 g8 b,8 a8 fs'8 \chords "Bm7" \\\
+\stemUp b'8 \chords "Bm7" d,8 c8 a'8 g8 b,8 a8 fs'8 \\\
 r1 | % 2
 
-\stemUp e8 g,8 fs8 d'8 c8 e,8 ef8 b'8 \\\
-\stemDown e,,2~ e4~ e8~ e16 r16 | % 3
+\clef "bass" \stemUp e8 g,8 fs8 d'8 c8 e,8 ds8 b'8 \\
+\stemDown e,,1 \\\
+\stemUp r2 r4 r8 <a'' fs'>8~ | % 3
 
-\stemUp b8 fs'8 b8 fs'2~ fs8 \chords "B7" \\\
+\clef "treble" \chords "B7" b8 fs'8 b8 fs'8~ fs2 \\\
 \stemUp <a'' fs'>1 | % 4
 ```
 
-第 1 小节只有竖琴，右手是 E–B–G–E 四个音，左手接 D–F♯–E–C。它不是一条旋律，而是一条从 E 出发、绕开主音又回到 E 的线。第 2 小节换成 Bm7（B–D–F♯–A），第 3 小节是一串半音与经过音（E–G–F♯–D–C–E–E♭–B），第 4 小节落到 B7（B–D♯–F♯–A）。四个小节只做了一件事：把 E 说清楚，然后用地属和弦把门推开。
+第 1 小节只有竖琴，右手是 E–B–G–E 四个音，左手接 D–F♯–E–C。它不是一条旋律，而是一条从 E 出发、绕开主音又回到 E 的线。第 2 小节换成 Bm7（B–D–F♯–A），第 3 小节是一串半音与经过音（E–G–F♯–D–C–E–D♯–B），第 4 小节落到 B7（B–D♯–F♯–A）。四个小节只做了一件事：把 E 说清楚，然后用地属和弦把门推开。
 
-配器上，引子只有竖琴，弦乐直到第 3 小节才在低音上进来，持续一个 E。这是最节省的开头：先给音型，再给和声的底。第 4 小节的 B7 由竖琴的 B–F♯、颤音琴的 D♯ 与弦乐的 F♯–A 一起构成；这是全曲第一次、也是唯一一次干净的属到主解决——第 5 小节回到 Em，后面的属和弦都不再落地。
+配器上，引子只有竖琴；竖琴的低音 E 在第 3 小节持续整小节，弦乐则到第 3 小节最后一个八分音符才进来，把 F♯–A 一直保持到第 4 小节。这是最节省的开头：先给音型，再给和声的底。第 4 小节的 B7 由竖琴的 B–F♯、颤音琴的 D♯ 与弦乐的 F♯–A 一起构成；这是全曲第一次、也是唯一一次干净的属到主解决——第 5 小节回到 Em，后面的属和弦都不再落地。
 
 ## 三、A（m. 5–12）：钢琴上的下行小三度对
 
@@ -85,30 +86,30 @@ r1 | % 2
 [staves "{pr-pl}"]
 [instrument-pr-pl "Piano" "Pno."]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" \stemUp <e b' g' b>2 \chords "Em" a'4 g4 \\
-\staff "2" \clef "bass" r1 | % 5
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" <g'' b>2 \chords "Em" ^\markup "A — descending minor-pair sequence" a4 g4 \\
+\staff "2" \clef "treble" <e b'>1 | % 5
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <a' d fs>2~ \chords "Bm7" <a d fs>4 r8 fs'16 g16 \\
-\staff "2" \stemDown b2~ b4~ b8 r8 | % 6
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <a' d fs>2. \chords "Bm7" r8 fs'16 g16 \\
+\staff "2" b1 | % 6
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <d a' d f a>2 \chords "Dm" g'4 f4 \\
-\staff "2" r1 | % 7
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <d' f a>2 \chords "Dm" g4 f4 \\
+\staff "2" <d a'>1 | % 7
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <e a c e>2~ \chords "Am" <e a c e>4~ <e a c e>8 e'16 fs16~ \\
-\staff "2" \stemDown a2~ a4~ a8 r8 | % 8
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <e a c e>2. \chords "Am" r8 e'16 fs16 \\
+\staff "2" \clef "bass" a1 | % 8
 ```
 
-第 5 小节钢琴进来，右手是 Em（E–G–B），顶音 B–A–G 就是主题；左手空着。第 6 小节 Bm7，第 7 小节 Dm，第 8 小节 Am。四个和弦的根音是 E–B–D–A：先是 E 与它的五度 B，再是 D 与它的五度 A。两对之间整体下移一个大二度，听起来像同一个细胞被挪低了一格。
+第 5 小节钢琴进来，右手是 G–B 的双音（Em 的三音与五音），根音 E 与五度 B 由左手保持整小节；顶音 B–A–G 就是主题。第 6 小节 Bm7，第 7 小节 Dm，第 8 小节 Am。四个和弦的根音是 E–B–D–A：先是 E 与它的五度 B，再是 D 与它的五度 A。两对之间整体下移一个大二度，听起来像同一个细胞被挪低了一格。
 
 ```lyl.play
 [title "m. 9-12"]
 [staves "{pr-pl}"]
 [instrument-pr-pl "Piano" "Pno."]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" \stemUp <g' ef' fs g>2~ \chords "Cm" <g ef' fs g>8 f'4 ef8~ \\
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" <g' ef' g>2~ \chords "Cm" <g ef' g>8 f'4 ef8 \\
 \staff "2" \clef "bass" \stemDown <c, g' c>1 | % 9
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <g' d' ef g>2~ \chords "Gm/Bb" <g d' ef g>8 ef'8 ef8 f8 \\
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <g' d' g>2~ \chords "Gm/Bb" <g d' g>8 ef'8 ef8 f8 \\
 \staff "2" \stemDown <bf, g'>1 | % 10
 
 \staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <g' c g'>2~ \chords "Am7" <g c g'>8 f'8 f8 c8 \\
@@ -134,20 +135,24 @@ A 段没有终止。第 12 小节的 Dsus4 停在属准备上，既没有解决�
 [instrument-vib "Vibraphone" "Vib."]
 [instrument-harp "Harp" "Harp"]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \ottava #1 \clef "treble" \stemUp b'''2 \chords "Em" a4 g4 \\\
-\key e \minor \numericTimeSignature \time 4/4 \clef "treble" \stemUp <e, b''>8 b'8 fs'8 g8 e8 b4~ b8 | % 13
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" b''2 \chords "Em" ^\markup "A′ — recomposed return" a4 g4 \\\
+\key e \minor \numericTimeSignature \time 4/4 \clef "treble" \stemUp e'4 e4 e4 e8 b8 \\
+\stemDown e,8 b'8 fs'8 g8 e8 b4. | % 13
 
-\ottava #1 \stemUp fs''2~ \chords "Bm7" fs4 r8 fs16 g16 \\\
-b,8 a'8 e'8 fs8 d8 a4~ a8 | % 14
+fs'2. \chords "Bm7" r8 fs16 g16 \\\
+\stemUp d'4 d4 d4 d4 \\
+\stemDown b,8 a'8 e'8 fs8 d8 a4. | % 14
 
-\ottava #1 \stemUp a'''2 \chords "Dm" g4 f4 \\\
-d,8 a'8 e'8 f8 d8 <a a'>4 a'8 | % 15
+a''2 \chords "Dm" g4 f4 \\\
+\stemUp d'4 d4 d4 d8 a8 \\
+\stemDown d,8 a'8 e'8 f8 d8 a4. | % 15
 
-\ottava #1 \stemUp e''2~ \chords "Am" e4~ e8 e16 fs16 \\\
-a,8 <e' a'>8 b'8 c8 a8 e4~ e8 | % 16
+e'2. \chords "Am" r8 e16 fs16 \\\
+\stemUp c'8 a8 c8 a8 c8 a8 c4 \\
+\stemDown a,8 e'8 b'8 c8 a8 e4. | % 16
 ```
 
-第 13 小节，旋律原样回来，但换成了颤音琴：B–A–G，与第 5 小节钢琴顶音的 B–A–G 是同一串。钢琴退场，竖琴接手伴奏，在下面走一条 E–B–F♯–G–E–B 的对位。和声仍是 Em–Bm7–Dm–Am，与 A 段前四小节一一对应。
+第 13 小节，旋律原样回来，但换成了颤音琴：B–A–G，与第 5 小节钢琴顶音的 B–A–G 是同一串。钢琴退场，竖琴接手伴奏：上层是反复的伴奏音，下层走一条 E–B–F♯–G–E–B 的对位。和声仍是 Em–Bm7–Dm–Am，与 A 段前四小节一一对应。
 
 这是全曲第一次真正的音色变化：同一段材料，从“钢琴的和弦”变成“颤音琴的旋律＋竖琴的分解”。按 OMT 的说法，这不是配器的加厚，而是把旋律从和弦里抽出来、交给另一件乐器（transcription from piano 一章所说的“把钢琴效果翻译成乐器效果”）；它同时也是一次“音色终止”（timbral cadence）——A 段在 Dsus4 上悬着，A′ 段用新的音色把它接住，段落的边界因此不是靠终止式，而是靠音色划出来的。
 
@@ -157,17 +162,20 @@ a,8 <e' a'>8 b'8 c8 a8 e4~ e8 | % 16
 [instrument-vib "Vibraphone" "Vib."]
 [instrument-harp "Harp" "Harp"]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \ottava #1 \clef "treble" \stemUp g'''2~ \chords "Cm" g8 f4 ef8 \\\
-\key e \minor \numericTimeSignature \time 4/4 \clef "treble" r32 c,16~ c32 g'8 f'8 g8 ef8 c4~ c8 | % 17
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" g''2~ \chords "Cm" g8 f4 ef8 \\\
+\key e \minor \numericTimeSignature \time 4/4 \clef "treble" \stemUp c'4 c4 c4 c4 \\
+\stemDown c,8 g'8 f'8 g8 ef8 c4. | % 17
 
-\ottava #1 \stemUp g'''2~ \chords "Cm7/Bb" g8 ef8 ef8 f8 \\\
-bf,8 g'8 f'8 g8 ef8 c4~ c8 | % 18
+g''2~ \chords "Cm7/Bb" g8 ef4 f8 \\\
+\stemUp c'4 c4 c4 c4 \\
+\stemDown bf,8 g'8 f'8 g8 ef8 c4. | % 18
 
-\ottava #1 \stemUp g'''2~ \chords "A7" g8 g8 g8 fs8 \\\
-a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
+g''2~ \chords "A7" g8 g8 g8 fs8 \\\
+\stemUp cs'1 \\
+\stemDown a,8 g'8 e'8 g8 cs,8 a4. | % 19
 
-\ottava #1 \stemUp a'''1 \chords "D7" \\\
-<d, d''>8 c'16~ c32 fs8 a8 d,32 d,2 | % 20
+a''1 \chords "D7" \\\
+d,8 c'8 fs8 a8 d,2 | % 20
 ```
 
 第 17–18 小节是 Cm 与 Cm7/Bb：和声离开了 E 小调的自然音阶，E♭ 与 B♭ 一起出现，把 C 小调的色彩带进来。第 19 小节的 A7（A–C♯–E–G）是第一次出现 C♯；第 20 小节的 D7（D–F♯–A–C）把它推进一步。A7–D7–G 是一条副属和弦链：A7 是 V7/V，D7 是 V7，目标不是 E，而是 G。A′ 段因此不是“回到开头”，而是“从开头出发，拐向另一个调”。
@@ -181,37 +189,37 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 [staves "{pr-pl}"]
 [instrument-pr-pl "Piano" "Pno."]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" \stemUp <a' b g' b>4 \chords "G" g,8 a8 b8 <b' b'>8 <d, b' d b'>8 <a' a'>8~ \\
-\staff "2" \clef "bass" \stemDown g,8 d'2~ d4 b'8 | % 21
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" <b' g' b>2~ \chords "G" ^\markup "B — G-major I–vi–IV–V–I" <b g' b>8 <b b'>8 <b d b'>8 <a a'>8 \\
+\staff "2" \clef "bass" g,8 d'8 g8 a8 b4 d8 b8 | % 21
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <c' e a c>4 \chords "Em" <b b'>8 g,8 b8 <b' b'>8 <e, b' b'>8 <a a'>8~ \\
-\staff "2" \stemDown e,,8 b'2 g'4 b8 | % 22
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <c' e c'>4 \chords "Em" <b b'>4~ <b b'>8 <b b'>8 <b b'>8 <a a'>8 \\
+\staff "2" e,,8 b'8 e8 g8 b8 g8 e'8 b8 | % 22
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <e g c a' c>8 \chords "C" g,8 <b' b'>8 e,4 e8 <c a' a'>8 <g g' g'>8 \\
-\staff "2" \stemDown c,,8 g'8 c8 e8 g8 e4~ e8 | % 23
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <g' c c'>4 \chords "C" <b b'>2 <a a'>8 <g g'>8 \\
+\staff "2" c,,8 g'8 c8 <e e'>8 g8 <e e'>8 c'8 g8 | % 23
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <d, d' a' d>8 \chords "D7" <a a'>8 c''8 <g, g'>8 <fs' d'>8 fs,8 <a a'>8 <d d' fs>8 \\
-\staff "2" \stemDown d,,4 d'4 d2 | % 24
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <d a' d>4 \chords "D7" c'8 g8 <fs d'>4 a8 <d fs>8 \\
+\staff "2" <d,, d'>8 <a' a'>8 d8 g8 d8 fs8 a8 d8 | % 24
 ```
 
-第 21 小节落到 G 大三，B 段开始。和声是熟悉的 I–vi–IV–V–I：G（21）–Em（22）–C（23）–D7（24）–G（25）。旋律不再下行，而是在 G–B–D 之间绕着走；左手从 G 的低八度开始，一小节一个根音。这是全曲第一次出现完整的、不依赖 E 的调性。
+第 21 小节落到 G 大三，B 段开始。和声是熟悉的 I–vi–IV–V–I：G（21）–Em（22）–C（23）–D7（24）–G（25）。旋律不再下行，而是在 G–B–D 之间绕着走；左手从 G 的低八度开始，用八分音符的分解音型铺满每小节。这是全曲第一次出现完整的、不依赖 E 的调性。
 
 ```lyl.play
 [title "m. 25-28"]
 [staves "{pr-pl}"]
 [instrument-pr-pl "Piano" "Pno."]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" \stemUp <b' d g b>4~ \chords "G" <b d g b>8 b,8 d8 <b b' b'>8 <b' b'>8 <a a'>8 \\
-\staff "2" \clef "bass" \stemDown <g, g'>8 d'8 g2 g'8 d8 | % 25
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" <b' d g b>2~ \chords "G" <b d g b>8 <b b'>8 <b b'>8 <a a'>8 \\
+\staff "2" \clef "bass" <g, g'>8 d'8 g8 b8 d8 b8 g'8 d8 | % 25
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <c' e c'>4 \chords "Em" <b b'>2 <e, a a'>8~ <g g'>8 \\
-\staff "2" \stemDown <e,, e'>8 b'8 e8 g8 <e b'>8 g4 b8 | % 26
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <c' e c'>4 \chords "Em" <b b'>2 <a a'>8 <g g'>8 \\
+\staff "2" <e,, e'>8 b'8 e8 g8 <e b'>8 g8 e'8 b8 | % 26
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <e d' fs a d>2~ \chords "Bm7" <e d' fs a d>8 cs4~ cs8 \\
-\staff "2" \stemDown b,,4 <d' b'>4 b'8 fs8 d8 b'8~ | % 27
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <d' fs a d>2 \chords "Bm7" ^\markup "B expansion — iii prolongation" b8 cs,4. \\
+\staff "2" b,,8 b'8 <d b'>8 fs8 b8 fs8 d8 b'8 | % 27
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp r2 r8 <fs fs'>8 <fs fs'>8 <g g'>8 \\
-\staff "2" \stemDown b8 b,8 d8 fs8 <b, b'>8 fs'8 d8 fs8 | % 28
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <d' fs>4 \chords "Bm7" b4 r8 <fs' fs'>8 <fs fs'>8 <g g'>8 \\
+\staff "2" b8 b,8 d8 fs8 <b, b'>8 fs'8 d8 fs8 | % 28
 ```
 
 第 25–30 小节是 B 段的第二乐句，也是全曲最长的一次扩展。它从 G 重新开始（25），经过 Em（26）、Bm7（27–28）、C（29）、G（30），然后把 A9（31）与 D7sus4（32）插进来，再回到 G（33–34）。第一乐句是五小节的 I–vi–IV–V–I；第二乐句把这五个功能拉长成十小节，中间用 Bm7 的持续（iii）把属功能的到来推迟。
@@ -221,26 +229,26 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 [staves "{pr-pl}"]
 [instrument-pr-pl "Piano" "Pno."]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" \stemUp <fs' fs'>8 \chords "C" <e e'>8 <e e'>4~ <e e'>8 e'8 <e, e'>8 <fs fs'>8 \\
-\staff "2" \clef "bass" \stemDown <c,, b''>8 g'8 c8 e8 g8 c,8 c'8 g8 | % 29
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \staff "1" \clef "treble" <fs' fs'>8 \chords "C" <e e'>8 <e e'>4~ <e e'>8 e'8 <e, e'>8 <fs fs'>8 \\
+\staff "2" \clef "bass" c,,8 g'8 c8 e8 g8 c,8 c'8 g8 | % 29
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <e' e'>8 \chords "G" <d d'>8 <g,, b g' g'>8 d'8 d'8 b,8 <g'' b>8 <a, a'>8 \\
-\staff "2" \stemDown g,8 d'4 b'8 d4 g4 | % 30
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <e' e'>8 \chords "G" <d d'>8 <g, g'>8 d8 d'4 <g b>8 <a, a'>8 \\
+\staff "2" g,8 d'8 <g b>8 b8 d8 b8 g'4 | % 30
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <cs' g' b>8 \chords "A9" <e, fs'>8 <b a'>8 e'8 e,4 e'8 g8 <a,, e'>32~ \\
-\staff "2" \stemDown a,8 g'4 cs2~ cs8 c32~ | % 31
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <cs' g' b>8 \chords "A9" <e, fs'>8 a8 e'8 e,4 e'8 g8 \\
+\staff "2" a,8 g'8 b8 cs8~ cs2 | % 31
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <a e' g b c b'>8 \chords "D7sus4" d'8 c4 <e, a c a'>4~ <e a c a'>8 g'8 \\
-\staff "2" \stemDown c8 g4~ g8 <d c'>2 | % 32
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <g' b c b'>8 \chords "D7sus4" d'8 c4 <a c a'>4. g'8 \\
+\staff "2" <a c e>8 g4. <d c' e>2 | % 32
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <g d' g b d g>8 \chords "G" d8 <b' d'>8 b8 <g g' b g'>8 b8 <g d' b' d g>4~ \\
-\staff "2" \stemDown g,4~ g'2~ g4 | % 33
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <g' b d g>4 \chords "G" d'4 <g, b g'>4 <b d g>4 \\
+\staff "2" <g, g'>8 d'8 <g b>8 b8 g8 b8 <g d'>4 | % 33
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <g d'' g b d>8 \chords "G" d8 <b' b' g' b>8 b''8 <g,, g' b g'>8 <b e''>8 <d d' g'>8 a'''8~ \\
-\staff "2" \stemDown g,4~ g8 b'2~ b8 | % 34
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <d' g b d>4 \chords "G" <b g' b>8 b'8 <g, b g'>8 e''8 d,4 \\
+\staff "2" <g, g'>8 d'8 b'8 b8 g8 b8 d4 | % 34
 ```
 
-第 31 小节的 A9（A–C♯–E–G–B）是 V9/V，明确地把 D 临时主音化；第 32 小节的 D7sus4（D–G–A–C）是属七挂四，把解决再推迟一小节。第 33–34 小节回到 G，但右手仍在 G 的和弦上叠着 A、B、D，主和弦没有收干净。这里的织体也最厚：钢琴的左手从低音 G 铺到高音 G，右手在五声部之间反复，弦乐在低音上持续 G。转写谱中，这是全曲音响最满的两小节。
+第 31 小节的 A9（A–C♯–E–G–B）是 V9/V，明确地把 D 临时主音化；第 32 小节的 D7sus4（D–G–A–C）是属七挂四，把解决再推迟一小节。第 33–34 小节回到 G，但右手仍在 G 的和弦上反复，第 34 小节又加进 E，弦乐则在低音 G 上叠出 A，主和弦没有收干净。这里的织体也最厚：钢琴的左手从低音 G 铺到高八度的 G，右手在几个和弦之间来回，弦乐在低音上持续 G。转写谱中，这是全曲音响最满的两小节。
 
 ## 六、尾声（m. 35–41）：开头的线回来，属和弦不走
 
@@ -250,16 +258,16 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 [instrument-harp "Harp" "Harp"]
 [instrument-pr-pl "Piano" "Pno."]
 
-\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" \stemUp e,8 b'8 g'8 e'8 d8 fs,8 e8 c'8 \chords "Em" \\\
-\key e \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \stemUp <b'' a'>4~ <b a'>8 r2 r8 \\
+\key e \minor \numericTimeSignature \time 4/4 \tempo 4=80 \clef "treble" \stemUp e,8 b'8 g'8 e'8 d8 fs,8 e8 c'8 \\\
+\key e \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" b''4. \chords "Em" ^\markup "Coda — opening figure returns" r8 r2 \\
 \staff "2" \clef "bass" r1 | % 35
 
-\stemUp b'8 d,8 c8 a'8 g8 b,8 a8 fs'8 \chords "Bm7" \\\
+\stemUp b'8 \chords "Bm7" d,8 c8 a'8 g8 b,8 a8 fs'8 \\\
 \staff "1" \key e \minor \numericTimeSignature \time 4/4 r1 \\
 \staff "2" r1 | % 36
 ```
 
-第 35 小节，引子的音型原样回来，仍由竖琴奏出；钢琴在高音上留着一个 B–A 的持续，像一声没有说完的话。第 36 小节仍是 Bm7，弦乐在低音补一个 B–E–B。到这里，音乐已经回到了开头的材料，但没有回到开头的和声：第 37 小节起，E 持续音出现，上方是开头的音型；到第 39 小节之后，B7 的碎片才叠上来。
+第 35 小节，引子的音型原样回来，仍由竖琴奏出；钢琴在高音上留下一个长长的 B（附点四分音符），像一声没有说完的话。第 36 小节仍是 Bm7，弦乐在低音补一个 B–E–B。到这里，音乐已经回到了开头的材料，但没有回到开头的和声：第 37 小节起，E 持续音出现，上方是开头的音型；到第 39 小节之后，B7 的碎片才叠上来。
 
 ```lyl.play
 [title "m. 37-41"]
@@ -272,20 +280,21 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 \clef "bass" \stemUp e,,,1~ | % 37
 
 \staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp e'16 \chords "Em" g,16 fs16 d'16 c16 e,16 d16 b'16 a16 c,16 b16 g'16 fs16 a,16 g16 e'16 \\
-\staff "2" \stemDown e,,1~ \\\
+\staff "2" e,,1 \\\
 \stemUp e,,,1 | % 38
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp ef2~ ef8 <e, fs ef'>4 ef'8 \\
-\staff "2" \stemDown <e,, e' fs a>2~ <e e' fs a>4~ <e e' fs a>8 a'8 \\\
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 ds2~ ds8 ds4 ds8 \\
+\staff "2" \stemDown <e,, e' fs a>2~ <e e' fs a>8 <e' fs>4 a8 \\\
 \stemUp e,,2~ e8 <e b' a'>4 <e b' e fs>8 | % 39
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp ef2 <fs a ef'>8 <fs a ef'>8 <fs a ef'>4 \\
-\staff "2" \stemDown <e, fs>2~ <e fs>8 fs'4~ fs8 \\\
-\stemUp <e,, b' a'>2~ <e b' a'>32 <e b' e>16 <e b' e>32 <e b' e>16 <e b' e>4~ <e b' e>16 | % 40
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 ds2 <fs a ds>16 <fs a ds>16 <fs a ds>16 <fs a ds>16~ <fs a ds>4 \\
+\staff "2" \stemDown <e, fs>2 r2 \\\
+\stemUp <e,, b' a'>2 <e b' e>16 <e b' e>16 <e b' e>16 <e b' e>16~ <e b' e>4 | % 40
 
-\staff "1" \key e \minor \numericTimeSignature \time 4/4 \stemUp <ef' fs>8 \chords "B7/E" <a, ef' fs>8 <ef' fs>2~ <ef fs>4 \\
-\staff "2" \stemDown a'8 a8 a2~ a4 \\\
-\stemUp <e,,, e' b' e a'' ef'>16 <e' b' e a'' ef'>16 <e b' e a'' ef'>16 <e, e' b' e a'' ef'>16 e'4~ e32 <e, e' b' e>16 <e e' e'>32 e'4~ e8 | % 41
+\staff "1" \key e \minor \numericTimeSignature \time 4/4 <a' ds fs>16 \chords "B7/E" <a ds fs>16 <a ds fs>16 <a ds fs>16~ <a ds fs>2. \\
+\staff "2" r1 \\\
+\stemUp <a'' ds>16 <a ds>16 <a ds>16 <a ds>16~ <a ds>4 r2 \\
+\stemDown <e,,, e' b' e>16 <e' b' e>16 <e b' e>16 <e, e' b' e>16~ <e e' b' e>4 <e e' b' e>16 <e e' e'>16 e'4. | % 41
 ```
 
 第 37–41 小节是全曲最后一次、也是最长的属功能延长。第 37–38 小节，钢琴用十六分音符重复开头的下行音型，低音 E 一直踩着；第 39–41 小节转为持续和弦，弦乐在 E 上持续，颤音琴在第 39–40 小节从高音区加进 F♯ 与 C。最后一个和弦（第 41 小节）是 E–B–D♯–F♯–A：B7 叠在 E 上。它既不是 E 小调的主和弦（没有 G），也不是 E 大调（没有 G♯）；它只是一个属和弦，停在一个不肯离开的主音上。
@@ -304,13 +313,13 @@ a,8 g'8 e'8 g16 af16 <cs, cs'>8 a4~ a8 | % 19
 
 ## 八、听感与演奏
 
-转写谱按 ♩=80 记谱；录音里的实际速度略有浮动，几处句尾自然放慢，B 段后半略向前推。力度上，转写谱只保留了少数记号，录音本身是渐进的：B 段第 33–34 小节织体最厚，尾声第 37 小节之后反而收住，最后只剩一个和弦的余响。钢琴与竖琴的琶音都靠踏板把音留住，换和弦之前让前一个和声多响一会儿，所以听起来没有生硬的重音，只有一层一层叠上去的和声。
+转写谱按 ♩=80 记谱；录音里的实际速度略有浮动，几处句尾自然放慢——第 3 小节最后一个八分音符就拖了一下才进第 4 小节——B 段后半略向前推。力度上，转写谱只保留了少数记号，录音本身是渐进的：B 段第 33–34 小节织体最厚，尾声第 37 小节之后反而收住，最后只剩一个和弦的余响。钢琴与竖琴的琶音都靠踏板把音留住，换和弦之前让前一个和声多响一会儿，所以听起来没有生硬的重音，只有一层一层叠上去的和声。
 
 最值得听的是第 19–20 小节与第 41 小节。前者是 A7–D7 的副属链，全曲唯一一次明确地“要去别处”；后者是 B7/E，全曲唯一一次明确地“不回来”。久石让把两次“属功能”放在首尾，一次指向 G，一次停在 E 上——追忆的结构就是这样：你可以离开，但最后仍要回到那个不肯解决的和弦上。
 
 ## 关于这份谱面
 
-这份 Lilylet 谱面由 dettato 从录音自动转写（`arii.mid`），再经人工校订：声部按钢琴、竖琴、弦乐、颤音琴、打击乐分成五部分，节奏量化到八分音符栅格，和声标记按音级统计逐小节核对后重写。它不是原谱，不能当作久石让的配器总谱引用；转写中的打击乐声部只有少量低音击点，可能是自动识别把低音弦乐或踏板噪声误判为打击乐，阅读时可以忽略。
+这份 Lilylet 谱面由 dettato 从录音自动转写（`arii.mid`），再经人工校订：小节起点对照录音核对，声部按钢琴、竖琴、弦乐、颤音琴、打击乐分成五部分，节奏量化到八分音符栅格，和声标记按音级统计逐小节核对后重写。它不是原谱，不能当作久石让的配器总谱引用；转写中的打击乐声部只有少量低音击点，可能是自动识别把低音弦乐或踏板噪声误判为打击乐，阅读时可以忽略。
 
 ## 参考资料
 
