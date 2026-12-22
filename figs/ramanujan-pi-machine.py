@@ -59,8 +59,8 @@ ax.plot(ks[:4], C[:4], 's--', color=ORANGE, lw=2.0, ms=6, label='Chudnovsky')
 for k, v in zip(ks[:5], R[:5]):
     ax.annotate(u'%d 位' % round(v), (k, v), textcoords='offset points',
                 xytext=(4, 6), fontsize=9, color=BLUE, fontproperties=FP)
-ax.set_xlabel(u'项数 $k$（取到第 $k$ 项）', fontsize=11, color=INK, fontproperties=FP)
-ax.set_ylabel(u'正确的小数位数 $-\\log_{10}|1/\\pi-S_k|$', fontsize=10, color=INK, fontproperties=FP)
+ax.set_xlabel(u'$k$（$S_k$ 为从第 $0$ 项加到第 $k$ 项）', fontsize=11, color=INK, fontproperties=FP)
+ax.set_ylabel(u'正确的小数位数 $-\\log_{10}|1/\\pi-\\frac{2\\sqrt{2}}{9801}S_k|$', fontsize=10, color=INK, fontproperties=FP)
 ax.set_title(u'每多一项，误差乘以 $1/99^{4}$（约 8 位）', fontsize=12, color=INK, fontproperties=FP)
 ax.set_xticks(ks); ax.set_ylim(0, 48)
 ax.grid(True, color='#e3e7ec', lw=0.8)
@@ -83,24 +83,25 @@ def arrow(x1, y1, x2, y2, color=GREY):
     ax2.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle='-|>',
                                   mutation_scale=13, lw=1.4, color=color))
 
-box(0.1, 7.55, 4.4, 1.9,
+box(0.1, 7.55, 4.7, 1.9,
     [u'$t(\\tau)=(\\eta(\\tau)/\\eta(2\\tau))^{24}$',
-     u'$z(\\tau)=\\dfrac{256\\,t}{(t+64)^{2}}$'],
-    BLUE, fs=11)
-box(5.3, 7.55, 4.5, 1.9,
+     u'$z(\\tau)=\\dfrac{256\\,t}{(t+64)^{2}}$',
+     u'$M=2E_2(2\\tau)-E_2(\\tau)$'],
+    BLUE, fs=10.5)
+box(5.3, 7.4, 4.5, 2.05,
     [u'CM 点 $\\tau_0=\\frac{i\\sqrt{58}}{2}$',
      u'$t+\\frac{4096}{t}=396^{4}-128$',
-     u'$\\Rightarrow\\ z_0=\\frac{1}{99^{4}}$'],
-    ORANGE, fs=10.5)
-box(0.1, 5.1, 4.4, 1.55,
-    [u'$G(z(\\tau))=M(\\tau)$',
-     u'$M=2E_2(2\\tau)-E_2(\\tau)$'],
+     u'$\\Rightarrow\\ z_0=\\frac{1}{99^{4}}$',
+     u'$E_2^{*}(\\tau_0)/M(\\tau_0),\\ E_4(2\\tau_0)/M(\\tau_0)^{2}\\in\\mathbb{Q}(\\sqrt{29})$'],
+    ORANGE, fs=9.5)
+box(0.1, 5.1, 4.0, 1.55,
+    [u'$G(z(\\tau))=M(\\tau)$'],
     GREEN, fs=11)
-box(5.3, 5.1, 4.5, 1.55,
+box(5.3, 5.1, 4.0, 1.55,
     [u'$zG\'(z)=\\dfrac{DM}{M\\sqrt{1-z}}$',
      u'$D=q\\,d/dq$'],
     GREEN, fs=11)
-box(0.1, 2.55, 9.7, 1.65,
+box(1.0, 2.55, 7.6, 1.65,
     [u'$D\\log z = M\\sqrt{1-z}$，$E_2 = E_2^{*}+\\dfrac{3}{\\pi\\,\\mathrm{Im}\\,\\tau}$',
      u'$\\Rightarrow$ 唯一含 $1/\\pi$ 的项来自准模形式 $E_2$'],
     BLUE, fs=10.5)
@@ -110,10 +111,15 @@ box(0.1, 0.25, 9.7, 1.55,
     ORANGE, fs=10.5)
 
 arrow(2.3, 7.5, 2.3, 6.75, BLUE)
-arrow(7.55, 7.5, 7.55, 6.75, ORANGE)
-arrow(4.55, 5.05, 4.55, 4.3, GREY)
-arrow(7.55, 5.05, 7.55, 4.3, GREY)
-arrow(4.95, 2.5, 4.95, 1.85, GREY)
+arrow(4.55, 7.5, 4.55, 4.3, GREY)
+arrow(4.8, 7.5, 5.8, 6.75, GREY)
+arrow(4.8, 8.6, 5.25, 8.6, GREY)
+arrow(7.3, 4.3, 7.3, 5.05, GREY)
+arrow(4.15, 5.85, 5.25, 5.85, GREY)
+arrow(4.8, 2.5, 4.8, 1.85, GREY)
+arrow(0.55, 5.05, 0.55, 1.85, GREY)
+arrow(8.95, 5.05, 8.95, 1.85, GREY)
+arrow(9.6, 7.35, 9.6, 1.85, ORANGE)
 
 fig.text(0.50, 0.985, u'拉马努金的 π 机器：模形式负责“为什么”，超几何负责“怎样算”',
          ha='center', va='top', fontsize=13, color=INK, fontproperties=FP)
