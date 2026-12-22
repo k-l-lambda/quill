@@ -224,11 +224,11 @@ example {P Q R : Prop} :
 
 左图是积的泛性质：对任意 $X$，给一对态射 $f : X \to A$、$g : X \to B$，有唯一的 $\langle f,g\rangle : X \to A \times B$ 使两条投影的三角形都交换。Lean 里的序对构造 `⟨p, q⟩` 和 `h.1` / `h.2` 读的就是这两条投影；`P ∧ Q` 的引入与两个消去规则同理。
 
-右图是指数对象的定义：对每个 $f : A \times B \to C$，存在唯一的 $\bar f : A \to C^B$ 使 $f = \mathrm{ev} \circ (\bar f \times \mathrm{id}_B)$。把 $\bar f$ 叫 `curry f`，方向反过来叫 `uncurry`，就得到
+右图是指数对象的定义：对每个 $f : A \times B \to C$，存在唯一的 $\bar f : A \to C^B$ 使 $f = \mathrm{ev} \circ (\bar f \times \mathrm{id}_B)$。这里 $\mathrm{ev} : C^B \times B \to C$ 是**求值映射**（把函数和自变量送成函数值，对应程序里的函数应用），$\mathrm{id}_B$ 是 $B$ 上的恒等态射；上划线 $\overline{(\cdot)}$ 就是 curry 操作（把 $A \times B \to C$ 的态射 $f$ 送到 $A \to C^B$ 的 $\bar f$），下面会用到。把 $\bar f$ 叫 `curry f`，方向反过来叫 `uncurry`，就得到
 
 $$\mathrm{Hom}(A \times B, C) \;\cong\; \mathrm{Hom}(A, C^B),$$
 
-这是关于 $A$ 的自然同构。Lean 里的 `curryPair` 是 $\bar f$ 那一侧的项，`uncurryPair` 是逆映射；而 §"柯里化"里那个等价 `(P ∧ Q → R) ↔ (P → Q → R)`，就是这条同构在 `Prop` 里的形状。lambda 抽象对应 curry，函数应用对应 $\mathrm{ev}$；$\beta$ 归约 `(fun x => e) a ↦ e[x:=a]` 恰好是交换图的三角形等式，而 $\eta$ 对应的是 $\overline{\mathrm{ev}} = \mathrm{id}$。用范畴论的话说：**柯里–霍华德同构不是两个系统的巧合，而是同一种闭结构分别在类型、证明、对象与态射里被读了一遍。**
+这是关于 $A$ 的自然同构。Lean 里的 `curryPair` 是 $\bar f$ 那一侧的项，`uncurryPair` 是逆映射；而 §"柯里化"里那个等价 `(P ∧ Q → R) ↔ (P → Q → R)`，就是这条同构在 `Prop` 里的形状。lambda 抽象对应 curry，函数应用对应 $\mathrm{ev}$；$\beta$ 归约 `(fun x => e) a ↦ e[x:=a]` 恰好是交换图的三角形等式，而 $\eta$ 对应的是 $\overline{\mathrm{ev}} = \mathrm{id}$（$\mathrm{id}$ 是 $C^B$ 上的恒等态射；把求值映射 $\mathrm{ev} : C^B \times B \to C$ 用上面那条对应 curry 一遍，得到的正是 $C^B$ 上的恒等映射）。用范畴论的话说：**柯里–霍华德同构不是两个系统的巧合，而是同一种闭结构分别在类型、证明、对象与态射里被读了一遍。**
 
 ---
 
