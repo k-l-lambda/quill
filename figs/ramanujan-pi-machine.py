@@ -62,7 +62,7 @@ for k, v in zip(ks[:5], R[:5]):
 ax.set_xlabel(u'$k$（$S_k$ 为从第 $0$ 项加到第 $k$ 项）', fontsize=11, color=INK, fontproperties=FP)
 ax.set_ylabel(u'正确的小数位数 $-\\log_{10}|1/\\pi-\\frac{2\\sqrt{2}}{9801}S_k|$', fontsize=10, color=INK, fontproperties=FP)
 ax.set_title(u'每多一项，误差乘以 $1/99^{4}$（约 8 位）', fontsize=12, color=INK, fontproperties=FP)
-ax.set_xticks(ks); ax.set_ylim(0, 48)
+ax.set_xticks(ks); ax.set_ylim(0, 52)
 ax.grid(True, color='#e3e7ec', lw=0.8)
 leg = ax.legend(prop=FontProperties(fname=FONT_PATH, size=10), frameon=False, loc='upper left')
 for sp in ['top', 'right']:
