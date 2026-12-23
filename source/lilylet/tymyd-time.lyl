@@ -525,96 +525,109 @@ a'2\mf( \grace { c32[ d32] } e2)~ \\\
 r1 \\\
 \staff "1" <a'' e' a>8\mf[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\
 \staff "2" <a,, a'>4 <a' e' a>4 <e' a>4 <c a'>4 \\\
-a'2\mp e2 \\\
-<a, a'>2\mf <a e'>4 <a c'>4 \\\
+% m64–75 弦乐据混音推定：上弦 m64–71 按两拍一组的听感重构（音高为推定），m72 起保留长音；下谱表上声部为中弦旋律（暂归大提琴），下声部为低音。
+a''8\mp[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
+\stemUp a2\mf e'2~ \\
+\stemDown a,1 \\\
 a''8\f r8 r2. | % 64
 
 e'4 d8\<([ e8] fs8.[ g16] fs8\![ d8]) \\\
 r1 \\\
 \staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <a c>8] \\
 \staff "2" <a,, a'>4 e''4 r4 <d fs>4 \\\
-e4 d8[ e8] fs4 fs8[ d8] \\\
-<a, a'>2 <d d'>2 \\\
+a''8[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
+\stemUp e4 d8[ e8] fs8.[ g16] fs8[ d8] \\
+\stemDown a,2 d2 \\\
 r1 | % 65
 
 c'8([ d8] e2\f) r4 \\\
 r1 \\\
 \staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\
 \staff "2" <a,, a'>4 <e'' a>4 <a, a'>4 <e' a>4 \\\
-c8[ d8] e2 <e a>4~ \\\
-<a, c'>4 <a a'>2.~ \\\
+a''8[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
+\stemUp c8[ d8] e2.~ \\
+\stemDown a,1~ \\\
 r1 | % 66
 
 r2. g''4 \\\
 r1 \\\
 \staff "1" <a'' e' a>8\<[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <a c>8\![ <a c>8] \\
 \staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 \\\
-<e a>4 <e e'>4 <b' e>4 <g c>4 \\\
-<a, a'>4 <e' c'>2 <g, g'>4 \\\
+a''8[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
+\stemUp e2. g4 \\
+\stemDown a,4 e2 g4 \\\
 r1 | % 67
 
 a''4.\f( \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\
 r1 \\\
 \staff "1" <a'' e' a>8\f[ <a c>8] <a c>8[ <e a>8] <e a>8[ <c e f>8] <c e>8[ <a c>8] \\
 \staff "2" <f,,, f'>4 <f'' a>4 <f c'>4 <f a>4 \\\
-<f a>2\mf <a e'>4 <a c>4 \\\
-<f,, c''>2\f <f' c'>2 \\\
+a''8\mf[ c,8 a8 f8] a'8[ f8 c8 a8] \\\
+\stemUp a'1~ \\
+\stemDown <f,, c''>2\f <f' c'>2 \\\
 r1 | % 68
 
 a''4. g8~ g8[ d8] d4 \\\
 r1 \\\
 \staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <a d>8] <a d>8[ <g b>8] <g b>8[ <d g>8] \\
 \staff "2" <g,, g'>4 <d'' g>4 <g b>4 <d g>4 \\\
-<a' d>4. g8~ g8[ g8] <g b>4 \\\
-<g, g' d'>4. <g g' c>8~ <g g' c>8 <g g' d'>4. \\\
+a''8[ d,8 b8 g8] g'8[ d8 b8 g8] \\\
+\stemUp a'4. g8~ g8[ d8] d4 \\
+\stemDown <g, g'>1 \\\
 r1 | % 69
 
 e'2\>~ e4\! r4 \\\
 r1 \\\
 \staff "1" <a'' e' a>8\f[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <a c>8] \\
 \staff "2" <a,, a'>4 <a' e'>4 <e' c'>4 <e a>4 \\\
-e4. a8 <e c'>2 \\\
-<a, e'>4. <a a'>8 <e' c'>2 \\\
+a''8[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
+\stemUp e2. r4 \\
+\stemDown a,2 e'2 \\\
 r1 | % 70
 
 \grace { c'32[ b32] } c2 r4 g'8\mp[ e8] \\\
 r1 \\\
 \staff "1" <a'' e' a>8[ <a e'>8\>] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8\!] \\
 \staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 \\\
-<a' c>4 <b fs' a>4 <c g'>4 g8[ e8] \\\
-<a, c'>4 <d b' d>4 <c c'>4 <e c'>4 \\\
+a''8[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
+\stemUp c2 r4 g'8[ e8] \\
+\stemDown a,4 d4 c4 e4 \\\
 r1 | % 71
 
 d'2.\mf c4 \\\
 r1 \\\
 \staff "1" \ottava #0 b''16\mf[ c16 b16 e,16] b'16[ c16 b16 e,16] b'16[ c16 b16 e,16] b'16[ c16 b16 e,16] \\
 \staff "2" f,8[ c'8] f8[ c8] f8[ c8] f8[ c8] \\\
-d2.\mp c4 \\\
-<f,, f'>2.\mf f'4 \\\
+<f a>2\mp f2 \\\
+\stemUp d2.\mp c4 \\
+\stemDown <f,, f'>1~ \\\
 r1 | % 72
 
 b'4.\<( c8 d4 e8.[ fs16\!])~ \\\
 r1 \\\
 \staff "1" b''16\>[ c16 b16 d,16] b'16[ c16 b16 d,16] b'16[ c16 b16 d,16] b'16[ c16 b16\! d,16] \\
 \staff "2" f,8[ c'8] f8[ c8] f8[ c8] f8[ c8] \\\
-b4. c8 d4 e8.[ fs16]~ \\\
-<f,, f'>2 <f' c'>4 <e c'>4 \\\
+f1 \\\
+\stemUp b4. c8 d4 e8.[ fs16]~ \\
+\stemDown <f,, f'>2 f4 e4 \\\
 r1 | % 73
 
 fs'4 a2.\f~ \\\
 r1 \\\
 \staff "1" a''16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] \\
 \staff "2" d,8[ a'8] d8[ a8] d8[ a8] d8[ a8] \\\
-fs4 <fs a fs'>2.\mf~ \\\
-<d, d'>4 <d a' d>2.~ \\\
+<a' fs'>1\mf~ \\\
+\stemUp fs1~ \\
+\stemDown <d,, d'>1~ \\\
 r1 | % 74
 
 a''2.\< g4\! \\\
 r1 \\\
 \staff "1" a''16\>[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16\mp[ b16 a16\! d,16] \\
 \staff "2" d,8[ a'8] d8[ a8] d8[ a8] d8[ a8] \\\
-<fs a fs'>4 <fs c' fs>4 <fs b fs'>4 <g c>4 \\\
-<d, a' d>2 <a b'>8[ <b c'>8] <c c'>4 \\\
+<a' fs'>4 <c fs>4 <b fs'>4 <g c>4 \\\
+\stemUp fs2. g4 \\
+\stemDown <d,, d'>4 a'4 a8[ b8] c4 \\\
 r1 | % 75
 
 a''4.( \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\
