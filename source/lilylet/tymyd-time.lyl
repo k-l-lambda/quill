@@ -2,7 +2,7 @@
 [subtitle "《天涯明月刀OL》插曲"]
 [composer "田汨"]
 [arranger "赵鸿飞"]
-%[trancriber "GPT-6.3-astra"]
+%[transcriber "GPT-6.3-astra"]
 [staves "vocal,solo,{pr-pl},upper,lower,drums"]
 [instrument-vocal "Voice" "Vox."]
 % 无词吟唱 · m64–79 主旋律；人声与弦乐的重叠按混音听辨分配。
