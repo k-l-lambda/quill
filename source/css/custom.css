@@ -318,6 +318,14 @@ body .lilylet-container {
   overflow: clip;
 }
 
+/* Volantis clips the article card with overflow: hidden; that creates a
+   scroll container, so a sticky control bar inside moves with the card
+   instead of staying at the viewport top. clip keeps the same visual
+   clipping without becoming a scroll container. */
+body article.post:has(.lilylet-container) {
+  overflow: clip;
+}
+
 body .lilylet-container > .lilylet-controls {
   position: sticky;
   top: var(--lilylet-sticky-top, 0px);
