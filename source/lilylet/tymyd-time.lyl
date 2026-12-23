@@ -1104,7 +1104,7 @@ R1 | % 82
 r1 \\\
 r1 \\\
 \staff "1" r8. <e' a cs e>16\pp \arpeggio~ <e a cs e>2. \\
-\staff "2" r8 <a e' a>8 \arpeggio~ <a e' a>2. \\\
+\staff "2" r8 <a e' a>8 \arpeggio~ <a e' a>2. \bar "|." \\\
 r1 \\\
 r1 \\\
 R1 \\\

@@ -302,4 +302,4 @@ r2 f,,32\< f32 f32 f32 f32 f32 f32 f32\! r4 | % 40
 r1 \\\
 \stemUp <a'' ds>16\f <a ds>16 <a ds>16 <a ds>16~ <a ds>4 r2 \\
 \stemDown <e,,, e' b' e>16 <e' b' e>16 <e b' e>16 <e, e' b' e>16~ <e e' b' e>4 <e e' b' e>16 <e e' e'>16 e'4. \\\
-f,,32\f f32 f32 f32 f32 f32 f32 f32 f32\< f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32\ff\! f32 f32 f32 f8 | % 41
+f,,32\f f32 f32 f32 f32 f32 f32 f32 f32\< f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32 f32\ff\! f32 f32 f32 f8 \bar "|." | % 41
