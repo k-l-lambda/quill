@@ -58,7 +58,7 @@ r1 | % 5
 
 r1 \\\
 r1 \\\
-\staff "1" r2. g''4 \\
+\staff "1" r2. g''4\mp \\
 \staff "2" \clef "bass" \grace { a,,32 } <a' e'>2.\pp r4 \\\
 r1 \\\
 r1 \\\
@@ -66,17 +66,17 @@ r1 | % 6
 
 r1 \\\
 r1 \\\
-\staff "1" \grace { e'32 } <c a'>4.\mp \tuplet 3/2 { b'16[ a16 g16] } a2 \\
+\staff "1" \grace { e'32 } <c a'>4. \tuplet 3/2 { b'16[ a16 g16] } a2 \\
 \staff "2" \clef "treble" f,8[ c'8] f8[ a8] c4 r4 \\\
 r2 <e a>2\pp \\\
-r2 <f, a>2\pp \\\
+r2 <f,, a'>2\pp \\\
 r1 | % 7
 
 r1 \\\
 r1 \\\
 \staff "1" r2 <d' g>4 d4 \\
 \staff "2" g8[ d'8] g8[ b8] r2 \\\
-<g' a>2\< <g d'>2\! \\\
+<g' a>2\< <d g>2\! \\\
 <g, g'>2 <g b'>2 \\\
 r1 | % 8
 
@@ -84,7 +84,7 @@ r1 \\\
 r1 \\\
 \staff "1" e'4. <b e>8~ <b e>4 r4 \\
 \staff "2" a8[ e'8] a4 r2 \\\
-<a' e'>2 <g b>2 \\\
+<a e'>2 <g' b>2 \\\
 <a, e'>2 <c e>4 d4 \\\
 r1 | % 9
 
@@ -108,7 +108,7 @@ r1 \\\
 r1 \\\
 \staff "1" <e g b>4.\< <e c'>8 d'4\mf e8.\! \grace { a,32[ d32] } fs16 \\
 \staff "2" d,8[ a'8] d2 r4 \\\
-<a' e'>1\mf \\\
+<e a>1\mf \\\
 <d,, a''>1~ \\\
 r1 | % 12
 
@@ -132,7 +132,7 @@ r1 \\\
 r1 \\\
 \staff "1" \ottava #0 \grace { c'32[ e32] } a4.\mf \tuplet 3/2 { b16[ a16 g16] } a2 \\
 \staff "2" \clef "bass" f,,8[ c'8] f8[ a8] c8[ f8] r4 \\\
-<a' c>2 <f a>2 \\\
+<a c>2 <f' a>2 \\\
 <f,, f'>2\mf <f c''>2 \\\
 r1 | % 15
 
@@ -140,7 +140,7 @@ r1 \\\
 r1 \\\
 \staff "1" r4 g''4 c4.\> g8\! \\
 \staff "2" g,8[ d'8] g8[ b8] d8[ g8] r4 \\\
-<g' b>2\mf <g d'>2 \\\
+<b g'>2\mf <d g>2 \\\
 <g, g'>1 \\\
 r1 | % 16
 
