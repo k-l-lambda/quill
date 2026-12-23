@@ -1,10 +1,10 @@
 ---
-title: 最后才升高的三音
+title: 落在 A 上以后
 tags:
   - shiguang
   - tymyd
   - music-analysis
-subtitle: 《天涯明月刀 OL》插曲《时光》的曲式、和声与回归
+subtitle: 《天涯明月刀 OL》插曲《时光》的钢琴写法与和声
 categories:
   - 音乐
   - 音乐分析
@@ -12,81 +12,61 @@ date: 2026-12-22 22:30:00
 ---
 
 
-最舍不得的是 3:51 前后那几秒。
+在《天涯明月刀 OL》里，第一次听见《时光》的琴声，是在九华。来时一路晴好，过了水榭，天渐渐阴了。等赶到孟家，大雨里满院都是血迹，惨案已经发生了。[^jiuhua]
 
-前面一大段声音都还在：无词的人声拖着长音，弦乐一层层铺开，钢琴在中间来来去去。就在这些声音还没有散尽的时候，开头那架小小的钢琴又从近处探出来，接着把一句很轻的转音说完了。它说得那么自然，好像中间那三分多钟什么也没有发生。也正是在这一刻，我才觉得刚才那一大段真的过去了。[^listening]
+这段旋律是田汨在 2012 年为《天涯明月刀》写的第一批配乐之一，起初连曲名也没有。后来赵鸿飞把它改编成钢琴曲，取名《时光》。[^tu] 孟家庭院那一小段配乐在开发团队里很受欢迎，扩写成完整的乐曲以后，成了 2013 年首次技术测试时官网的主题音乐，也用在同名宣传片里。游戏中再回九华，还能在《水榭藏锋》的开头和《重归九华》里听见这支曲调的变奏。[^variation]
 
-第一遍听的时候，我以为它会一直这样轻轻地惆怅下去。中间却有一段相当快活，甚至有点顽皮。从那段再回来，开头同样的安静就换了意思：第一次听，安静像是还在等什么；听过中间那一段再回来，安静像是已经知道不会再有下文，只是想再多留一会儿。
+只听开头，我很容易把那一点清凉的琴声同院子里的雨联系起来。可这首四分多钟的曲子，弹到一半，竟有好长一段快活得很。尤其是两分一刻以后，低处一蹬，上面短短地应一声，接连几下，颇有些得意。很难想象，过不了十几秒钟，就会寂寞到连笛声拐弯时漏出去的一点气都听得清。
 
-本文想说明的是，这种“同一个开头，第二次听却不一样”的感觉，在这首《时光》里有很具体的写法。全曲 83 小节，4/4 拍，记谱调号是 A 小调，速度从 ♩=81 开始，m. 56 起变为 ♩=84。它从头到尾没有出现过 A 小调的导音 G♯；主要的收束靠 G 大三到 A 小三的 VII–i，以及 F–G–Am 的 VI–VII–i。中间最热闹的 29 小节没有转调，而是一直在一个 F–G–A 的循环里加厚织体、加快和声节奏。真正的“回归”也比字面上多走了一步：先在 m. 64 把引子的旋律交给无词人声，再把人声带回主题；最后，在 m. 83 的那个主和弦里，把三音从 C 升成 C♯——也就是一个皮卡第三度（Picardy third）。[^mixture]
+把这两段挨在一起弹，原来钢琴换和弦的速度一点也没变：两拍 F，两拍 G，下一小节到 A。刚才低音走到哪儿该蹬一下，这会儿正好在那里轻轻滚开一把琶音。
 
-那句“颜色比预想的温暖”，在这里可以叫出名字。
+还有一处更巧。笛声临走，在一个高音 A 上停了七拍。过了一分多钟，无词的吟唱也在同一个 A 上停了七拍。头一次听得我屏住了气，恨不得下一拍赶快到来。第二次却巴不得它再多唱一会儿。
 
 <!-- more -->
 
-全曲谱面如下（83 小节；据本地录音与 `时光MIDI.mid` 整理，声部与配器属于听辨推断，详见文末“关于这份谱面”）：
+下面是我按录音和 MIDI 整理的对照谱。全曲 83 小节，A 小调，4/4 拍。点击 ▶ 可以听全曲，下文的时间按 4 分 09 秒的录音标出。[^score]
 
 {% lilylet "lilylet/tymyd-time.lyl" %}
 
-## 一、曲式：引子、两次主段、一个循环的中段，再回来
+全曲大致是个三部曲式。去听钢琴，最容易听出各段的分界：先是它独自唱，后来它忙着弹节奏，等开头的旋律再回来，唱的已经另有其人了。
 
-先按 OMT 的段落功能把全曲分段。OMT 把段落分成核心段（core）与辅助段（auxiliary）：核心段又分主段（main）与对比段（contrasting）；辅助段分外部辅助（prefix 前缀、suffix 后缀）与连接性辅助（transition 连接、retransition 回归准备）。[^form]
-
-| 曲式功能（OMT 术语） | 小节 | 内部组织 | 和声与材料 |
+| 段落 | 小节 | 录音起点 | 钢琴与旋律 |
 |---|---|---|---|
-| 引子（large prefix，外部辅助） | 1–6 | 钢琴独奏；2 小节音型 + 4 小节乐句 | Am9 下行琶音；转音；D 大三（F♯）；省略三音的 A–E–G |
-| A 主段（core main） | 7–18 | a（7–10）– b（11–14）– a′（15–18），三个四小节乐句 | a：F–G–Am–Am；b：Dm9–D13–D9–D(add4)；a′：F–G–Am–Am |
-| 连接（connective） | 19–26 | 两个四小节单位：19–22、23–26 | Fmaj9、Am(add9)；低音 A–B–C 上行；停在 D7 |
-| A′ 主段变奏重复（core main） | 27–34 | 8 小节：27–30 近 a；31–32 近 a′ 起句；33–34 改道上行 | F–G–Am；F–G–Am–Am；末尾 A–B–C–E 蓄势 |
-| B 对比段（contrasting core） | 35–50 | 16 小节：35–42 十六分音符；43–50 和弦跳奏 | 始终 VI–VII–i（F–G–Am）；无新调 |
-| 回归准备（connective retransition） | 51–63 | 51–55 笛声；56–63 ♩=84 与音阶跑句 | F–G/Am 循环；m. 54–55 出现 A7（C♯）；m. 63 上行音阶 |
-| A″ 主段回归（core main） | 64–79 | 4+4+4+4：引子旋律 → a → 新中间句 → a′ | Am–D–Am–Am；F–G–Am–Am；F–F–D–D；F–G–Am–Am |
-| 尾声（suffix，外部辅助） | 80–83 | 钢琴独奏；a′ 起句压缩成四小节 | F–G–Am–A 大三（C♯） |
+| 引子 | 1–6 | 0:00 | 钢琴独奏，两个相同的分解和弦引出四小节旋律 |
+| 主段 | 7–18 | 0:18 | 三个四小节乐句，首尾两句从同一个转音起唱 |
+| 连接与主段变奏 | 19–34 | 0:53 | 八小节连接过后，主段省去中间一句 |
+| 中段 | 35–50 | 1:41 | 四小节的低音循环缩成两小节，钢琴从跑句转为和弦跳奏 |
+| 回归准备 | 51–63 | 2:28 | 笛声浮出，钢琴重新加入节奏，最后冲上高音区 |
+| 再现 | 64–79 | 3:06 | 人声从引子唱起，接着唱主段的三个乐句 |
+| 尾声 | 80–83 | 3:52 | 钢琴接过主段的末句 |
 
-从大处看，这是一个带引子和尾声的三部性布局 **A–B–A″**，但 A 主段在离开之前先陈述了两遍（m. 7–18 与 m. 27–34），而且第二遍不是原样重复：它省去了 b 句，把开头两句接在一起，末尾另写了一个上行的蓄势。B 段之后，A″ 回来的也不是一个干净的原样 A，而是一个被拉宽、被重新分配了音色的 A。[^ternary]
-
-有几处判断需要说明：
-
-- **A 主段本身是一个 a–b–a′ 的小型三部结构。** a 与 a′ 都是四小节，低音与和弦都是 F–G–Am–Am；b 也是四小节，低音改成 D，和弦变成 Dm9–D13–D9–D(add4)。按 OMT 的乐句术语，A 不是“乐句式（period）”，也不是“句子式（sentence）”，而是三个乐句组成的三段式；a′ 是 a 的变化重复。[^phrase]
-- **A′（m. 27–34）是主段的变奏重复，不是新的对比段。** 它仍以 F 开始（m. 27），m. 28 到 G，m. 29 到 Am，m. 31 又回到 F，m. 32 到 G，m. 33–34 在 A 上蓄势。它和 A 的关系，是同一主段材料的压缩与改写。
-- **B（m. 35–50）是对比段，但对比不在调性上。** OMT 讲三部曲式的 B 段时，把“调、调式、织体、节奏、音区、配器”都列为可以造成对比的方面；并不要求 B 一定转到新调。[^ternary] 这首的 B 段恰好把对比全部放在节奏、音区与织体上：低音仍然是熟悉的 F–G–A，和声没有离开 A 自然小调。
-- **m. 51–63 是连接性的回归准备（retransition）。** 它位于 B 与 A″ 之间，作用是把 B 的动能逐步收拢并送回主段。通常回归准备会推向主调的属和弦；这首没有 E 大三，也没有 G♯，所以它用的是另一条路：继续循环 F–G–A，把节拍从十六分音符的律动推到 ♩=84，再用 m. 63 的 A 自然小调音阶跑句把人声的入口推出来。
-
-## 二、引子（m. 1–6）：先放下两个细胞
+## 一、钢琴的尾音
 
 ```lyl.play
 [title "m. 1-6"]
 [staves "{pr-pl}"]
 [instrument-pr-pl "Piano" "Pno."]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \chords "Am9" ^\markup "i9：A–E–A–C + B–G–E–C" r4 b''8\p[ g8] g8[ e8] e8[ c8] \\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" ^\markup "两手相向" r4 \chords "Am9" b''8\p[ g8] g8[ e8] e8[ c8] \\
 \key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" a8\pp[ e'8] a8[ c8] e4 r4 | % 1
 
-\staff "1" \chords "Am9" ^\markup "同型重复" r4 b''8[ g8\<] g8[ e8] e8[ c8\!] \\ 
+\staff "1" r4 b''8[ g8\<] g8[ e8] e8[ c8\!] \\
 \staff "2" a8[ e'8] a8[ c8] e4 r4 | % 2
 
-\staff "1" \chords "Am" ^\markup "i：回音式转音" a'2 \grace { c32[ d32] } e2\mp \\ 
+\staff "1" ^\markup "旋律从这里开始" a'2 \chords "Am" \grace { c32[ d32] } e2\mp \\
 \staff "2" a8[ e'8] a4 r2 | % 3
 
-\staff "1" \chords "D" ^\markup "IV（升高六音 F♯）" r4 d'8[ e8] fs8.\>[ g16] fs8[ d8\!] \\ 
+\staff "1" r4 \chords "D" d'8[ e8] fs8.\>[ g16] fs8[ d8\!] \\
 \staff "2" r2 <d fs a>4 \arpeggio r4 | % 4
 
-\staff "1" \chords "Am(add4)" ^\markup "i：C–D–E 上行" c'8[ d8] e2\p r4 \\ 
+\staff "1" c'8[ \chords "Am" d8] e2\p r4 \\
 \staff "2" a8[ e'8] a4 r2 | % 5
 
-\staff "1" \chords "Am7(no3)" ^\markup "省略三音，悬空" r2. g''4 \\ 
+\staff "1" ^\markup "低音先落下" r2. \chords "A5" g''4 \\
 \staff "2" \clef "bass" \grace { a,,32 } <a' e'>2.\pp r4 | % 6
 ```
 
-开头两小节只有钢琴。左手从 A 开始，走 A–E–A–C–E，是一个铺开的 A 小三和弦分解；右手从高处的 B 开始，走 B–G–G–E–E–C。把这个右手音型按骨架抽出来，是 B–G–E–C——一个下行的大七和弦琶音（C–E–G–B 的倒序，G 与 E 各重复一次）。两手合起来，实际听到的音是 A–C–E–G–B，也就是一个 **Am9**：主和弦在一开始就不是朴素的三和弦，而是五音的叠置。
-
-第 2 小节把第 1 小节的音型原样再说一遍，右手末尾加了一点渐强。第 3 小节开始，右手改成 A 的长音，中间插进 C–D 的装饰音，再落到 E；这里第一次出现了后来主题里反复回来的“转音”——围绕 A 的邻音摆动。第 4 小节是一个很短的 D 大三和弦（D–F♯–A）：右手走 D–E–F♯–G–F♯–D，左手在最后两拍补上 D–F♯–A 的琶音。**F♯ 在这里是全曲第一次出现的升号音**，它把 A 小调里的下属和弦从 D 小（D–F–A）变成 D 大（D–F♯–A）；按 OMT 的调式交替（modal mixture）说法，这是从同名大调或多利亚调式借来的升高六音。[^mixture] 第 5 小节回到 A 上的 C–D–E（Am(add4)），第 6 小节只剩 A–E–G：三音 C 被省掉了，句尾悬在一个没有大小之分的空五度上。
-
-引子因此做完了两件事：它给出了一个下行的琶音细胞（B–G–E–C）和一个转音细胞（A–C–D–E 与后来的 A–B–A–G–A）；它还把全曲的两个调式颜色都先亮了一下——第 4 小节的 F♯，以及第 3、5 小节里没有升号的 A 小调本色。它没有终止式，也没有落在主三和弦上；最后那个省略三音的 A–E–G，等于把“大小调的选择”一直留到了全曲的最后一个和弦。
-
-## 三、A（m. 7–18）：三个四小节乐句，两遍都落在 VI–VII–i
-
-### a（m. 7–10）：F–G–Am–Am
+开头几声，低处很软，高处有一点硬亮的边。我总觉得高处落下来一滴，下面就漾开一圈。分手弹才发觉，左手比右手早动了一拍，等右手从高音 B 落下来，左手已经迎上去了。到第三拍，左手弹到这趟上行的顶点 E，半拍之后，右手就在同一个琴键上接了过去。合起来是一个 Am9，听来却有这样清楚的远近。第二遍弹完，再等那一滴，等来的是一个绵长的 A。才轻巧地带过两个装饰音，旋律就停下来，等下一句。到 0:15，低音忽然沉下去，上面几乎空了三拍。
 
 ```lyl.play
 [title "m. 7-10"]
@@ -95,32 +75,30 @@ date: 2026-12-22 22:30:00
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \chords "F" ^\markup "VI：主题起句（a）" \grace { e'32 } <c a'>4.\mp \tuplet 3/2 { b'16[ a16 g16] } a2 \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" f,8[ c'8] f8[ a8] c4 r4 \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" r2 <e a>2\pp \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" ^\markup "弦乐等到第三拍" \grace { e'32 } <c a'>4.\mp \chords "F" \tuplet 3/2 { b'16[ a16 g16] } a2 \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" f,8[ c'8] f8[ a8] c4 r4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" r2 <e a>2\pp \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" r2 <f, a>2\pp | % 7
 
-\staff "1" \chords "G" ^\markup "VII" r2 <d' g>4 d4 \\ 
-\staff "2" g8[ d'8] g8[ b8] r2 \\\ 
-<g' a>2\< <g d'>2\! \\\ 
+\staff "1" r2 \chords "G" <d' g>4 d4 \\
+\staff "2" g8[ d'8] g8[ b8] r2 \\\
+<g' a>2\< <g d'>2\! \\\
 <g, g'>2 <g b'>2 | % 8
 
-\staff "1" \chords "Am" ^\markup "i" e'4. <b e>8~ <b e>4 r4 \\ 
-\staff "2" a8[ e'8] a4 r2 \\\ 
-<a' e'>2 <g b>2 \\\ 
+\staff "1" e'4. \chords "Am" <b e>8~ <b e>4 r4 \\
+\staff "2" a8[ e'8] a4 r2 \\\
+<a' e'>2 <g b>2 \\\
 <a, e'>2 <c e>4 d4 | % 9
 
-\staff "1" \chords "Am" ^\markup "句尾停在五音 E" \grace { c'32[ b32] } c2 r4 g'8[ e8] \\ 
-\staff "2" a8[ e'8] a4 r2 \\\ 
-<a' b>2\mp <a c>4 g4 \\\ 
+\staff "1" \grace { c'32[ b32] } c2 r4 g'8[ e8] \\
+\staff "2" a8[ e'8] a4 r2 \\\
+<a' b>2\mp <a c>4 g4 \\\
 <a, e'>2. g'4 | % 10
 ```
 
-第 7 小节，钢琴在高音上把转音说出来：A（下面垫着 C），接着是 B–A–G 的三连音，再回到 A；弦乐要到这一小节第三拍才轻声进入（上弦乐 A–E，下弦乐 F–A）。旋律的骨架是 A–C–B–A–G–A，低音是 F。第 8 小节低音走到 G，和弦是 G 大三（G–B–D），旋律是 D–G–D。第 9–10 小节低音落到 A，和弦回到 A 小三；第 10 小节旋律以 C–G–E 收束，停在 A 小三的五音 E 上。
+约 0:18，琴声里第一次有了点笑意。高音 A 往上一挑，绕到下面又回到原处。等它绕回来，声音似乎比出发时还饱满了。钢琴做不到让一个已经按下的音再长大，弦乐却可以。弦乐选在第三拍，正好和转了一圈回来的 A 一起起音，藏在琴槌的那一下里。等听出尾音里有一点颤动，钢琴右手早就歇下来了。
 
-这里要小心一个术语问题：按功能和声的严格分类，这一句结束并没有 V（E 大三，含 G♯）到 I 的进行，也没有导音；它用的是 **G 大三 → A 小三，即 VII–i**，属于调式和声的收束，不能叫作 PAC 或 IAC。[^phrase] 同样的四小节和声骨架（F–G–Am–Am）在 m. 15–18 会再来一次，在 m. 68–71 与 m. 76–79 还会由人声再唱两次；可以说，**VI–VII–i 是这首曲子的“终止式”**，而它每一次都绕开了导音。
-
-### b（m. 11–14）：Dm9 → D13 → D9 → D(add4)
+这四小节很容易记住。低音从 F 经 G 走到 A，用两小节走完，余下两小节都留给 A 小和弦。旋律有工夫在 E 上歇一歇，再轻轻补一句。**F–G–Am**，在流行音乐里常用来收尾，叫自然小调终止（Aeolian cadence，♭VI–♭VII–i）。[^aeolian] 单听这一句，到了 A，我也就等着琴声慢慢消下去。后来这首曲子最出人意料的几处，都发生在这两小节的余地里。
 
 ```lyl.play
 [title "m. 11-14"]
@@ -129,32 +107,28 @@ date: 2026-12-22 22:30:00
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \chords "Dm9" ^\markup "iv9：中间句（b）" d'2 r4 r8 <e, c'>8 \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" d,8[ a'8] d8[ e8] f4 r4 \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' e'>2\< <f a>2\! \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" ^\markup "F" d'2 \chords "Dm" r4 r8 <e, c'>8 \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" d,8[ a'8] d8[ e8] f4 r4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' e'>2\< <f a>2\! \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" <d,, d'>2\mp <d f'>2 | % 11
 
-\staff "1" \chords "D13" ^\markup "IV13：F♯ 与 C 同时出现" <e g b>4.\< <e c'>8 d'4\mf e8.\! \grace { a,32[ d32] } fs16 \\ 
-\staff "2" d,8[ a'8] d2 r4 \\\ 
-<a' e'>1\mf \\\ 
+\staff "1" ^\markup "句末才有 F♯" <e g b>4.\< <e c'>8 d'4\mf e8.\! \grace { a,32[ d32] } fs16 \\
+\staff "2" d,8[ a'8] d2 r4 \\\
+<a' e'>1\mf \\\
 <d,, a''>1~ | % 12
 
-\staff "1" \ottava #1 \chords "D9" ^\markup "高八度" r4 r8 <fs' fs'>8\>~ <fs fs'>8[ <a a'>8]~ <a a'>8[ <d d'>8\!] \\ 
-\staff "2" a8[ d8] fs4 r2 \\\ 
-<a' c>2\p <e c'>2 \\\ 
+\staff "1" \ottava #1 r4 \chords "D7" r8 <fs' fs'>8\>~ <fs fs'>8[ <a a'>8]~ <a a'>8[ <d d'>8\!] \\
+\staff "2" a8[ d8] fs4 r2 \\\
+<a' c>2\p <e c'>2 \\\
 <d,, a''>2 <fs fs'>2 | % 13
 
-\staff "1" \chords "D(add4)" ^\markup "G 为邻音，停在下属" <fs'' fs'>4\p r4 r4 g,4 \\ 
-\staff "2" d,8[ <a' d fs>8] <d fs>8[ g8] <d g a>8[ a8] d8[ a8] \\\ 
-<fs a>2\< <g a>4 <a d>4\! \\\ 
+\staff "1" <fs'' fs'>4\p \chords "D" r4 r4 g,4 \\
+\staff "2" d,8[ <a' d fs>8] <d fs>8[ g8] <d g a>8[ a8] d8[ a8] \\\
+<fs a>2\< <g a>4 <a d>4\! \\\
 <a, d>2 <d a'>2 | % 14
 ```
 
-第 11 小节低音从 A 跳到 D。和弦不是简单的 D 小三，而是 D–F–A–C–E 的 **Dm9**（下属九和弦）。第 12 小节，F 升成 F♯，同时 C、E、G、B 都叠在上面：D–F♯–A–C–E–G–B 是一个 **D13**；第 13 小节右手移高八度，和弦收成 D–F♯–A–C–E 的 **D9**。第 14 小节低音仍在 D，和弦是 D–F♯–G–A，可以读作带四度邻音的 D 大三（D(add4)）。
-
-这一句的“亮”有很明确的来源：第 12–13 小节的七个音恰好是 **A 多利亚音阶**（A–B–C–D–E–F♯–G），而第 11 小节的 F 还原又把音阶拉回 A 自然小调。也就是说，b 句内部完成了一次从自然小调下属（iv9）到多利亚/大调下属（IV13）的滑动，再停在下属和弦上。它并没有真正转调：没有 A7 到 D 的属到主，也没有在 D 上形成自己的终止；D 只是被延长了四小节，成为一个明亮的色彩区。高八度的钢琴把 B–A–C–E 这些音拆成细小的亮点，听感笔记里说 m. 13–14 “突然远了，细小的亮点一颗比一颗轻”，对应的就是这里的高音区与和弦分解。
-
-### a′（m. 15–18）：回到 F–G–Am–Am
+约 0:34，钢琴越弹越响，中间的和弦也越来越满，刚听出一点委屈，声音忽然远了，剩下几颗玻璃似的高音。这里低音在 D 上停了很久，先听到的是 D 小和弦。下一小节绕开了决定大小调的三音，右手从 E–G–B 这个和弦往上唱，拖到最后一个十六分音符，才把先前的 F 换成 F♯。偏偏选中这个刚露面的音，停了将近两拍，再移到极高的音区，轻轻弹出一对八度。底下弦乐的 C 还在，和 F♯ 隔着一个三全音；刚才那股酸劲还没过去，最扎耳朵的音，换了个音区，竟这样好听。
 
 ```lyl.play
 [title "m. 15-18"]
@@ -163,68 +137,80 @@ date: 2026-12-22 22:30:00
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \ottava #0 \chords "F" ^\markup "VI：a′ 再现" \grace { c'32[ e32] } a4.\mf \tuplet 3/2 { b16[ a16 g16] } a2 \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8[ c'8] f8[ a8] c8[ f8] r4 \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' c>2 <f a>2 \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" ^\markup "低八度起步" \grace { c'32[ e32] } a4.\mf \chords "F" \tuplet 3/2 { b16[ a16 g16] } a2 \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8[ c'8] f8[ a8] c8[ f8] r4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' c>2 <f a>2 \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f,, f'>2\mf <f c''>2 | % 15
 
-\staff "1" \chords "G" ^\markup "VII（C 为邻音）" r4 g''4 c4.\> g8\! \\ 
-\staff "2" g,8[ d'8] g8[ b8] d8[ g8] r4 \\\ 
-<g' b>2\mf <g d'>2 \\\ 
+\staff "1" r4 \chords "G" g''4 c4.\> g8\! \\
+\staff "2" g,8[ d'8] g8[ b8] d8[ g8] r4 \\\
+<g' b>2\mf <g d'>2 \\\
 <g, g'>1 | % 16
 
-\staff "1" \chords "Am" ^\markup "i：A 持续上的自然小调七声（含 F）" a''4 a,4 b4 d4 \\ 
-\staff "2" a,8[ a'8] c8[ a8] d8[ a8] f'4 \\\ 
-<g' a>2 <a b>4 <f a>4~ \\\ 
+\staff "1" ^\markup "低音停住" a''4 \chords "Am" a,4 b4 d4 \\
+\staff "2" a,8[ a'8] c8[ a8] d8[ a8] f'4 \\\
+<g' a>2 <a b>4 <f a>4~ \\\
 <a, e'>2\> <a a'>2\!~ | % 17
 
-\staff "1" \chords "Am" ^\markup "开放收束（旋律停在 E）" c'4\> b4 g4 e4\!\p \\ 
-\staff "2" e8[ a,8] d8[ a8] r8 a8 a4 \\\ 
-<f a>2\> <g a>2\! \\\ 
-<a, a'>1~ | % 18
+\staff "1" ^\markup "旋律继续下行" c'4\> b4 g4 e4\!\p \\
+\staff "2" e8[ a,8] d8[ a8] r8 a8 a4 \\\
+<f a>2\> <g a>2\! \\\
+<a, a'>1 | % 18
 ```
 
-第 15 小节，旋律回到 a 句的原型（A–C–B–A–G–A），低音也回到 F。第 16 小节是 G 大三（上面加了 C 作为邻音），第 17–18 小节落回 A。第 17 小节的 A 持续音上方同时有 A–B–C–D–E–F–G 七个音——整个 A 自然小调音阶都叠在主音上；第 18 小节旋律以 C–B–G–E 收束，仍然停在五音 E。整个 A 主段没有出现 G♯，也没有出现 V 级大三和弦；它的两个收束（m. 9–10 与 m. 17–18）都是 VII–i，且旋律都停在五音上，属于开放的、不完全的收束。
+再听那个小转弯，下面暖和得多。钢琴左手把起点放低了一个八度，弦乐这回一开头就在。可我觉得这一句里笑意退得也快。右手好容易攀到高音 A，下一拍就掉了整整一个八度。低音已经到家了，上面还要折回来，从 D 一路落到 E。最后这几拍，把弦乐的 F 留在钢琴的 E 上面听一听，再把它拿掉，便知道那一点疲倦从哪里来。
 
-把三句连起来看：a 与 a′ 是同一个四小节和声句的两次陈述，b 是唯一离开 F–G–Am 的地方。A 主段因此既是全曲的主段，也是一个完整的小型三部结构：**a（VI–VII–i）– b（iv9 → IV13）– a′（VI–VII–i）**。
-
-## 四、连接（m. 19–26）：把 D 推成属七，然后不解决
+## 二、第二遍，句尾往上走了
 
 ```lyl.play
 [title "m. 19-26"]
-[staves "{pr-pl}"]
+[staves "{pr-pl},upper,lower"]
 [instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \chords "Am" ^\markup "连接：短问句" <e' b'>8\mp[ c'8] <e, b'>8[ g8] r8 <a, e'>8 r8 <d, g>8 \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" a,8[ e'8] a8[ e8] c'4 a4 | % 19
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" ^\markup "两拍" <e' b'>8\mp[ \chords "Am" c'8] <e, b'>8[ g8] r8 <a, e'>8 r8 <d, g>8 \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" a,8[ e'8] a8[ e8] c'4 a4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" a'2\pp r2 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <a, a'>2\pp r2 | % 19
 
-\staff "1" \chords "Am(add9)" r8 <a e'>4\< r8 <b d>4 <c e>4\! \\ 
-\staff "2" e,4 e8[ a8] r8 e8 a8[ e8] | % 20
+\staff "1" r8 <a e'>4\< r8 <b d>4 <c e>4\! \\
+\staff "2" e,4 e8[ a8] r8 e8 a8[ e8] \\\
+r2. <a' e'>4\pp~ \\\
+r2. a4\pp | % 20
 
-\staff "1" \chords "Fmaj9" ^\markup "VI" \grace { a32[ c32] } e4\mf r8 <a, c>8~ <a c>8[ <e' c'>8] r8 <e' c'>8 \\ 
-\staff "2" f,,8[ c'8] f4 r4 c'4 | % 21
+\staff "1" \grace { a32[ c32] } e4\mf \chords "Fmaj7" r8 <a, c>8~ <a c>8[ <e' c'>8] r8 <e' c'>8 \\
+\staff "2" f,,8[ c'8] f4 r4 c'4 \\\
+<a' e'>4\< <g a>2.\! \\\
+<f, a>1~ | % 21
 
-\staff "1" \chords "Fmaj9" <e' a>4\p r8 <g, c>8~ <g c>4 r4 \\ 
-\staff "2" f,8[ c'8] e2 r4 | % 22
+\staff "1" <e' a>4\p r8 <g, c>8~ <g c>4 r4 \\
+\staff "2" f,8[ c'8] e2 r4 \\\
+<g' c>2.\mp r4 \\\
+<f, a>2. r4 | % 22
 
-\staff "1" \chords "Am(add9)" <e' b'>16\mp\>[ c'16 b16 g16] e4\! r8 <b, e>4 <a c>8 \\ 
-\staff "2" a,8[ e'8] a8[ e8] a4 e4 | % 23
+\staff "1" ^\markup "一拍" <e' b'>16\mp\>[ \chords "Am" c'16 b16 g16] e4\! r8 <b, e>4 <a c>8 \\
+\staff "2" a,8[ e'8] a8[ e8] a4 e4 \\\
+r1 \\\
+r1 | % 23
 
-\staff "1" \chords "Am" ^\markup "低音 A–B–C 上行" r4 r8 b4\< <a c>8 <b d>8[ <c e>8\!] \\ 
-\staff "2" a,8[ e'8] a4 r8 <a,, a'>8 <b b'>8[ <c c'>8] | % 24
+\staff "1" ^\markup "低音上行" r4 r8 b4\< <a c>8 <b d>8[ <c e>8\!] \\
+\staff "2" a,8[ e'8] a4 r8 <a,, a'>8 <b b'>8[ <c c'>8] \\\
+r2 <a' e'>4\p\< <c g'>4\! \\\
+r4 a,4\mp b4 c4 | % 24
 
-\staff "1" \chords "D7" ^\markup "D 属七色彩" <d fs>4 r8 <d fs d'>8~ <d fs d'>8 <d' d'>4\mf a'8~ \\ 
-\staff "2" <d,, d'>8[ a'8] d4 a'4 a4 | % 25
+\staff "1" <d fs>4 \chords "D" r8 <d fs d'>8~ <d fs d'>8 <d' d'>4\mf a'8~ \\
+\staff "2" <d,, d'>8[ a'8] d4 a'4 a4 \\\
+<fs d' a'>2\mf <a d a'>2 \\\
+<d,, d'>2 <d a'' c>2~ \chords "D7" | % 25
 
-\staff "1" \chords "D7(11)" ^\markup "不解决，转入 F" a''4 r4 r4 <c,, g'>4\p \\ 
-\staff "2" d,2. r4 | % 26
+\staff "1" ^\markup "弦乐留下 F♯ 和 C" a''4 \chords "D7" r4 r4 <c,, g'>4\p \\
+\staff "2" d,2. r4 \\\
+<a' c>2\> <fs c'>4\!\p r4 \\\
+<d,, a'' c>2.\p r4 | % 26
 ```
 
-m. 19–22 重新回到安静的钢琴独奏。第 19 小节右手是 A–B–C–G–A–D 几个短小的双音与单音，句子很短；第 20 小节接一个慢下来的回答（A–E–B–D–C）。第 21 小节低音 F，和弦是 F–A–C–E–G 的 Fmaj9；第 22 小节还是 F 上的 Fmaj9，但句尾只停在一个 G–C 的双音上。第 23–24 小节，低音从 A 开始，经 B 到 C 逐级上行（右手也在 m. 24 把 A–B–C 走了一遍）。第 25 小节低音到 D，和弦变成 D–F♯–A–C 的 **D7**；第 26 小节仍是 D–F♯–A–C，上面多了一个 G（D7 加十一度），然后直接转入 m. 27 的 F 大三。
-
-这个连接的写法值得注意：它把 b 句里那个“亮”的 D 色彩推到了属七（D7），按常规下一步应该去 G；但 m. 27 没有去 G，而是回到了 F 大三（VI）。从 A 小调看，D7 是 V7/VII（指向 G），却落在 VI 上；从 G 的角度看，D7 这个属七也没有在 G 上解决。它就像一次没有走完的转调，把张力留在半空，然后让 F 大三把音乐重新接回主段材料。
-
-## 五、A′（m. 27–34）：主段压缩后再走
+从一片朦胧里，钢琴很清楚地问了两次。把 0:53 和 1:05 两处开头接起来听，都是 B–C–B–G，头一次用了两拍，第二次一拍就问完了。省下来的时间，倒像是给了低音。先是低弦一级一级往上走，随后钢琴左手也用八度追上来，一齐落到 D。右手的三度也跟着从 A–C、B–D、C–E 走到 D–F♯。我原以为是最后这一下特别响，仔细听，原来最后一步，上面那个声部多走了半音：要是顺着 A 自然小调把三度平移过去，末尾该是 D–F。低弦又在后半小节添了一个 C。等钢琴高音停了，弦乐里那一对 F♯ 和 C 还在响。
 
 ```lyl.play
 [title "m. 27-30"]
@@ -234,40 +220,64 @@ m. 19–22 重新回到安静的钢琴独奏。第 19 小节右手是 A–B–C�
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \clef "treble" \chords "F" ^\markup "A′：主题再次起句" r1 \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \grace { c32[ e32] } a4.\p \tuplet 3/2 { b16[ a16 g16] } a2 \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8[ c'8] f8 r8 c'8[ f8] c8[ f8] \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" r1 \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \clef "treble" ^\markup "钢琴独奏" r1 \chords "F" \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \grace { c32[ e32] } a4.\p \tuplet 3/2 { b16[ a16 g16] } a2 \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8[ c'8] f8 r8 c'8[ f8] c8[ f8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" r1 \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" r1 | % 27
 
-\chords "G" r1 \\\ 
-\staff "1" r2 <d g>8.[ c'16]~ c8[ c'8] \\ 
-\staff "2" g,8[ d'8] g8[ d8] b'8[ d,8] g8[ d8] \\\ 
-r1 \\\ 
+r1 \chords "G" \\\
+\staff "1" r2 <d g>8.[ c'16]~ c8[ c'8] \\
+\staff "2" g,8[ d'8] g8[ d8] b'8[ d,8] g8[ d8] \\\
+r1 \\\
 r1 | % 28
 
-\chords "Am" ^\markup "笛声在高处进入" r2 c''2\p \\\ 
-\staff "1" e'4\< r8 <b, e>8~ <b e>8 <b' e>4 <b' f'>8\! \\ 
-\staff "2" a,8[ e'8] a4 a4 e'4 \\\ 
-r2 <b' e>2\pp \\\ 
+^\markup "第三拍笛声进入" r2 \chords "Am" c''2\p \\\
+\staff "1" e'4\< r8 <b, e>8~ <b e>8 <b' e>4 <b' f'>8\! \\
+\staff "2" a,8[ e'8] a4 a4 e'4 \\\
+r2 <b' e>2\pp \\\
 r2 a2\pp~ | % 29
 
-\chords "Am7(add11)" ^\markup "笛：B–F♯–G–C–D" b''2\mp\> fs8[ g8\!]~ g8[ c16 d16] \\\ 
-\staff "1" r8 <a'' e'>8~ <a e'>4 r4 <c, g'>4 \\ 
-\staff "2" a2. r4 \\\ 
-<a' e'>2.\< <g c>4\! \\\ 
+b''2\mp\> fs8[ g8\!]~ g8[ c16 d16] \\\
+\staff "1" r8 <a'' e'>8~ <a e'>4 r4 <c, g'>4 \\
+\staff "2" a2. r4 \\\
+<a' e'>2.\< <g c>4\! \\\
 a2. g4 | % 30
 ```
 
-第 27 小节又回到 F 大三。钢琴重新弹起 m. 7 的转音（A–C–B–A–G–A），但这一回弦乐先是休止的，只有钢琴；第 28 小节低音到 G，旋律改成 D–G–C–C（m. 8 是 D–G–D，这里末尾多了一个 C 邻音）。第 29 小节低音到 A，独奏笛声在这一小节第三拍进入，吹出一个很高的 C（谱上记为 C6）；弦乐也在同一拍以很轻的长音加入。第 30 小节笛声走 B–F♯–G–C–D，里面的 F♯ 是它自己的色彩音，下面的低音则在 A 与 G 之间摆动。
+照 D7 的脾气，F♯ 往上找 G，C 往下找 B，就能落到 G 大和弦。这里偏把 F♯ 撤掉，剩下一声很轻的 C–G，随即从 F 上弹起了老调子。弦乐迟迟没来，直到 1:24，钢琴已经弹到原该歇口气的地方，远处才浮起来一缕带气息的高声。刚才没走成的 F♯ 到 G，倒在笛子上轻轻滑过去了。
 
-第 31 小节回到 F 大三，旋律与 m. 15 的 a′ 起句相同（A–C–B–A–G–A），弦乐在上面加了一个 E，成为 Fmaj7；第 32 小节是 G 大三，右手把 G–C–G 的旋律放在三度双音里；第 33 小节低音 A，和弦是 A–C–E–G–B–D 的 Am11；第 34 小节低音和弦乐下声部一起走 A–B–C–E 的上行，停在 A 小调的属音 E 上，直接推进 B 段。
+```lyl.play
+[title "m. 31-34"]
+[staves "{pr-pl},upper,lower"]
+[instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-A′ 的功能是把 A 主段压缩一遍：它保留了 a 与 a′ 的起句和 F–G–Am–Am 的和声，却**省掉了 b 句（m. 11–14 的 D 大调色彩）**，并在末尾另写了一个上行的蓄势。省掉的 D 大调亮度，在这里由笛声的高音区和 F♯ 暂时补上；到了后面的 A″，那个 b 的角色又会以新旋律的 b′（m. 72–75）回来。A′ 的 8 小节因此不是简单的重复，而是一次“先把主段收紧、再交给 B 段”的过渡。
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \grace { c'32[ e32] } a4.\mf \chords "Fmaj7" \tuplet 3/2 { b16[ a16 g16] } a2 \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8[ c'8] f8[ c'8] f8[ c8] f4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <f a e'>1\mf \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f,, f'>2\mf <f' a>2 | % 31
 
-## 六、B（m. 35–50）：最热闹的一段没有转调
+\staff "1" r4 \chords "G" <d' g>4 <d c'>4 <d g>4 \\
+\staff "2" g,8[ d'8] g8[ d8] b'8[ d,8] g4 \\\
+<g' d'>2 <g c>4 <g b>4 \\\
+<g, g'>2 <g' c>4 <g b>4 | % 32
 
-### 十六分音符的八小节（m. 35–42）
+\staff "1" <d' g b>4. \chords "G/A" <c e a>8~ \chords "Am" <c e a>4 r4 \\
+\staff "2" a,8[ e'8] a4 c8[ e,8] a8[ d8] \\\
+<a' d>4 <a e'>2.~ \\\
+<a, a'>1~ | % 33
+
+\staff "1" ^\markup "低弦继续上行" e4\mp\< r4 r4 e4\! \\
+\staff "2" a,8\<[ e'8] a8[ b8] c8[ e,8] a8[ e8\!] \\\
+<a' e'>1 \\\
+<a, a'>4\< <b b'>4 <c c'>4 <e e'>4\! | % 34
+```
+
+笛声还没飘远，钢琴就又弹了一遍主题的开头。第一遍夹在两句之间、从 D 小和弦转亮的四小节，整个省掉了。更要紧的是收尾。听第 33 小节，A 低音上右手先弹的仍是 G 大三和弦，三个音一道往下，D–G–B 落到 C–E–A，才安稳下来。[^slash] 到这里本来很适合慢慢收轻，右手也确实只剩前后两声 E。可这两声之间，低弦从 A 走过 B、C，直追到 E，越走越响。等不到上一遍那声叹息，细细的沙沙声已经进来了。
+
+## 三、把一句的结尾弹成下一句的开头
 
 ```lyl.play
 [title "m. 35-38"]
@@ -276,37 +286,90 @@ A′ 的功能是把 A 主段压缩一遍：它保留了 a 与 a′ 的起句和
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \chords "Fmaj9(♯11)" ^\markup "B：十六分音符开始" b''16\mf[ a16 e16 c16] b'16[ a16 e8] <c c'>16[ b'8 e,16] <c c'>16[ b'16 <e, a>16 c16] \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8\mf[ c'8] f8[ c8.] f16[ c8.] f16[ c8] \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' e'>2\f <f c'>2 \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" ^\markup "B 落在强拍" b''16\mf[ \chords "Fmaj7(♯11)" a16 e16 c16] b'16[ a16 e8] <c c'>16[ b'8 e,16] <c c'>16[ b'16 <e, a>16 c16] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8\mf[ c'8] f8[ c8.] f16[ c8.] f16[ c8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' e'>2\f <f c'>2 \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f, a>2\f <f b>2 | % 35
 
-\staff "1" \chords "G13" d''16[ c16 b16 f16] <c d'>16[ \arpeggio c'16 b16 a16] c,16[ d'16 c16 <c, b'>16] <d d'>16[ c'16 b16 d,16] \\ 
-\staff "2" g,8[ d'8] g8[ d8.] g16[ d8] g8[ d8] \\\ 
-<e c'>2\< <f g>4 <g d'>4\! \\\ 
+\staff "1" d''16[ \chords "G" c16 b16 f16] <c d'>16[ \arpeggio c'16 b16 a16] c,16[ d'16 c16 <c, b'>16] <d d'>16[ c'16 b16 d,16] \\
+\staff "2" g,8[ d'8] g8[ d8.] g16[ d8] g8[ d8] \\\
+<e c'>2\< <f g>4 <g d'>4\! \\\
 <g, g' c>2 <g g' d'>2 | % 36
 
-\staff "1" \chords "Am(add9,11)" e''16[ d16 a16 e16] e'16[ d16 a16 e16] e'16[ d16 a16 e16] e'16[ d16 a16 e16] \\ 
-\staff "2" a,8[ e'8] a8[ e8] c'8[ e,8] a8[ e8] \\\ 
-<a' e'>1\mf~ \\\ 
+\staff "1" ^\markup "四次相同的下行" e''16[ \chords "Am" d16 a16 e16] e'16[ d16 a16 e16] e'16[ d16 a16 e16] e'16[ d16 a16 e16] \\
+\staff "2" a,8[ e'8] a8[ e8] c'8[ e,8] a8[ e8] \\\
+<a' e'>1\mf~ \\\
 <a, a'>2 <e' b'>2 | % 37
 
-\staff "1" \ottava #1 \chords "Am11" r16 b'''16[ c16\< b16] g16[ c,16 g'16 b16] g16[ c,16 a16 g16] a16[ b16\! a16 g16] \\ 
-\staff "2" a,8[ e'8] a8[ e8] a8[ e8] a8[ e8] \\\ 
-<a' e'>8[ <c e>8]~ <c e>4. <b d>8~ <b d>4 \\\ 
+\staff "1" \ottava #1 r16 b'''16[ c16\< b16] g16[ c,16 g'16 b16] g16[ c,16 a16 g16] a16[ b16\! a16 g16] \\
+\staff "2" a,8[ e'8] a8[ e8] a8[ e8] a8[ e8] \\\
+<a' e'>8[ <c e>8]~ <c e>4. <b d>8~ <b d>4 \\\
 <e, a>8[ <e c'>8]~ <e c'>4. <e d'>8~ <e d'>4 | % 38
 ```
 
-第 35 小节一下换了一副面孔：钢琴右手开始不停歇的十六分音符，左手是八分音符的分解八度，弦乐用长音垫在下面。低音的顺序是：
+1:41 起，光跟着钢琴走就很愉快。脚下还是四小节一轮的 F–G–Am，右手却一上来就在 F 上敲出一个 B。这个增四度在强拍上一闪，立刻落到和弦里的 A。等到后半小节，低弦索性把 F 和 B 一起拉住，钢琴就在上面反复碰 C 和 B。那股清脆里有一点涩，跑得越快越好听。到了 A，照前面的习惯该喘口气了，右手却把一拍长的下行一连弹了四次。落稳了脚，反而跑开了。
 
-> m. 35–38：F – G – A – A  
-> m. 39–42：F – G – A – A
+```lyl.play
+[title "m. 39-42"]
+[staves "{pr-pl},upper,lower"]
+[instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-两遍都是同一个四小节低音。和声却比 A 段厚得多：m. 35 是 F–A–C–E–G–B，即 **Fmaj9(♯11)**；m. 36 是 G–A–B–C–D–E–F，即 **G13**（G–B–D–F–A–C–E）；m. 37–38 是 A 上的 **Am(add9,11)** 与 **Am11**（A–C–E–B–D 与 A–B–C–D–E–G）。这些和弦不是从外面借来的：它们全部由 A 自然小调的七个音按三度叠成，只是把五、六个音同时铺在一小节里。说 B 段“亮”“密”，一半来自这个和弦厚度，另一半来自十六分音符和音区。
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" c''16\f[ \chords "F" b16 g16\> c,16] c'16[ b16 g16 c,16] c'16[ b16 g16\! c,16] c'16[ b16 g16 c,16] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8[ c'8] a'8[ c,8] f8[ c8] f8[ c8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' c>2 <f c'>2 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f, a>2 <f b>2 | % 39
 
-读谱时还要注意：**m. 35–42 完全没有出现 F♯ 或其他调外音**。整个第一半的 B 段都严格待在 A 自然小调里。它听起来那么活泼，靠的是织体（连续十六分音符）、音区（右手一直在高处）和低音型（VI–VII–i）的推动，而不是换了调。这正是 OMT 说的对比可以来自节奏、织体、音区，而不必来自新调。
+\staff "1" b''16\mf[ \chords "G" a16 e16 b16] b'16[ g16 <d e>16 b16] b'16[ <g a>16 d16 b16] b'16[ <g a>16 d16 b16] \\
+\staff "2" g,8[ d'8] g8[ d8] g8[ d8] g8[ d8] \\\
+<g' c>4. <g b>8 <b d>2 \\\
+<g, g' c>2 <d' g d'>2 | % 40
 
-### 断奏的八小节（m. 43–50）
+\staff "1" b''16\<[ \chords "Am" c16 b16 g16] c,16[ <f g>16 b16 c16] b16[ g16 c,16\! g'16] b16[ c16 b16 g16] \\
+\staff "2" a,8[ e'8] b'8[ e,8] c'8.[ f16] b8[ e,8] \\\
+<e e'>4\< <c' e>2 <b e>8[ <e, e'>8\!] \\\
+<a, a'>2 <e' b'>2 | % 41
+
+\staff "1" ^\markup "从第三拍向下" b''16[ c16 b16 g16] c,16[ g'16 b16 c16] b16\f[ a16 g16 f16] e16[ d16 c16 b16] \\
+\staff "2" a,8[ e'8] a8[ c8] e8[ a8] e8[ c8] \\\
+<e c' e>2\f~ <e c' e>8[ <d d'>8]~ <d d'>8[ <e e'>8] \\\
+<e, a c>2~ <e a c>8[ <e a>8]~ <e a>4 | % 42
+```
+
+第二轮的终点更难找。快到两分钟，右手又在 B 和 C 之间打转，底下的 A 足足给了它两小节。最后两拍忽然顺着音阶冲下来，一级也不跳，冲过 E，过了 C，还不停，停在 B 上。跟着这趟下行哼，很自然会把下一个 A 也哼出来。
+
+```lyl.play
+[title "m. 43-46"]
+[staves "{pr-pl},upper,lower"]
+[instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
+
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" a'8.\mp[ \chords "Fmaj7" <a, c e>16] <a c e>8[ <b d>16 <b d>16]~ <b d>16[ <g b>16 <g b>8] <b d>8[ e16 b16] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,,8[ c'8] f4 g,8[ \chords "Gmaj9" d'8] r16 g8[ d16] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' c e>4.\mf <a d a'>8 <a b fs'>4 <b d>8[ <b e>8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f, a c>2\mf <g b d>2 | % 43
+
+\staff "1" ^\markup "B–D 后到 A–C" <b d>16[ <b d>8 <a c>16] \chords "Am" <a c>8[ <b d>16 <b d>16]~ <b d>16[ <c e>16 <c e>8] <g' a>16[ g16 e8] \\
+\staff "2" a,16[ e'8.] r4 a8[ e8] a8[ e8] \\\
+<e d'>8.[ <a c>16]~ <a c>4~ <a c>16[ <e e'>8.] <g d'>8[ <d d'>8] \\\
+<a, a' b>8.[ <e' a c>16]~ <e a c>2 <e a>4 | % 44
+
+\staff "1" c16[ \chords "Fmaj7" c8 <a c>16] <a c>8[ <g b>16 <g b>16]~ <g b>16[ <a c>8 <b d>16] <c e>8[ <b d>8] \\
+\staff "2" f,,16[ c'8.] f8[ c8] g8[ \chords "Gmaj7" d'8] g8[ d8] \\\
+<a' c e>4. <a c>8 <b d fs>4 <b e>8[ <b d>8] \\\
+<f, a c>2 <g b d>2 | % 45
+
+\staff "1" ^\markup "内声上行" <a c e>16\<[ \chords "Am" <a c e>8 <c f>16] <c f>8[ <d e g>16 <e g>16]~ <e g>16[ a16\! g16 a16] <e a>16[ <e a>16 <e a>8] \\
+\staff "2" a,8[ e'8] a8[ e8] a8[ e8] r16 a16[ e8] \\\
+<e c' e>8.\<[ <f c' f>16]~ <f c' f>8[ <g c g'>8]~ <g c g'>8\!\f[ <a d>8] <a e'>4 \\\
+<a, a' c>2 <e' a d>4. <e a e'>8 | % 46
+```
+
+那个 A 恰好是新一轮 F 和弦的三音。旋律的落脚和低音的重新出发，碰在了同一拍。从这里起，原先各占一小节的 F 和 G 各分到两拍，A 也只剩一小节。和声走快了一倍，听觉上反倒腾出地方来，能听清后面有一条从容的弦乐旋律了。钢琴把刚才一路冲下来的音区让给了它，自己退到中间弹双音。
+
+试着只弹第 43 小节后半和第 44 小节开头。钢琴在 G 低音上弹 B–D，很寻常。等低音升到 A，右手又按了两下 B–D，这时同一对音成了九度和十一度，直到第一拍的最后一个十六分音符才一起松到 A–C。与此同时，弦乐也从 B、D 往 A、C 收。**低音准时到了，和弦里最让人放心的那一对音却晚了大半拍。** 再过两小节，钢琴干脆一到 A 就给出完整的 A 小三和弦，随即让上面的 E 顺着 F、G 唱到 A。两次落脚离得这么近，一次往里收，一次往外舒展。
 
 ```lyl.play
 [title "m. 47-50"]
@@ -315,79 +378,112 @@ A′ 的功能是把 A 主段压缩一遍：它保留了 a 与 a′ 的起句和
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" \chords "F–G" ^\markup "半小节换和弦，断奏" <e c'>16\mf[ <e c'>16 <e g b>8] <e c'>16[ <e c'>16 <e g b>8] <e c'>8[ <e g b>16 <e c'>8] <e g b>8[ <e c'>16] \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>16[ <f f'>16 <f f'>8] <g g'>8[ <g g'>16 <g g'>8] <g g'>8[ <g g'>16] \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' e'>16\mf r8. <a e'>16 r8. <c f>16 r8. <c f>16 r8. \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" ^\markup "右手守住 E" <e c'>16\mf[ \chords "Fmaj7" <e c'>16 <e g b>8] <e c'>16[ <e c'>16 <e g b>8] <e c'>8[ <e g b>16 <e c'>8] <e g b>8[ <e c'>16] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>16[ <f f'>16 <f f'>8] <g g'>8[ \chords "G" <g g'>16 <g g'>8] <g g'>8[ <g g'>16] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' e'>16\mf r8. <a e'>16 r8. <c f>16 r8. <c f>16 r8. \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" f,16\mp r8. f16 r8. g16 r8. g16 r8. | % 47
 
-\staff "1" \chords "Am11" ^\markup "留白" <e c'>8[ <e g b>8] <e c'>8[ <e g b>16 <e c'>16]~ <e c'>16[ <e g b>8 <e g c>16] <e g d'>8[ <e c'>8] \\ 
-\staff "2" <a, a'>8[ <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8.] <a a'>8[ <a a'>8] \\\ 
-<c' g'>16 r8. <c g'>16 r8. <c g'>16 r8. <c g'>16 r8. \\\ 
+\staff "1" <e c'>8[ \chords "Am7" <e g b>8] <e c'>8[ <e g b>16 <e c'>16]~ <e c'>16[ <e g b>8 <e g c>16] <e g d'>8[ <e c'>8] \\
+\staff "2" <a, a'>8[ <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8.] <a a'>8[ <a a'>8] \\\
+<c' g'>16 r8. <c g'>16 r8. <c g'>16 r8. <c g'>16 r8. \\\
 a16 r8. a16 r8. a16 r8. a16 r8. | % 48
 
-\staff "1" \chords "F–G" <e c'>16\<[ <e c'>16 <e g b>8] <e c'>16[ <e c'>16 <e g b>8] <e c'>8[ <e g b>16 <e c'>8\!] <e g b>8[ <e c'>16] \\ 
-\staff "2" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>16[ <f f'>16 <f f'>8] <g g'>8[ <g g'>16 <g g'>8] <g g'>8[ <g g'>16] \\\ 
-<c' a'>16 r8. <c a'>16 r8. <d b'>16 r8. <d b'>16 r8. \\\ 
+\staff "1" <e c'>16\<[ \chords "F" <e c'>16 <e g b>8] <e c'>16[ <e c'>16 <e g b>8] <e c'>8[ <e g b>16 <e c'>8\!] <e g b>8[ <e c'>16] \\
+\staff "2" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>16[ <f f'>16 <f f'>8] <g g'>8[ \chords "G" <g g'>16 <g g'>8] <g g'>8[ <g g'>16] \\\
+<c' a'>16 r8. <c a'>16 r8. <d b'>16 r8. <d b'>16 r8. \\\
 f,16 r8. f16 r8. g16 r8. g16 r8. | % 49
 
-\staff "1" \chords "Am11" <e c'>8[ <e g b>8] <e c'>8[ <e g b>16 <e c'>16]~ <e c'>16[ <e g b>8\f <e c'>16] <e c'>8[ <e d'>8] \\ 
-\staff "2" <a, a'>8[ <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>16] <a a'>8[ <a a'>8] \\\ 
-<c' c'>16 r8. <c c'>16 r8. <c c'>16 r8. <c c'>16\f r8. \\\ 
+\staff "1" ^\markup "末尾停在 D" <e c'>8[ \chords "Am" <e g b>8] <e c'>8[ <e g b>16 <e c'>16]~ <e c'>16[ <e g b>8\f <e c'>16] <e c'>8[ <e d'>8] \\
+\staff "2" <a, a'>8[ <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>16] <a a'>8[ <a a'>8] \\\
+<c' c'>16 r8. <c c'>16 r8. <c c'>16 r8. <c c'>16\f r8. \\\
 a16 r8. a16 r8. a16 r8. a16 r8. | % 50
 ```
 
-m. 43–50 低音仍是同一个循环，但和声节奏快了一倍：每一小节的前半小节是 F（或 F 上的叠置），后半小节是 G，下一小节落到 A。具体地说，m. 43、45、47、49 都是“F → G”，m. 44、46、48、50 是 A。m. 43–46 右手改为十六分音符的双音与三音组，m. 47–50 则把同样的音拆成短促的断奏，并在中间留出很明显的空隙：右手弹 C–E、G–B 一类双音，钢琴左手用切分的八度重复 F–G，下弦乐则只在少数拍点拨出短音。听感笔记说 m. 47–50 是“全曲最俏皮的几秒”，低处一蹬、上面短促一应、中间故意漏空，对应的正是这里从连续十六分音符变为“发声—留白”的节奏。
+2:16，全曲最俏皮的几秒。听着像两只手抢着接话，单听钢琴，两手居然打得很齐。左手一串八度，右手每一下都有 E，顶上大半时候只在 C、B 之间换。把那些重复音省去，听右手的 E–G–B：放在 F 低音上，E 是大七度，B 是增四度，两个最亮的音挤在一块儿；到了 G，G–B 一下子有了根，E 还悬在六度上；到了 A，同一把 E 小三和弦又成了 Am9 的上面三音，顶上的 B 只消回到 C，小调的三音就出来了。手几乎不用挪，耳朵却一直追着那半音跑。
 
-B 段的 16 小节因此可以看作**一个巨大的 VI–VII–i 延长**：它在 m. 35–42 用四小节一句说两遍 F–G–A–A，在 m. 43–50 把这个循环压成两小节一轮，再用断奏和空白把最后八小节变得更有棱角。A 段句尾的那个调式收束，在这里被放大成了整整 16 小节的对比段；调性没有离开 A 小调，离开的只是 A 段的安静与四小节的呼吸。
+再加回弦乐，就听出那一点错落是怎么来的了。弦乐每拍只在开头点一下，钢琴偏把好些重音放在拍子中间，有时还从前一拍末尾连过来。两边一错开，中间就漏出很小的空隙。第 48 小节末尾，右手还从 D 收回 C；第 50 小节把最后两个音的先后颠倒了，往上一挑，停在 D。再落下来，两只手一下子都张开了。
 
-## 七、回归准备（m. 51–63）：把循环收紧，再交给音阶
-
-### 笛声与 A7（m. 51–55）
+## 四、两次琶音，两个去处
 
 ```lyl.play
-[title "m. 51-55"]
+[title "m. 51-52"]
 [staves "solo,{pr-pl},upper,lower"]
 [instrument-solo "Flute" "Fl."]
 [instrument-pr-pl "Piano" "Pno."]
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \clef "treble" \chords "F–G" ^\markup "笛：下行长线" a''8.\mp\>[ g16]~ g8.[ e16\!]~ e4~ e16[ d8.] \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 <a'' c e a>2\p \arpeggio <b d e b'>2 \arpeggio \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" <f c' e>2 \arpeggio <g d' f>2 \arpeggio \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <f a c>2\p <g b c>2 \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \clef "treble" a''8.\mp\>[ \chords "Fmaj7" g16]~ g8.[ e16\!]~ e4~ e16[ d8.] \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 <a'' c e a>2\p \arpeggio <b d e b'>2 \arpeggio \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" <f c' e>2 \arpeggio <g d' f>2 \arpeggio \chords "G7(add13)" \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <f a c>2\p <g b c>2 \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f,, f'>2\p <g g' d'>2 | % 51
 
-\chords "Am" g''2~ g16[ e8.] g4 \\\ 
-\staff "1" <c'' e a>2 \arpeggio r2 \\ 
-\staff "2" <a' e' g>2 \arpeggio r2 \\\ 
-<g' a b>2 <e a>2 \\\ 
+^\markup "笛声停在七音" g''2~ \chords "Am7" g16[ e8.] g4 \\\
+\staff "1" <c'' e a>2 \arpeggio r2 \\
+\staff "2" <a' e' g>2 \arpeggio r2 \\\
+<g' a b>2 <e a>2 \\\
 <a, a'>1 | % 52
+```
 
-\chords "F–G" a''2\p\< g2\! \\\ 
-\staff "1" <a'' c e a>2\pp \arpeggio <b d a'>2 \arpeggio \\ 
-\staff "2" <f c' e>2 \arpeggio <g d' f>2 \arpeggio \\\ 
-<a' c>2\< <g b c>2\! \\\ 
-<f,, f'>2 <g g'>2 | % 53
+2:28，那一片亮声散开以后，笛声近得有些单薄。这里最容易听错的是速度。试着接着刚才的拍子数，钢琴照旧在第一、第三拍换和弦，下一小节第一拍到 A。刚才十来下蹦跳，现在只用手指从低向高拂过两次，拍子之间的时间，全让给了笛声。
 
-\chords "A7" ^\markup "C♯ 第一次出现" a''1~ \\\ 
-\staff "1" <a'' cs e g>2\p \arpeggio r2 \\ 
-\staff "2" <a' e' g>2 \arpeggio r2 \\\ 
-<g' a b cs>2 <a b cs e>2~ \\\ 
+钢琴的三把和弦值得慢慢弹一遍。第一把，左手 F–C–E，右手是 A 小三和弦，合起来是 **Fmaj7**。第二把，左手三个音各上行一级，到了 G–D–F，右手的 A、C 也跟着升到 B、D，唯独 E 不动。刚才 F 和弦的大七音，如今挂在 G7 上方，成了十三音。新来的 F 和旧的 E 分在两手，隔得那么远，仍听得出它们相差半音的那一点不和。第三把，左手又整齐地上行到 A–E–G，右手的 B 进到 C，两个手合成 **Am7**。钢琴到这里就歇了，笛子却偏停在这个七音 G 上，往 E 落了一下，又折回 G。脚下的弹力没了，那一点不安还留在气息里。
+
+```lyl.play
+[title "m. 53-55"]
+[staves "solo,{pr-pl},upper,lower"]
+[instrument-solo "Flute" "Fl."]
+[instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
+
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \clef "treble" a''2\p\< \chords "Fmaj7" g2\! \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 <a'' c e a>2\pp \arpeggio <b d a'>2 \arpeggio \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" <f c' e>2 \arpeggio <g d' f>2 \arpeggio \chords "G9" \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' c>2\< <g b c>2\! \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f,, f'>2 <g g'>2 | % 53
+
+^\markup "这次是 C♯" a''1~ \chords "A7" \\\
+\staff "1" <a'' cs e g>2\p \arpeggio r2 \\
+\staff "2" <a' e' g>2 \arpeggio r2 \\\
+<g' a b cs>2 <a b cs e>2~ \\\
 <a, a' e'>2\< <a e' cs'>2\!~ | % 54
 
-\chords "A7" ^\markup "停在 A7，下一小节到 F" a''2.\mf r4 \\\ 
-\staff "1" \ottava #0 r1 \\ 
-\staff "2" \clef "bass" r1 \\\ 
-<a' b cs e>4.\< <a cs e g>8\ff~ <a cs e g>4\! r4 \\\ 
+^\markup "第四拍撤去长音" a''2.\mf r4 \\\
+\staff "1" \ottava #0 r1 \\
+\staff "2" \clef "bass" r1 \\\
+<a' b cs e>4.\< <a cs e g>8\ff~ <a cs e g>4\! r4 \\\
 <a, e' cs'>2.\ff r4 | % 55
 ```
 
-第 51 小节，十六分音符的律动突然消失。钢琴改为慢速的琶音和弦，弦乐拉长音，上面浮出一条带气息的独奏线（转写谱记为 Flute；听感笔记里说它“气息很清楚、拐弯时微微发虚”）。这条线从 A 开始，经 G、E、D 一路下行，中间带几个小回转：m. 51 是 A–G–G–E–E–D，m. 52 是 G–G–E–G，m. 53 是 A–G，m. 54–55 停在 A 上。
+第二遍，左手一个音也没改。右手在 G 上却先换了颜色：拿走原先留着的 E，最高音换成 A，合起来是 **G9**。笛子正从 A 落到 G，钢琴却把那个 A 留在上面。等到了下一小节，笛声果然回到 A，钢琴左手也照旧弹 A–E–G，右手却在里面放了一个 C♯。这一次落到的是 **A7**。
 
-和声仍然是那个循环：m. 51 低音 F 到 G，m. 52 落到 A，m. 53 又是 F 到 G；但 m. 54–55 的 A 变成了 **A7：A–C♯–E–G**。这是全曲 C♯ 的第一次出现。A7 在 A 小调里是“主音上的属七”（也等于 V7/iv），它把耳朵引向 D；可是 m. 56 并没有去 D 小调，而是直接回到 F 大三（F–A–C）。C♯ 这个音在 m. 54–55 扮演的是属七的三音，它想解决的方向是 D，最后却被 F 大三接住；这也是为什么这几秒听起来既紧绷又突然松开。
+把左右手的距离收近，右手只挑出一条线，两遍连起来弹。下面是这四小节的和声缩谱，拿掉了琶音、重复音和其余声部，听听两次从 B 到下一个音，各走了多远。
 
-### ♩=84 与 m. 63 的音阶（m. 56–63）
+```lyl.play
+[title "m. 51-54"]
+[staves "{pr-pl}"]
+[instrument-pr-pl "Piano" "Pno."]
+
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 81 \staff "1" \clef "treble" a'2\mp \chords "Fmaj7" b2 \chords "G7" \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f, c' e>2 <g d' f>2 | % 51
+
+\staff "1" ^\markup "半音" c'2 \chords "Am7" r2 \\
+\staff "2" <a e' g>2 r2 | % 52
+
+\staff "1" a'2 \chords "Fmaj7" b2 \chords "G7" \\
+\staff "2" <f, c' e>2 <g d' f>2 | % 53
+
+\staff "1" ^\markup "全音" cs'2 \chords "A7" r2 \\
+\staff "2" <a e' g>2 r2 | % 54
+```
+
+第一遍，左手最上面的 F 往上走一个全音到 G，右手的 B 只往上走半音到 C。两音之间的增四度收成了纯四度。第二遍，B 到 C♯ 也走了一个全音，**三全音原封不动地搬高了一级**。这就是我觉得第二遍格外揪心的地方。前面那么多次从 G 走到 A，早就把耳朵教会了，到这里可以松一口气。偏偏这一次，连最紧的两个音也跟了过来。
+
+到 2:41，钢琴已经不弹了，弦乐却还在替它改动这个和弦。中间一度只剩 A、B、C♯、E，挨得很近；临停前又把 B 换走，让 G 和 C♯ 重新碰在一起，猛地推到最响。这是笛声最后的七拍，守着同一个 A。越是听得见那一线声音不动，越觉得底下坐立不安。第四拍，长音齐齐断掉，只留下一声很轻的金属响。
+
+## 五、最响的地方，钢琴往下走
 
 ```lyl.play
 [title "m. 56-59"]
@@ -396,34 +492,76 @@ B 段的 16 小节因此可以看作**一个巨大的 VI–VII–i 延长**：�
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \staff "1" \clef "treble" \chords "F–G" ^\markup "♩=84，律动回来" <f a c>16\f[ <f a c>16 <g b>8] <a c>8[ <g b>16 <a c>16]~ <a c>16[ <a c>16 <g b>8] <g c>8[ <g b>8] \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>8[ <f f'>16 <g g'>16]~ <g g'>16[ <g g'>16 <g g'>8] <g g'>8[ <g g'>8] \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <c' a'>4\f <b fs'>4 <g d'>2 \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \staff "1" \clef "treble" ^\markup "左手抢先" <f a c>16\f[ \chords "F" <f a c>16 <g b>8] <a c>8[ <g b>16 <a c>16]~ <a c>16[ <a c>16 <g b>8] <g c>8[ <g b>8] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>8[ <f f'>16 <g g'>16]~ \chords "G" <g g'>16[ <g g'>16 <g g'>8] <g g'>8[ <g g'>8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <c' a'>4\f <b fs'>4 <g d'>2 \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f, c'>4\f <f b>4 g4 <g d'>4 | % 56
 
-\staff "1" \chords "Am" <g' c>16[ <g c>16 <g b>8] <g c>8[ <g b>16 <g c>16]~ <g c>16[ <g b>8 <g c>16] <g d'>8[ e'16 g,16] \\ 
-\staff "2" <a, a'>16[ <a a'>16 <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>16] <a a'>8[ <a a'>8] \\\ 
-<e e'>2 <a e'>4 <e e'>8[ <e' g>8] \\\ 
+\staff "1" <g' c>16[ \chords "Am7" <g c>16 <g b>8] <g c>8[ <g b>16 <g c>16]~ <g c>16[ <g b>8 <g c>16] <g d'>8[ e'16 g,16] \\
+\staff "2" <a, a'>16[ <a a'>16 <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>16] <a a'>8[ <a a'>8] \\\
+<e e'>2 <a e'>4 <e e'>8[ <e' g>8] \\\
 <a, e' a>1 | % 57
 
-\staff "1" \chords "F–G" <a' c>16[ <a c>16 <g b>8] <a c>8[ <g b>16 <a c>16]~ <a c>16[ <g b>8 <g b>16] <g c>8[ <g b>8] \\ 
-\staff "2" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>8[ <f f'>16 <g g'>16]~ <g g'>16[ <g g'>8 <g g'>16] <g g'>8[ <g g'>8] \\\ 
-<c' e>4 <b e>4 <g d'>2 \\\ 
+\staff "1" <a' c>16[ \chords "F" <a c>16 <g b>8] <a c>8[ <g b>16 <a c>16]~ <a c>16[ <g b>8 <g b>16] <g c>8[ <g b>8] \\
+\staff "2" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>8[ <f f'>16 <g g'>16]~ \chords "G" <g g'>16[ <g g'>8 <g g'>16] <g g'>8[ <g g'>8] \\\
+<c' e>4 <b e>4 <g d'>2 \\\
 <f, c'>4 <f b>4 <g d'>2 | % 58
 
-\staff "1" \chords "Am" <a' c>16[ <a c>16 <g b>8] <a c>8[ <g b>16 <a c>16]~ <a c>16[ <g b>8 <g b>16] c16[ a16 <b d>8] \\ 
-\staff "2" <a, a'>16[ <a a'>16 <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>8] <a a'>8[ <a a'>16] \\\ 
-<b' g'>2 <g g'>4. <e e'>8 \\\ 
+\staff "1" <a' c>16[ \chords "Am" <a c>16 <g b>8] <a c>8[ <g b>16 <a c>16]~ <a c>16[ <g b>8 <g b>16] c16[ a16 <b d>8] \\
+\staff "2" <a, a'>16[ <a a'>16 <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>8] <a a'>8[ <a a'>16] \\\
+<b' g'>2 <g g'>4. <e e'>8 \\\
 <a, b'>2 <a g'>4. <a e'>8 | % 59
 ```
 
-m. 56 速度从 ♩=81 提到 ♩=84，钢琴的十六分音符重新出现，弦乐也回到 F–G–Am 的长音。从 m. 56 到 m. 63，低音是四轮“F–G → A”：m. 56–57、m. 58–59、m. 60–61、m. 62–63。与 B 段相比，这里的和声循环更短（两小节一轮），钢琴的音型更密，弦乐的节奏也更整齐，像把 B 段的动能压缩了一遍再推回来。
+2:43，第一下砸得真痛快。A7 后面很容易接 D 小和弦，让 C♯ 上行到 D，G 落到 F。这里停了一拍，钢琴重重按下的却是 **F–A–C**。A 还在，C♯ 反向退回 C，E 往上挨到 F。两个半音一合，已经回到了那串跳音的开头。紧接着，左手的 G 还抢在第三拍前一个十六分音符就进来，右手却把 A–C 连过拍点，稍后才换成 G–B。速度只从每分钟 81 拍提到 84 拍，迈出去的劲头倒像快了一大截。
 
-m. 63 是全曲唯一一次不用柱式和弦或分解音型、而是用一条连续音阶来推进的地方：右手从 A 开始，以三十二分音符逐级上行三个八度到高音 A，再折返下行，最后落在 F 上；左手在 A 的持续音上依次按出 A 八度、A–E–A、A–C–E、E–G–B 四组和弦。整条跑句只用了 A 自然小调的七个音（A–B–C–D–E–F–G），没有 F♯，也没有 C♯。它没有靠属和弦的张力回到主音，而是靠音区、密度和音阶本身的方向把人声推出来。通常意义上的 retransition 会“站到属和弦上”（standing on the dominant）；这里站的是主音 A 本身，只是把它铺满了三个八度。
+```lyl.play
+[title "m. 60-62"]
+[staves "{pr-pl},upper,lower"]
+[instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-## 八、A″（m. 64–79）：先回来的不是主题
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \staff "1" \clef "treble" \ottava #1 e''16\mf[ \chords "Fmaj7" <b c>16 g16 <d e>16] e'16[ c16 a16 d,16] d'16[ b16 <f g>16 d16] d'16[ b16 g16 d16] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,4 f'4 g,4 \chords "G" <g d' g>4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <f c' a'>4\mf <f b f'>4 <g d' g>2 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f, c'>4 <f b>4 g4 <g d'>4 | % 60
 
-### m. 64–67：人声唱的是引子的旋律
+\staff "1" c''16\<[ \chords "Am" b16 a16 d,16] a'16[ b16 c16 d16] e16[ f16 g16 f16] e16\![ d16 c32 b32 a16] \\
+\staff "2" \clef "treble" <a e' a>4 <e' a>4 a,4 <e' a>4 \\\
+<e a e'>4 <e d' e>4 <a e'>4. <b g'>8 \\\
+<a, a'>2.~ <a a'>8[ <a b'>8] | % 61
+
+\staff "1" e''16[ \chords "Fmaj7" c16 <a b>16 e16] e'16[ c16 a16 e16] d'16[ b16 g16\f d16] d'16[ b16 g16 d16] \\
+\staff "2" f,4 <c' f>4 g4 \chords "G" <d' g>4 \\\
+<f c' a'>4.\< <f d' a'>8 <g c g'>4. <g b g'>8\! \\\
+<f, c'>4. <f d'>8 <g c>4. <g b>8 | % 62
+```
+
+快到三分钟，鼓声几乎抢到前面，高处的琴音仍然颗颗分明。两次从 F 走到 G，听第二次尤其清楚。第 62 小节前半，钢琴右手把 A 小三和弦拆开，配上左手的 F，是刚才笛声底下那把 Fmaj7。后半，右手整把往下挪，弹成 G 大三和弦，左手却往上走到 G。两手已经合拢，弦乐还按着 C，直到最后一个八分音符才让给 B。一个 G 和弦，钢琴早早就把三音 B 弹给你听，弦乐偏偏要等到最后才肯认它。
+
+```lyl.play
+[title "m. 63-64"]
+[staves "vocal,{pr-pl},upper,lower"]
+[instrument-vocal "Voice" "Vox."]
+[instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
+
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" ^\markup "听左手的四拍" r1 \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 a'32\mp\<[ b32 c32 d32 e32 f32 g32 a32] b32[ c32 d32 e32 f32 g32 a32\!\f b32] c32[ d32 e32 f32 g32 a32\> g32 f32] e32[ d32 c32 b32 a32 g32 f32 f32\!\mf] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <a,, a'>4 <a' e' a>4 <a' c e>4 <e' g b>4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' d a'>4 <a e' a>4 <c e a>4 <g b a'>4\f \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <a, a'>4 <e' c'>4 <e d'>4 <g d'>4 | % 63
+
+^\markup "引子的旋律" a'2\mf( \chords "Am" \grace { c32[ d32] } e2) \\\
+\staff "1" <a'' e' a>8\mf[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\
+\staff "2" <a,, a'>4 <a' e' a>4 <e' a>4 <c a'>4 \\\
+a'2\mp e2 \\\
+<a, a'>2\mf <a e'>4 <a c'>4 | % 64
+```
+
+3:03，右手一卷而上，到了顶端，已经听不清一颗颗音的边界。把这道闪光遮住，单听左手，另有一趟很有力的上行：从很低的 A 八度起身，第二拍撑开五度和八度，第三拍才把 C 补进去，第四拍整个翻到 E–G–B。右手已经在往下掉了，左手却还在往上举。底下的弦乐此刻落到 G，添上 D。于是下一小节最低的 A 再度响起时，短短一拍里又走了一次 G 到 A。刚才挤在高处的声音一下让出好大的地方。
 
 ```lyl.play
 [title "m. 64-67"]
@@ -433,200 +571,200 @@ m. 63 是全曲唯一一次不用柱式和弦或分解音型、而是用一条�
 [instrument-upper "Strings" "Str. I"]
 [instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" \chords "Am" ^\markup "人声：引子 m3–6 的旋律" a'2\mf( \grace { c32[ d32] } e2)~ \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 <a'' e' a>8\mf[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <a,, a'>4 <a' e' a>4 <e' a>4 <c a'>4 \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \clef "treble" a'2\mp e2 \\\ 
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" ^\markup "引子的旋律" a'2\mf( \chords "Am" \grace { c32[ d32] } e2)~ \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 <a'' e' a>8\mf[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <a,, a'>4 <a' e' a>4 <e' a>4 <c a'>4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" a'2\mp e2 \\\
 \key a \minor \numericTimeSignature \time 4/4 \clef "bass" <a, a'>2\mf <a e'>4 <a c'>4 | % 64
 
-\chords "D" ^\markup "F♯：引子 m4 的回声" e'4 d8\<([ e8] fs8.[ g16] fs8\![ d8]) \\\ 
-\staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <a c>8] \\ 
-\staff "2" <a,, a'>4 e''4 r4 <d fs>4 \\\ 
-e4 d8[ e8] fs4 fs8[ d8] \\\ 
-<a, a'>2 <d d'>2 | % 65
+e'4 \chords "Am" d8\<([ e8] fs8.[ g16] fs8\![ d8]) \\\
+\staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <a c>8] \\
+\staff "2" <a,, a'>4 e''4 r4 <d fs>4 \\\
+e4 d8[ e8] fs4 fs8[ d8] \\\
+<a, a'>2 <d d'>2 \chords "D7" | % 65
 
-\chords "Am" c'8([ d8] e2\f) r4 \\\ 
-\staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\ 
-\staff "2" <a,, a'>4 <e'' a>4 <a, a'>4 <e' a>4 \\\ 
-c8[ d8] e2 <e a>4~ \\\ 
+c'8([ \chords "Am" d8] e2\f) r4 \\\
+\staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\
+\staff "2" <a,, a'>4 <e'' a>4 <a, a'>4 <e' a>4 \\\
+c8[ d8] e2 <e a>4~ \\\
 <a, c'>4 <a a'>2.~ | % 66
 
-\chords "Am7" ^\markup "G 停在句尾" r2. g''4 \\\ 
-\staff "1" <a'' e' a>8\<[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <a c>8\![ <a c>8] \\ 
-\staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 \\\ 
-<e a>4 <e e'>4 <b' e>4 <g c>4 \\\ 
+r2. g''4 \\\
+\staff "1" <a'' e' a>8\<[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <a c>8\![ <a c>8] \\
+\staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 \\\
+<e a>4 <e e'>4 <b' e>4 <g c>4 \\\
 <a, a'>4 <e' c'>2 <g, g'>4 | % 67
 ```
 
-第 64 小节，无词人声进入。它唱的第一句是：
+我认出开头的旋律，往往要晚一小节。3:06 最先抓住耳朵的是近处一大片清亮的琴音，等稍远处的吟唱绕过 F♯，才听出它唱的是引子的后四小节。先前那个 E 弹完，钢琴得空一拍才接着说。现在人声一口气把 E 拖过了小节线。钢琴的用处也变了：刚才费力爬上去的高度，它现在每小节从头顶上往下走一趟。
 
-> A（长音）— 装饰音 C–D — E（长音）｜E–D–E–F♯–G–F♯–D｜C–D–E｜G
-
-把它和引子 m. 3–6 的钢琴旋律并排放：
-
-> m. 3：A（长音）— 装饰音 C–D — E（长音）  
-> m. 4：D–E–F♯–G–F♯–D  
-> m. 5：C–D–E  
-> m. 6：G
-
-四小节的骨架完全一致，只是 m. 65 把 m. 4 开头第一拍的空休止填成了一个 E。和声也对应：m. 64 是 Am，m. 65 在 A 之后转到 D 大三（F♯ 又回来了），m. 66 是 Am，m. 67 是 Am7。钢琴这时不再弹主题，而是退回伴奏，用八分音符的分解和弦托住人声；弦乐以长音铺底。
-
-这意味着“回归”的第一个四小节并不是主题的回归，而是**引子的回归**。听感笔记里说，最初“最先抓住我的是近处一片清亮的琴声”，等后面的无词人声唱出熟悉的转折，才意识到“原来开头那几句已经回来了”——在人声这里，最先认出的不是 A 段的主题 a，而是引子 m. 3–6 的那条旋律。引子里 m. 1–2 的下行琶音音型没有原样回来；回来的是后面那四小节，而且换成了人的声音。
-
-### m. 68–71：主题 a 的扩展
+听第二趟。人声和低弦半途转到 D，钢琴右手却几乎照抄第一趟，仍从 A、E 往下拆，到第四拍照样带出 C。第一趟这个 C 让人听清是 A 小调；第二趟左手恰好在它底下按了 D–F♯，同一个 C 成了 D7 的七音。再往下，人声也唱到 C，低音回到 A，刚才绷紧的音又软了下来。引子里只有一闪而过的一把 D 大三和弦，这回多出来的牵挂，来自钢琴坚持把原来那趟伴奏弹完。
 
 ```lyl.play
 [title "m. 68-71"]
-[staves "vocal,{pr-pl}"]
+[staves "vocal,{pr-pl},upper,lower"]
 [instrument-vocal "Voice" "Vox."]
 [instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" \chords "F" ^\markup "主题 a（m7–10）的扩展" a''4.\f( \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 <a'' e' a>8\f[ <a c>8] <a c>8[ <e a>8] <e a>8[ <c e f>8] <c e>8[ <a c>8] \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,,, f'>4 <f'' a>4 <f c'>4 <f a>4 | % 68
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" ^\markup "A 延入下一小节" a''4.\f( \chords "F" \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #1 <a'' e' a>8\f[ <a c>8] <a c>8[ <e a>8] <e a>8[ <c e f>8] <c e>8[ <a c>8] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,,, f'>4 <f'' a>4 <f c'>4 <f a>4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <f a>2\mf <a e'>4 <a c>4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f,, c''>2\f <f' c'>2 | % 68
 
-\chords "G" a''4. g8~ g8[ d8] d4 \\\ 
-\staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <a d>8] <a d>8[ <g b>8] <g b>8[ <d g>8] \\ 
-\staff "2" <g,, g'>4 <d'' g>4 <g b>4 <d g>4 | % 69
+^\markup "人声先落到 G" a''4. \chords "G" g8~ g8[ d8] d4 \\\
+\staff "1" <a'' e' a>8[ <a e'>8] <a e'>8[ <a d>8] <a d>8[ <g b>8] <g b>8[ <d g>8] \\
+\staff "2" <g,, g'>4 <d'' g>4 <g b>4 <d g>4 \\\
+<a' d>4. g8~ g8[ g8] <g b>4 \\\
+<g, g' d'>4. <g g' c>8~ <g g' c>8 <g g' d'>4. | % 69
 
-\chords "Am" e'2\>~ e4\! r4 \\\ 
-\staff "1" <a'' e' a>8\f[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <a c>8] \\ 
-\staff "2" <a,, a'>4 <a' e'>4 <e' c'>4 <e a>4 | % 70
+e'2\>~ \chords "Am" e4\! r4 \\\
+\staff "1" <a'' e' a>8\f[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <a c>8] \\
+\staff "2" <a,, a'>4 <a' e'>4 <e' c'>4 <e a>4 \\\
+e4. a8 <e c'>2 \\\
+<a, e'>4. <a a'>8 <e' c'>2 | % 70
 
-\chords "Am" \grace { c'32[ b32] } c2 r4 g'8\mp[ e8] \\\ 
-\staff "1" <a'' e' a>8[ <a e'>8\>] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8\!] \\ 
-\staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 | % 71
+^\markup "弦乐短暂转向 D" \grace { c'32[ b32] } c2 r4 g'8\mp[ e8] \\\
+\staff "1" <a'' e' a>8[ <a e'>8\>] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8\!] \\
+\staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 \\\
+<a' c>4 <b fs' a>4 <c g'>4 g8[ e8] \\\
+<a, c'>4 <d b' d>4 <c c'>4 <e c'>4 | % 71
 ```
 
-第 68 小节，人声唱出 A–B–A–G–A 的转音，这正是 m. 7 主题起句的骨架。低音也回到 F–G–A–A（m. 68–71），和弦是 F–G–Am–Am，与 A 段的 a 句完全相同。变化在于节奏：m. 68 的转音被拉长成「A–B–A–G–A」的宽句，m. 69 改成 A–G–D–D，m. 70 把 E 保持住，m. 71 以 C–G–E 收束。可以把它看作 a 句（m. 7–10）的扩大变奏：和声与起句都认得出来，中间的旋律被重新写宽了。
+到了 3:17，那个带笑的小转弯终于唱出来了。这里我最喜欢听人声和钢琴怎样先后放掉一个 A。低音从 F 换到 G，人声的 A 却从前一小节连过来，成了 G 上方的九度，拖到第二拍后半才叹下来，落到 G。钢琴右手还舍不得走，从 A–E 换成 A–D，又弹一次 A–D，到第三拍后半才落到 G–B。[^delay] 这样，一声叹息有了两层，隔着整整一拍。等到下一小节，人声安安稳稳唱着 E，钢琴又可以从高处慢慢落下来了。
 
-### m. 72–75：一个新的中间句
+句尾还有一处很小的波折。听第 71 小节的第二拍，歌声只管拖着 C，钢琴也还在弹 A 和 E。要是只听钢琴和人声，当然还是 Am。可这一拍低弦绕到 D，上面又添了 F♯，原来安安稳稳的 C 忽然成了 D7 的七音。只过一拍，弦乐里 B 向上挪到 C，F♯ 也向上挪到 G，两个半音同时松开，低音却反向退到 C。这一来一回，歌声根本不用使劲，单是把一个音唱足两拍，里面就有了一次起伏。
+
+## 六、最后一口气有多长
 
 ```lyl.play
 [title "m. 72-75"]
-[staves "vocal,{pr-pl}"]
+[staves "vocal,{pr-pl},upper,lower"]
 [instrument-vocal "Voice" "Vox."]
 [instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" \chords "Fmaj9" ^\markup "新的中间句" d'2.\mf c4 \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" \ottava #0 b''16\mf[ c16 b16 e,16] b'16[ c16 b16 e,16] b'16[ c16 b16 e,16] b'16[ c16 b16 e,16] \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,8[ c'8] f8[ c8] f8[ c8] f8[ c8] | % 72
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" ^\markup "F 上的 B" d'2.\mf c4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" b''16\mf[ c16 b16 e,16] b'16[ c16 b16 e,16] b'16[ c16 b16 e,16] b'16[ c16 b16 e,16] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" f,8[ c'8] f8[ c8] f8[ c8] f8[ c8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" d2.\mp c4 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f,, f'>2.\mf f'4 | % 72
 
-\chords "Fmaj9(♯11)" ^\markup "人声唱到 F♯" b'4.\<( c8 d4 e8.[ fs16\!])~ \\\ 
-\staff "1" b''16\>[ c16 b16 d,16] b'16[ c16 b16 d,16] b'16[ c16 b16 d,16] b'16[ c16 b16\! d,16] \\ 
-\staff "2" f,8[ c'8] f8[ c8] f8[ c8] f8[ c8] | % 73
+^\markup "低弦 F 到 E" b'4.\<( c8 d4 e8.[ fs16\!])~ \\\
+\staff "1" b''16\>[ c16 b16 d,16] b'16[ c16 b16 d,16] b'16[ c16 b16 d,16] b'16[ c16 b16\! d,16] \\
+\staff "2" f,8[ c'8] f8[ c8] f8[ c8] f8[ c8] \\\
+b4. c8 d4 e8.[ fs16]~ \\\
+<f,, f'>2 <f' c'>4 <e c'>4 | % 73
 
-\chords "D" ^\markup "回到 D 大三色彩" fs'4 a2.\f~ \\\ 
-\staff "1" a''16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] \\ 
-\staff "2" d,8[ a'8] d8[ a8] d8[ a8] d8[ a8] | % 74
+^\markup "F♯ 成了三音" fs'4 \chords "D" a2.\f~ \\\
+\staff "1" a''16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] \\
+\staff "2" d,8[ a'8] d8[ a8] d8[ a8] d8[ a8] \\\
+fs4 <fs a fs'>2.\mf~ \\\
+<d, d'>4 <d a' d>2.~ | % 74
 
-\chords "D(add4)" a''2.\< g4\! \\\ 
-\staff "1" a''16\>[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16\mp[ b16 a16\! d,16] \\ 
-\staff "2" d,8[ a'8] d8[ a8] d8[ a8] d8[ a8] | % 75
+^\markup "弦乐内声 C 到 B" a''2.\< g4\! \\\
+\staff "1" a''16\>[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16[ b16 a16 d,16] a'16\mp[ b16 a16\! d,16] \\
+\staff "2" d,8[ a'8] d8[ a8] d8[ a8] d8[ a8] \\\
+<fs a fs'>4 <fs c' fs>4 <fs b fs'>4 <g c>4 \\\
+<d, a' d>2 <a b'>8[ <b c'>8] <c c'>4 | % 75
 ```
 
-第 72 小节，人声从 D 开始，唱 D–C；m. 73 是 B–C–D–E–F♯；m. 74 是 F♯–A；m. 75 是 A–G。低音 m. 72–73 在 F，m. 74 到 D，m. 75 后半低音走 A–B–C 上行。和声是 m. 72–73 的 F 大调叠置（Fmaj9，m. 73 上方出现 F♯），m. 74–75 的 D 大三（D–F♯–A）。
+3:29 左右，声音忽然柔下来，有点像刚才只剩笛声的那一阵。钢琴把两手收细，左手只在 F 和 C 之间来回，右手每一拍都从 B 绕到 C，再回到 B。刚才那一碰就过去的增四度，这里一连磨了八遍。人声从 D 慢慢退到 C，又退到 B，恰好停在钢琴一直不肯放过的那个音上。唱到这里，竟有点舍不得它往前走。
 
-这一句是 A″ 里唯一没有直接对应 A 段原型的地方。它把 b 句的 D 大调色彩（m. 11–14）拿了回来，但旋律是新的，和声节奏也改成“F–F–D–D”，不再像 b 句那样在 D 上停四小节。它在 A″ 里承担的是 b 的角色：在 a 与 a′ 之间插入一个离开主和弦的四小节，只是这一次离开得更短，也更早回到 D 的亮度上。
-
-### m. 76–79：主题 a′ 的扩展
+再听这一句怎样转亮。钢琴右手每拍最后那个不起眼的音，先从 E 换成 D，整整一小节等在那里。临近小节线，低弦从 F 退到 E，人声却从 E 抢先迈上 F♯。[^delay] 等下一拍低音再退到 D，那个尖尖的 F♯ 一动也不用动，已经是 D 大三和弦的三音了。钢琴这才把 B–C–B 换成 A–B–A。第一次听钢琴弹中间那句，是低音 D 等着 F 变成 F♯；这里轮到 F♯ 等低音来接它。只等了一个十六分音符。
 
 ```lyl.play
-[title "m. 76-79"]
-[staves "vocal,{pr-pl}"]
+[title "m. 76-77"]
+[staves "vocal,{pr-pl},upper,lower"]
 [instrument-vocal "Voice" "Vox."]
 [instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" \chords "F" ^\markup "主题 a′（m15–18）的扩展" a''4.( \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" <f c'>8\f\<[ <e a>8] <e a>8.[ <a, e'>16] <a e'>8.[ <a g'>16] <a g'>8.\![ <a d>16] \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,,, f'>8[ c''8] f8[ c8] f8[ c8] f,8[ c'8] | % 76
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" a''4.( \chords "F" \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" <f c'>8\f\<[ <e a>8] <e a>8.[ <a, e'>16] <a e'>8.[ <a g'>16] <a g'>8.\![ <a d>16] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" <f,,, f'>8[ c''8] f8[ c8] f8[ c8] f,8[ c'8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <f a>2\< <a c e>4 <a c>4\! \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <f,, c' c'>2\f <f f' a>2 | % 76
 
-\chords "G" a''8\ff[ g8]~ g2. \\\ 
-\staff "1" <a d>8.[ <g b>16] <g b>8.[ <a c>16] <a c>4\ff <b d>4 \\ 
-\staff "2" g,,8[ g'16 f'16] d8[ g8] d8[ g8] d8[ g,8] | % 77
-
-\chords "Am" a''1~ \\\ 
-\staff "1" e4 g4\> a4 b4\! \\ 
-\staff "2" a,,8[ a'8] c8[ e8] a8[ c8] e8[ c8] | % 78
-
-\chords "Am" ^\markup "长音 A" a''2\>~ a4\! r4 \\\ 
-\staff "1" c'4\mp\> d4 e4 g4\! \\ 
-\staff "2" \clef "treble" a8[ c8] e8[ a8] r8 e8 a,4 | % 79
+^\markup "听钢琴的三度" a''8\ff[ \chords "G" g8]~ g2. \\\
+\staff "1" <a d>8.[ <g b>16] <g b>8.[ <a c>16] <a c>4\ff <b d>4 \\
+\staff "2" g,,8[ g'16 f'16] d8[ g8] d8[ g8] d8[ g,8] \\\
+a'4\f g4 <g c>2 \\\
+<g, a'>4 <g g'>4 <g g' c>2 | % 77
 ```
 
-第 76 小节，人声又唱出 A–B–A–G–A 的转音，与 m. 15 的 a′ 起句相同；低音是 F–G–A–A，和弦是 F–G–Am–Am，也与 m. 15–18 相同。不同的是后半句：m. 77 只唱 A–G，m. 78 与 m. 79 把 A 拖成长音。A 段的 a′（m. 15–18）最后旋律停在五音 E 上，是一个开放的收束；A″ 的 a′ 则把旋律停在主音 A 上，形成全曲人声最明确的一次主音到达。
+3:40，钢琴右手一下从高处落到人声下面。这一回，先别跟着歌声走，听右手较低的那个声部。开头按过 F、E，就在 A 上钉住了。上面换着弹 E、G、D，底下左手还在来回弹 F 和 C。于是，同一个 F 大三和弦里，先多了大七度，接着多了九度，临过小节线又多了六度。最后这一下 A–D 尤其巧，只占一个十六分音符，换了低音还要再按一次。D 刚才是 F 上方的六度，现在正好是 G 的五音，倒是一直很稳的 A 变成了需要往下落的九度。
 
-把 m. 64–79 连起来，A″ 的内部是：
+全曲唱得最开的地方，歌声反倒先软下来。3:43 左右，又是 A 拖过小节线，落在 G 低音上。这一遍人声只等了半拍就滑到 G，钢琴里的 A–D 又迟一个十六分音符才落到 G–B。照说已经可以歇了，偏从这一对三度开始，钢琴一步一步往上推，**G–B、A–C、B–D**。人声已经不动，弦乐把中间的 C 拉到小节末尾，连最后那一下 B–D 也没能让 C 消失。很少有这样畅快又这样酸楚的几拍。耳朵跟着琴声使劲，心里却一直听得见刚才那一声往下的叹息。
 
-> 引子旋律（64–67）→ a（68–71）→ b′（72–75）→ a′（76–79）
+```lyl.play
+[title "m. 78-79"]
+[staves "vocal,{pr-pl},upper,lower"]
+[instrument-vocal "Voice" "Vox."]
+[instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-也就是 4+4+4+4。它保留了 A 主段的 a–b–a′ 骨架，却在前面加了引子的四小节，并把每一句都拉宽。听感笔记里说，开头第一次听时“句子里到处是犹豫”，到了这里“每个停留都有人托住”——在谱面上，这个“托住”就是人声的长音、弦乐的持续音，以及被拉长到整小节的 A。
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \clef "treble" ^\markup "人声停在 A" a''1~ \chords "Am" \\\
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" e4 g4\> a4 b4\! \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "bass" a,,8[ a'8] c8[ e8] a8[ c8] e8[ c8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <e a>2 <a c>2 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <a, e' a>2\> <a e' c'>2\! | % 78
 
-## 九、尾声（m. 80–83）：第三音升高
+^\markup "钢琴继续上行" a''2\>~ a4\! r4 \\\
+\staff "1" c'4\mp\> d4 e4 g4\! \\
+\staff "2" \clef "treble" a8[ c8] e8[ a8] r8 e8 a,4 \\\
+<a' c>4\> <a d>4 <a e'>4 a4\! \\\
+<a, a' e'>1 | % 79
+```
+
+3:46，终于到了 A。又是七拍。把这七拍和笛声的最后七拍放在一起听，两次都是从 G 走到 A，过了两小节，又听见钢琴从 F 起头。差别就在这两小节里。笛声底下，钢琴只响了两拍，把 C♯ 和 G 留给弦乐，等着听它们要往哪儿去。这一回，左手从最低的 A 攀上来，第一个碰到的三音便是 C。等右手再弹到 G，下面的小三和弦早已铺开，G 到 A 只剩一步，钢琴自己就唱过去了。
+
+这条新旋律从前面那对三度里的 D 接到 E，往后便一拍一个音往上走。最妙的是走到 B，恰好用完一小节；越过小节线就到了 C，弦乐早把 C 预备好了，在这儿和钢琴会合，陪着它走 D、走 E。钢琴弹到最后一个 G 的时候，人声刚好收住。我听着总觉得有一个人留在原地，另一个渐渐走远了。可真等到只剩一个声音，才发觉留下来的是离我越来越近的那架琴。
 
 ```lyl.play
 [title "m. 80-83"]
-[staves "{pr-pl}"]
+[staves "{pr-pl},upper,lower"]
 [instrument-pr-pl "Piano" "Pno."]
+[instrument-upper "Strings" "Str. I"]
+[instrument-lower "Cello" "Str. II"]
 
-\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \staff "1" \clef "treble" \chords "F" ^\markup "尾声：a′ 起句回到钢琴" \grace { c'32[ e32] } a4. \tuplet 3/2 { b16[ a16 g16] } a2 \\ 
-\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" f,8[ c'8] f8[ a8] c8[ a8] c8[ a8] | % 80
+\key a \minor \numericTimeSignature \time 4/4 \tempo 4 = 84 \staff "1" \clef "treble" ^\markup "弦乐还在" \grace { c'32[ e32] } a4. \chords "F/A" \tuplet 3/2 { b16[ a16 g16] } a2 \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" f,8[ c'8] f8[ a8] c8[ a8] c8[ a8] \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "treble" <a' a'>4.\pp r8 r2 \\\
+\key a \minor \numericTimeSignature \time 4/4 \clef "bass" <a, a'>4\pp r2. | % 80
 
-\staff "1" \chords "G" r4 g''4\p c4. g8 \\ 
-\staff "2" g8[ d'8] g8[ b8] d4 r4 | % 81
+\staff "1" r4 \chords "G" g''4\p c4. g8 \\
+\staff "2" g8[ d'8] g8[ b8] d4 r4 \\\
+r1 \\\
+r1 | % 81
 
-\staff "1" \chords "Am" a''4\> d,4 <c e>4 g'4\! \\ 
-\staff "2" a8[ e'8] a4 a8[ e8] r4 | % 82
+\staff "1" ^\markup "C 还是本位音" a''4\> \chords "Am" d,4 <c e>4 g'4\! \\
+\staff "2" a8[ e'8] a4 a8[ e8] r4 \\\
+r1 \\\
+r1 | % 82
 
-\staff "1" \chords "A" ^\markup "皮卡第三度：C→C♯" r8. <e' a cs e>16\pp \arpeggio~ <e a cs e>2. \\ 
-\staff "2" r8 <a e' a>8 \arpeggio~ <a e' a>2. | % 83
+\staff "1" ^\markup "C♯" r8. <e' a cs e>16\pp \arpeggio~ \chords "A" <e a cs e>2. \\
+\staff "2" r8 <a e' a>8 \arpeggio~ <a e' a>2. \\\
+r1 \\\
+r1 | % 83
 ```
 
-第 80 小节，人声与弦乐退去，只剩钢琴。右手又回到 A–C–B–A–G–A 的转音，左手是 F 上的分解和弦（F–C–F–A–C…）；m. 81 低音 G，右手 G–C–G；m. 82 低音 A，右手是 A–D–C–E–G 的 A 小和弦叠置（Am7(add11)）。这四小节相当于把 A 段 a′（m. 15–18）的 F–G–Am 压缩成“F–G–Am–A”。
+3:51 过后，钢琴从那个 G 接到 A，又转了一回小弯。弦乐还剩极轻的 A，低处只留一拍，高处多留半拍，恰好在钢琴要弹三连音的时候撤干净。第一次听到这句，是钢琴转完了弯，弦乐才悄悄进来，替它把尾音接长。这一回，弦乐把它送到转弯的地方，就让它自己弹下去了。
 
-第 83 小节，最后落下的和弦是 **A–C♯–E**：A 大三。A 小调的主三和弦本来是 A–C–E；这里只把三音 C 升成 C♯，五音 E 与根音 A 不动。按 OMT 的术语，这是小调作品在结尾借用同名大调主和弦的 **皮卡第三度（Picardy third）**，属于调式交替（modal mixture）的一种常见用法。[^mixture]
+最后还有一点意外。走过 F 和 G，钢琴先老老实实落到 A 小和弦，第三拍那一对 C–E 听得清清楚楚。等到下一小节，左手轻轻滚出 A–E–A，右手稍晚一点才把 C♯ 放进来。小调曲子用同名大调的主和弦结束，叫皮卡第三度（Picardy third）。[^picardy] 两分多钟时也是这个 C♯，那一回有个 G 同它隔着三全音，迟迟不肯放，听得人屏住了气。这一回，G 已经在前一小节独自响过，等 C♯ 出来，陪着它的只有 A 和 E。
 
-把 C♯ 放在全曲的升号音里看，会更清楚：
+开头那一句弹了两遍，第二遍还没完，我已经在等第三遍。最后这几秒，明知道不会再有下一句，还是想把那点余音听完。
 
-- **G♯ 一次也没有出现。** A 小调的导音从未出现过，所以全曲没有 E 大三的属和弦，也没有 V–i 的完全正格终止。
-- **C♯ 只在 m. 54–55 与 m. 83 出现。** 第一次是 A7 的三音（属七，指向 D，却解决到 F），第二次才是主和弦自己的三音。
-- **F♯ 出现得最早、也最多。** 它从 m. 4 的 D 大三开始，在 m. 12–14、m. 25–26、m. 30 的笛声、m. 65、m. 73–75 反复回来，是把下属和弦“点亮”的音。
-
-这首曲子的调式色彩因此可以排成一条线：它始终没有升高七音（G♯），而是先升高六音（F♯）来给下属和弦加亮，最后才升高三音（C♯）来给主和弦加暖。最后那个 A 大三并没有把前面的 A 小调抹掉；它只是在最后一下，把主和弦自己的颜色从暗换成暖。听感笔记里说的“顶上亮了一下，颜色比预想的温暖”，以及“它没有把前面的惆怅抹掉”，在谱面上就是这一个 C → C♯ 的动作。
-
-尾声的旋律也值得再看一眼：它不是引子 m. 3–6 的旋律（那已经在 m. 64–67 由人声唱过了），而是 A 段 a′ 的起句（m. 15 的 A–C–B–A–G–A）。所以最后留在钢琴手里的，是全曲主题自己的转音；引子的旋律则已经交给了人声。两条开头就出现的线条，最后各归其位。
-
-## 十、关于这份谱面、版本与听感笔记
-
-**谱面来源。** 本文所用的 `source/lilylet/tymyd-time.lyl` 是根据本地录音（4:08.8）与 `时光MIDI.mid` 整理的转写草稿，速度与节拍按录音校正，并不是官方总谱。钢琴部分主要来自 MIDI；人声（m. 64–79 的无词吟唱）、独奏笛声（m. 29–30 与 m. 51–55）、上下弦乐的分部以及打击乐声部，都是按混音听辨分配的，不能当作原曲配器来引用。m. 64、m. 71 的装饰音与 m. 68、m. 76 的转音带有编辑成分；m. 63 的自由三十二分音符跑句与 m. 83 按录音余响延长的最后和弦，也是为对照录音而写。[^listening]
-
-**听感笔记。** `design.local/tymyd-time/时光-乐句与听觉印象.md` 按录音的呼吸把全曲分成 26 个乐句，并标注了时间与小节号。那些时间点与意象属于主观听感，本文只在定位与描述音色、音量、空间感时引用，不把它们当作曲式或调性判断的依据。笔记中 m. 51–55 的“带气息的高声”，在转写谱里记在独奏 Flute 声部；它听起来像笛或梆笛，具体是哪种乐器，仅凭这份录音无法确定。
-
-**作品背景与署名。** 公开资料里，17173 在 2013 年 8 月 6 日的《开发者爆料之〈天涯明月刀〉民乐音律篇》把《时光》列为“Track 4：时光钢琴曲”，说它最初用于九华新手村剧情中孟家庭院的场景，后来由作曲家把片段延伸为完整乐曲，成为首次技术测试（2013 年 4 月 29 日至 5 月 5 日）时期的官网主题音乐，也是宣传视频意境篇《时光》的主题曲。[^17173a] 2015 年 17173 的音乐点评则把“时光（风之誓言）”描述为钢琴主奏、配以弦乐、梆笛与忽隐忽现的女高音，并提到游戏中的《水榭藏锋（九华白昼）》与《重归九华》是《时光》的变奏。[^17173b]
-
-署名有不同说法。本地转写谱把作曲署为赵鸿飞；笛手屠化冰在 2020 年 B 站视频（BV1p54y1B7FS）的简介里说，这段旋律是 2012 年团队为天刀创作的第一批游戏音乐，“直到腾讯的赵鸿飞老师把这段旋律改编成了一个钢琴曲，取名《时光》”，并署“作曲：田汨”。[^bili] 2014 年的原声碟《天涯明月》在 Bangumi 的条目列了 12 首，第 12 首是《时光》，整张署名包含赵鸿飞；豆瓣的同名条目只列了 11 首，没有《时光》。[^album] 这些说法本文不逐一裁断；可以确定的是，它是一首与《天涯明月刀 OL》早期宣传和九华剧情相关的钢琴曲，而不是 2017 年由 Thomas Parisch 作曲、迪玛希演唱的歌曲《时光·沧海》。[^canghai]
-
-## 参考资料
-
-- 17173：《开发者爆料之〈天涯明月刀〉民乐音律篇》，2013-08-06（存档：`design.local/tymyd-time/sources/17173-2013-08-06-news.html`）。
-- 17173：《水墨国风音画一体 〈天涯明月刀〉音乐点评赏析》，2015-07-19（存档：`design.local/tymyd-time/sources/17173-2015-07-19-news.html`）。
-- 17173：《〈天涯明月刀〉第一次技术测试告玩家书》，2013-04-18（存档：`design.local/tymyd-time/sources/17173-wuxia-2013-04-18-test.html`）。
-- 屠化冰：B 站视频 BV1p54y1B7FS 及简介，2020（<https://www.bilibili.com/video/BV1p54y1B7FS>；存档：`design.local/tymyd-time/sources/bilibili-BV1p54y1B7FS-api.json`）。
-- Bangumi：〈天涯明月〉专辑页（<https://bangumi.tv/subject/320470>；存档：`design.local/tymyd-time/sources/bangumi-320470.html`）。
-- 豆瓣音乐：〈天涯明月〉专辑页（<https://music.douban.com/subject/26660467/>；存档：`design.local/tymyd-time/sources/douban-26660467.html`）。
-- 17173：《天刀最美声音——月吟诗专访》，2014-12-09（存档：`design.local/tymyd-time/sources/sina-2014-12-09.html`）。
-- 新浪游戏：《〈天涯明月刀〉原声音乐碟》，2014-10-16（存档：`design.local/tymyd-time/sources/sina-2014-10-16-ost.html`）。
-- 新浪娱乐：《〈时光·沧海〉获好莱坞音乐传媒奖最佳游戏原创歌曲》，2017-11-22（存档：`design.local/tymyd-time/sources/sina-ent-2017-11-22.html`）。
-- 曲谱网站：〈时光天涯明月刀 OL 钢琴版〉（屠化冰、冯舜贤）（<https://www.qinpu123.com/qiyue/gangqin/590049.html>）。
-- 本地资料：`design.local/tymyd-time/README.md`；`design.local/tymyd-time/时光-乐句与听觉印象.md`。
-
-[^listening]: `design.local/tymyd-time/时光-乐句与听觉印象.md`（2026-12-22），按录音分为 26 个听感乐句；文中时间点、小节号与“3:51 前后”等说法均出自该笔记。
-[^form]: Brian Jarvis, [Formal Sections in General](https://viva.pressbooks.pub/openmusictheory/chapter/formal-sections-in-general/), *Open Music Theory*, 2nd ed.，核心段（core）、对比段（contrasting）、前缀（prefix）、后缀（suffix）、连接（transition）与回归准备（retransition）的区分。
-[^phrase]: John Peterson, [Foundational Concepts for Phrase-Level Forms](https://viva.pressbooks.pub/openmusictheory/chapter/foundational-concepts/) 与 [The Phrase, Archetypes, and Unique Forms](https://viva.pressbooks.pub/openmusictheory/chapter/phrase-archetypes-unique-forms/)，*Open Music Theory*, 2nd ed.；本文的动机、乐句与终止判断以这份转写谱为对象。
-[^ternary]: Brian Jarvis, [Ternary Form](https://viva.pressbooks.pub/openmusictheory/chapter/ternary-form/), *Open Music Theory*, 2nd ed.；A 段可以立即重复（written-out 或在反复记号内），B 段的对比可以来自调、调式、织体、节奏、音区、配器等。
-[^mixture]: [Modal Mixture](https://viva.pressbooks.pub/openmusictheory/chapter/modal-mixture/), *Open Music Theory*, 2nd ed.，其中 “Picardy Third” 一节把“小调作品以大三主和弦结束”列为调式交替的常见用法。
-[^17173a]: 17173 2013-08-06，见参考资料。
-[^17173b]: 17173 2015-07-19，见参考资料。
-[^bili]: B 站 BV1p54y1B7FS 视频简介，见参考资料。
-[^album]: Bangumi 与豆瓣的《天涯明月》条目，见参考资料。
-[^canghai]: 新浪娱乐 2017-11-22 与本地 README 的说明；《时光·沧海》与本曲同名但与这首 2013 年前后的钢琴曲不是同一首录音。
+[^jiuhua]: [《开发者爆料之〈天涯明月刀〉民乐音律篇》](https://news.17173.com/content/2013-08-06/20130806084303310_all.shtml)，17173，2013 年 8 月 6 日，见「Track 4：时光钢琴曲」一节，记述了孟家庭院的场景、片段的扩写与首测时的用途。
+[^tu]: 参与早期配乐录制的笛手屠化冰在[笛子与吉他版《时光》](https://www.bilibili.com/video/BV1p54y1B7FS)的简介里回忆了这段旋律的创作、钢琴版的改编和命名。
+[^variation]: [《水墨国风音画一体 〈天涯明月刀〉音乐点评赏析》](https://news.17173.com/content/2015-07-19/20150719005526605_all.shtml)，17173，2015 年 7 月 19 日，见「时光（风之誓言）」「水榭藏锋（九华白昼）」与「重归九华」。
+[^score]: 这是为对照录音整理的转写谱，并非官方总谱。钢琴据 MIDI 整理，笛声、无词人声、弦乐分部及打击乐依混音听辨。人声的装饰音、自由跑句的节奏和末尾余响作了近似处理。谱例按讨论需要节选声部，和弦标记有时只指钢琴两手，缩谱另作说明。
+[^aeolian]: Megan Lavengood，[Modal Schemas](https://viva.pressbooks.pub/openmusictheory/chapter/modal-schemas/)，*Open Music Theory*，第 2 版。这里的降号以同主音大调为参照。书中特别区分以主和弦为目标的终止和周而复始的循环；本文只把有收束作用的那几次称为终止。
+[^slash]: 斜线右边是低音，G/A 表示在低音 A 上弹 G 大三和弦。和弦符号及延伸音的记法见 Megan Lavengood，[Chord Symbols](https://viva.pressbooks.pub/openmusictheory/chapter/chord-symbols/)，*Open Music Theory*，第 2 版。
+[^delay]: 前一个和弦的音留到下一个和弦里，再向下级进解决，是延留音；下一个和弦的音提前出现，是先现音。参见 John Peterson，[Embellishing Tones](https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/)，*Open Music Theory*，第 2 版。
+[^picardy]: Brian Jarvis，[Modal Mixture](https://viva.pressbooks.pub/openmusictheory/chapter/modal-mixture/)，*Open Music Theory*，第 2 版，见「Picardy Third」。
