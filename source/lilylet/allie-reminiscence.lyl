@@ -70,7 +70,7 @@ r1 | % 8
 
 r1 \\\
 \staff "1" <g' ef' g>2\mp~ \chords "Cm" <g ef' g>8\> f'4 ef8\! \\
-\staff "2" \stemDown <c, g' c>1 \\\
+\staff "2" \stemDown <c, g' c>1\p \\\
 r1 \\\
 r1 \\\
 r1 | % 9
