@@ -306,3 +306,20 @@ i.qi {
   min-width: 40px;
   max-width: 40px;
 }
+/* Lilylet playback bar: keep it visible at the top of a long score.
+   The shared lilylet.css carries the same rule, but it is served from the main
+   site, so keep a local override here as well.  The sticky bar sits below
+   Volantis's fixed 64px navbar. */
+:root {
+  --lilylet-sticky-top: 64px;
+}
+
+body .lilylet-container {
+  overflow: clip;
+}
+
+body .lilylet-container > .lilylet-controls {
+  position: sticky;
+  top: var(--lilylet-sticky-top, 0px);
+  z-index: 10;
+}
