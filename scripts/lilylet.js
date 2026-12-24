@@ -2,6 +2,9 @@
 //
 // Build-time half only: `markdown/lilylet.cjs` renders each fence into
 //   <div class="lilylet-container" data-lilylet [data-playable] data-source=… data-mei=…>
+// Inline non-playable fences are additionally prerendered to SVG at build time
+// (Verovio toolkit), so no browser JS is needed to display them. Playable
+// fences and external {% lilylet %} embeds keep their client-rendered MEI path.
 // The browser half is NOT vendored here. It lives on the main site (klblog,
 // served at the domain root) and is shared by both sites via the head tags in
 // _config.yml: /lilylet.css and /midi-player/lilylet.js (same origin, so no
@@ -47,6 +50,34 @@ hexo.extend.filter.register('before_post_render', data => {
 // shows raw source while the post page plays.
 const lilylet = require('../markdown/lilylet.cjs');
 const PENDING_BLOCK = /<div\b(?=[^>]*\bdata-lilylet-pending\b)[^>]*>[\s\S]*?<\/div>/g;
+
+// Build-time Verovio is expensive to initialise and the toolkit is stateful, so
+// share one instance and serialise renders across posts/fields.
+let staticMdPromise;
+const getStaticMd = () => staticMdPromise ||= (async () => {
+  const verovioToolkit = await lilylet.initVerovio();
+  return require('markdown-it')().use(lilylet, {verovioToolkit});
+})().catch(error => { staticMdPromise = undefined; throw error; });
+let staticRenderQueue = Promise.resolve();
+function renderStatic(code) {
+  const job = staticRenderQueue.then(async () => {
+    const mdStatic = await getStaticMd();
+    return mdStatic.lilylet.prerenderCode(code, false);
+  });
+  staticRenderQueue = job.then(() => {}, () => {});
+  return job;
+}
+
+// A prerendered non-playable block needs no browser runtime. Drop data-mei so
+// the shared player's [data-lilylet][data-mei] selector leaves it alone, and
+// mark it so CSS can style the static SVG (and tests can recognise it).
+function markStatic(html) {
+  if (!/^<div\b[^>]*\bdata-lilylet(?=[\s>])/.test(html)) return html;
+  return html.replace(/^<div\b[^>]*>/, opening => opening
+    .replace(/\sdata-mei="[^"]*"/, '')
+    .replace(/\sdata-lilylet(?=[\s>])/, ' data-lilylet data-lilylet-static'));
+}
+
 hexo.extend.filter.register('after_post_render', async data => {
   const fields = ['content', 'excerpt', 'more'].filter(field => typeof data[field] === 'string' && data[field].includes('data-lilylet-pending'));
   if (!fields.length) return data;
@@ -58,9 +89,13 @@ hexo.extend.filter.register('after_post_render', async data => {
       const opening = block.slice(0, block.indexOf('>') + 1);
       const source = opening.match(/\bdata-source="([^"]*)"/);
       if (!source) continue;
+      const code = source[1].replace(/&(?:#x[0-9a-f]+|#\d+|[a-z][a-z0-9]+);/gi, entity => md.utils.unescapeAll(entity));
+      const playable = /\sdata-playable(?:\s|>)/.test(opening);
       let rendered = cache.get(block);
       if (!rendered) {
-        rendered = await md.lilylet.prerenderCode(source[1].replace(/&(?:#x[0-9a-f]+|#\d+|[a-z][a-z0-9]+);/gi, entity => md.utils.unescapeAll(entity)), /\sdata-playable(?:\s|>)/.test(opening));
+        rendered = playable
+          ? await md.lilylet.prerenderCode(code, true)
+          : markStatic(await renderStatic(code));
         cache.set(block, rendered);
       }
       data[field] = data[field].replace(block, () => rendered);
