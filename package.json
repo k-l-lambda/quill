@@ -35,6 +35,6 @@
     "markdown-it-texmath": "^1.0.0"
   },
   "devDependencies": {
-    "@k-l-lambda/lilylet-markdown": "0.1.86"
+    "@k-l-lambda/lilylet-markdown": "0.1.87"
   }
 }
