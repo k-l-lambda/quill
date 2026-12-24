@@ -1,5 +1,5 @@
 ---
-title: 落在 A 上以后
+title: 九华雨落，时光深处
 tags:
   - shiguang
   - tymyd
@@ -10,6 +10,8 @@ categories:
   - 音乐分析
 date: 2026-12-23 17:35:16
 ---
+
+![《时光》宣传图：九华山庄依山临水，晴空下屋舍俨然，画面右侧是曲名「时光」。](/images/tymyd-time/banner.webp)
 
 
 
