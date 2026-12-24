@@ -466,7 +466,7 @@ R1 | % 34
 r1 \\\
 r1 \\\
 \staff "1" b''16\mf[ a16 e16 c16] b'16[ a16 e8] <c c'>16[ b'8 e,16] <c c'>16[ b'16 <e, a>16 c16] \\
-\staff "2" f,,8\mf[ c'8] f8[ c8.] f16[ c8.] f16[ c8] \\\
+\staff "2" f,,8\mp[ c'8] f8[ c8.] f16[ c8.] f16[ c8] \\\
 <a' e'>2\f <f c'>2 \\\
 <f, a>2\f <f b>2 \\\
 \stemUp c8\p c8\rest c8\rest c8 c2\rest \\\
@@ -570,7 +570,7 @@ R1 | % 42
 r1 \\\
 r1 \\\
 \staff "1" a'8.\mp[ <a, c e>16] <a c e>8[ <b d>16 <b d>16]~ <b d>16[ <g b>16 <g b>8] <b d>8[ e16 b16] \\
-\staff "2" f,,8[ c'8] f4 g,8[ d'8] r16 g8[ d16] \\\
+\staff "2" f,,8\p[ c'8] f4 g,8[ d'8] r16 g8[ d16] \\\
 <a' c e>4.\mf <a d a'>8 <a b fs'>4 <b d>8[ <b e>8] \\\
 <f, a c>2\mf <g b d>2 \\\
 \stemUp c8\mf c8\rest c8\rest c8 c8\rest c8 c4\rest \\\
@@ -648,7 +648,7 @@ R1 | % 48
 r1 \\\
 r1 \\\
 \staff "1" <e c'>16\<[ <e c'>16 <e g b>8] <e c'>16[ <e c'>16 <e g b>8] <e c'>8[ <e g b>16 <e c'>8\!] <e g b>8[ <e c'>16] \\
-\staff "2" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>16[ <f f'>16 <f f'>8] <g g'>8[ <g g'>16 <g g'>8] <g g'>8[ <g g'>16] \\\
+\staff "2" <f,, f'>16\<[ <f f'>16 <f f'>8] <f f'>16[ <f f'>16 <f f'>8] <g g'>8[ <g g'>16 <g g'>8] <g g'>8[ <g g'>16\!] \\\
 <c' a'>16 r8. <c a'>16 r8. <d b'>16 r8. <d b'>16 r8. \\\
 f,16 r8. f16 r8. g16 r8. g16 r8. \\\
 \stemUp c8\< c8\rest c8.\rest c16 r8\! c8 c4\rest \\\
@@ -661,7 +661,7 @@ R1 | % 49
 r1 \\\
 r1 \\\
 \staff "1" <e c'>8[ <e g b>8] <e c'>8[ <e g b>16 <e c'>16]~ <e c'>16[ <e g b>8\f <e c'>16] <e c'>8[ <e d'>8] \\
-\staff "2" <a, a'>8[ <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>16] <a a'>8[ <a a'>8] \\\
+\staff "2" <a, a'>8\mp[ <a a'>8] <a a'>8[ <a a'>16 <a a'>16]~ <a a'>16[ <a a'>8 <a a'>16] <a a'>8[ <a a'>8] \\\
 <c' c'>16 r8. <c c'>16 r8. <c c'>16 r8. <c c'>16\f r8. \\\
 a16 r8. a16 r8. a16 r8. a16 r8. \\\
 \stemUp c8 c8\rest c8.\rest c16 c8.\rest c16 c8\rest c8 \\\
@@ -674,7 +674,7 @@ R1 | % 50
 r1 \\\
 a''8.\mp\>[ g16]~ g8.[ e16\!]~ e4~ e16[ d8.] \\\
 \staff "1" \ottava #1 <a'' c e a>2\p \arpeggio <b d e b'>2 \arpeggio \\
-\staff "2" \clef "treble" <f c' e>2 \arpeggio <g d' f>2 \arpeggio \\\
+\staff "2" \clef "treble" <f c' e>2\pp \arpeggio <g d' f>2 \arpeggio \\\
 <f a c>2\p <g b c>2 \\\
 <f,, f'>2\p <g g' d'>2 \\\
 R1 \\\
@@ -739,7 +739,7 @@ R1 | % 55
 \tempo 4 = 84 r1 \\\
 r1 \\\
 \staff "1" <f a c>16\f[ <f a c>16 <g b>8] <a c>8[ <g b>16 <a c>16]~ <a c>16[ <a c>16 <g b>8] <g c>8[ <g b>8] \\
-\staff "2" <f,, f'>16[ <f f'>16 <f f'>8] <f f'>8[ <f f'>16 <g g'>16]~ <g g'>16[ <g g'>16 <g g'>8] <g g'>8[ <g g'>8] \\\
+\staff "2" <f,, f'>16\mp[ <f f'>16 <f f'>8] <f f'>8[ <f f'>16 <g g'>16]~ <g g'>16[ <g g'>16 <g g'>8] <g g'>8[ <g g'>8] \\\
 <c' a'>4\f <b fs'>4 <g d'>2 \\\
 <f, c'>4\f <f b>4 g4 <g d'>4 \\\
 \stemUp c8\f[ c8] c8.\rest c16 c16 c8\rest c16 c4\rest \\\
@@ -830,7 +830,7 @@ R1 | % 62
 r1 \\\
 r1 \\\
 \staff "1" a'32\mp\<[ b32 c32 d32 e32 f32 g32 a32] b32[ c32 d32 e32 f32 g32 a32\!\f b32] c32[ d32 e32 f32 g32 a32\> g32 f32] e32[ d32 c32 b32 a32 g32 f32 f32\!\mf] \\
-\staff "2" \clef "bass" <a,, a'>4 <a' e' a>4 <a' c e>4 <e' g b>4 \\\
+\staff "2" \clef "bass" <a,, a'>4\p\< <a' e' a>4 <a' c e>4\!\mp <e' g b>4 \\\
 <a' d a'>4 <a e' a>4 <c e a>4 <g b a'>4\f \\\
 <a, a'>4 <e' c'>4 <e d'>4 <g d'>4 \\\
 \stemUp c8\< c8\rest c4\rest c16 c8\rest c16 r4\!\ff \\\
@@ -844,7 +844,7 @@ R1 | % 63
 a'2\mf( \grace { c32[ d32] } e2)~ \\\
 r1 \\\
 \staff "1" <a'' e' a>8\mf[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8] \\
-\staff "2" <a,, a'>4 <a' e' a>4 <e' a>4 <c a'>4 \\\
+\staff "2" <a,, a'>4\p <a' e' a>4 <e' a>4 <c a'>4 \\\
 % m64–75 弦乐据混音推定：上弦 m64–71 按两拍一组的听感重构（音高为推定），m72 起保留长音；下谱表上声部为中弦旋律（暂归大提琴），下声部为低音。
 a''8\mp[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
 \stemUp a2\mf e'2~ \\
@@ -887,7 +887,7 @@ R1 | % 66
 r2. g''4 \\\
 r1 \\\
 \staff "1" <a'' e' a>8\<[ <a e'>8] <a e'>8[ <e a>8] <e a>8[ <c e>8] <a c>8\![ <a c>8] \\
-\staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 \\\
+\staff "2" <a,, a'>4\< <e'' a>4 <e c'>4 <e a>4\! \\\
 a''8[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
 \stemUp e2. g4 \\
 \stemDown a,4 e2 g4 \\\
@@ -901,7 +901,7 @@ R1 | % 67
 a''4.\f( \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\
 r1 \\\
 \staff "1" <a'' e' a>8\f[ <a c>8] <a c>8[ <e a>8] <e a>8[ <c e f>8] <c e>8[ <a c>8] \\
-\staff "2" <f,,, f'>4 <f'' a>4 <f c'>4 <f a>4 \\\
+\staff "2" <f,,, f'>4\mp <f'' a>4 <f c'>4 <f a>4 \\\
 a''8\mf[ c,8 a8 f8] a'8[ f8 c8 a8] \\\
 \stemUp a'1~ \\
 \stemDown <f,, c''>2\f <f' c'>2 \\\
@@ -943,7 +943,7 @@ R1 | % 70
 \grace { c'32[ b32] } c2 r4 g'8\mp[ e8] \\\
 r1 \\\
 \staff "1" <a'' e' a>8[ <a e'>8\>] <a e'>8[ <e a>8] <e a>8[ <c e>8] <c e>8[ <e, a>8\!] \\
-\staff "2" <a,, a'>4 <e'' a>4 <e c'>4 <e a>4 \\\
+\staff "2" <a,, a'>4 <e'' a>4\> <e c'>4 <e a>4\!\p \\\
 a''8[ e8 a,8 e8] a'8[ e8 c8 a8] \\\
 \stemUp c2 r4 g'8[ e8] \\
 \stemDown a,4 d4 c4 e4 \\\
@@ -1013,7 +1013,7 @@ R1 | % 75
 a''4.( \tuplet 3/2 { b16[ a16 g16] } a2)~ \\\
 r1 \\\
 \staff "1" <f c'>8\f\<[ <e a>8] <e a>8.[ <a, e'>16] <a e'>8.[ <a g'>16] <a g'>8.\![ <a d>16] \\
-\staff "2" <f,,, f'>8[ c''8] f8[ c8] f8[ c8] f,8[ c'8] \\\
+\staff "2" <f,,, f'>8\mp\<[ c''8] f8[ c8] f8[ c8] f,8[ c'8\!] \\\
 <f a>2\< <a c e>4 <a c>4\! \\\
 <f,, c' c'>2\f <f f' a>2 \\\
 R1 \\\
@@ -1026,7 +1026,7 @@ R1 | % 76
 a''8\ff[ g8]~ g2. \\\
 r1 \\\
 \staff "1" <a d>8.[ <g b>16] <g b>8.[ <a c>16] <a c>4\ff <b d>4 \\
-\staff "2" g,,8[ g'16 f'16] d8[ g8] d8[ g8] d8[ g,8] \\\
+\staff "2" g,,8\mf[ g'16 f'16] d8[ g8] d8[ g8] d8[ g,8] \\\
 a'4\f g4 <g c>2 \\\
 <g, a'>4 <g g'>4 <g g' c>2 \\\
 R1 \\\
@@ -1039,7 +1039,7 @@ R1 | % 77
 a''1~ \\\
 r1 \\\
 \staff "1" e4 g4\> a4 b4\! \\
-\staff "2" a,,8[ a'8] c8[ e8] a8[ c8] e8[ c8] \\\
+\staff "2" a,,8\mp[ a'8] c8\>[ e8] a8[ c8] e8[ c8\!] \\\
 <e a>2 <a c>2 \\\
 <a, e' a>2\> <a e' c'>2\! \\\
 R1 \\\
@@ -1052,7 +1052,7 @@ R1 | % 78
 a''2\>~ a4\! r4 \\\
 r1 \\\
 \staff "1" c'4\mp\> d4 e4 g4\! \\
-\staff "2" \clef "treble" a8[ c8] e8[ a8] r8 e8 a,4 \\\
+\staff "2" \clef "treble" a8\p\>[ c8] e8[ a8] r8 e8 a,4\!\pp \\\
 <a' c>4\> <a d>4 <a e'>4 a4\! \\\
 <a, a' e'>1 \\\
 R1 \\\
