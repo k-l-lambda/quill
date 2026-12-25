@@ -12,6 +12,7 @@ hexo.extend.filter.register('before_generate', function () {
   hexo.theme.config.cover.features = [
     { name: 'K.L.', img: '/images/logos/11451724.png', url: 'https://k-l-lambda.github.io/' },
     { name: '数学', icon: 'qi qi-math', url: '/categories/数学/' },
-    { name: '音乐', icon: 'qi qi-music', url: '/categories/音乐/' }
+    { name: '音乐', icon: 'qi qi-music', url: '/categories/音乐/' },
+    { name: '随想', icon: 'qi qi-thoughts', url: '/categories/随想/' }
   ];
 });

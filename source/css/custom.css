@@ -297,6 +297,10 @@ i.qi {
   --qi-icon: url(../images/icons/music.svg);
 }
 
+.qi-thoughts {
+  --qi-icon: url(../images/icons/thoughts.svg);
+}
+
 /* The cover dock tiles sit beside a 40px avatar image, so match that footprint
    instead of inheriting the 1em default (1.5rem here, i.e. 24px).  The theme
    gives the tile icons an 8px margin and the tile image only 4px, which leaves

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A lit bulb for the 随想 (random thoughts) category, drawn to sit beside
+       math.svg and music.svg in the cover dock.  Round joins and caps match
+       their hand-drawn weight; the rays are what make it lit, and the soft
+       ellipse underneath is the same low-alpha ground shadow the music icon
+       uses.  Used as a CSS mask, so only the alpha matters and the colour
+       comes from the navbar text.
+       No double hyphen anywhere in this comment: XML forbids it, and one
+       would make the file unparseable, which browsers drop silently. -->
+  <!-- glass -->
+  <path d="M12 2.9C8.9 2.9 6.4 5.4 6.4 8.5C6.4 10.6 7.5 12.1 8.7 13.3C9.3 13.9 9.7 14.6 9.7 15.4H14.3C14.3 14.6 14.7 13.9 15.3 13.3C16.5 12.1 17.6 10.6 17.6 8.5C17.6 5.4 15.1 2.9 12 2.9Z"/>
+  <!-- screw base -->
+  <path d="M9.9 15.4V18.6C9.9 19.8 10.8 20.6 12 20.6C13.2 20.6 14.1 19.8 14.1 18.6V15.4"/>
+  <path d="M9.9 17.4H14.1"/>
+  <path d="M9.9 19.2H14.1"/>
+  <!-- filament -->
+  <path d="M9.8 11.2L11 9.2L12 10.6L13 9.2L14.2 11.2"/>
+  <!-- rays -->
+  <path d="M12 0.8V1.9"/>
+  <path d="M4.7 4.7L5.6 5.6"/>
+  <path d="M19.3 4.7L18.4 5.6"/>
+  <!-- ground shadow -->
+  <ellipse cx="12" cy="22.3" rx="4.4" ry="0.5" fill="#000" opacity="0.26" stroke="none"/>
+</svg>
