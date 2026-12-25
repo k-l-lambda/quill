@@ -375,3 +375,17 @@ html[color-scheme='dark'] img.headimg {
 html[color-scheme='dark'] .md hr {
   border-bottom-color: var(--color-p-a20);
 }
+
+/* Volantis resets all margins and only restores paragraph spacing inside
+   .article (post pages), so multi-paragraph excerpts on cards run together.
+   Restore it there too, without widening the card's top and bottom edges. */
+.post-v3 .md.article-desc > p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+.post-v3 .md.article-desc > p:first-child {
+  margin-top: 0;
+}
+.post-v3 .md.article-desc > p:last-child {
+  margin-bottom: 0;
+}
