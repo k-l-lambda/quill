@@ -14,6 +14,14 @@ title_display: true
 ---
 
 
+```lyl
+\key a \minor \numericTimeSignature \time 4/4 \staff "1" \clef "treble" r4 b''8\p[ g8] g8[ e8] e8[ c8] \\
+\key a \minor \numericTimeSignature \time 4/4 \staff "2" \clef "treble" a8\pp[ e'8] a8[ c8] e4 r4 | % 1
+
+\staff "1" r4 b''8[ g8\<] g8[ e8] e8[ c8\!] \\
+\staff "2" a8[ e'8] a8[ c8] e4 r4 | % 2
+```
+
 《时光》的琴声第一次出现在《天涯明月刀 OL》的九华剧情里。来时一路晴好，过了水榭，天渐渐阴了。等赶到孟家，大雨里满院都是血迹，惨案已经发生了。[^jiuhua]
 
 这段旋律是田汨在 2012 年为《天涯明月刀》写的第一批配乐之一，起初连曲名也没有。后来赵鸿飞把它改编成钢琴曲，取名《时光》。[^tu] 孟家庭院那一小段配乐在开发团队里很受欢迎，扩写成完整的乐曲以后，成了 2013 年首次技术测试时官网的主题音乐，也用在同名宣传片里。游戏中再回九华，还能在《水榭藏锋》的开头和《重归九华》里听见这支曲调的变奏。[^variation]
