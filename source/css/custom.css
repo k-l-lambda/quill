@@ -364,3 +364,14 @@ html[color-scheme='dark'] .md.article-desc img[src$='.svg'],
 html[color-scheme='dark'] img.headimg {
   filter: none !important;
 }
+
+/* Volantis hardcodes the light-mode text colour in its <hr> border, so markdown
+   rules (---) all but vanish on dark cards. Use the dark foreground instead. */
+@media (prefers-color-scheme: dark) {
+  html:not([color-scheme='light']) .md hr {
+    border-bottom-color: var(--color-p-a20);
+  }
+}
+html[color-scheme='dark'] .md hr {
+  border-bottom-color: var(--color-p-a20);
+}
