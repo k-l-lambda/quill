@@ -96,7 +96,7 @@ r1 \\\
 r1 \\\
 r1 | % 12
 
-b''2\mf \chords "Em" ^\markup "A′ — recomposed return" a4\< g4\! \\\
+b''2\mf \chords "Em" ^\markup "A′ — recomposed return" a4 g4 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \clef "treble" \stemUp e'2.\pp e4 \\
@@ -104,7 +104,7 @@ b''2\mf \chords "Em" ^\markup "A′ — recomposed return" a4\< g4\! \\\
 r1 \\\
 r1 | % 13
 
-fs'2.\f \chords "Bm7" r8 fs16\mf g16 \\\
+fs'2. \chords "Bm7" r8 fs16 g16 \\\
 \staff "1" r1 \\
 \staff "2" r1 \\\
 \stemUp d'2 d2 \\
