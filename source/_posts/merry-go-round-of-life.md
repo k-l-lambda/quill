@@ -9,6 +9,8 @@ categories:
   - 音乐
   - 音乐分析
 date: 2026-12-16 18:35:53
+headimg: /images/merry-go-round-of-life/cover.webp
+title_display: true
 ---
 
 

@@ -9,8 +9,9 @@ categories:
   - 音乐
   - 音乐分析
 date: 2026-12-10 11:28:16
+headimg: /images/allie-reminiscence/cover.webp
+title_display: true
 ---
-
 
 ```lyl
 [staves ""]
@@ -20,6 +21,7 @@ date: 2026-12-10 11:28:16
 
 \stemUp b'8 d,8 c8 a'8 g8 b,8 a8 fs'8 | %2
 ```
+
 
 《アリー〜追憶〜》收在久石让为 NDS 游戏《二ノ国 漆黒の魔導士》写的原声带里，是第 5 轨，全长 2 分 10 秒。它紧接在第 4 轨「事件発生」之后：奥利弗的母亲阿莉在事故中去世，这首曲子替她说完了后面的话。
 

@@ -9,10 +9,9 @@ categories:
   - 音乐
   - 音乐分析
 date: 2026-12-23 17:35:16
+headimg: /images/tymyd-time/banner.webp
+title_display: true
 ---
-
-![《时光》宣传图：九华山庄依山临水，晴空下屋舍俨然，画面右侧是曲名「时光」。](/images/tymyd-time/banner.webp)
-
 
 
 《时光》的琴声第一次出现在《天涯明月刀 OL》的九华剧情里。来时一路晴好，过了水榭，天渐渐阴了。等赶到孟家，大雨里满院都是血迹，惨案已经发生了。[^jiuhua]
