@@ -7,10 +7,10 @@
   resolved "https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.3.3.tgz"
   integrity sha512-rE0Pygv0sEZ4vBWHlAgJLGDU7Pm8xoO6p3wsEceb7GYAjScrOHpEo8KK/eVkAcnSM+slAEtXjA2JpdjLp4fJQQ==
 
-"@k-l-lambda/lilylet-markdown@0.1.89":
-  version "0.1.89"
-  resolved "https://registry.npmjs.org/@k-l-lambda/lilylet-markdown/-/lilylet-markdown-0.1.89.tgz"
-  integrity sha512-KdwuvoMVi4MgFgmQhYFrQI6knsLoXFrisnXmxAYwYpFvmFZMoKT2ppZkiUVhmHmEk+plhZi5AtQYhMfATVu+VA==
+"@k-l-lambda/lilylet-markdown@0.1.90":
+  version "0.1.90"
+  resolved "https://registry.npmjs.org/@k-l-lambda/lilylet-markdown/-/lilylet-markdown-0.1.90.tgz"
+  integrity sha512-Lra+jjHPXNpbcvvmRTO8Dmm1Sz7eeKMFOFtgqAGhgMh7DvIZ6YKBOXZ0qokI1NQfI4sO6ZM964OLziF4b8OE7A==
   dependencies:
     verovio "^4.3.0"
 
