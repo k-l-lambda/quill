@@ -343,14 +343,24 @@ body .lilylet-container > .lilylet-controls {
 
 /* Volantis dims every <img> to 70% brightness in dark mode
    (color_scheme.dark.brightness). Photo covers should keep their colours:
-   both the in-body banner and the headimg covers on cards and post pages. */
+   both the in-body banner and the headimg covers on cards and post pages.
+   SVG figures (matplotlib charts, hand-drawn diagrams) are <img> too; they
+   sit on a light background and 70% brightness turns the white ground grey,
+   which reads as a translucent panel over the dark card. Keep them at full
+   brightness as well. Scoped to the rendered content (#post-body and the
+   card excerpt), not the whole .md card: the article meta's author logo and
+   share icons are SVGs too, and the share icons rely on their own filter. */
 @media (prefers-color-scheme: dark) {
   html:not([color-scheme='light']) .md img[src$='/tymyd-time/banner.webp'],
+  html:not([color-scheme='light']) #post-body img[src$='.svg'],
+  html:not([color-scheme='light']) .md.article-desc img[src$='.svg'],
   html:not([color-scheme='light']) img.headimg {
     filter: none !important;
   }
 }
 html[color-scheme='dark'] .md img[src$='/tymyd-time/banner.webp'],
+html[color-scheme='dark'] #post-body img[src$='.svg'],
+html[color-scheme='dark'] .md.article-desc img[src$='.svg'],
 html[color-scheme='dark'] img.headimg {
   filter: none !important;
 }
