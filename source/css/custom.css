@@ -13,6 +13,11 @@
   text-align: center;
 }
 
+/* Code blocks are <figure class="highlight"> too; keep them left-aligned. */
+.md figure.highlight {
+  text-align: left;
+}
+
 .md figure .max800 {
   display: block;
   max-width: 800px;
