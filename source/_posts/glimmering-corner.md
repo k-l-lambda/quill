@@ -13,8 +13,6 @@ date: 2026-12-09 19:10:38
 
 
 ```lyl
-[staves "{--}"]
-
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \clef "treble" \tempo 4=112 b'4\rest b2\rest \stemDown e4\mf \\
 \staff "2" \clef "bass" R1 | %1
 
@@ -29,17 +27,6 @@ date: 2026-12-09 19:10:38
 
 \staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown g''2 c,4 d8[ e] \\
 \staff "2" \stemDown e,8([ c' d g] g2) | %5
-
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown <a' f'>2. <e' g>8[ <d f>] \\
-\staff "2" \stemUp d,,8([ a' f' a] \stemDown d[ e] f4) | %6
-
-\staff "1" \key c \major \numericTimeSignature \time 4/4 \stemDown d'8([ c b a] \stemUp <gs e'>[ <b gs'> <d b'> <f d'>)] \\
-\staff "2" \stemDown <e, d'>2 <e, e'> \\
-\staff "1" \stemUp e'4 s2. | %7
-
-\staff "1" \key c \major \numericTimeSignature \time 4/4 s2. \stemDown gs'8[ g] \\
-\staff "2" \stemDown a,8([ e' b' c] e[ a)] \stemUp a,,4 \\
-\staff "1" \stemUp <f' d'>4 <e c'>2 e4 | %8
 ```
 
 《微光角落》收在林海 2002 年的专辑《流动的城市》里。那是他与风潮唱片合作的唯一一张纯钢琴专辑，也是他唯一出版过乐谱的专辑；唱片入围了 2003 年第 14 届金曲奖“最佳流行音乐演奏专辑奖”。整张唱片写城市：一年四季、从早到晚不断变化的光影，街道、巷口、夜里的窗。标题里的“角落”不是地理意义上的偏僻，而是城市里光刚好落下的那一小块地方。
