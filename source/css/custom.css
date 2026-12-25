@@ -342,12 +342,15 @@ body .lilylet-container > .lilylet-controls {
 }
 
 /* Volantis dims every <img> to 70% brightness in dark mode
-   (color_scheme.dark.brightness). Photo banners should keep their colours. */
+   (color_scheme.dark.brightness). Photo covers should keep their colours:
+   both the in-body banner and the headimg covers on cards and post pages. */
 @media (prefers-color-scheme: dark) {
-  html:not([color-scheme='light']) .md img[src$='/tymyd-time/banner.webp'] {
+  html:not([color-scheme='light']) .md img[src$='/tymyd-time/banner.webp'],
+  html:not([color-scheme='light']) img.headimg {
     filter: none !important;
   }
 }
-html[color-scheme='dark'] .md img[src$='/tymyd-time/banner.webp'] {
+html[color-scheme='dark'] .md img[src$='/tymyd-time/banner.webp'],
+html[color-scheme='dark'] img.headimg {
   filter: none !important;
 }
