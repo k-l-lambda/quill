@@ -1,5 +1,5 @@
 ---
-title: 转了一圈，高了一个全音
+title: 人生的旋转木马
 tags:
   - hisaishi
   - merry-go-round-of-life
