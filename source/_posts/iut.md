@@ -23,6 +23,68 @@ date: 2026-12-13 10:23:24
 
 <!-- more -->
 
+<details>
+<summary>记号速查</summary>
+
+| 记号 | 含义 |
+|---|---|
+| IUT I–IV，(★) | 宇宙际 Teichmüller 理论的四篇论文；(★) 是本文给争议步骤所需的数值不等式起的编号。 |
+| $p\mid n$，$\operatorname{rad}(n)$ | 素数 $p$ 整除正整数 $n$；$\operatorname{rad}(n)$ 把 $n$ 的不同素因子各乘一次。 |
+| $a,b,c$，$abc$ | 满足 $a+b=c$ 的互素正整数；公式中的 $abc$ 是三者的积。 |
+| $Q(a,b,c)$，$\log$ | 质量 $\log c/\log\operatorname{rad}(abc)$。这里取自然对数；图 01 横轴是分母、纵轴是分子，橙点满足 $Q>1$。 |
+| $n$，$\equiv1\pmod 9$ | 例外族 $c=2^{6n}$ 中的 $n$ 是正整数；同余式表示除以 $9$ 余 $1$。 |
+| $\varepsilon$，$K_{\varepsilon}$，$C_{\varepsilon}$ | abc 指数 $1+\varepsilon$ 中任给的正余量、只依赖它的乘法常数及对数常数 $C_{\varepsilon}=\log K_{\varepsilon}$（图 03 简写为 $C$）。 |
+| $x,y,z,n$，$K$（费马方程） | $x^n+y^n=z^n$ 的互素正整数底数和公共指数；$K$ 简写 $K_{1/6}$。 |
+| $E$，$x,y$，$\Delta$ | 三元组对应的 Frey 曲线、曲线坐标及该方程的判别式 $16(abc)^2$。坏奇素数是使两个根重合的 $p\mid abc$。 |
+| $\operatorname{ord}_p(n)$，$\lvert n\rvert$ | 非零有理数 $n$ 的 $p$ 进阶（分子中 $p$ 的指数减去分母中的指数）；$\lvert n\rvert$ 是通常的绝对值。 |
+| $\mathbb Z_p$，$a_i$，$u p^k$ | $p$ 进整数环；$a_i$ 是 $p^i$ 位的数字。非零元素分解中，$u$ 是单位，$k$ 是 $p$ 进阶。 |
+| $\mathfrak f$，$q_p$，$\mathfrak q$ | $\mathfrak f$ 是导子，$q_p$ 是坏素数处的 Tate 参数。本文略去 $2$ 处修正时，$\log\mathfrak f$ 每处计 $\log p$，$\log\mathfrak q$ 每处计 $\operatorname{ord}_p(q_p)\log p$。 |
+| $\ell$，$P$，$\ell P=0$ | $\ell$ 是辅助素数；曲线上点 $P$ 自加 $\ell$ 次得到群的零元，就称为 $\ell$ 挠点。 |
+| (Sz)，[GenEll] | (Sz) 指以 $\tfrac16\log\mathfrak q$ 为左端的 Szpiro 型不等式；[GenEll] 是望月用 Belyi 映射做约化的论文。 |
+| $z=x+iy$，$\kappa$ | 复几何类比中，$x,y$ 是实部和虚部，$i$ 是虚数单位，$\kappa>1$ 是实轴方向的拉伸倍数。 |
+| $\mathbb Q$，$\log(uv)$ | $\mathbb Q$ 是有理数域；对单位 $u,v$ 用的是 $p$ 进对数，把乘积变为和。 |
+| Hodge 剧场，$n\to n+1$ | 一个剧场装有数域、曲线及各处的局部信息；$n$ 是剧场编号，正文主要比较第 $0$、$1$ 个剧场。 |
+| $q$，$\underline q$，$\Theta$，$\underline\Theta$ | $q$ 泛指局部参数，链接处简指其 $2\ell$ 次根 $\underline q$；$\Theta$ 与 $\underline\Theta$ 都指选定挠点上的一列 theta 值。 |
+| $\Theta$-link，$\{1,x,x^2,\ldots\}$，$\mathbb N$ | 把前一剧场的整列 $\Theta$ 当作一个生成元，对应到后一剧场的 $\underline q$。$x$ 是幺半群生成元，幂相乘对应 $\mathbb N$ 中的指数相加。 |
+| $\mathbb R_0,\mathbb R_1$ | Cantor 函数类比中的两条实数轴：前者的 Cantor 集映到后者的 $[0,1]$。 |
+| coric，uniradial，multiradial | 分别指只用共享结构、依赖本侧环结构、用共享结构表达本侧对象。多放射算法见 IUT III Theorem 3.11。 |
+| (Ind1)、(Ind2)、(Ind3)，log-shell | 前两种不确定性来自自同构，第三种来自 $p$ 进对数；对数壳是同时容纳单位和单位对数的区域。 |
+| $p^k\mathbb Z_p$，$k_p$，log-volume | $p^k$ 的倍数占 $\mathbb Z_p$ 的 $p^{-k}$（十进制类比中 $n$ 是总位数，$k$ 是末尾要求的零位数）。各处的阶记为 $k_p$，全局对数体积为 $-\sum_p k_p\log p$。 |
+| $q$-pilot，$-\lvert\log\underline q\rvert$ | 各坏素数处的 $\underline q$ 合在一起构成输入，其对数体积为 $-\log\mathfrak q/(2\ell)$。 |
+| $\Theta$-pilot，$\ell^*=(\ell-1)/2$，$j$ | 各坏素数处的 theta 值列合称 $\Theta$-pilot。标签 $j=1,\ldots,\ell^*$ 对应 $\underline q^{j^2}$，以 $q$-pilot 为单位的权重是 $j^2$。 |
+| $s=\ell(\ell+1)/12$ | 标签权重 $j^2$ 的平均值。原剧场内 $\Theta$-pilot 的体积是本侧 $q$-pilot 的 $s$ 倍；图 02 取 $\ell=13$，$s=91/6$。 |
+| $x\mapsto e^{-x^2}$ | 高斯函数类比中的实变量 $x$ 对应标签 $j$；$e$ 是自然对数的底。 |
+| $-\lvert\log\underline\Theta\rvert$ | 在第 $1$ 个剧场取全纯壳后，可能的输出体积区间 $(-\infty,-\lvert\log\underline\Theta\rvert]$ 的上端。负号和竖线是整体记号，不限定正负。 |
+| $\lesssim$，$V$ | $\lesssim$ 表示略去低阶项的上界估计；$V$ 是不确定性使体积上界增大的量，在数据包中是容器的对数体积。 |
+| $\mathfrak d$，$F_{\mathrm{tpd}}$ | $\mathfrak d$（different）度量域的分歧；$F_{\mathrm{tpd}}$ 是添入 $2$ 挠点坐标的域，本文的 Frey 曲线给出 $\mathbb Q$。 |
+| Corollary 3.12，(★) | 前者主张输出上限不低于输入体积；结合 IUT IV 的上界，本文把所需比较写成 $(s-1)\lvert\log\underline q\rvert\le V$。 |
+| $\lambda=a/c$，$h$ | 三元组对应的直线上的点及其高度 $h\approx\log c$；$\sqrt h$ 是选取 $\ell$ 的参考尺度。 |
+| 图 03 的 Thm 1.10，Cor 2.3 | 分别是 IUT IV 的 Szpiro 型估计和 Vojta 型高度不等式；图中前者的 $q,f$ 简写 $\mathfrak q,\mathfrak f$。 |
+| IPL，SHE | IPL 表示可能的像通过链接与输入相连；SHE 表示各构造可同时用第 $1$ 个剧场的环结构表达。 |
+| (xi-b)、(xi-d)、(xi-e)、(xi-f) | Corollary 3.12 证明第 (xi) 步的分段：只用 IPL 与 SHE、取行列式、固定输入体积、断言该体积属于输出集合。 |
+| 具体与抽象的 pilot（Scholze–Stix） | 具体值 $\underline q^{j^2}$ 带权重 $j^2$，抽象生成元只计一份。按生成元对齐去掉权重时，上界变为 $V-\lvert\log\underline q\rvert$。 |
+| (Smm) 的 $A,B$（望月） | 分别是第 $1$、第 $0$ 个剧场的 $\lvert\log\underline q\rvert$。模型以 $2$ 代 $s$、以 $1$ 代 $V$，用 $-2B=-A$ 表示粘合；$A=B$ 表示认同两侧读数。 |
+| $\alpha=\lvert\log\underline q\rvert$，$-\alpha$ | 输入体积的大小（仓库中记作 `a`，不是三元组的 $a$）及带符号的输入体积。图 04 取 $\ell=7$、$s=14/3$、$\alpha=V=1$。 |
+| 尺子一，尺子二 | 图 04 中输入均为 $-\alpha$。保持次数时输出上端为 $V-s\alpha$；沿链接对齐时仅将输出除以 $s$，上端为 $V/s-\alpha$。 |
+| $P,Q$（逻辑），`sorry` | 若 $P$ 则 $Q$ 中的假设与结论；`sorry` 是 Lean 中跳过证明的占位符。 |
+| `abc_of_variant`，`h`，`ABC` | 条件定理：以 `h` 为指定标签版推论成立的假设（`Iut.Cor312VariantHolds`），推出标准 abc 陈述 `ABC`。 |
+| $S$，$\operatorname{vol}(S)$ | 等同副本数据包中 (Ind3) 允许的选择及其对数体积，后者取遍 $(-\infty,V]$；输出体积为 $-s\alpha+\operatorname{vol}(S)$。 |
+| `xi_iff`，`exists_package_not_xi`，`classicalABC_of_forall_xi` | 依次表示模型中第 (xi) 步等价于 (★)、存在不满足该步的数据包、该步对所有初始数据成立可推出 abc。 |
+| $\ast$，$h,s,\varepsilon$（Remark 3.12.2(ii)） | 同一输入符号 $\ast$ 的两种读法是数 $-h$ 和区间 $(-\infty,-sh+\varepsilon]$；这里的大小、倍数、余量都是模型自己的参数。 |
+| $\log p$，$\log\pi$，$\varepsilon$（细模型） | 有限素数处贡献 $\log p$ 的有理数组合，实数处含圆周率的对数；$\varepsilon>0$ 是用外体积逼近 $-\alpha$ 的容差。 |
+| $d_p$，$t$（交换图） | 大数域在 $p$ 处的局部扩张次数和统一缩放因子；图要求每处都有 $d_p t=1$。例中 $d_{43}=56$，$d_{59}\ge210$。 |
+| $X$ | 统计互素三元组时 $c$ 的上限；$8X^{11/6}$ 是文中比较失败的个数上界。 |
+| $x\mapsto x^N$（望月的幂映射模型） | $x$ 是选定的非零整数，幂次 $N$、高度 $\log\lvert x\rvert$ 和误差分别对应 $s,\alpha,V$。 |
+| 3.11.5 | 望月形式化报告给取全纯壳、取行列式等步骤另设的中间命题编号。 |
+| $n,\varepsilon,\varepsilon'$（Alpöge） | 自然数 $n$ 指定余量 $\varepsilon=1/(n+1)$；$\varepsilon'$ 是要满足的任意正余量，选 $n$ 使 $\varepsilon\le\varepsilon'$。 |
+| $M=1+\lceil1/\varepsilon\rceil$，$\mathrm{tow}_j(t)$ | $\lceil\cdot\rceil$ 表示向上取整；幂塔从 $t$ 开始，重复 $j$ 次把当前值作为 $2$ 的指数。Alpöge 的常数为 $\mathrm{tow}_3(12n+90)$。 |
+| $T,R$，$\log_2$（Theorem A） | $\max\{T,R\}$ 的两项分别是门槛 $\mathrm{tow}_6(10^{15}M)$ 和 $\operatorname{rad}(abc)^{1+\varepsilon}$；$\log_2$ 是以 $2$ 为底的对数。 |
+| $\lambda\equiv0,1,\infty$（模 $p$） | Vojta 不等式中，点 $a/c$ 模 $p$ 分别碰到这三个标记点，对应 $p\mid a$、$p\mid b$、$p\mid c$。 |
+| $C_\Theta$，$d_{\mathrm{mod}}$，$e^*_{\mathrm{mod}}$，$\eta_{\mathrm{prm}}$（脚注） | $C_\Theta$ 是以 $\lvert\log\underline q\rvert$ 为单位的输出上界系数；其余三项分别与数域次数、分歧指数、素数定理有关。 |
+| `cor312Literal_of_variant`，$j$ 不变量（脚注） | 指定标签版蕴含对所有标签置换取并的字面版。此处 $j$ 刻画椭圆曲线的同构类，不是标签编号。 |
+
+</details>
+
 读这篇文章需要的准备：知道素数分解、对数、整除，知道群和环的定义。用到的 $p$ 进数和椭圆曲线知识，会在第二节用最少的篇幅交代；IUT 自己的术语，每个第一次出现时都会给一句话的解释。不需要任何代数几何。
 
 ---

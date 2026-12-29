@@ -32,6 +32,41 @@ function stringToNumber(x: string): number {
 
 <!-- more -->
 
+<details>
+<summary>记号速查</summary>
+
+| 记号 | 含义 |
+|---|---|
+| `P Q R : Prop`；`A B C : Type` | 前一组是命题，后一组是数据类型。`h : P` 是说 `h` 证明了 `P`，`a : A` 是说 `a` 是 `A` 的一个值 |
+| `{A : Type}`；`(a : A)` | 花括号标隐式参数，通常由 Lean 推断；圆括号标显式参数 |
+| `def`、`theorem`、`example`、`:=` | 依次引入定义、有名字的定理、匿名例子；`:=` 右边交出具体的项或证明 |
+| `P → Q`；`A → B` | 逻辑中的蕴含和程序中的函数类型。`A → B → C` 从右结合，即 `A → (B → C)` |
+| `fun x => e`；`f x` | 构造函数；把 `x` 交给 `f`。应用从左结合，`f a b` 即 `(f a) b` |
+| `P ∧ Q`、`A × B`；`⟨a, b⟩` | 合取 `And` 与积 `Prod`；尖括号把两份证明或两个值打包 |
+| `h.1`、`h.2`；`swapPair p` | 取左右分量，合取证明也写 `h.left`、`h.right`；`swapPair` 交换序对 `p` 的两个分量 |
+| `P ∨ Q`、`Sum A B` | 析取与和类型。`Or.inl hp`、`Or.inr hq` 分别交出 `P` 或 `Q` 的证明，数据版用 `Sum.inl`、`Sum.inr` |
+| `match … with`；`flipSum s` | 按构造子分情况处理；`flipSum` 交换和类型的左右标签，保留标签下的值 |
+| `True`、`Unit`；`False`、`Empty` | 前两者分别有 `True.intro` 和 `()`；后两者没有构造子，可用 `False.elim`、`Empty.elim` 消去 |
+| `¬P`；`h.2 h.1` | `¬P` 是 `P → False`。若 `h : P ∧ ¬P`，后式把 `P` 的证明交给否定它的函数，得到矛盾 |
+| `↔`；`g ⟨p, q⟩`、`g h.1 h.2` | 当且仅当，需证明两个方向。柯里化证明中，前一个 `g` 接受一对证明，后一个 `g` 分两次接收 |
+| `curryPair`、`uncurryPair` | 在 `A × B → C` 与 `A → B → C` 之间来回转换。Haskell 中分别叫 `curry`、`uncurry` |
+| $X,A,B,C$；$\mathrm{Hom}(A,B)$ | 交换图中的对象；从 $A$ 到 $B$ 的态射全体。$X$ 是左图任取的起点 |
+| $f,g,\langle f,g\rangle,\pi_1,\pi_2$ | 左图把从 $X$ 出发的 $f,g$ 配成到 $A\times B$ 的一支箭头，再沿两个投影分别取回 $f,g$ |
+| $C^B,\bar f$ | 右图的指数对象，在类型中就是 $B\to C$；横线把 $f:A\times B\to C$ 柯里化为 $\bar f:A\to C^B$ |
+| $\mathrm{ev},\mathrm{id}_B,\circ,\cong$ | 求值 $(g,b)\mapsto g(b)$、保持 $B$ 不动的恒等态射、从右往左复合、同构 |
+| $\beta,\eta$；`e[x:=a]` | $\beta$ 把实参 `a` 代入函数体 `e` 中的 `x`；$\eta$ 对应 $\overline{\mathrm{ev}}=\mathrm{id}$，这里的恒等态射作用在 $C^B$ 上 |
+| `∀`、`∃`；`Nat` | 任意、存在、自然数类型。`∃ m : Nat, n < m` 的例子取 `m = n + 1`，`Nat.lt_succ_self n` 证明这个数更大 |
+| `by`、`rfl`、`trivial` | 开始用策略构造证明；靠定义化简后两边相同来证明等式；自动解决简单目标 |
+| `induction n`、`zero`、`succ`、`ih` | 对 `n` 归纳、零分支、后继分支、归纳假设。例中 `ih : 0 + n = n` |
+| `rw`、`simp`、`Nat.add_succ` | 按等式改写、用引理化简、把 `a + (b + 1)` 改写成 `(a + b) + 1` 的引理 |
+| `sorry`、`sorryAx`、`axiom`、`#print axioms` | 跳过证明的占位符、占位符依赖的公理、自行声明假设、查看一条定理依赖的公理 |
+| `suspicious`、`one_add_one`、`ClaimedPrime` | 分别是靠占位符过关的例子、靠计算证出的例子、故意把素数条件错写成 `n = n` 的谓词 |
+| `Classical.em`、`Classical.choice` | 排中律 $P\lor\neg P$；从非空类型中选取一个元素的选择公理 |
+| `mapList f`、`[]`、`a :: as` | 对列表逐项应用 `f`；空表；表头为 `a`、余下部分为 `as` 的非空表 |
+| `partial`、`unsafe`、`IO` | 允许可能不终止的递归、标记不安全定义、表示输入输出等副作用的类型构造器 |
+
+</details>
+
 读这篇文章不需要学过逻辑或 Lean。需要的是写过带类型的程序：知道函数类型、泛型、联合类型，最好见过 `match`/`switch`。文中 Lean 代码都可以直接粘进 Lean 4，不依赖 Mathlib；不熟悉语法也没关系，每段后面都有一句白话翻译。
 
 本文不做三件事：不证明柯里–霍华德同构的元定理（那需要一整套类型论），不系统讲范畴论或同伦类型论（只在柯里化一节后附了一小节面向范畴论读者的图，不读不影响主线），也不评价任何具体的 AI 数学成果。它只想把"为什么类型检查器能检查证明"讲到能亲手比划的程度。

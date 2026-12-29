@@ -25,6 +25,35 @@ date: 2026-12-06 14:22:31
 
 <!-- more -->
 
+<details>
+<summary>记号速查</summary>
+
+| 记号 | 含义 |
+|---|---|
+| $\Omega,\partial\Omega,u(x,y)$ | 平面鼓膜占据的区域、固定的边界、一个振动模态的位移分布 |
+| $\Delta,\lambda,\lambda_j$ | 平面拉普拉斯算子、$-\Delta$ 的特征值、按重数排列的第 $j$ 号特征值。频率与 $\sqrt\lambda$ 成正比 |
+| $N(\lambda),\mathrm{Area}(\Omega)$ | 不超过 $\lambda$ 的特征值个数和鼓膜面积。$\#$ 表示计数，$\sim$ 表示比值趋于 $1$ |
+| $j_{m,n},\lambda_{m,n}$ | $m$ 阶 Bessel 函数的第 $n$ 个正零点及其平方；后者是单位圆鼓的特征值 |
+| $z=x+iy,\mathbb H,ds$ | 上半平面上的点、上半平面、双曲线元 $\lvert dz\rvert/y$ |
+| $\Gamma,\gamma z,X$ | 这里的群 $\Gamma=\mathrm{SL}_2(\mathbb Z)$、群元素 $\gamma$ 作用后的点、模曲面 $\Gamma\backslash\mathbb H$；$\mathrm{SL}_2(\mathbb R)$ 允许实矩阵元 |
+| $\Delta_{\mathrm{hyp}},s,t$ | 双曲拉普拉斯算子；用 $s=1/2+it$ 改写 $-\Delta_{\mathrm{hyp}}$ 的特征值 $\lambda=s(1-s)=1/4+t^2$ |
+| $\mu$（小特征值） | $\lambda<1/4$ 时写 $t=i\mu$，其中 $\mu=\sqrt{1/4-\lambda}$ |
+| $L^2,E(z,s),\lambda_1$ | 平方可积函数空间、描述连续谱的 Eisenstein 级数、本文模曲面上首个正的离散特征值（不计常数模态） |
+| $t_j,h,\hat h$ | 对应 $\lambda_j$ 的谱参数、迹公式中给各频率加权的测试函数、它的傅里叶变换 |
+| $\gamma,\ell(\gamma),\zeta$（迹公式） | 几何一栏的闭测地线及其长度；连续谱一栏的 $\zeta$ 是黎曼 zeta 函数 |
+| $f,f_j,z_0$ | 要估计的马斯形式、按谱参数编号的正交归一模态、观察波高的固定点 |
+| $d\mu,\mathrm{vol}(X)$ | 双曲面积元 $dx\,dy/y^2$ 及总面积 $\pi/3$。这里的 $\mu$ 是测度，不是小特征值的参数 |
+| $N(t),\Delta N$（谱窗） | 改按谱参数 $t$ 计数的累计个数、窗口 $\lvert t_j-t\rvert\le1$ 内的个数。这里 $\Delta$ 表示增量 |
+| $a(n),p$ | 上一篇模形式的第 $n$ 个傅里叶系数和素数下标，$a(p)$ 是素数处的系数 |
+| $T_\ell,\lambda(\ell)$ | 编号为 $\ell$ 的归一化 Hecke 算子及其在 $f$ 上的特征值；带括号的 $\lambda(\ell)$ 不同于拉普拉斯特征值 $\lambda$ |
+| $A,x_\ell,Af$ | 放大器 $A=\sum_\ell x_\ell T_\ell$、各算子的可调权重、放大后的函数 |
+| $x$（局部因子） | 展开 $1/(1-\lambda(p)x+x^2)$ 的形式变量，$x^r$ 的系数为 $\lambda(p^r)$，与横坐标无关 |
+| $\Delta,\alpha(n)$（相控阵图） | 权 $12$ 的模判别式及其归一化系数 $\tau(n)/n^{11/2}$，用来验算素数与素数平方的关系 |
+| $\lVert f\rVert_\infty,\ll,\varepsilon$ | 振幅绝对值的上确界、忽略常数倍的上界、任意小的正数；隐含常数可依赖 $\varepsilon$ |
+| $L$ 函数（篇末） | 由算术系数组成的狄利克雷级数及其解析延拓，与函数空间 $L^2$ 无关 |
+
+</details>
+
 ## 一、鼓的频率就是拉普拉斯算子的特征值
 
 把"频率"这个物理概念翻译成数学：鼓膜振动时，每个驻波模式 $u(x,y)$ 满足

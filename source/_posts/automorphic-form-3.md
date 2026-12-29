@@ -23,6 +23,35 @@ $$
 
 <!-- more -->
 
+<details>
+<summary>记号速查</summary>
+
+| 记号 | 含义 |
+|---|---|
+| $z=x+iy,q=e^{2\pi iz}$ | 上半平面上的点和尖点坐标；固定 $y$ 就固定了取系数的积分圆的半径 |
+| $f,k,a_n=a(n)$ | 权 $k$ 的尖形式及其 $q^n$ 系数；从第二节起改用函数写法 $a(n)$ |
+| $\Delta,\tau(n),S_{12}$ | 权 $12$ 的模判别式、它的第 $n$ 个系数、它张成的一维尖形式空间 |
+| $\gamma z,cz+d,\mathcal F$ | 模群变换后的点、变换分式的分母、模群的基本域 |
+| $\Phi(z),C$ | $\Phi=y^{k/2}\lvert f(z)\rvert$ 是换基不变的高度图；$C$ 是它在基本域上的最大值 |
+| $g(y),g'(y)$ | 系数上界 $Cy^{-k/2}e^{2\pi ny}$ 及其导数。令导数为零得到采样高度 $k/(4\pi n)$ |
+| $\ll,\asymp$ | 前者表示左边至多是右边的常数倍，后者表示两边互为这种上界 |
+| $m,n,p,r$（系数） | $m,n$ 是正整数下标，$p$ 是素数，$r$ 是素数幂 $p^r$ 的指数；$\gcd(m,n)=1$ 表示互素 |
+| $\Lambda,\Lambda_0,\Lambda_j$ | 原格 $\mathbb Z+\mathbb Z z$ 与指标为 $p$ 的子格。单列的 $\Lambda_0$ 对应 $pz$；后一族对应 $(z+j)/p$，其中 $j=0$ 是另一张格 |
+| $T_n,T_p,\lambda_p$ | 指标为 $n$ 的 Hecke 算子、素数指标的情形、$T_pf=\lambda_p f$ 中的特征值；取 $a(1)=1$ 时为 $a(p)$ |
+| $\langle f,g\rangle,\overline{g(z)}$ | Petersson 内积和第二个函数值的复共轭。这里的 $g$ 不是采样上界 |
+| $L(f,s),s,\mathrm{Re}(s)$ | 把 $a(n)$ 加权求和得到的 $L$ 函数、复自变量及其实部；$\prod_p$ 遍历素数，$\zeta$ 为黎曼 zeta 函数 |
+| $\Lambda(s),\Gamma(s)$ | $f(iy)$ 的 Mellin 积分与欧拉 Gamma 函数；$\Lambda(s)=(2\pi)^{-s}\Gamma(s)L(f,s)$，不是第二节的格 |
+| $S,i^k,k-s$ | 反演 $Sz=-1/z$ 在虚轴上交换 $y$ 和 $1/y$；$i^k$ 是函数方程的符号，$k-s$ 是关于中心 $k/2$ 的反射参数 |
+| $\alpha_p,\theta_p$ | 归一化系数 $a(p)/p^{(k-1)/2}$ 及其角度，$\alpha_p=2\cos\theta_p$，$0\le\theta_p\le\pi$ |
+| $w,\beta_p,\bar\beta_p$ | 局部变量 $w=p^{-(s-(k-1)/2)}$；分母拆成 $(1-\beta_p w)(1-\bar\beta_p w)$，两个参数为 $e^{\pm i\theta_p}$ |
+| $A,\ell^2,r,f_r$（树） | 对邻居求和的算子、顶点上平方可和的函数空间、离根的层数、径向函数在该层的值 |
+| $\theta,\lambda,\alpha$（交互图） | 可调的振荡角、树的谱参数 $2\sqrt p\cos\theta$、除以 $\sqrt p$ 后的 $2\cos\theta$；$\theta$ 不限于某个素数的 $\theta_p$ |
+| $p^{-1/2}A,p^{-(k-1)/2}T_p$ | 分别是归一化的树邻接算子和 Hecke 算子。后者的特征值是 $\alpha_p$ |
+| $\mathrm{GL}_2(\mathbb Q_p)$ | 元素为 $p$ 进数的二阶可逆矩阵组成的群，作用在 Bruhat–Tits 树上 |
+| $\frac{2}{\pi}\sin^2\theta\,d\theta$；$\lambda^{1/4}$（篇末） | 前者是 Sato–Tate 角度分布；后者的 $\lambda$ 指下一篇的拉普拉斯特征值，不是树的谱参数 |
+
+</details>
+
 ## 一、先把大小压住
 
 $q$ 展开的系数 $a_n$ 能有多大？直觉上，高频项应该比低频项小，但"应该"不是证明。

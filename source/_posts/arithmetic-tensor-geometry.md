@@ -22,6 +22,69 @@ date: 2026-12-14 17:06:12
 
 <!-- more -->
 
+<details>
+<summary>记号速查</summary>
+
+| 记号 | 含义 |
+|---|---|
+| $K,\mathbb{Q},\zeta_K(s),\zeta(s)$ | $K$ 是数域，$\mathbb{Q}$ 是有理数域；$K$ 的 Dedekind $\zeta$ 函数在 $K=\mathbb{Q}$ 时就是黎曼 $\zeta$ 函数。 |
+| $s,\operatorname{Re}s$ | 复变量及其实部；$0<\operatorname{Re}s<1$ 是开临界带，$\operatorname{Re}s=1/2$ 是临界线。 |
+| $\pi,\zeta(3),\zeta(5),\dots$ | 圆周率和黎曼 $\zeta$ 函数在大于 $1$ 的奇整数处的值。 |
+| RH、ERH、GRH、ATG | 依次指黎曼猜想、本文针对各数域的扩展黎曼猜想、广义黎曼猜想、算术张量几何。 |
+| $r,u,v$（Frobenius） | $r$ 是域的特征的幂；$u,v$ 是满足 $(u+v)^r=u^r+v^r$ 的两个和项。 |
+| $n,m,d$（整数取幂） | $n$ 是非零整数，例中为 Vandermonde 行列式；$m$ 是取幂次数，$d$ 是取幂前的总次数。 |
+| $C,\mathbb{F}_Q,Q=r^2,g$ | $C$ 是定义在有 $Q$ 个元素的有限域上的曲线，$g$ 是亏格。 |
+| $P_\infty,P,N$ | 指定的有理点、其余有理点之一、其余有理点总数；全部有理点共 $N+1$ 个。 |
+| $L_j,a=r-1,b_0=r+2g$ | $L_j$ 中的函数只允许在 $P_\infty$ 有极点，阶至多为 $j$；$a,b_0$ 是两组函数的阶数上限。 |
+| $U,w=u^r,v,\otimes$ | $U$ 由 $u\in L_a$ 的 $r$ 次幂组成；$w\in U$ 与 $v\in L_{b_0}$ 组成张量积中的一项 $w\otimes v$。 |
+| $\Phi,\Psi,\ker\Psi,\dim$ | $\Phi$ 把这一项送到 $wv^Q$，$\Psi$ 送到 $wv$；$\ker\Psi$ 是被 $\Psi$ 送到零的子空间，$\dim$ 表示维数。 |
+| $i,j,ri+Qj$（极点阶） | $i,j$ 分别是 $u,v$ 的极点阶，$ri+Qj$ 是 $u^rv^Q$ 的极点阶。 |
+| $u_i,v_i,f=\sum_i u_i v_i^r,D$ | $i$ 改作核中非零张量的求和下标；其 $\Phi$ 像是 $f^r$，极点阶上限为 $D=ar+b_0Q$。 |
+| $M,H,y_i,n=\det(y_i^j)$ | 从 $[0,H]$ 取 $M+1$ 个不同整数 $y_i$；行号 $i$、列号 $j$ 都从 $0$ 到 $M$，$n$ 是行列式。 |
+| $p,Y,j=kp+s,a$（换基） | $p$ 是素数，$Y$ 是多项式变量；商 $k=\lfloor j/p\rfloor$ 是第 $j$ 列可提出的 $p$ 的次数，$s$ 是余数，$a$ 是代入 Fermat 同余的整数。 |
+| $T=\binom{M+1}{2}$ | 行列式的总次数，引文和图 01 中记作 $d$。除以 $T$ 后，$\log p$ 的系数为 $\sum_{j=1}^M\lfloor j/p\rfloor/T$。 |
+| $O(M),O(1),o(1),\asymp$ | 依次表示至多按 $M$ 的量级增长、有界、趋于零、两边相差有上下界的正倍数。 |
+| $x,E$（图 01） | $x$ 是素数求和上限；$E\approx-1.3326$ 是 $\sum_{p\le x}(\log p)/p-\log x$ 的极限。 |
+| $(x,qx],t,\varepsilon,m$ | $x$ 是区间左端点，$q$ 是端点比，$t$ 是积分变量；$\varepsilon$ 是超出 $\log q$ 的量，$m$ 是重复计数的次数。 |
+| $j,d,e_j,\log_2 d$（标签） | 共享下标 $j$ 有 $d$ 种取值，$e_j$ 是第 $j$ 个标准基向量；按比特计价时 $\log d$ 指 $\log_2 d$。 |
+| $S,x,y,\lvert S\rvert,D_S(d)$ | $S$ 是放置标签的点集，$x,y$ 是其中的点，$\lvert S\rvert$ 是点数；$D_S(d)$ 让各点共用同一个 $j$，两点时是单位矩阵，三点时是 GHZ 张量。 |
+| $p(D_S(d)),W(S),L$ | $p$ 在这里表示价格，等于 $W(S)\log d$；平均宽度 $W(S)$ 是凸包的半周长，在线段上就是段长 $L$。 |
+| $g\sim N(0,I_2),\mathbb{E},\langle g,s\rangle$ | $g$ 是二维标准高斯向量，协方差 $I_2$ 是单位矩阵；$\mathbb{E}$ 取期望，内积里的 $s$ 遍历点集 $S$。 |
+| $A,B,C,h$（图 02、03） | $A,B$ 是单位底边的端点，$C$ 在底边中点上方，高度为 $h$；$h=\sqrt{3}/2$ 时成正三角形。 |
+| $Y,U$（切秩） | $Y=D_{\{A,B,C\}}(d)$ 让三处标签相同；$U$ 把一个位置固定为 $e_1$、其余两处共用 $e_j$ 的三种摆法对 $j=2,\dots,d$ 求和。 |
+| $w(Y),P(U)$（图 03） | 分别对应正文的 $p(Y),p(U)$；图中比较的是 $p(Y)$ 与 $p(U)$ 的上界，差额从 $d=25$ 起为正。 |
+| $w,z,y=w+z,i$（图 04） | $w,z$ 各取 $d$ 个值，$y$ 是要追加的和；图中 $i$ 是行号，$w_1,w_2$ 和 $z_1,z_2$ 是两组示例取值。 |
+| $e_{(w,z)},e_{(w,z,w+z)},T$ | 前两项是同点追加和之前、之后的基向量；揭示引理中 $T$ 是要复制到的点集，宽度增量为 $W(S\cup T)-W(S)$。 |
+| $\xi,T,\sigma:K\hookrightarrow\mathbb{C}$（域迹） | $\xi$ 是数域中的乘子，$T$ 是系数在 $K$ 中的数组，$\sigma$ 遍历 $K$ 到复数域的嵌入。 |
+| $\operatorname{Tr}(\xi T),\mathbb{Z},\kappa$ | 逐项对所有嵌入求和；系数与乘子都是代数整数时，结果各项都在整数环 $\mathbb{Z}$ 中，$\kappa$ 是要求整除的 $2$ 的幂次。 |
+| $Y,Z,b,n,2^{o(n)}$（两种误差） | $Y$ 是用线拼成的目标张量，$Z$ 是分母为 $2^b$ 的逼近张量；$n$ 是副本数，$2^{o(n)}$ 表示求和项数的对数除以 $n$ 后趋于零。 |
+| $Y-Z=G+L,\lVert\cdot\rVert_F,\varepsilon$ | $G$ 各项被 $2^\kappa$ 整除，$L$ 的 Frobenius 范数（各项绝对值平方和的平方根）不超过 $Y$ 的相应范数的 $\varepsilon$ 倍。 |
+| $D_Y,\operatorname{diam}(S),p^*,P,\ell$ | $D_Y$ 是含零在内的元素总数，直径是 $S$ 中两点的最大距离；$p^*$ 是相容谱泛函的逐点上确界，论文记作 $P$，$\ell$ 是归一化所用的线长。 |
+| $\alpha,\beta,1-\alpha-\beta$ | $\alpha=\log(1+3\lVert L\rVert_F/\lVert Y\rVert_F)$ 衡量范数误差，$\beta=b/(b+\kappa)$ 是分母位数的份额，余下的因子乘在价格差上。 |
+| $G=\operatorname{Gal}(K/\mathbb{Q}),[K:\mathbb{Q}],C$ | $G$ 是扩张的 Galois 群，方括号表示扩张次数，$C$ 是群中的一个共轭类。 |
+| $\operatorname{Frob}_p,F_C=1_C/\lvert C\rvert,d_p$ | 未分歧素数 $p$ 的 Frobenius 共轭类；$F_C$ 是 $C$ 的指示函数除以类的元素数，$d_p=(p-1)/p^2$ 是素数权重。 |
+| $S_C(X,\sigma;E)$ | $X$ 是计数尺度，$\sigma$ 是正实伸缩因子；只对 $\sigma p/X$ 落在正实数集 $E$ 内的未分歧素数做上述加权求和。 |
+| $\delta,\xi=\delta/1000,m\asymp X^{1/2-\delta}$ | $\delta$ 是重数指数比 $1/2$ 少的量；$\xi$ 控制允许的尺度范围和过量项 $m^{-1+\xi}$。 |
+| $I,\lvert E\rvert_{\log},c,\ell,\inf_{\sigma\in I}$ | $I$ 是伸缩区间；按 $dt/t$ 量长度，$E$ 的长度至多为 $c$，$I$ 的长度为 $\ell$；$\inf$ 对区间内的伸缩取下确界。 |
+| $B,q,q^{\mathbb{Z}}$ | $E$ 至多由 $m^B$ 个区间组成；辅助素数 $q$ 兼作读数的底，$q^{\mathbb{Z}}$ 是它的所有整数次幂，用来缩放基本域 $E$。 |
+| $v_p(n),v\nmid\infty,v\mid\infty$ | $v_p(n)$ 是非零整数 $n$ 中素因子 $p$ 的指数；后两种记法分别指有限处和无穷处。 |
+| $v_0,K_v,\mathbb{Q}_{v_0},n_v$ | $v_0$ 是 $v$ 在有理数域上的限制；两处的完备化分别为 $K_v,\mathbb{Q}_{v_0}$，权重 $n_v=[K_v:\mathbb{Q}_{v_0}]/[K:\mathbb{Q}]$。 |
+| $T,H(T),\lVert T\rVert_v,\lambda$（乘积公式） | $T$ 是非零张量，$H$ 是统一选定的特征零几何泛函；范数取各系数在 $v$ 处绝对值的最大值，$\lambda$ 是固定的正系数。 |
+| $P_v(T),B_v(T)$ | $P_v$ 是有限处的局部泛函；固定 $\lambda$ 后对允许的 $P_v$ 取上确界得 $B_v$，$H(T)-B_v(T)$ 是该处省下的量。 |
+| $T^+,J,B_{\text{low}},n,e(T)$ | $T^+$ 添了残差副本和最终副本，$J$ 是有限域上的几何泛函；从 $J(T^+)$ 扣掉 $H(T)$ 和残差预算 $B_{\text{low}}$，再除以输出条数 $n$，得到每条的额外信息 $e(T)$。 |
+| $A=\lfloor\sqrt{\log m}\rfloor,\Delta,o(A)$ | $A$ 是额外位数，$\Delta=\tfrac12\int_2^3(1+t^2)^{-3/2}\,dt$ 是几何常数；图 05 的下界主项斜率为 $\Delta\log q/100$，$o(A)$ 除以 $A$ 后趋于零。 |
+| $(2+50\xi)(1/2-\delta)$（图 05） | 把 $m^{2+50\xi}$ 换算成 $X$ 的幂时得到的指数；小于 $1$ 表示 $m^{2+50\xi}=o(X)$。 |
+| $\rho_*=\beta_*+i\gamma_*$ | 假设存在的临界线右侧零点；$\beta_*,\gamma_*$ 是实部、虚部，$i$ 是虚数单位，$10\delta<\beta_*-1/2$。 |
+| $\rho,L(s,\rho)$ | Artin 猜想中的非平凡不可约表示及其对应的 Artin $L$ 函数。 |
+| $Z,s$（Lean） | $Z$ 是任意候选延拓，`s.re` 是 $\operatorname{Re}s$；`IsDedekindZeta` 要求 $Z$ 在 $1$ 以外全纯，且在 $\operatorname{Re}s>1$ 与 `NumberField.dedekindZeta` 一致。 |
+| $(\alpha),\mathrm{GL}(1)$ | 类域论段落中，$(\alpha)$ 是由 $\alpha$ 生成的主素理想；$\mathrm{GL}(1)$ 是一维可逆线性变换群。 |
+| $\mathbb{A}_K^\times/K^\times,x,\lvert x\rvert_v$ | 阿代尔环的可逆元群模去非零域元素组成的主 idèle 群；$x\in K^\times$ 在各处的归一化绝对值之积为 $1$。 |
+| $U,B_p(U),\lVert U\rVert_2$（简式） | $U$ 是乘积公式简式中的张量，$B_p$ 是素数 $p$ 处的局部上确界，右端用的是系数的欧氏范数。 |
+| $n,9/4+\epsilon,n^{9/4}/2$（矩阵乘法） | $n$ 是方阵阶数，$\epsilon$ 是指数上界中任意小的正余量，末项是文中引用的乘除门数下界。 |
+| VP、VNP | 代数复杂度中的两类多项式族：VP 的次数和算术电路规模均有多项式上界，VNP 可由 VP 对多项式个辅助布尔变量求和得到。 |
+
+</details>
+
 这个问题听起来不像数论。事实上它最初也确实不是——它是为矩阵乘法的指数造出来的。这一点后面会说，因为它决定了这篇论文该被怎么读。
 
 先交代三件事，本文的边界就清楚了。
