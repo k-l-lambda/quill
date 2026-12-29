@@ -105,7 +105,11 @@ $$
 	<span class="max800">
 		<iframe src="/klstudio/embed.html#/documents/golden-line" width="960" height="640"></iframe>
 	</span>
-	<figcaption>把 $a_n$ 的 Cauchy 积分沿高度 $y$ 的水平线走，得到三条曲线：上界 $C y^{-6}e^{2\pi ny}$（蓝）、真实的最大值 $\max_x|\Delta(x+iy)|e^{2\pi ny}$（橙）、以及实际的 $|a_n|$（绿虚线）。橙色竖直虚线是求导算出的 $y=k/(4\pi n)$，灰色虚线是数值扫出的真实最小点——两者几乎重合，说明求导没错；但橙色曲线整体比蓝色低了将近一个量级，说明把每处 $|\Delta|$ 都换成全局最大值 $C$ 是有代价的。</figcaption>
+<figcaption>
+
+把 $a_n$ 的 Cauchy 积分沿高度 $y$ 的水平线走，得到三条曲线：上界 $C y^{-6}e^{2\pi ny}$（蓝）、真实的最大值 $\max_x|\Delta(x+iy)|e^{2\pi ny}$（橙）、以及实际的 $|a_n|$（绿虚线）。橙色竖直虚线是求导算出的 $y=k/(4\pi n)$，灰色虚线是数值扫出的真实最小点——两者几乎重合，说明求导没错；但橙色曲线整体比蓝色低了将近一个量级，说明把每处 $|\Delta|$ 都换成全局最大值 $C$ 是有代价的。
+
+</figcaption>
 </figure>
 
 这张图值得多看一眼的地方是**它诚实地展示了上界不紧**。界是对的：$|a_n|$ 确实在两条曲线之下。但它多多少少浪费了几个数量级——把每一点的 $|\Delta|$ 都换成全局最大 $C$，换来一个干净的 $n^{6}$，代价就丢在这里。初等界基本都是这样：正确、可手验、不紧——而它不紧的原因是可以指认的，下面会看到。
@@ -375,7 +379,11 @@ $$
 	<span class="max800">
 		<iframe src="/klstudio/embed.html#/documents/tree-eigen" width="960" height="640"></iframe>
 	</span>
-	<figcaption>左图是同一棵 3-正则树，每个顶点按 $f_r = p^{-r/2}\cos(\theta r)$ 着色（蓝正橙负），半径也在跟着变；右上读出 $\theta$ 与 $\alpha = 2\cos\theta$，右中是 $f_r$ 随层数 $r$ 的折线和包络 $\pm p^{-r/2}$。点"扫一遍"，$\theta$ 从 $0$ 走到 $\pi$，$\alpha$ 正好从 $+2$ 走到 $-2$。</figcaption>
+<figcaption>
+
+左图是同一棵 3-正则树，每个顶点按 $f_r = p^{-r/2}\cos(\theta r)$ 着色（蓝正橙负），半径也在跟着变；右上读出 $\theta$ 与 $\alpha = 2\cos\theta$，右中是 $f_r$ 随层数 $r$ 的折线和包络 $\pm p^{-r/2}$。点"扫一遍"，$\theta$ 从 $0$ 走到 $\pi$，$\alpha$ 正好从 $+2$ 走到 $-2$。
+
+</figcaption>
 </figure>
 
 这张交互图顺带把一个容易含糊过去的地方摆明了：**$f_r$ 不是平方可和的**。第 $r$ 层有 $(p+1)p^{r-1}$ 个顶点，每个顶点的 $f_r^{2} = p^{-r}\cos^{2}(\theta r)$，两者相乘，每层的总质量恒为 $(p+1)/p \approx 1.5$——不随 $r$ 衰减。所以它是一个广义特征函数，谱区间要靠邻接算子的另一套论证（Kesten），这里只是借它把 $2\sqrt p\cos\theta$ 这个形状看出来。把这一点说破不算拆台：**"谱区间是 $[-2,2]$"和"$2\cos\theta$ 是这个区间的参数化"是两句不同的话**，前者要证明，后者只是把答案写成角度。
