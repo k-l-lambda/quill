@@ -389,3 +389,20 @@ html[color-scheme='dark'] .md hr {
 .post-v3 .md.article-desc > p:last-child {
   margin-bottom: 0;
 }
+
+/* Volantis gives an open <details> summary a hardcoded light-mode text colour
+   (#444), which disappears on the dark card. Use the theme foreground instead. */
+@media (prefers-color-scheme: dark) {
+  html:not([color-scheme='light']) .md details > summary {
+    color: var(--color-p-a70);
+  }
+  html:not([color-scheme='light']) .md details[open] > summary {
+    color: var(--color-p);
+  }
+}
+html[color-scheme='dark'] .md details > summary {
+  color: var(--color-p-a70);
+}
+html[color-scheme='dark'] .md details[open] > summary {
+  color: var(--color-p);
+}
