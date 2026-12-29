@@ -6,4 +6,6 @@ description: 为 quill 构思、撰写或改写中文数学博客。适用于单
 * Synopsis at first, then the detailed explanation.
 * To explain a concept, leading with an elementary problem, whose answer references the concept or an analogical equivalence.
 * Consider visualizing abstract or complex relationships and algebraic expressions. Prefer SVG (D3, GSAP) for diagrams and WebGL (Three.js) for 3D. [Manim](https://github.com/3b1b/manim) for animation.
+* After `<!-- more -->`, include a collapsed `<details>` table titled 记号速查. Cover all specialized notation and temporary names used in formulas, distinguishing symbols reused in different contexts.
+* After each key passage that later reasoning builds on, add at least one 思考题 to test understanding. Put the question in `<summary>` and the answer with its explanation inside the collapsed `<details>`.
 * After drafting, iterate with `/reader-review`. If many issues surface, consider restructuring the article rather than just patching individual passages.
