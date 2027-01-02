@@ -154,7 +154,9 @@ Hood 更进一步，认为第二首还在替第一首「收尾」。第一首的
 \staff "2" \stemDown bf,16\sustainOn[ f'' bf, f' df f,\sustainOff] bf,\sustainOn[_\markup "V7/ii" \chords "B♭7" af'' bf, af' d, f,\sustainOff] | %13
 ```
 
-第 10 小节起，右手一个人的歌变成了两个人的对答。三度双音一起抬起，一起回落，第二次唱时又添了细碎的倚音。左手反复回到 B♭ 小和弦（vi），第 11 小节后半还专门给它一个属七和弦 F7。听 F7 里的 A♮ 怎么回到 B♭：开头那个难以安顿的长音，在这里成了把音乐引向降 b 小调的导音。到了第 13 小节后半，B♭ 自己却做了属七和弦的根音，和弦里的 D♮ 把下一句引向 E♭。
+第 10 小节起，右手一个人的歌变成了两个人的对答。先听开头的三对双音。下面的 D♭ 走到 E♭，上面的 F 走到 G♭；一个走了全音，另一个只走了半音，两个声音便靠近了一点。接着，两条线一起往下跳了纯四度。第 12 小节再唱，连第二对双音上那个略微拖长的附点都还在。
+
+左手反复回到 B♭ 小和弦（vi），第 11 小节后半还专门给它一个属七和弦 F7。听 F7 里的 A♮ 怎么回到 B♭：开头那个难以安顿的长音，在这里成了把音乐引向降 b 小调的导音。到了第 13 小节后半，B♭ 自己却做了属七和弦的根音，和弦里的 D♮ 把下一句引向 E♭。
 
 ```lyl.play
 [title "m. 14-17"]
@@ -172,7 +174,9 @@ Hood 更进一步，认为第二首还在替第一首「收尾」。第一首的
 \staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] bff,\sustainOn[_\markup "le" df' ef, df' gf, ef\sustainOff] | %17
 ```
 
-第 14–16 小节，B♭7 与 E♭ 小和弦来回交替。前一个副属和弦 F7 让 vi 暂时像主和弦，这一个 B♭7 又把同样的分量给了 ii。和声每次回到原处，右手的两个声部却越分越开。第 15 小节后半尤其清楚：上方一连串 B♭，下方从 B♭ 经 B♮、C、C♯、D、E♭、E♮ 爬到 F。起先还以为是高音在催促，仔细听，越逼越近的其实是下面那条线。到顶点时，肖邦会把这件事交给相隔很远的两只手。
+第 14 小节，右手把第 10 小节开头的三对双音一起抬高纯四度，改成三个均匀的八分音符。和声也抬高了同样的距离：先前是 F7 把 B♭ 小和弦（vi）暂时当作主和弦，现在是 B♭7 把同样的分量给了 E♭ 小和弦（ii）。
+
+第 15 小节后半，两条线有了不同的走法。上方一连串 B♭，下方从 D♮ 跳到 B♭，再经 B♮、C、C♯、D、E♭、E♮ 爬到 F。起先还以为是高音在催促，仔细听，越逼越近的其实是下面那条线。到顶点时，肖邦会把这件事交给相隔很远的两只手。
 
 第 17 小节，带重音的 E♭–G♭ 从第一大拍的末尾拖过第二大拍，下面恰在换拍处落到 B♭♭。刚才还成双成对移动的声音，一下子错开了。Hood 指出，正是这个切分的 G♭，重新挑起了低音 B♭♭ 何时才肯落到 A♭ 的问题。
 
@@ -260,7 +264,9 @@ Hood 更进一步，认为第二首还在替第一首「收尾」。第一首的
 \staff "2" \stemDown df,,16\sustainOn[_\markup "I" \chords "D♭" f'' af, f' df f,] df[ f' af, f' df af\sustainOff] | %33
 ```
 
-第 31 小节，旋律先从 E♭ 往下探到 D♮，再沿着 E♭–E♮–F–G♭ 爬回来。第 32 小节一开始，左手还是 B♭♭–A♭，右手还是那次向高处的跳进。第一次，花音一路向下便离开了那个音区；这次在落到低处以后，右手忽然掉头，四组三连音一组高过一组，极轻地飞回上方[^leggissimo]。
+第 31 小节，旋律先从 E♭ 往下探到 D♮，再沿着 E♭–E♮–F–G♭ 爬回来。第 32 小节一开始，左手还是 B♭♭–A♭，右手还是那次向高处的跳进。留心跳上去以后落下来的五个音：E♭、D♭、B♭♭、G♭、E♭。第 8 小节把它们挤在第二大拍之前，写成一串倚音。现在五个琴键一个没换，却全都进了第一大拍的三连音里。先前这五个音要借一点时间才能唱完，这次每个音都有了自己的拍位。
+
+到了低处，右手忽然掉头，四组三连音一组高过一组，极轻地飞回上方[^leggissimo]。第 8 小节那串倚音之后，还有六个十六分音符。这次让它们暂且留在耳朵里，到了尾声再来听。
 
 听这串花音的去处，比听它有多快更有意思。第 33 小节开头，双音 G♮–E♮ 各向上挪半音，落在 A♭–F 上，高声部又唱了一次 F–G♭–F。照 Hood 的说法，这一次 G♭ 在上下两个八度都得到了回答。**多出来的花音，恰好补上了第一次收句时缺的那一层声音。**
 
@@ -287,6 +293,23 @@ Hood 更进一步，认为第二首还在替第一首「收尾」。第一首的
 ```
 
 第 34 小节，左手的 D♭ 在原地改写成 C♯。调号仍是五个降号，可是右手一对一对的六度双音，满眼都是临时升号。听觉上的转折来自同一个低音上方的变化：F 和 A♭ 让位给 E 和 A，刚才降 D 大三和弦的根音，现在成了 A 大三和弦的三音。B 段里只亮了半小节的和弦，这回足够让旋律在里面从容地唱完一句。
+
+#### 三度拉开成六度
+
+试着把第 34 小节开头的两条线分开唱。下方的 E–F♯–C♯，先升全音，再降纯四度；上方的 C♯–D–A，先升半音，也降纯四度。正是第 10、12、14 小节那个动作。只不过两条线之间，原来隔着三度，现在隔着六度。
+
+下面依次取第 10、14、34、36 小节右手的第一大拍，每句后面留一拍空白。头两遍可以只听上面，第三遍起，改听下面。
+
+```lyl.play
+[title "m. 10, 14, 34, 36"]
+
+\clef treble \key df \major \time 6/8 \tempo 4.=50 <df' f>8[ <ef gf>8. <bf df>16] r4. | %10
+<gf'' bf>8[ <af cf> <ef gf>] r4. | %14
+<e' cs'>8[ <fs d'> <cs a'>] r4. | %34
+<cs' e>4 <d fs>16[ <a cs>] r4. | %36
+```
+
+最后一遍，刚才在下面的 E–F♯–C♯ 到了上面，三个音连八度都没换。下面新配的 C♯–D–A 也认得出来，正是第 34 小节的上声部低了一个八度。这一换，先走半音的成了下声部。第一对音又拉长到四分音符，后两对挤在一拍的尾巴上。两个声音换了座次，连说话的轻重也变了。
 
 Hood 注意到，六度在这里既是两条旋律之间的距离，也是曲调本身的轮廓。从 C♯ 向下到 E 是六度，第 37 小节从 C♯ 一跃而上到 A 又是六度。高处的 C♯–A 连着唱了几次，左手却在它下面换到 D♯–F♯–A–C♯。这个半减七和弦接向第 38 小节的 G♯7，正是升 c 小调的 iiø7–V7。要是就此解决，听众便会回到第一首夜曲的调里。
 
@@ -332,6 +355,23 @@ Hood 注意到，六度在这里既是两条旋律之间的距离，也是曲调
 
 只听各小节的低音，便能听出差别。刚才的 A 上到 B♭，再到 C♭、C♮；到第 44 小节，原先一小节挪一步的半音，上行到 C♮ 后，还在同一小节里赶了 C♯、D 两步。右手的 G♭ 先是 E♭ 小三和弦的三音，再是 C♭7 的五音，到了 C♮ 上方，竟和低音隔着三全音，成为减七和弦 C–E♭–G♭–A 的一部分。**反复敲在耳边的是同一个音，变得越来越尖锐的是它和低音的关系。** 第 15 小节藏在双音下方的半音上行，如今撑开了整架钢琴的音响。
 
+#### 两轮半音交换，第二轮突然加快
+
+上面那个 G♭ 太响，很容易把另一条往下走的线盖住。回到第 40–43 小节，只听左手每组六音里的第一个和第五个音。第 40 小节是 G♯ 和 B♯。到第 41 小节，低音先升到 A，B♯ 还留着；过了半小节，它才降到 C♭。第 42 小节第一拍，两条线都到了 B♭，隔着一个八度相遇。再走一步，低音升到 C♭，另一条线降到 B♭♭。刚才从两头向 B♭ 靠拢的两个声音，如今各自走到了 B♭ 的另一边。
+
+OMT 把这种低音与另一声部沿半音反向交换、其余声部留作共同音的进行称为 *omnibus progression*。Bryn Hughes 在这一章的谱例 5 里，用的正是这首夜曲[^omt-omnibus]。在通常的收拢型里，两条线同时出发。这里第 41 小节开头只有低音先动，因而多保留了一个共同音，形成减七和弦。
+
+两轮的接头在第 43 小节。把 C♭7 等音读成 B7，它就能领起下一轮。这次留在原处的是 F♯ 和 A，换成 B 和 D♯ 相向而行。把花音和八度跳动暂时拿开，两轮的骨架可以这样对照：
+
+| 声部 | 第一轮（第 40–43 小节） | 第二轮（第 43–44 小节） |
+|---|---|---|
+| 低音上行 | G♯ → A → B♭ → C♭ | B → C → C♯ → D |
+| 另一声部下行 | B♯ → C♭ → B♭ → B♭♭ | D♯（改写为 E♭）→ C♯ → C |
+| 共同音 | D♯、F♯（改写为 E♭、G♭） | F♯、A |
+| 两端的属七和弦 | G♯7 → C♭7（即 B7） | B7 → D7 |
+
+第二轮的低音走得格外快。第 44 小节第一大拍，低音升到 C，减七和弦里的 E♭ 还留着；第二大拍一到，低音和上方那条线已经在 C♯ 上相遇了。到最后一个八分音符，低音 D 与上方的 A、C、F♯ 合成 D7。**第一轮的低音从第 40 小节走到第 43 小节才升了三个半音。第二轮的三个新低音，挤在第 44 小节里全出现了。**
+
 ```lyl.play
 [title "m. 45"]
 
@@ -340,7 +380,24 @@ Hood 注意到，六度在这里既是两条旋律之间的距离，也是曲调
 \staff "2" \stemDown f,16 a]_\markup "V7/vi" \chords "F7" ef16[ c' gf af] \stemDown af,16[_\markup "V7" \chords "A♭7" gf'' af, gf' c, ef,\!\sustainOff] | %45
 ```
 
-第 45 小节再冲上去，那个键先叫 F♯，随即写回 G♭，终于落到 F♮。右手散成一串三连音，左手从 F7 转向 A♭7。回头看 Hood 的谱例 5，前面那片让人以为要去升 c 小调的 G♯ 属和声，经过高潮，终于以 A♭ 属和声的身份回来了。等主题再唱出 F，低音也就回到 D♭。
+第 45 小节再冲上去，那个键先叫 F♯，随即写回 G♭，终于落到 F♮。D7 把耳朵引向 G，低音却转到 F。贴着左手听，前半小节可以听出 F7 的音，后半小节落到 A♭7。Hood 的谱例 5 把这里和前面的升号区连起来看：刚才几乎要把我们带回升 c 小调的 G♯ 属和声，终于以 A♭ 属和声的身份回来了。
+
+#### 同样的六个音，下一拍去哪里？
+
+这里可以做个小试验。下面每节只取左手，从原来一小节的第二大拍弹到下一小节的第一大拍。四次分别从第 8、32、38、45 小节开始。先听每次的前六个音，再听第七个音落在哪里。
+
+```lyl.play
+[title "m. 8–9, 32–33, 38–39, 45–46"]
+
+\clef bass \key df \major \time 6/8 \tempo 4.=50 af,16[ gf'' af, gf' c, ef,] df,[ e'' g, e' bf df,] | %8–9
+af,16[ gf'' af, gf' c, ef,] df,[ f'' af, f' df f,] | %32–33
+gs,16[ fs'' gs, fs' bs, ds,] gs,[ e'' gs, e' cs e,] | %38–39
+af,16[ gf'' af, gf' c, ef,] df,[ f'' af, f' df f,] | %45–46
+```
+
+**四次的前六个音，按键的次序、八度、时值全都一样。** 第三次，纸上的 A♭、G♭、C、E♭ 分别改写成 G♯、F♯、B♯、D♯。闭上眼睛，听不出哪一次换了名字。
+
+第七个音一响，第三次就认得出来了。其余三次，低音都落到 D♭；只有第 38 小节接第 39 小节，低音回到 G♯，上面铺开升 c 小三和弦。再多听几个音，第一次也能认出来：第 9 小节先落在共同音减七和弦上。第二、第四次，连后六个音都一样，左手又弹起了全曲开头的第一拍。同一句伴奏，究竟属于升 c 小调还是降 D 大调？手指已经弹完了，耳朵还得再等一拍。
 
 这五小节既没换拍子，也没另起一个快板。开头低音的 B♭♭–A♭–D♭，在 B 段末尾曾扩展成 A 大三和弦经属和弦迎回主题；这一次，从第 34 小节到下一次主题出现，A 大调、G♯ 属和声和降 D 大调走的是同一条路。与此同时，开头旋律里轻轻掠过的 G♭–F 也被拉长，直到接连三次的强奏才肯松开。开头两手各自唱过的半音，在这里一起到达顶点。
 
@@ -404,7 +461,11 @@ Hood 注意到，六度在这里既是两条旋律之间的距离，也是曲调
 \staff "2" \stemDown ef,16\sustainOn[ gf' bf, gf' ef gf,\sustainOff] gf,\sustainOn[ ef'' gf, ef' bf ef,\sustainOff] | %57
 ```
 
-第 54 小节开头的三对双音，正是第 14 小节的起头。第 55 小节，熟悉的上行六度又把两条线抛高。到第 57 小节，上声部从 G♭ 跳到高八度的 G♭，重音从第一大拍末尾切进第二大拍。Hood 提到这里的 *con forza*，《Polish Music Journal》也把它和先前的顶点并列。单听起音，几乎要以为高潮会重来一次。
+第 54 小节开头的三对双音，正是第 14 小节的起头。到第 56 小节，又是这三对琴键，却把中间一对拖长，最后一对缩短。还记得第 12 小节的附点吗？把那一节右手的第一大拍整体抬高纯四度，连音高带节奏，恰好就是第 56 小节的开头。
+
+夹在中间的第 55 小节也有这样的来历。它和第 15 小节，左手整节相同，右手连第一大拍里那一瞬间的三十二分休止都一样。这一拍的六对双音，又恰好是第 11 小节第一大拍升高纯四度。要听出两次陈述的分别，得等到第 55 小节第二大拍：反复的 B♭ 还在高处，下面那条线却比第 15 小节探得更低。
+
+到第 57 小节，上声部从 G♭ 跳到高八度的 G♭，重音从第一大拍末尾切进第二大拍。Hood 提到这里的 *con forza*，《Polish Music Journal》也把它和先前的顶点并列。单听起音，几乎要以为高潮会重来一次。
 
 这一次，G♭ 刚一唱足，便和下面的 B♭ 一起落向 A♭–F，顺势带出一连串六度下行。Hood 把这段 *appassionato* 认作主主题的变形：旋律仍勾出从 F 下到 A♭ 的六度轮廓，仍把邻音 B♭ 放在醒目的位置，只是独唱换成了两个声部。先前 G♭ 一再截住旋律，现在它只需往 F 上靠一靠，歌就能继续唱下去。
 
@@ -518,9 +579,41 @@ Hood 注意到，六度在这里既是两条旋律之间的距离，也是曲调
 \staff "2" \stemDown <df, af'>2.)\fermata \bar "|." | %77
 ```
 
+#### 六个音，最后两个换了位置
+
+现在可以把第 8 小节那串倚音后面的六个音接回来了。下面只留下这一条线，依次是第 8、65、71、73 小节。空出来的半小节用休止代替，保留它们在原来拍子里的位置。
+
+```lyl.play
+[title "m. 8, 65, 71, 73"]
+
+\clef treble \key df \major \time 6/8 \tempo 4.=50 r4. c'16[ df d ef f gf] | %8
+r4. c'16[ df d ef f gf] | %65
+c'16[ df d ef gf f] r4. | %71
+c'16[ df d ef gf f] r4. | %73
+```
+
+前两次听见的都是 C–D♭–D♮–E♭–F–G♭。在第 8 小节，这六个音是右手独唱的收尾。到了第 65 小节，上面拖着一个长长的 A♭，它们便藏到长音下面去了，音区和拍位一点没变。
+
+第 71、73 小节，同一条线提早了一个大拍。走到 E♭，这次却先跳到 G♭，再回到 F。**从前是 F 走向 G♭，现在是 G♭ 走向 F。** 更巧的是，听完这六个音，第二大拍轮到上声部动了。它从 A♭ 经过 G♮、G♭，也走到了 F。同一个小节里，下面的声音刚唱完这个半音，上面的声音就接着唱了一遍。
+
 第 72 小节，低声部最后念了一次 B♭–A♭。到第 74 小节，右手只留着 F–D♭，让左手独自走完两组分解和弦。和开头一样，只剩左手在动。第一首夜曲的尾声也有这样一刻。
 
-最后三小节才把方向彻底翻转。第 75 小节，一串六度双音飞快上行，把 F 送到极高处；第 76 小节稍停，最后一个 F 落向第 77 小节延长的 D♭。第一首的收尾向外张开，强调五音；这一首的琶音向内收拢，停在主音。起初那个 F 是一句歌的开头，现在它只需再走到 D♭，便能把两首夜曲一起收住。
+#### 原路走回去，再多走五步
+
+第 75 小节，十四对六度双音接连上行。第一对是 A♭4 和 F5。还记得第 57 小节，从高处的 G♭ 一路往下落的那串六度吗？落到第 58 小节第一拍，恰好就是这对音。
+
+下面把两段各取九对。前一段从第 57 小节跨拍连住的 B♭–G♭ 算起，连住的只算一次；后一段取第 75 小节开头的九对。为了只听琴键的次序，对照谱把每对音都写成等长的八分音符，用 9/8 拍把去、回各排成一节。原曲两处都是 6/8 拍。
+
+```lyl.play
+[title "m. 57–58, 75"]
+
+\clef treble \key df \major \time 9/8 \tempo 4.=50 <bf'' gf'>8[ <af f'> <gf ef'>] <f df'>[ <ef c'> <df bf'>] <c af'>[ <bf gf'> <af f'>] | %57–58
+<af' f'>8[ <bf gf'> <c af'>] <df bf'>[ <ef c'> <f df'>] <gf ef'>[ <af f'> <bf gf'>] | %75
+```
+
+**九对双音，倒过来一对不差，连八度都没换。** 这是音高次序上的逆行[^omt-motive]。放回原来的节奏，去和回就大不一样了。下行时，第一对音要在高处停一停；上行时，每大拍七对，走到第九对，已经回到了当初停留的 B♭5 和 G♭6。这一次，那对音只占七分之一拍，后面还有五对，径直越过了它。
+
+第 76 小节，高处的 F 终于停了一下。隔了一个八分休止，F 低两个八度再响，落向第 77 小节延长的 D♭。第一首的收尾向外张开，强调五音；这一首的琶音向内收拢，停在主音。起初那个 F 是一句歌的开头，现在它只需再走到 D♭，便能把两首夜曲一起收住。
 
 ## 五、演奏：自由从哪里来
 
@@ -538,7 +631,7 @@ MusiLLection 提醒，左手要稳而不僵。若把每个十六分音符都弹�
 
 小节号对应上方的 77 小节全谱。谱面由机器识别后人工校订，以两份 Rubinstein 演奏视频交叉核对。文内和弦与功能标注为分析所加。第 39 小节附近的连音、第 50–53 小节的华彩及第 60 小节的装饰音仍有识别疑点，正文着重说明外声部走向。尤其是第 53 小节，转写谱低音写作 D♮，Hood 读作 D♭；这里不据该音判断和弦。
 
-两首夜曲的关联、三次主题起点、邻音在声部之间的迁移与尾声的音区问题，主要依据 Hood；音轴与高音 G♭ 的讨论参照《Polish Music Journal》。具体和弦的拼法、转位和功能是本文借助 OMT 对谱面的分析。MusiLLection 与 Mesi Rendon 则主要提供曲式和演奏方面的参照。
+两首夜曲的关联、三次主题起点、邻音在声部之间的迁移与尾声的音区问题，主要依据 Hood；音轴与高音 G♭ 的讨论参照《Polish Music Journal》。第 40–45 小节的两轮半音交换依 OMT 第二版的作品分析。双音的声部互换、四次左手同形、六音短句与九对六度的对照，均据本文所附全谱逐音核对。文中所说的「相同」限于各处指明的音高、拍位或时值，不包括强弱、踏板和运指。MusiLLection 与 Mesi Rendon 则主要提供曲式和演奏方面的参照。
 
 ## 参考资料
 
@@ -546,7 +639,7 @@ MusiLLection 提醒，左手要稳而不僵。若把每个十六分音符都弹�
 - Mesi Rendon, "F. Chopin's Nocturne Opus 27 No. 2 in D♭ Major: an Analysis", 2025. <https://mesirendon.com/articles/chopin-nocturne-op-27-no-2-in-db-major/>
 - MusiLLection, "Frédéric Chopin — Nocturnes, Op. 27 (Analysis)", 2026. <https://www.musillection.com/2026/04/frederic-chopin-nocturnes-op-27-analysis.html>
 - Polish Music Journal, "Chopin's Integrative Technique and its Repercussions for 20th-Century Music", vol. 2. <https://polishmusic.usc.edu/research/publications/polish-music-journal/vol2/chopin-integrative-technique/>
-- Open Music Theory, 2nd ed. <https://viva.pressbooks.pub/openmusictheory/> 逐段细读所用的功能标记、终止分类、唱名与倾向音参见本书及第一版相关章节。所据各章：Introduction to Harmony, Cadences, and Phrase Endings；64 Chords as Prolongations；Cadential 6/4；Leading-Tone Chord；Tonicization；Modal Mixture；Chromatic Sequences；Common-Tone Chords。各章链接见脚注。
+- Open Music Theory, 2nd ed. <https://viva.pressbooks.pub/openmusictheory/> 逐段细读所用的动机、功能标记、终止分类、唱名与倾向音参见本书及第一版相关章节。所据各章：Foundational Concepts for Phrase-Level Forms；Introduction to Harmony, Cadences, and Phrase Endings；64 Chords as Prolongations；Cadential 6/4；Leading-Tone Chord；Tonicization；Modal Mixture；Chromatic Sequences；The Omnibus Progression；Common-Tone Chords。各章链接见脚注。
 - Fryderyk Chopin Institute (NIFC), "Nocturne in D flat major, Op. 27 No. 2". <https://chopin.nifc.pl/en/chopin/kompozycja/271> 该条目称这首夜曲为"浪漫曲式夜曲的理想具体化"（ideal concretisation of the romance variety of nocturne），属体裁定位，不含小节分析。
 - Greg Niemczuk 的讲座分析（被 Mesi Rendon 引用，涉及尾声"恋人分离—重逢"的解读）：<https://www.youtube.com/watch?v=BY7iNXKR2GI>
 - Tonebase 的逐小节课程大纲：<https://www.tonebase.co/tracks/piano-chopin-nocturne-d-flat-op-27-no-2>
@@ -569,6 +662,10 @@ MusiLLection 提醒，左手要稳而不僵。若把每个十六分音符都弹�
 [^omt-tonicization]: "Tonicization"，<https://viva.pressbooks.pub/openmusictheory/chapter/tonicization/>。副属和弦记在本地调内；判断是否转调，需留意新调有没有得到终止的确认。
 
 [^omt-standing]: 「停在属上」是 OMT 乐句模型中的常见延长手法，见 "Performing Harmonic Analysis Using the Phrase Model"，<https://viva.pressbooks.pub/openmusictheory/chapter/performing-harmonic-analysis-using-the-phrase-model/>。
+
+[^omt-omnibus]: Bryn Hughes, “The Omnibus Progression”，<https://viva.pressbooks.pub/openmusictheory/chapter/the-omnibus-progression/>。例 2 为第二个和弦换用减七的变体，例 4 说明怎样由新的属七和弦重新起步，例 5 分析本曲。本节的表按音级归纳，略去八度跳动和装饰音；两轮衔接处的 C♭7 与 B7 在钢琴上等音。
+
+[^omt-motive]: John Peterson, “Foundational Concepts for Phrase-Level Forms”，<https://viva.pressbooks.pub/openmusictheory/chapter/foundational-concepts/>，见 “Motives” 一节的 retrograde（逆行）与 displacement（节拍移位）。这里比较的是本曲两段六度音阶的局部音高关系，不据此推断作曲时采用了严格的逆行技法。
 
 [^omt-sequence]: "Chromatic Sequences"，<https://viva.pressbooks.pub/openmusictheory/chapter/chromatic-sequences/>。这里的模进单位是旋律中的一对音，每次移低半音。
 
